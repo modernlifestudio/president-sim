@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "President Sim",
+    "slug": "potus-political-simulator",
+    "owner": "modern-life-studio",
+    "version": "0.1.0",
+    "orientation": "default",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "bundleIdentifier": "com.modernlife.potussim",
+      "supportsTablet": true,
+      "buildNumber": "1",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.modernlife.potussim"
+    },
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "plugins": []
+  }
+}
