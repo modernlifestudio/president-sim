@@ -25,7 +25,7 @@ See the VERIFY section at the bottom.
 Simplified models tuned for play, not forecasting. Not yet on GitHub or TestFlight. See ROADMAP.md.
 ## VERIFY (gate runs, 12 Dec 2026)
 - `npx tsc --noEmit`: 0 errors
-- `npx vitest run`: 73/73 tests pass (economy, independent Fed, 538 EV math incl. ME/NE split and tie, roll calls, filibuster/reconciliation, veto override thresholds, 22nd Amendment, courts, character memory, save/load/export/import, determinism, all 7 scenarios, zero-AI text scan)
+- `npx vitest run`: 73/73 tests pass (economy, independent Fed, 538 EV math incl. ME/NE split and tie, roll calls, filibuster/reconciliation, veto override thresholds, 22nd Amendment, courts, character memory, save/load/export/import, determinism, all 7 scenarios, banned-terms text scan)
 - `scripts/playtest.ts`: 168 runs (7 scenarios x 3 difficulties x 8 seeds, up to 16 years), 0 crashes, 0 non-finite values, avg legacy Accessible 172.4 > Standard 135.6 > Hardcore 105.8, election win rate 59.9% overall (89% / 54% / 29%), avg inflation ~2.6-2.7%, unemployment ~4.2% (PLAYTEST-RESULTS.md)
 - `scripts/audit-content.ts`: 89 events, 10 crises, 5 chains, 24 bills, 8 EOs, 0 schema errors, 0 duplicate IDs, 0 broken links, 0 unreachable stages (CONTENT-AUDIT.md)
 - `npx expo export --platform ios`: exit 0, 693 modules, 1.99 MB Hermes bundle
