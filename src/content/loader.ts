@@ -7,9 +7,10 @@ import { BILLS2, EOS2 } from './bills2';
 import { EV2A } from './events2a.txt';
 import { EV2B } from './events2b.txt';
 import { EV2C } from './events2c.txt';
+import { EV2D } from './events2d.txt';
 /** Parse the pipe format: id|cat|source|offices|title|body|label~explain~effects||label~explain~effects */
 export function parsePipe(block: string): EvT[] { return block.split('\n').filter((l) => l.trim()).map((l) => { const [id, cat, src, off, title, body, opts] = l.split('|').length > 7 ? (() => { const parts = l.split('|'); return [parts[0], parts[1], parts[2], parts[3], parts[4], parts[5], parts.slice(6).join('|')]; })() : l.split('|'); return [id, cat as EvT[1], src, off, title, body, (opts ?? '').split('||').map((o) => o.split('~') as unknown as OptT)]; }); }
-const EVENTS: EvT[] = [...V1, ...CRISES2, ...CHAINS2, ...parsePipe(EV2A), ...parsePipe(EV2B), ...parsePipe(EV2C)];
+const EVENTS: EvT[] = [...V1, ...CRISES2, ...CHAINS2, ...parsePipe(EV2A), ...parsePipe(EV2B), ...parsePipe(EV2C), ...parsePipe(EV2D)];
 const BILLS = [...B1, ...BILLS2]; const EOS = [...E1, ...EOS2];
 export const STAT_KEYS: StatKey[] = ['approval','capital','funds','gdpGrowth','inflation','unemployment','deficitBn','consumerConf','businessConf','stockIndex','energyPrice','stability','cyber','intel','partyUnity','integrity','scandal','media','congressRel','housingAfford','manufacturing'];
 export const FOREIGN_IDS = ['china','russia','uk','eu','canada','mexico','india','japan','skorea','mideast','africa','latam'];

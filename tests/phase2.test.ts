@@ -28,7 +28,7 @@ describe('career divergence', () => {
 describe('entitlements and free vs paid', () => {
   const free = E.FREE_ENTITLEMENTS; const paid: E.Entitlements = { fullUnlock: true };
   it('product id', () => { expect(E.FULL_UNLOCK_PRODUCT_ID).toBe('com.modernlifestudio.presidentsim.fullunlock'); });
-  it('free tier: starter scenarios, core modes, no hardcore', () => { expect(E.lockReason(free, { scenario: 'citizen', mode: 'career', difficulty: 'standard' })).toBeNull(); expect(E.lockReason(free, { scenario: 'governor' })).not.toBeNull(); expect(E.lockReason(free, { scenario: 'president', mode: 'sandbox' })).not.toBeNull(); expect(E.lockReason(free, { scenario: 'president', difficulty: 'hardcore' })).not.toBeNull(); });
+  it('free tier: starter scenarios, core modes, no hardcore', () => { expect(E.lockReason(free, { scenario: 'citizen', mode: 'career', difficulty: 'standard' })).toBeNull(); expect(E.lockReason(free, { scenario: 'governor' })).not.toBeNull(); expect(E.lockReason(free, { scenario: 'president', mode: 'career' })).not.toBeNull(); expect(E.lockReason(free, { scenario: 'president', mode: 'sandbox' })).not.toBeNull(); expect(E.lockReason(free, { scenario: 'president', difficulty: 'hardcore' })).not.toBeNull(); });
   it('paid unlocks everything', () => { for (const s of Object.keys(E.SCENARIOS) as E.ScenarioId[]) for (const m of Object.keys(E.MODES) as E.GameMode[]) expect(E.lockReason(paid, { scenario: s, mode: m, difficulty: 'hardcore' })).toBeNull(); });
   it('free campaigns stop after the first term', () => { const g = pg({ fullGameUnlocked: false }); g.monthsAsPresident = 47; expect(E.freeLimitReached(g)).toBe(false); g.monthsAsPresident = 48; expect(E.freeLimitReached(g)).toBe(true); E.applyEntitlements(g, paid); expect(E.freeLimitReached(g)).toBe(false); });
   it('purchase persists; restore works; unavailable store never crashes', async () => { const st = E.memoryAdapter(); expect((await E.buyFullGame(E.unavailableAdapter, st)).result).toBe('unavailable'); expect((await E.loadEntitlements(st)).fullUnlock).toBe(false); expect((await E.buyFullGame(E.mockAdapter({ outcome: 'cancelled' }), st)).result).toBe('cancelled'); expect((await E.buyFullGame(E.mockAdapter({ throws: true }), st)).result).toBe('error'); const ok = await E.buyFullGame(E.mockAdapter(), st); expect(ok.ent.fullUnlock).toBe(true); expect((await E.loadEntitlements(st)).fullUnlock).toBe(true);
@@ -42,6 +42,10 @@ describe('achievements', () => {
   it('comeback kid', () => { const g = pg(); g.elections.push({ year: 2028, kind: 'house', won: false, note: '' }, { year: 2030, kind: 'house', won: true, note: '' }); expect(E.evaluateAchievements(g).map((x) => x.id)).toContain('comeback'); });
   it('lifetime achievements persist', async () => { const st = E.memoryAdapter(); await E.recordLifetime(st, ['oath']); expect(Object.keys(await E.loadLifetime(st))).toEqual(['oath']); });
   it('campaign unlocks achievements live and queues banners', () => { const g = E.autoplay(pg(), 60); expect((g.achievements ?? []).length).toBeGreaterThan(2); expect((g.newAchievements ?? []).length).toBeGreaterThan(0); });
+});
+describe('grand campaign', () => {
+  it('promotions are celebrated with a chapter', () => { const g = E.autoplay(E.newGame({ scenario: 'citizen', seed: 4 }), 60); const won = g.elections.some((e) => e.won); if (won) { expect(g.promotion).toBeDefined(); expect(g.promotion!.chapter).toMatch(/Chapter/); } expect(E.careerChapter(g)).toMatch(/Chapter|Epilogue/); });
+  it('chapters progress', () => { const g = E.newGame({ scenario: 'citizen' }); expect(E.careerChapter(g)).toBe('Chapter 1: The Newcomer'); g.office = 'president'; expect(E.careerChapter(g)).toBe('Chapter 5: The White House'); });
 });
 describe('retention hooks', () => {
   it('countdowns always show the next election', () => { const g = pg(); const c = E.countdowns(g); expect(c.some((x) => x.kind === 'election' && x.turns > 0)).toBe(true); });

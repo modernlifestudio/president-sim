@@ -12,3 +12,4 @@ export * from './entitlements';
 export * from './achievements';
 export * from './governor';
 export * from './retention';
+export * from './cloudSync';

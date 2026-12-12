@@ -31,7 +31,7 @@ Full long-form product name used in-game and on the website: **President of the 
 ## Categories and rating
 - Primary: Games › Simulation. Secondary: Games › Strategy.
 - Age rating: 12+ (infrequent/mild mature themes: political scandal, references to crime and conflict; no gambling, no user-generated content, no ads). Final rating to be confirmed in the App Store Connect questionnaire.
-- Price model: free download with free introductory year; one-time Full Game unlock (non-consumable). No subscriptions, no ads.
+- Price model: free download; the opening chapters of the Grand Campaign are free; one-time Full Game unlock (non-consumable). No subscriptions, no ads.
 
 ## Description (2413 characters, limit 4,000)
 Run for office, win the White House and govern the United States in a deep, turn-based political simulator built for your phone.
@@ -58,7 +58,7 @@ PEOPLE WHO REMEMBER
 Advisers, cabinet members, journalists, donors, rivals and foreign leaders remember your decisions. Multi-turn crises (bank failures, hurricanes, pandemics, cyberattacks, strikes, Supreme Court vacancies) and branching story chains carry delayed consequences.
 
 FAIR BY DESIGN
-Free introductory year, then a one-time Full Game unlock. No ads, no subscriptions, no streaks, no energy timers. Plays fully offline with autosave, three save slots and save export and import. Five-minute sessions or deep campaigns.
+Play the opening chapters of the Grand Campaign free, then a one-time Full Game unlock. Saves sync across your devices with iCloud. No ads, no subscriptions, no streaks, no energy timers. Plays fully offline with autosave, three save slots and save export and import. Five-minute sessions or deep campaigns.
 
 An original, non-partisan simulation. All characters are fictional and not affiliated with any party, government or real person.
 

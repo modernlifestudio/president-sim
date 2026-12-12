@@ -56,7 +56,7 @@ export interface GameState {
   elections: ElectionResult[]; primaryDelegates: number; runningMate: string | null; objectives: Objective[];
   log: string[]; history: { turn: number; approval: number; gdpGrowth: number; inflation: number; unemployment: number; debtToGdp: number; fedRate: number }[];
   impeached: boolean; gameOver: boolean; endReason: string; legacy: number; stats: { lawsPassed: number; billsFailed: number; vetoes: number; overrides: number; eos: number; eosStruck: number; crisesResolved: number; leaks: number; resignations: number; shutdowns: number; nominationsConfirmed: number; nominationsRejected: number; clotureWins?: number; bipartisanLaws?: number; justicesConfirmed?: number; maxScandal?: number };
-  achievements?: string[]; newAchievements?: string[]; headlines?: { turn: number; kind: 'crisis' | 'scandal' | 'election' | 'windfall' | 'leak' | 'endorsement'; text: string }[]; lastDeltas?: Record<string, number>; stateGov?: StateGov; committee?: string; profile?: number;
+  achievements?: string[]; newAchievements?: string[]; headlines?: { turn: number; kind: 'crisis' | 'scandal' | 'election' | 'windfall' | 'leak' | 'endorsement'; text: string }[]; lastDeltas?: Record<string, number>; promotion?: { title: string; text: string; turn: number; chapter: string }; stateGov?: StateGov; committee?: string; profile?: number;
 }
 
 export interface StateGov { state: string; incomeTax: number; salesTax: number; education: number; health: number; transport: number; safety: number; revenue: number; spending: number; balance: number; reserve: number; surplusMonths: number; legislature: PartyId; legSupport: number; approval: number }

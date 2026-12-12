@@ -1,0 +1,13 @@
+import * as E from '../src/engine';
+import { syncAll, mergeAchievements, mergeEntitlements, newerSide, noopCloud, CLOUD_BUDGET_BYTES, type CloudKV } from '../src/engine/cloudSync';
+const memCloud = (): CloudKV & { m: Map<string, string> } => { const m = new Map<string, string>(); return { m, isAvailable: async () => true, getItem: async (k) => m.get(k) ?? null, setItem: async (k, v) => { m.set(k, v); } }; };
+describe('iCloud sync', () => {
+  it('no-op cloud is graceful', async () => { const r = await syncAll(E.memoryAdapter(), noopCloud); expect(r.status).toBe('unavailable'); });
+  it('achievement union keeps earliest unlock', () => { expect(mergeAchievements({ a: 5, b: 3 }, { b: 1, c: 9 })).toEqual({ a: 5, b: 1, c: 9 }); });
+  it('unlock is never revoked by sync', () => { expect(mergeEntitlements({ fullUnlock: true, purchasedAt: 10 }, { fullUnlock: false }).fullUnlock).toBe(true); expect(mergeEntitlements(null, null).fullUnlock).toBe(false); });
+  it('last write wins', () => { const m = (t: number) => ({ slot: 's', label: '', year: 0, month: 0, office: '', savedAt: t }); expect(newerSide(m(2), m(1))).toBe('local'); expect(newerSide(m(1), m(2))).toBe('cloud'); expect(newerSide(null, null)).toBe('none'); });
+  it('pushes a local save to the cloud and pulls it on another device', async () => { const a = E.memoryAdapter(), cloud = memCloud(), b = E.memoryAdapter(); const g = E.newGame({ scenario: 'citizen', seed: 3 }); await E.saveSlot(a, 'slot1', g); await E.recordLifetime(a, ['first-win']); await E.saveEntitlements(a, { fullUnlock: true, purchasedAt: 1 });
+    const r1 = await syncAll(a, cloud); expect(r1.pushed).toContain('slot1'); const r2 = await syncAll(b, cloud); expect(r2.pulled).toContain('slot1'); expect((await E.loadSlot(b, 'slot1'))!.turn).toBe(g.turn); expect((await E.loadEntitlements(b)).fullUnlock).toBe(true); expect(Object.keys(await E.loadLifetime(b))).toContain('first-win'); });
+  it('stays under the iCloud 1 MB budget', async () => { const a = E.memoryAdapter(), cloud = memCloud(); for (const s of ['slot1', 'slot2', 'slot3']) await E.saveSlot(a, s, E.autoplay(E.newGame({ scenario: 'president', seed: 5 }), 24)); const r = await syncAll(a, cloud); const total = [...cloud.m.values()].reduce((x, v) => x + v.length, 0); expect(total).toBeLessThanOrEqual(CLOUD_BUDGET_BYTES); expect(r.pushed.length + r.skipped.length).toBe(3); });
+  it('errors are contained', async () => { const bad: CloudKV = { isAvailable: async () => true, getItem: async () => { throw new Error('offline'); }, setItem: async () => {} }; expect((await syncAll(E.memoryAdapter(), bad)).status).toBe('error'); });
+});
