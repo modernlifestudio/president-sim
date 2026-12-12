@@ -1,11 +1,21 @@
 import type { Effect, EventCategory, EventSource, GameEvent, Issue, Office, StatKey } from '../engine/types';
 import { ISSUES } from '../engine/types';
-import { BILLS, EOS, EVENTS } from './library';
+import { BILLS as B1, EOS as E1, EVENTS as V1, type EvT, type OptT } from './library';
+import { CRISES2 } from './crises2';
+import { CHAINS2 } from './chains2';
+import { BILLS2, EOS2 } from './bills2';
+import { EV2A } from './events2a.txt';
+import { EV2B } from './events2b.txt';
+import { EV2C } from './events2c.txt';
+/** Parse the pipe format: id|cat|source|offices|title|body|label~explain~effects||label~explain~effects */
+export function parsePipe(block: string): EvT[] { return block.split('\n').filter((l) => l.trim()).map((l) => { const [id, cat, src, off, title, body, opts] = l.split('|').length > 7 ? (() => { const parts = l.split('|'); return [parts[0], parts[1], parts[2], parts[3], parts[4], parts[5], parts.slice(6).join('|')]; })() : l.split('|'); return [id, cat as EvT[1], src, off, title, body, (opts ?? '').split('||').map((o) => o.split('~') as unknown as OptT)]; }); }
+const EVENTS: EvT[] = [...V1, ...CRISES2, ...CHAINS2, ...parsePipe(EV2A), ...parsePipe(EV2B), ...parsePipe(EV2C)];
+const BILLS = [...B1, ...BILLS2]; const EOS = [...E1, ...EOS2];
 export const STAT_KEYS: StatKey[] = ['approval','capital','funds','gdpGrowth','inflation','unemployment','deficitBn','consumerConf','businessConf','stockIndex','energyPrice','stability','cyber','intel','partyUnity','integrity','scandal','media','congressRel','housingAfford','manufacturing'];
 export const FOREIGN_IDS = ['china','russia','uk','eu','canada','mexico','india','japan','skorea','mideast','africa','latam'];
 export const FACTION_IDS = ['progressives','moderates','labor','donors','activists','freedom','establishment','populists','centrists','localists','civic'];
-const SOURCES: EventSource[] = ['Chief of Staff','Cabinet','Intelligence','Congress','Governors','Diplomacy','Scandals','Media','Economy','Lobbyists','Emergencies','Campaign','District'];
-const OFF: Record<string, Office[]> = { P: ['president'], L: ['representative', 'senator'], G: ['governor'], C: ['citizen', 'candidate', 'nominee'], A: ['citizen','representative','senator','governor','candidate','nominee','president'] };
+const SOURCES: EventSource[] = ['Chief of Staff','Cabinet','Intelligence','Congress','Governors','Diplomacy','Scandals','Media','Economy','Lobbyists','Emergencies','Campaign','District','Party Whips'];
+const OFF: Record<string, Office[]> = { P: ['president'], L: ['representative', 'senator'], G: ['governor'], C: ['citizen', 'candidate', 'nominee'], R: ['representative'], S: ['senator'], A: ['citizen','representative','senator','governor','candidate','nominee','president'] };
 export interface ParseIssue { where: string; msg: string }
 export function parseEffects(s: string, where: string, issues: ParseIssue[]): Effect[] {
   const out: Effect[] = []; if (!s.trim()) return out;
@@ -23,9 +33,11 @@ export interface EoTemplate { id: string; title: string; issue: Issue; position:
 export interface ContentDB { events: Record<string, GameEvent>; list: GameEvent[]; bills: BillTemplate[]; eos: EoTemplate[]; issues: ParseIssue[] }
 let cache: ContentDB | null = null;
 export function loadContent(): ContentDB {
-  if (cache) return cache; const issues: ParseIssue[] = []; const events: Record<string, GameEvent> = {}; const list: GameEvent[] = [];
+  if (cache) return cache; const issues: ParseIssue[] = []; const events: Record<string, GameEvent> = {}; const list: GameEvent[] = []; const titles = new Set<string>();
   for (const [id, cat, source, offices, title, body, options] of EVENTS) {
     if (events[id]) issues.push({ where: id, msg: 'duplicate event id' });
+    if (titles.has(title)) issues.push({ where: id, msg: 'duplicate title ' + title }); titles.add(title);
+    for (const o of options) if (o.length < 3) issues.push({ where: id, msg: 'malformed option' });
     if (!SOURCES.includes(source as EventSource)) issues.push({ where: id, msg: 'unknown source ' + source });
     const offs = Array.from(new Set(offices.split(/\s+/).flatMap((o) => OFF[o] ?? (issues.push({ where: id, msg: 'bad office code ' + o }), []))));
     if (options.length < 2) issues.push({ where: id, msg: 'needs at least 2 options' });

@@ -11,7 +11,7 @@ export function avgIdeology(g: GameState): number { const v = Object.values(g.pl
 export function nationalEnvironment(g: GameState): number {
   const e = g.economy; const misery = e.inflation + e.unemployment;
   let m = (g.approval - 47) * 0.45 - (misery - 7) * 0.8 + (e.gdpGrowth - 2) * 0.6 - g.scandal * 0.08 + g.media * 0.03 - g.opponentStrength;
-  const diff = g.settings.difficulty; m += diff === 'accessible' ? 2.5 : diff === 'hardcore' ? -2.5 : 0;
+  const diff = g.settings.difficulty; m += diff === 'accessible' ? 0.3 : diff === 'hardcore' ? -2.5 : 0;
   return clamp(m, -25, 25);
 }
 export function statePoll(g: GameState, code: string, lean: number): number { return playerLean(g.settings.party, lean, avgIdeology(g)) + nationalEnvironment(g) + (g.states[code]?.campaign ?? 0); }

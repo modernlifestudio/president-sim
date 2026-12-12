@@ -8,3 +8,7 @@ export * from './save';
 export * from './autoplay';
 export { STATES, STATE_BY_CODE, TOTAL_EV, EV_TO_WIN, SPLIT_DISTRICTS } from './data/states';
 export { PARTIES, CABINET_ROLES as ROLES, makeCustomParty, FOREIGN } from './data/static';
+export * from './entitlements';
+export * from './achievements';
+export * from './governor';
+export * from './retention';

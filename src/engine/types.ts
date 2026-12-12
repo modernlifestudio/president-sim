@@ -26,7 +26,7 @@ export type StatKey = 'approval' | 'capital' | 'funds' | 'gdpGrowth' | 'inflatio
 export interface Effect { s?: StatKey; rel?: string; faction?: string; v: number }
 export interface EventOption { label: string; explain: string; effects: Effect[]; next?: string; delay?: number; remember?: string }
 export type EventCategory = 'inbox' | 'decision' | 'crisis' | 'chain';
-export type EventSource = 'Chief of Staff' | 'Cabinet' | 'Intelligence' | 'Congress' | 'Governors' | 'Diplomacy' | 'Scandals' | 'Media' | 'Economy' | 'Lobbyists' | 'Emergencies' | 'Campaign' | 'District';
+export type EventSource = 'Chief of Staff' | 'Cabinet' | 'Intelligence' | 'Congress' | 'Governors' | 'Diplomacy' | 'Scandals' | 'Media' | 'Economy' | 'Lobbyists' | 'Emergencies' | 'Campaign' | 'District' | 'Party Whips';
 export interface GameEvent { id: string; category: EventCategory; source: EventSource; title: string; body: string; offices: Office[]; weight: number; options: EventOption[]; crisis?: string; stage?: number; repeatable?: boolean }
 export interface PendingEvent { eventId: string; arrivedTurn: number }
 export interface Scheduled { eventId: string; turn: number }
@@ -55,5 +55,8 @@ export interface GameState {
   inbox: PendingEvent[]; scheduled: Scheduled[]; seen: Record<string, number>; activeCrises: { id: string; stage: number; startTurn: number }[];
   elections: ElectionResult[]; primaryDelegates: number; runningMate: string | null; objectives: Objective[];
   log: string[]; history: { turn: number; approval: number; gdpGrowth: number; inflation: number; unemployment: number; debtToGdp: number; fedRate: number }[];
-  impeached: boolean; gameOver: boolean; endReason: string; legacy: number; stats: { lawsPassed: number; billsFailed: number; vetoes: number; overrides: number; eos: number; eosStruck: number; crisesResolved: number; leaks: number; resignations: number; shutdowns: number; nominationsConfirmed: number; nominationsRejected: number };
+  impeached: boolean; gameOver: boolean; endReason: string; legacy: number; stats: { lawsPassed: number; billsFailed: number; vetoes: number; overrides: number; eos: number; eosStruck: number; crisesResolved: number; leaks: number; resignations: number; shutdowns: number; nominationsConfirmed: number; nominationsRejected: number; clotureWins?: number; bipartisanLaws?: number; justicesConfirmed?: number; maxScandal?: number };
+  achievements?: string[]; newAchievements?: string[]; headlines?: { turn: number; kind: 'crisis' | 'scandal' | 'election' | 'windfall' | 'leak' | 'endorsement'; text: string }[]; lastDeltas?: Record<string, number>; stateGov?: StateGov; committee?: string; profile?: number;
 }
+
+export interface StateGov { state: string; incomeTax: number; salesTax: number; education: number; health: number; transport: number; safety: number; revenue: number; spending: number; balance: number; reserve: number; surplusMonths: number; legislature: PartyId; legSupport: number; approval: number }

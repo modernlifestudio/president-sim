@@ -3,6 +3,7 @@ import { advanceTurn, choose, proposeBill, signBill, vetoBill, issueEO, declareC
 import { loadContent } from '../content/loader';
 import { swingStates } from './elections';
 import { lobby, partyCentre } from './congress';
+import { setStateBudget } from './governor';
 /** Heuristic score of an option's effects for headless playtests. */
 export function scoreEffects(effects: Effect[]): number { let s = 0; for (const e of effects) { const w = e.s === 'approval' ? 3 : e.s === 'scandal' ? -0.6 : e.s === 'integrity' ? 0.6 : e.s === 'gdpGrowth' ? 6 : e.s === 'inflation' ? -6 : e.s === 'unemployment' ? -6 : e.s === 'deficitBn' ? -0.03 : e.s === 'capital' ? 1 : e.s === 'stockIndex' ? 0.005 : e.rel ? 0.1 : e.faction ? 0.15 : 0.3; s += e.v * w; } return s; }
 /** One autopilot decision pass + advance. Same policy for every difficulty, so difficulty separation comes from the rules. */
@@ -18,8 +19,11 @@ export function autoTurn(g: GameState): void {
     const e = g.economy; if (g.month === 2) { if (e.debtToGdp > 115 && e.unemployment < 6) setBudget(g, { other: g.budget.other - 40, incomeTax: Math.min(42, g.budget.incomeTax + 0.5) }); else if (e.unemployment > 6.5) setBudget(g, { infrastructure: g.budget.infrastructure + 30 }); }
   }
   if (g.office === 'citizen' && g.year % 2 === 0 && g.month === 3) declareCandidacy(g, 'house');
-  if ((g.office === 'representative' || g.office === 'senator' || g.office === 'governor') && g.year % 4 === 3 && g.month === 11 && g.approval > 40) declareCandidacy(g, 'president');
-  if (g.office === 'representative' && g.year % 4 === 1 && g.month === 6 && g.approval < 40) declareCandidacy(g, 'senate');
+  // Career strategies diverge: House members climb to the Senate first; senators use their national profile to run early; governors win re-election on their record, then run.
+  if (g.office === 'representative' && g.year % 4 === 2 && g.month === 3 && g.turn - g.officeSince >= 12) declareCandidacy(g, 'senate');
+  if (g.office === 'senator' && g.year % 4 === 3 && g.month === 11 && g.approval > 40) declareCandidacy(g, 'president');
+  if (g.office === 'governor' && g.year % 4 === 3 && g.month === 11 && g.elections.filter((e) => e.kind === 'governor' && e.won).length >= 1 && g.approval > 40) declareCandidacy(g, 'president');
+  if (g.office === 'governor' && g.month === 1 && g.stateGov) { const sg = g.stateGov; if (sg.balance < 0) setStateBudget(g, { salesTax: sg.salesTax + 0.3, transport: sg.transport - 4 }, g.rng); else if (sg.approval < 50) setStateBudget(g, { education: sg.education + 6 }, g.rng); }
   if (g.office === 'citizen' && g.year % 4 === 3 && g.month === 11 && g.elections.some((x) => x.won) && g.approval > 45) declareCandidacy(g, 'president');
   if ((g.office === 'nominee' || g.office === 'candidate') && g.funds < 4) fundraise(g);
   if (g.office === 'nominee') for (const s of swingStates(g).slice(0, 2)) campaignIn(g, s);
