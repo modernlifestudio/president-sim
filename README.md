@@ -22,7 +22,7 @@ See the VERIFY section at the bottom.
 `npm test` · `npx tsc --noEmit` · `npx tsx scripts/playtest.ts` · `npx tsx scripts/audit-content.ts` · `npx expo export --platform ios`
 
 ## Honest limits
-Simplified models tuned for play, not forecasting. Not yet on GitHub or TestFlight. See ROADMAP.md.
+Simplified models tuned for play, not forecasting. Native StoreKit (react-native-iap) and iCloud Key-Value sync (modules/icloud-kvstore) are wired; the iOS release workflow is in .github/workflows/ios-release.yml. Not yet on GitHub or TestFlight. See ROADMAP.md.
 ## VERIFY (gate runs, 12 Dec 2026)
 - `npx tsc --noEmit`: 0 errors
 - `npx vitest run`: 73/73 tests pass (economy, independent Fed, 538 EV math incl. ME/NE split and tie, roll calls, filibuster/reconciliation, veto override thresholds, 22nd Amendment, courts, character memory, save/load/export/import, determinism, all 7 scenarios, banned-terms text scan)

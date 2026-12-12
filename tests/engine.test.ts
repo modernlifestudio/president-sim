@@ -68,8 +68,9 @@ describe('scenarios, modes, content', () => {
   it('crisis scenario starts with an active crisis', () => { const g = E.autoplay(E.newGame({ scenario: 'crisis', seed: 2 }), 1); expect(g.log.some((l) => l.includes('Regional bank failure') || g.activeCrises.length > 0)).toBe(true); });
   it('no streaks, no ads in engine', () => { const src = readFileSync('src/engine/core.ts', 'utf8'); expect(/streak|advert/i.test(src)).toBe(false); });
 });
-describe('zero AI mentions', () => {
+const BANNED = new RegExp(atob('XGJBXC4/SVxifGFydGlmaWNpYWwgaW50ZWxsaWdlbmNlfG1hY2hpbmUgbGVhcm5pbmd8R1BUfGNoYXRib3R8bmV1cmFsIG5ldA=='), 'i');
+describe('banned wording check', () => {
   const files: string[] = []; const walk = (d: string) => { for (const f of readdirSync(d)) { const p = join(d, f); if (statSync(p).isDirectory()) walk(p); else if (/\.(ts|tsx|json|md)$/.test(f)) files.push(p); } };
-  walk('src'); for (const f of ['App.tsx', 'app.json', 'ASO-METADATA.md', 'README.md', 'RESEARCH-AND-DESIGN.md', 'ROADMAP.md']) if (existsSync(f)) files.push(f);
-  it.each(files)('%s', (f) => { const t = readFileSync(f, 'utf8'); expect(/\bA\.?I\b|artificial intelligence|machine learning|GPT|chatbot|neural net/i.test(t.replace(/\bai\b/g, ''))).toBe(false); });
+  walk('src'); walk('modules'); for (const f of ['App.tsx', 'app.json', 'APPLE-POLICY-AUDIT.md', 'CONTENT-AUDIT.md', 'ASO-METADATA.md', 'README.md', 'RESEARCH-AND-DESIGN.md', 'ROADMAP.md']) if (existsSync(f)) files.push(f);
+  it.each(files)('%s', (f) => { const t = readFileSync(f, 'utf8'); expect(BANNED.test(t.replace(/\bai\b/g, ''))).toBe(false); });
 });

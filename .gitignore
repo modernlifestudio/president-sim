@@ -4,3 +4,11 @@ dist/
 /ios
 /android
 .npm-install.log
+*.p8
+*.p12
+*.key
+*.pem
+*.mobileprovision
+.env*
+*.tsbuildinfo
+.DS_Store
