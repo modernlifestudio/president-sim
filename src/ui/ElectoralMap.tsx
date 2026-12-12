@@ -14,14 +14,20 @@ export function marginColor(m: number): string { return m > 10 ? '#1F4FA8' : m >
 export function battleColor(m: number): string { const a = Math.abs(m); return a <= 3 ? '#7B4FA0' : a < 7 ? '#9AA3B5' : m > 0 ? '#1F4FA8' : '#B03A2E'; }
 const UNION = (() => { let a = 1e9, b = 1e9, c = -1e9, d = -1e9; for (const k in US_BOXES) { const [x0, y0, x1, y1] = US_BOXES[k]; a = Math.min(a, x0); b = Math.min(b, y0); c = Math.max(c, x1); d = Math.max(d, y1); } return [a - 4, b - 4, c - a + 8, d - b + 8]; })();
 /** Geographic, tappable map of the 50 states + DC with Alaska and Hawaii insets and small-state callouts. */
-export function ElectoralMap({ margins, onPick, selected, width, mode = 'poll', textColor = '#111' }: { margins: Record<string, number>; onPick: (code: string) => void; selected?: string; width: number; mode?: MapColorMode; textColor?: string }) {
+export function ElectoralMap({ margins, onPick, selected, width, mode = 'poll', textColor = '#111', hidden, compact }: { hidden?: Set<string>; compact?: boolean; margins: Record<string, number>; onPick: (code: string) => void; selected?: string; width: number; mode?: MapColorMode; textColor?: string }) {
   const [view, setView] = useState<'map' | 'list'>('map');
-  const fill = (code: string) => { const m = margins[code] ?? 0; if (mode === 'lean') return marginColor(STATE_BY_CODE[code].lean); if (mode === 'battleground') return battleColor(m); return marginColor(m); };
+  const fill = (code: string) => { if (hidden?.has(code)) return '#3A4358'; const m = margins[code] ?? 0; if (mode === 'lean') return marginColor(STATE_BY_CODE[code].lean); if (mode === 'battleground') return battleColor(m); return marginColor(m); };
   const h = width * (UNION[3] / UNION[2]);
   const labels = useMemo(() => STATES.filter((s) => !SMALL_STATES.includes(s.code) && US_BOXES[s.code][2] - US_BOXES[s.code][0] > 62 && US_BOXES[s.code][3] - US_BOXES[s.code][1] > 40).map((s) => { const b = US_BOXES[s.code]; const o = LABEL_POS[s.code] ?? [0.5, 0.5]; return { code: s.code, ev: s.ev, x: b[0] + (b[2] - b[0]) * o[0], y: b[1] + (b[3] - b[1]) * o[1] + 10, big: b[2] - b[0] > 120 && s.code !== 'FL' }; }), []);
   const sorted = useMemo(() => [...STATES].sort((a, b) => (margins[a.code] ?? 0) - (margins[b.code] ?? 0)), [margins]);
+  if (compact) return (<View accessibilityLabel="Election night map">
+      <Svg width={width} height={h} viewBox={UNION.join(' ')} preserveAspectRatio="xMidYMid meet">
+        <G>{US_PATHS.map((p) => <Path key={p.code} d={p.path} fill={fill(p.code)} stroke={selected === p.code ? '#111' : '#FFFFFF'} strokeWidth={selected === p.code ? 3 : 1} onPress={() => onPick(p.code)} />)}</G>
+        {labels.map((l) => <SvgText key={l.code} x={l.x} y={l.y} fontSize={28} fontWeight="800" fontFamily="Helvetica, Arial, sans-serif" fill="#FFFFFF" stroke="rgba(0,0,0,0.25)" strokeWidth={0.6} textAnchor="middle" onPress={() => onPick(l.code)}>{l.code + (l.big ? ' ' + l.ev : '')}</SvgText>)}
+      </Svg>
+</View>);
   return (<View accessibilityLabel="Map of the 50 states and DC">
-    <View style={{ flexDirection: 'row', marginBottom: 6 }}>{(['map', 'list'] as const).map((v) => <Pressable key={v} onPress={() => setView(v)} style={{ paddingVertical: 8, paddingHorizontal: 14, marginRight: 6, borderRadius: 16, backgroundColor: view === v ? '#0E1B33' : '#E9DDBA', minHeight: 40, justifyContent: 'center' }}><Text style={{ color: view === v ? '#fff' : '#111', fontWeight: '700' }}>{v === 'map' ? 'Map' : 'List'}</Text></Pressable>)}</View>
+    <View style={{ flexDirection: 'row', marginBottom: 6 }}>{(['map', 'list'] as const).map((v) => <Pressable key={v} onPress={() => setView(v)} style={{ paddingVertical: 8, paddingHorizontal: 14, marginRight: 6, borderRadius: 16, backgroundColor: view === v ? '#D9B45A' : '#1A2336', borderWidth: 1, borderColor: view === v ? '#D9B45A' : '#26324A', minHeight: 40, justifyContent: 'center' }}><Text style={{ color: view === v ? '#1A1405' : '#F3EFE4', fontWeight: '700' }}>{v === 'map' ? 'Map' : 'List'}</Text></Pressable>)}</View>
     {view === 'map' ? (<>
       <Svg width={width} height={h} viewBox={UNION.join(' ')} preserveAspectRatio="xMidYMid meet">
         <G>{US_PATHS.map((p) => <Path key={p.code} d={p.path} fill={fill(p.code)} stroke={selected === p.code ? '#111' : '#FFFFFF'} strokeWidth={selected === p.code ? 3 : 1} onPress={() => onPick(p.code)} />)}</G>

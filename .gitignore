@@ -12,3 +12,4 @@ dist/
 .env*
 *.tsbuildinfo
 .DS_Store
+pm-research/

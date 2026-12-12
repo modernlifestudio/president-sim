@@ -179,7 +179,7 @@ function drawEvents(g: GameState) {
   if (g.activeCrises.length === 0 && chance(rng, 0.035 * h)) { const starts = db.list.filter((e) => e.category === 'crisis' && e.id.endsWith('-1') && e.offices.includes(g.office) && (g.turn - (g.seen[e.id] ?? -99)) > 36); if (starts.length) { const e = pick(rng, starts); g.inbox.push({ eventId: e.id, arrivedTurn: g.turn }); g.seen[e.id] = g.turn; g.activeCrises.push({ id: e.crisis!, stage: 1, startTurn: g.turn }); addHeadline(g, 'crisis', 'BREAKING: ' + e.title); } }
   const n = g.inbox.length >= 4 ? 0 : 1 + (chance(rng, 0.4) ? 1 : 0);
   for (let k = 0; k < n; k++) {
-    const pool = db.list.filter((e) => (e.category === 'inbox' || e.category === 'decision' || (e.category === 'chain' && e.id.endsWith('-1'))) && e.offices.includes(g.office) && (g.turn - (g.seen[e.id] ?? -99)) > 18 && !g.inbox.some((p) => p.eventId === e.id));
+    const pool = db.list.filter((e) => (e.category === 'inbox' || e.category === 'decision' || (e.category === 'chain' && e.id.endsWith('-1'))) && e.offices.includes(g.office) && (g.turn - (g.seen[e.id] ?? -99)) > 18 && !g.inbox.some((p) => p.eventId === e.id) && e.weight > 0);
     if (!pool.length) break; const tot = pool.reduce((a, e) => a + e.weight, 0); let r = next(rng) * tot; let pickEv = pool[0]; for (const e of pool) { r -= e.weight; if (r <= 0) { pickEv = e; break; } }
     g.inbox.push({ eventId: pickEv.id, arrivedTurn: g.turn }); g.seen[pickEv.id] = g.turn;
   }

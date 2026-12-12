@@ -1,4 +1,8 @@
-# President of the United States – The Ultimate Political Simulator
+# President Sim (Build 2): you are the President of the United States
+
+Build 2 (1.0.0, buildNumber 2) starts you on Inauguration Day in the Oval Office with full presidential customisation, a Prime Minister-style Desk/Government/America/Press/More UI, Press Briefings, State of the Union, and Election Nights. See PM-ANALYSIS.md and BUILD-2-QA.md.
+
+## Original design notes
 
 Original, offline, turn-based American political career and presidency simulator. Expo 52 / React Native 0.76 / TypeScript / Vitest. One turn = one month.
 

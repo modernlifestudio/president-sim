@@ -13,3 +13,4 @@ export * from './achievements';
 export * from './governor';
 export * from './retention';
 export * from './cloudSync';
+export * from './presidency';

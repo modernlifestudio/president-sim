@@ -14,7 +14,7 @@ export function nationalEnvironment(g: GameState): number {
   const diff = g.settings.difficulty; m += diff === 'accessible' ? 2.6 : diff === 'hardcore' ? -2.5 : 0;
   return clamp(m, -25, 25);
 }
-export function statePoll(g: GameState, code: string, lean: number): number { return playerLean(g.settings.party, lean, avgIdeology(g)) + nationalEnvironment(g) + (g.states[code]?.campaign ?? 0); }
+export function statePoll(g: GameState, code: string, lean: number): number { return playerLean(g.settings.party, lean, avgIdeology(g)) + nationalEnvironment(g) + (g.states[code]?.campaign ?? 0) + (g.settings.stateBonus?.[code] ?? 0); }
 export function refreshPolls(g: GameState): void { for (const s of STATES) g.states[s.code].poll = Math.round(statePoll(g, s.code, s.lean) * 10) / 10; g.nationalMargin = Math.round(nationalEnvironment(g) * 10) / 10; }
 export interface EcResult { evFor: number; evAgainst: number; won: boolean; tie: boolean; states: Record<string, number>; popular: number }
 /** Electoral College count. margins: player margin per state. ME/NE split optional. */

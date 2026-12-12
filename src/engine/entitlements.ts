@@ -3,12 +3,12 @@ import type { StorageAdapter } from './save';
 /** One-time, non-consumable Full Game unlock. No subscriptions, no ads. */
 export const FULL_UNLOCK_PRODUCT_ID = 'com.modernlifestudio.presidentsim.fullunlock';
 /** The free tier is the opening of the Grand Campaign (Ordinary Citizen start, Career Mode) up to the end of a first presidential term. */
-export const FREE_SCENARIOS: ScenarioId[] = ['citizen'];
-export const FREE_MODES: GameMode[] = ['career'];
+export const FREE_SCENARIOS: ScenarioId[] = ['president', 'citizen'];
+export const FREE_MODES: GameMode[] = ['presidential', 'career'];
 export const FREE_DIFFICULTIES: Difficulty[] = ['accessible', 'standard'];
-/** Free players get the Grand Campaign up to the end of a first presidential term (48 months as President), or 12 years of career climb. */
-export const FREE_TURN_LIMIT = 144; export const FREE_PRESIDENT_MONTHS = 48;
-export const UNLOCK_VALUE = ['The complete Grand Campaign: second terms and your full Presidential Legacy', 'All 7 Quick-Start Scenarios, including Senator, Governor, Candidate and National Crisis', 'All 8 modes, including Hardcore Realism, Sandbox, Historical and Custom Party', 'Unlimited multi-term careers and second terms', 'Every future content update, free', 'One payment. No ads, no subscriptions, ever'];
+/** Free players get their first two years as President (24 months, through the Midterms), or 12 years of career climb. */
+export const FREE_TURN_LIMIT = 144; export const FREE_PRESIDENT_MONTHS = 24;
+export const UNLOCK_VALUE = ['Your full four-year term: re-election campaign and Election Night', 'A second term and your complete Presidential Legacy', 'Crisis Mode: start in a bank run and a port shutdown', 'Every way to play, including the career climb from citizen', 'Every future content update, free', 'One payment. No ads, no subscriptions, ever'];
 export interface Entitlements { fullUnlock: boolean; purchasedAt?: number; source?: 'purchase' | 'restore' | 'promo' }
 export const FREE_ENTITLEMENTS: Entitlements = { fullUnlock: false };
 const KEY = 'potus-entitlements';
