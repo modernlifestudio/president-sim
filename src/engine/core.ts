@@ -266,7 +266,7 @@ export function advanceTurn(g: GameState): void {
   if (g.office === 'president' && g.month === 1 && g.year % 4 === 1 && g.settings.mode === 'sandbox' && (g as GameState & { leaving?: string }).leaving) setOffice(g, 'citizen');
   impeachmentCheck(g);
   // approval drift & resources
-  const e = g.economy; const dPen = g.settings.difficulty === 'accessible' ? 1.5 : g.settings.difficulty === 'hardcore' ? -5 : 0;
+  const e = g.economy; const dPen = g.settings.difficulty === 'accessible' ? 3.5 : g.settings.difficulty === 'hardcore' ? -4 : 1.2;
   const target = 47 + dPen - (e.inflation - 2.2) * 2 - (e.unemployment - 4.2) * 2.4 + (e.gdpGrowth - 2) * 1.4 - g.scandal * 0.2 + (g.integrity - 55) * 0.1 + g.media * 0.1 + (g.shutdown ? -4 : 0) + (g.stability - 60) * 0.05;
   const tgt = g.office === 'governor' && g.stateGov ? target * 0.4 + g.stateGov.approval * 0.6 : target; g.approval = clamp(g.approval + (tgt - g.approval) * 0.1 + gauss(rng) * 0.8, 5, 95); g.stats.maxScandal = Math.max(g.stats.maxScandal ?? 0, g.scandal); g.scandal = clamp(g.scandal * 0.95, 0, 100);
   g.capital = clamp(g.capital + clamp((g.approval - 35) / 10, 0, 3) / Math.sqrt(h), 0, 40); g.funds = clamp(g.funds + 0.25 + (g.office === 'president' || g.office === 'nominee' ? 0.5 : 0), 0, 60);

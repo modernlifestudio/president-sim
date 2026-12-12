@@ -10,7 +10,18 @@ import { EV2C } from './events2c.txt';
 import { EV2D } from './events2d.txt';
 /** Parse the pipe format: id|cat|source|offices|title|body|label~explain~effects||label~explain~effects */
 export function parsePipe(block: string): EvT[] { return block.split('\n').filter((l) => l.trim()).map((l) => { const [id, cat, src, off, title, body, opts] = l.split('|').length > 7 ? (() => { const parts = l.split('|'); return [parts[0], parts[1], parts[2], parts[3], parts[4], parts[5], parts.slice(6).join('|')]; })() : l.split('|'); return [id, cat as EvT[1], src, off, title, body, (opts ?? '').split('||').map((o) => o.split('~') as unknown as OptT)]; }); }
-const EVENTS: EvT[] = [...V1, ...CRISES2, ...CHAINS2, ...parsePipe(EV2A), ...parsePipe(EV2B), ...parsePipe(EV2C), ...parsePipe(EV2D)];
+import { EV3A } from './events3a.txt';
+import { EV3B } from './events3b.txt';
+import { EV3C } from './events3c.txt';
+import { EV3D } from './events3d.txt';
+import { EV3E } from './events3e.txt';
+import { EV3F } from './events3f.txt';
+import { EV3G } from './events3g.txt';
+import { CRISES3 } from './crises3';
+import { CHAINS3 } from './chains3';
+import { EV3H } from './events3h.txt';
+import { EV3I } from './events3i.txt';
+const EVENTS: EvT[] = [...V1, ...CRISES2, ...CHAINS2, ...CRISES3, ...CHAINS3, ...parsePipe(EV2A), ...parsePipe(EV2B), ...parsePipe(EV2C), ...parsePipe(EV2D), ...parsePipe(EV3A), ...parsePipe(EV3B), ...parsePipe(EV3C), ...parsePipe(EV3D), ...parsePipe(EV3E), ...parsePipe(EV3F), ...parsePipe(EV3G), ...parsePipe(EV3H), ...parsePipe(EV3I)];
 const BILLS = [...B1, ...BILLS2]; const EOS = [...E1, ...EOS2];
 export const STAT_KEYS: StatKey[] = ['approval','capital','funds','gdpGrowth','inflation','unemployment','deficitBn','consumerConf','businessConf','stockIndex','energyPrice','stability','cyber','intel','partyUnity','integrity','scandal','media','congressRel','housingAfford','manufacturing'];
 export const FOREIGN_IDS = ['china','russia','uk','eu','canada','mexico','india','japan','skorea','mideast','africa','latam'];

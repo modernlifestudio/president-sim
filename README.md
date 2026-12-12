@@ -12,7 +12,7 @@ Original, offline, turn-based American political career and presidency simulator
 - 51 jurisdictions with 2020-census EVs (538 total), 435 House + 100 Senate members generated from state and district lean.
 - 20 cabinet roles, 9 justices, journalists, donors, rivals and 12 foreign leaders, all with memory.
 - 12 foreign actors, summits (UN, G7, NATO, G20), sanctions, trade deals, aid.
-- Content: 89 events (17 inbox, 28 decision, 10 three-stage crises, 5 branching chains), 24 bill templates, 8 executive orders, 190 options.
+- Content: 1,360 unique hand-written events (459 inbox, 603 decision, 166 crisis stages across 55 multi-stage national crises, 132 chain stages across 50 branching story chains), 64 bill templates, 22 executive orders, 2,739 decision options. Covers the White House and Cabinet, House and Senate careers, Governor careers, primary and general election campaigns, foreign policy, trade, defence, the economy, the Supreme Court and constitutional milestones, and tech, energy, media and culture.
 - Free introductory year gate in the UI; one-time unlock purchase flow is Phase 2.
 
 ## Verification (12 Dec 2026)
@@ -26,6 +26,6 @@ Simplified models tuned for play, not forecasting. Not yet on GitHub or TestFlig
 ## VERIFY (gate runs, 12 Dec 2026)
 - `npx tsc --noEmit`: 0 errors
 - `npx vitest run`: 73/73 tests pass (economy, independent Fed, 538 EV math incl. ME/NE split and tie, roll calls, filibuster/reconciliation, veto override thresholds, 22nd Amendment, courts, character memory, save/load/export/import, determinism, all 7 scenarios, banned-terms text scan)
-- `scripts/playtest.ts`: 168 runs (7 scenarios x 3 difficulties x 8 seeds, up to 16 years), 0 crashes, 0 non-finite values, avg legacy Accessible 172.4 > Standard 135.6 > Hardcore 105.8, election win rate 59.9% overall (89% / 54% / 29%), avg inflation ~2.6-2.7%, unemployment ~4.2% (PLAYTEST-RESULTS.md)
-- `scripts/audit-content.ts`: 89 events, 10 crises, 5 chains, 24 bills, 8 EOs, 0 schema errors, 0 duplicate IDs, 0 broken links, 0 unreachable stages (CONTENT-AUDIT.md)
+- scripts/playtest.ts: 168 runs (7 scenarios x 3 difficulties x 8 seeds, up to 16 years), 0 crashes, 0 non-finite values, avg legacy Accessible 149.3 > Standard 126.8 > Hardcore 96.5, election win rate 55.1% overall (Accessible 71.1% / Standard 49.1% / Hardcore 26.3%), avg inflation ~2.6%, unemployment ~4.2% (PLAYTEST-RESULTS.md)
+- scripts/audit-content.ts: 1,360 events, 55 crises, 50 chains, 64 bills, 22 EOs, 0 schema errors, 0 duplicate IDs, 0 duplicate titles, 0 broken links, 0 unreachable stages (CONTENT-AUDIT.md)
 - `npx expo export --platform ios`: exit 0, 693 modules, 1.99 MB Hermes bundle
