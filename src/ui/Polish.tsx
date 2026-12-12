@@ -4,7 +4,7 @@ import { PALETTE } from './theme';
 /** Animated +/- pills after each month. */
 export function DeltaPills({ deltas, turn }: { deltas?: Record<string, number>; turn: number }) {
   const a = useRef(new Animated.Value(0)).current;
-  useEffect(() => { a.setValue(0); Animated.sequence([Animated.timing(a, { toValue: 1, duration: 260, useNativeDriver: true }), Animated.delay(2200), Animated.timing(a, { toValue: 0.55, duration: 600, useNativeDriver: true })]).start(); }, [turn, a]);
+  useEffect(() => { a.setValue(0); Animated.sequence([Animated.timing(a, { toValue: 1, duration: 260, useNativeDriver: true }), Animated.delay(2200), Animated.timing(a, { toValue: 0.9, duration: 600, useNativeDriver: true })]).start(); }, [turn, a]);
   if (!deltas) return null; const labels: Record<string, string> = { approval: 'Approval', capital: 'Capital', funds: 'Funds', gdpGrowth: 'Growth', inflation: 'Inflation', unemployment: 'Jobless' };
   const good = (k: string, v: number) => (k === 'inflation' || k === 'unemployment' ? v < 0 : v > 0);
   const items = Object.entries(deltas).filter(([, v]) => Math.abs(v) >= 0.1);
