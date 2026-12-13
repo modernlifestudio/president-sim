@@ -1,0 +1,57 @@
+[
+  {
+    "product_id": "com.modernlifestudio.presidentsim.fullunlock",
+    "type": "Non-Consumable",
+    "reference_name": "Full Game Unlock",
+    "display_name": "Full Game",
+    "description": "Full term, re-election, Career Climb and Hardcore",
+    "price_us": "$7.99",
+    "price_uk": "£6.99",
+    "family_sharing": true,
+    "note": "Already in ASC as READY_TO_SUBMIT per the 13 Dec ASO pack read; re-check, set price, add review screenshot."
+  },
+  {
+    "product_id": "com.modernlifestudio.presidentsim.scenario.greenland",
+    "type": "Non-Consumable",
+    "reference_name": "Scenario - Operation Arctic Dawn",
+    "display_name": "Operation Arctic Dawn",
+    "description": "Scenario: win Greenland by treaty or referendum",
+    "price_us": "$1.99",
+    "price_uk": "£1.99",
+    "family_sharing": true,
+    "note": "Create."
+  },
+  {
+    "product_id": "com.modernlifestudio.presidentsim.scenario.debtcrisis",
+    "type": "Non-Consumable",
+    "reference_name": "Scenario - Dollar on the Brink",
+    "display_name": "Dollar on the Brink",
+    "description": "Scenario: defend the dollar after a failed auction",
+    "price_us": "$1.99",
+    "price_uk": "£1.99",
+    "family_sharing": true,
+    "note": "Create."
+  },
+  {
+    "product_id": "com.modernlifestudio.presidentsim.scenario.pacificflashpoint",
+    "type": "Non-Consumable",
+    "reference_name": "Scenario - Red Horizon",
+    "display_name": "Red Horizon",
+    "description": "Scenario: break a Pacific blockade, hold your allies",
+    "price_us": "$1.99",
+    "price_uk": "£1.99",
+    "family_sharing": true,
+    "note": "Create."
+  },
+  {
+    "product_id": "com.modernlifestudio.presidentsim.scenarios.bundle",
+    "type": "Non-Consumable",
+    "reference_name": "Scenario Bundle - All Three",
+    "display_name": "All Three Scenarios",
+    "description": "Arctic Dawn, Dollar on the Brink and Red Horizon",
+    "price_us": "$3.99",
+    "price_uk": "£3.99",
+    "family_sharing": true,
+    "note": "Create. Unlocks all three packs in code (packsFromProducts)."
+  }
+]

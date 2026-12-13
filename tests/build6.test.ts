@@ -79,7 +79,7 @@ describe('Build 6: IAP readiness', () => {
     const live = { 'com.modernlifestudio.presidentsim.scenario.greenland': '£1.99' };
     expect(E.priceFor(live, 'com.modernlifestudio.presidentsim.scenario.greenland')).toBe('£1.99');
     expect(E.priceFor({ 'com.modernlifestudio.presidentsim.scenario.debtcrisis': null }, 'com.modernlifestudio.presidentsim.scenario.debtcrisis')).toBe('$1.99');
-    expect(E.priceFor({ 'com.modernlifestudio.presidentsim.scenarios.bundle': '  ' }, 'com.modernlifestudio.presidentsim.scenarios.bundle')).toBe('$4.99');
+    expect(E.priceFor({ 'com.modernlifestudio.presidentsim.scenarios.bundle': '  ' }, 'com.modernlifestudio.presidentsim.scenarios.bundle')).toBe('$3.99');
     for (const id of E.ALL_PRODUCT_IDS.slice(1)) expect(E.FALLBACK_PRICES[id]).toMatch(/^\$\d+\.\d{2}$/);
     const n = (v: string) => Number(v.slice(1)); expect(n(E.FALLBACK_PRICES['com.modernlifestudio.presidentsim.scenarios.bundle'])).toBeLessThan(3 * n(E.FALLBACK_PRICES['com.modernlifestudio.presidentsim.scenario.greenland']));
     expect(E.FALLBACK_PRICES[E.FULL_UNLOCK_PRODUCT_ID]).toBeUndefined();
@@ -98,7 +98,7 @@ describe('Build 6: IAP readiness', () => {
     expect(app).toMatch(/Privacy Policy/); expect(app).toMatch(/Terms of Use/); expect(app).toMatch(/paywall-restore/); expect(meta).toMatch(/BEST VALUE/); expect(meta).toMatch(/Restore Purchases/);
     expect(app).toMatch(/E\.scenarioPreviewFrom\(process\.env\.EXPO_PUBLIC_SCENARIO_PREVIEW\)/);
   });
-  it('build number is 6 and version stays 1.0.0', () => { const a = JSON.parse(fs.readFileSync('app.json', 'utf8')).expo; expect(a.version).toBe('1.0.0'); expect(a.ios.buildNumber).toBe('6'); });
+  it('build number is at least 6 and version stays 1.0.0', () => { const a = JSON.parse(fs.readFileSync('app.json', 'utf8')).expo; expect(a.version).toBe('1.0.0'); expect(Number(a.ios.buildNumber)).toBeGreaterThanOrEqual(6); });
 });
 
 describe('Build 6: zero overflow in visual QA', () => {

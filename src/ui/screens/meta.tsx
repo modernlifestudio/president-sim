@@ -129,6 +129,7 @@ export function ScenarioPeek(p: { id: E.ScenarioPackId; prices: Record<string, s
   return <Backdrop testID="scenario-peek">
     <Caps c={K.gold}>{'Scenario pack \u00b7 ' + s.subtitle}</Caps><T s={24} serif b mt={4}>{s.title}</T><T s={15} c={K.sub} mt={8}>{s.blurb}</T>
     <View style={{ marginTop: 4 }}>{FEATURES[p.id].map((f) => <Check key={f} t={f} />)}</View>
+    <T s={12} c={K.sub} mt={8}>One-time purchase. Plays inside your presidency and runs until the mission ends, up to your full first term, even without the Full Game.</T>
     <Btn testID={'peek-buy-' + p.id} label={'Unlock this scenario \u00b7 ' + E.priceFor(p.prices, s.productId)} onPress={() => p.buy(p.id)} />
     {!p.ownedAll ? <Pressable testID="peek-bundle" accessibilityRole="button" onPress={() => p.buy('bundle')} style={{ marginTop: 10, borderWidth: 2, borderColor: K.gold, borderRadius: 12, padding: 12 }}><View style={{ flexDirection: 'row', alignItems: 'center' }}><View style={{ flex: 1 }}><View style={{ flexDirection: 'row' }}><Chip tone="gold" label="BEST VALUE" /></View><T s={16} b mt={2}>All three scenarios</T><T s={12} c={K.sub} mt={2}>Greenland, Debt Crisis and Pacific Flashpoint</T></View><T s={16} b c={K.gold}>{E.priceFor(p.prices, E.SCENARIO_BUNDLE_PRODUCT)}</T></View></Pressable> : null}
     <Btn kind="ghost" small label="Restore Purchases" onPress={p.restore} /><Btn kind="quiet" testID="peek-dismiss" label="Not now" onPress={p.onClose} />
