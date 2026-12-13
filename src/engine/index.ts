@@ -14,3 +14,5 @@ export * from './governor';
 export * from './retention';
 export * from './cloudSync';
 export * from './presidency';
+export * from './build3';
+export * from './settings';

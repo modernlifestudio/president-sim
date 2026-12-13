@@ -11,7 +11,8 @@ import { loadContent } from '../content/loader';
 import { initStateGov, stepGovernor } from './governor';
 import { evaluateAchievements } from './achievements';
 import { surprise, addHeadline } from './retention';
-export const SAVE_VERSION = 1;
+import { stepBuild3, b3 } from './build3';
+export const SAVE_VERSION = 2;
 export const HARDNESS = { accessible: 0.7, standard: 1, hardcore: 1.4 } as const;
 export const SCENARIOS: Record<GameSettings['scenario'], { title: string; blurb: string; office: Office; year: number; month: number }> = {
   citizen: { title: 'Ordinary Citizen', blurb: 'Enter politics from nothing and run for the House.', office: 'citizen', year: 2027, month: 1 },
@@ -58,7 +59,7 @@ export function newGame(input: Partial<GameSettings> & { scenario: GameSettings[
   if (settings.scenario === 'crisis') { g.scheduled.push({ eventId: 'cr-bank-1', turn: 0 }, { eventId: 'cr-supply-1', turn: 1 }); g.economy.gdpGrowth = 0.4; g.economy.consumerConf = 82; }
   if (historical && HISTORICAL[historical]) HISTORICAL[historical].apply(g);
   g.achievements = []; g.newAchievements = []; if (g.office === 'governor') g.stateGov = initStateGov(g); if (g.office === 'senator') g.profile = 10; if (g.office === 'representative') g.committee = 'Energy and Commerce';
-  g.objectives = makeObjectives(g); refreshPolls(g); log(g, 'Welcome, ' + settings.playerName + '. ' + sc.blurb); return g;
+  b3(g); g.objectives = makeObjectives(g); refreshPolls(g); log(g, 'Welcome, ' + settings.playerName + '. ' + sc.blurb); return g;
 }
 export function log(g: GameState, s: string) { g.log.unshift(g.year + '-' + String(g.month).padStart(2, '0') + ': ' + s); if (g.log.length > 200) g.log.length = 200; }
 export function hardness(g: GameState) { return HARDNESS[g.settings.difficulty]; }
@@ -242,7 +243,7 @@ export function advanceTurn(g: GameState): void {
   }
   if (g.office === 'governor') { if (!g.stateGov) g.stateGov = initStateGov(g); stepGovernor(g, rng); }
   if (g.office === 'senator') g.profile = Math.min(40, (g.profile ?? 10) + 0.15);
-  for (const b of g.bills) { if (['drafted', 'committee', 'house', 'senate'].includes(b.stage)) { const l = advanceBill(g, b, rng, b.sponsor === 'player'); if (l) { b.history.push(l); log(g, l); } if (b.stage === 'failed') g.stats.billsFailed++; if (b.sponsor === 'player' && b.cloture && b.cloture[0] >= 60 && b.stage === 'desk') g.stats.clotureWins = (g.stats.clotureWins ?? 0) + 1; if (b.stage === 'desk' && b.senateVote && b.senateVote[0] >= 70) g.stats.bipartisanLaws = (g.stats.bipartisanLaws ?? 0) + 1; }
+  for (const b of g.bills) { if (['drafted', 'committee', 'house', 'senate'].includes(b.stage)) { if (b.templateId?.startsWith('cb-')) continue; const l = advanceBill(g, b, rng, b.sponsor === 'player'); if (l) { b.history.push(l); log(g, l); } if (b.stage === 'failed') g.stats.billsFailed++; if (b.sponsor === 'player' && b.cloture && b.cloture[0] >= 60 && b.stage === 'desk') g.stats.clotureWins = (g.stats.clotureWins ?? 0) + 1; if (b.stage === 'desk' && b.senateVote && b.senateVote[0] >= 70) g.stats.bipartisanLaws = (g.stats.bipartisanLaws ?? 0) + 1; }
     else if (b.stage === 'desk' && g.turn - b.introducedTurn > 0) { if (g.office !== 'president' || b.sponsor === 'player') enact(g, b); else if ((b as Bill & { deskTurn?: number }).deskTurn !== undefined && g.turn - (b as Bill & { deskTurn?: number }).deskTurn! >= 1) enact(g, b); else (b as Bill & { deskTurn?: number }).deskTurn = g.turn; } }
   if (g.office === 'president' && chance(rng, 0.12)) { const t = pick(rng, db.bills); const oppC = -partyCentre(g.settings.party) || 0.4; const b = mkBill(g, t.title, t.issue, Math.abs(t.position) * Math.sign(oppC), t.costBn, t.revenueBn, false, 'congress'); b.effects = t.effects; g.bills.push(b); }
   g.bills = g.bills.filter((b) => !(['law', 'failed', 'vetoed', 'overridden'].includes(b.stage) && g.turn - b.introducedTurn > 24));
@@ -252,7 +253,8 @@ export function advanceTurn(g: GameState): void {
   for (const f of g.foreign) { f.relation = clamp(f.relation + (0 - f.relation) * 0.01 + gauss(rng) * 1.5, -100, 100); f.stability = clamp(f.stability + gauss(rng), 0, 100); }
   g.stability = clamp(g.stability * 0.98 + (g.foreign.reduce((a, f) => a + f.stability, 0) / g.foreign.length) * 0.02, 0, 100); g.cyber = clamp(g.cyber - 0.2 * h + 0.2, 0, 100);
   if (g.office === 'president' && SUMMITS[g.month]) { log(g, SUMMITS[g.month] + ' held.'); for (const f of g.foreign) if (f.ally) f.relation = clamp(f.relation + 1, -100, 100); }
-  if (g.office === 'president' && g.month === 9 && g.budgetPassedYear < g.year) { const b = mkBill(g, 'Appropriations Act FY' + (g.year + 1), 'spending', partyCentre(g.settings.party) * 0.15, 0, 0, false); b.amendments = 2; const hr = rollCall(g, b, 'house', rng, true); const sr = rollCall(g, b, 'senate', rng, true, g.filibusterActive ? 60 : 51); if (hr.passed && sr.passed) { g.budgetPassedYear = g.year; log(g, 'Congress passed the annual appropriations on time.'); } else { g.shutdown = true; g.stats.shutdowns++; log(g, 'Funding lapsed: the federal government has shut down.'); } }
+  if (g.office === 'president') { /* Build 3: constitutional budget, deadlines and shutdowns run in stepBuild3 */ }
+  else if (g.month === 9 && g.budgetPassedYear < g.year && g.legislators.length < 0) { const b = mkBill(g, 'Appropriations Act FY' + (g.year + 1), 'spending', partyCentre(g.settings.party) * 0.15, 0, 0, false); b.amendments = 2; const hr = rollCall(g, b, 'house', rng, true); const sr = rollCall(g, b, 'senate', rng, true, g.filibusterActive ? 60 : 51); if (hr.passed && sr.passed) { g.budgetPassedYear = g.year; log(g, 'Congress passed the annual appropriations on time.'); } else { g.shutdown = true; g.stats.shutdowns++; log(g, 'Funding lapsed: the federal government has shut down.'); } }
   else if (g.shutdown) { g.approval -= 1.2 * h; if (chance(rng, 0.45)) { g.shutdown = false; g.budgetPassedYear = g.year; log(g, 'A deal ended the shutdown.'); } }
   for (const s of Object.values(g.states)) s.campaign *= 0.9;
   if (g.office === 'candidate' && g.year % 4 === 0 && g.month <= 6) primaries(g);
@@ -272,6 +274,7 @@ export function advanceTurn(g: GameState): void {
   g.capital = clamp(g.capital + clamp((g.approval - 35) / 10, 0, 3) / Math.sqrt(h), 0, 40); g.funds = clamp(g.funds + 0.25 + (g.office === 'president' || g.office === 'nominee' ? 0.5 : 0), 0, 60);
   g.partyUnity = clamp(g.partyUnity * 0.95 + (g.factions.reduce((a, f) => a + f.support, 0) / g.factions.length) * 0.05, 0, 100);
   const avgI = Object.values(g.playerIdeology).reduce((a, b) => a + b, 0) / ISSUES.length; for (const c of g.coalitions) c.support = clamp(50 - Math.abs(c.lean - avgI) * 30 + (g.approval - 45) * 0.5, 0, 100);
+  stepBuild3(g);
   drawEvents(g); updateObjectives(g); refreshPolls(g);
   g.history.push({ turn: g.turn, approval: Math.round(g.approval * 10) / 10, gdpGrowth: Math.round(e.gdpGrowth * 100) / 100, inflation: Math.round(e.inflation * 100) / 100, unemployment: Math.round(e.unemployment * 100) / 100, debtToGdp: Math.round(e.debtToGdp * 10) / 10, fedRate: Math.round(e.fedRate * 100) / 100 }); if (g.history.length > 600) g.history.shift();
   if (g.settings.mode === 'crisis' && g.turn >= 24) { g.gameOver = true; g.endReason = 'Crisis Mode complete'; }

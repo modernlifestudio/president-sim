@@ -1,3 +1,4 @@
+import { recordPeak } from './build3';
 import type { GameState, PartyId, Difficulty, ElectionResult, StatKey } from './types';
 import { newGame, choose, eventFor, advanceTurn, computeLegacy } from './core';
 import { control } from './congress';
@@ -124,6 +125,7 @@ export function nextMonth(g: GameState): MonthReport {
   advanceTurn(g); let election: ElectionNight | null = null;
   const ne = g.elections.slice(n).find((e) => e.kind === 'president' || e.kind === 'midterm') as ElectionResult | undefined;
   if (ne?.kind === 'midterm') { boundMidterm(g, hb, sb); const hc = control(g, 'house'), sc = control(g, 'senate'); ne.won = hc.majority === g.settings.party; ne.note = 'Midterms: House ' + hc.D + 'D-' + hc.R + 'R, Senate ' + sc.D + 'D-' + sc.R + 'R'; }
+  if (ne?.won && g.office === 'president') recordPeak(g, ne.kind === 'midterm' ? 'midterm_win' : 'reelection');
   if (ne) election = { kind: ne.kind as 'president' | 'midterm', year: ne.year, won: ne.won, evFor: ne.evFor, evAgainst: ne.evAgainst, states: ne.states, order: CALL_ORDER.filter((c) => STATE_BY_CODE[c]), houseBefore: hb, houseAfter: ourSeats(g, 'house'), senateBefore: sb, senateAfter: ourSeats(g, 'senate'), note: ne.note };
   let sotu = false; if (g.office === 'president' && g.month === 2 && g.monthsAsPresident >= 12 && eventFor('pv-sotu') && !g.inbox.some((p) => p.eventId === 'pv-sotu')) { g.inbox.unshift({ eventId: 'pv-sotu', arrivedTurn: g.turn }); sotu = true; }
   if (g.office === 'president' && g.monthsAsPresident === 3 && eventFor('pv-100-days')) g.inbox.unshift({ eventId: 'pv-100-days', arrivedTurn: g.turn });
