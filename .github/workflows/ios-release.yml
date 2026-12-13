@@ -3,6 +3,11 @@ name: iOS release (App Store Connect, Internal TestFlight)
 
 on:
   workflow_dispatch:
+    inputs:
+      scenario_preview:
+        description: "TestFlight only: unlock all 3 scenario packs without purchase (must be false for App Store builds)"
+        type: boolean
+        default: false
 
 concurrency:
   group: presidentsim-ios-release
@@ -15,6 +20,7 @@ jobs:
     env:
       TEAM_ID: S9T6GF59C6
       CI: "1"
+      EXPO_PUBLIC_SCENARIO_PREVIEW: ${{ inputs.scenario_preview && 'true' || 'false' }}
     steps:
       - uses: actions/checkout@v4
 

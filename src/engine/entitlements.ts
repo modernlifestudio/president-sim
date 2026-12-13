@@ -29,7 +29,7 @@ export function freeLimitReached(g: GameState): boolean { if (g.settings.fullGam
 export function applyEntitlements(g: GameState, e: Entitlements) { g.settings.fullGameUnlocked = e.fullUnlock; }
 export type PurchaseResult = 'purchased' | 'restored' | 'cancelled' | 'unavailable' | 'error' | 'nothing-to-restore';
 /** Store bridge. The native StoreKit / Play Billing implementation plugs in here; the game never crashes if it is missing. */
-export interface PurchaseAdapter { isAvailable(): Promise<boolean>; priceLabel(): Promise<string | null>; purchase(productId: string): Promise<'purchased' | 'cancelled' | 'error'>; restore(): Promise<string[]> }
+export interface PurchaseAdapter { isAvailable(): Promise<boolean>; priceLabel(): Promise<string | null>; prices?(ids: string[]): Promise<Record<string, string | null>>; purchase(productId: string): Promise<'purchased' | 'cancelled' | 'error'>; restore(): Promise<string[]> }
 export const unavailableAdapter: PurchaseAdapter = { isAvailable: async () => false, priceLabel: async () => null, purchase: async () => 'error', restore: async () => [] };
 export async function buyFullGame(adapter: PurchaseAdapter, store: StorageAdapter): Promise<{ result: PurchaseResult; ent: Entitlements }> {
   const cur = await loadEntitlements(store); if (cur.fullUnlock) return { result: 'purchased', ent: cur };
