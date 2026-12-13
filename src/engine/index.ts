@@ -15,4 +15,5 @@ export * from './retention';
 export * from './cloudSync';
 export * from './presidency';
 export * from './build3';
+export * from './build4';
 export * from './settings';

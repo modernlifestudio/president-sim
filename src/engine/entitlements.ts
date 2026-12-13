@@ -3,12 +3,13 @@ import type { StorageAdapter } from './save';
 /** One-time, non-consumable Full Game unlock. No subscriptions, no ads. */
 export const FULL_UNLOCK_PRODUCT_ID = 'com.modernlifestudio.presidentsim.fullunlock';
 /** The free tier is the opening of the Grand Campaign (Ordinary Citizen start, Career Mode) up to the end of a first presidential term. */
-export const FREE_SCENARIOS: ScenarioId[] = ['president', 'citizen'];
-export const FREE_MODES: GameMode[] = ['presidential', 'career'];
+/** Build 4: the Career Climb (citizen start, Career Mode) is a paid Full Unlock feature. */
+export const FREE_SCENARIOS: ScenarioId[] = ['president'];
+export const FREE_MODES: GameMode[] = ['presidential'];
 export const FREE_DIFFICULTIES: Difficulty[] = ['accessible', 'standard'];
 /** Free players get their first two years as President (24 months, through the Midterms), or 12 years of career climb. */
 export const FREE_TURN_LIMIT = 144; export const FREE_PRESIDENT_MONTHS = 24;
-export const UNLOCK_VALUE = ['Your full four-year term: re-election campaign and Election Night', 'A second term and your complete Presidential Legacy', 'Crisis Mode: start in a bank run and a port shutdown', 'Every way to play, including the career climb from citizen', 'Every future content update, free', 'One payment. No ads, no subscriptions, ever'];
+export const UNLOCK_VALUE = ['Career Climb: rise from citizen to Congress, the Senate or a governorship, then the White House', 'Your full four-year term: re-election campaign and Election Night', 'A second term, then endorse a successor and keep governing', 'Crisis Mode: start in a bank run and a port shutdown', 'Every future content update, free', 'One payment. No ads, no subscriptions, ever'];
 export interface Entitlements { fullUnlock: boolean; purchasedAt?: number; source?: 'purchase' | 'restore' | 'promo'; scenarioPacks?: string[] }
 export const FREE_ENTITLEMENTS: Entitlements = { fullUnlock: false };
 const KEY = 'potus-entitlements';
@@ -25,7 +26,9 @@ export function lockReason(e: Entitlements, s: Partial<GameSettings> & { scenari
   return null;
 }
 /** True when a free campaign has reached the end of the free tier. */
-export function freeLimitReached(g: GameState): boolean { if (g.settings.fullGameUnlocked) return false; return g.turn >= FREE_TURN_LIMIT || g.monthsAsPresident >= FREE_PRESIDENT_MONTHS; }
+export function isCareerLocked(e: Entitlements) { return !e.fullUnlock; }
+export const CAREER_BADGE = 'Pro · Full Unlock';
+export function freeLimitReached(g: GameState): boolean { if (g.settings.fullGameUnlocked) return false; if (!FREE_SCENARIOS.includes(g.settings.scenario)) return true; return g.turn >= FREE_TURN_LIMIT || g.monthsAsPresident >= FREE_PRESIDENT_MONTHS; }
 export function applyEntitlements(g: GameState, e: Entitlements) { g.settings.fullGameUnlocked = e.fullUnlock; }
 export type PurchaseResult = 'purchased' | 'restored' | 'cancelled' | 'unavailable' | 'error' | 'nothing-to-restore';
 /** Store bridge. The native StoreKit / Play Billing implementation plugs in here; the game never crashes if it is missing. */
@@ -34,7 +37,7 @@ export const unavailableAdapter: PurchaseAdapter = { isAvailable: async () => fa
 export async function buyFullGame(adapter: PurchaseAdapter, store: StorageAdapter): Promise<{ result: PurchaseResult; ent: Entitlements }> {
   const cur = await loadEntitlements(store); if (cur.fullUnlock) return { result: 'purchased', ent: cur };
   try { if (!(await adapter.isAvailable())) return { result: 'unavailable', ent: cur }; const r = await adapter.purchase(FULL_UNLOCK_PRODUCT_ID);
-    if (r === 'purchased') { const ent: Entitlements = { fullUnlock: true, purchasedAt: Date.now(), source: 'purchase' }; await saveEntitlements(store, ent); return { result: 'purchased', ent }; }
+    if (r === 'purchased') { const ent: Entitlements = { fullUnlock: true, purchasedAt: Date.now(), source: 'purchase', scenarioPacks: cur.scenarioPacks }; await saveEntitlements(store, ent); return { result: 'purchased', ent }; }
     return { result: r, ent: cur }; } catch { return { result: 'error', ent: cur }; }
 }
 export async function restorePurchases(adapter: PurchaseAdapter, store: StorageAdapter): Promise<{ result: PurchaseResult; ent: Entitlements }> {

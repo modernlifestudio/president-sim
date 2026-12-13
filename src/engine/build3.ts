@@ -1,11 +1,12 @@
 import type { GameState, Effect, Bill, Legislator, StatKey, ForeignActor } from './types';
 import { applyEffects, log, hardness } from './core';
-import { partyCentre } from './congress';
+import { partyCentre, control } from './congress';
 import { next, clamp, chance, type Rng } from './rng';
 import { revenueOf, BASE_BUDGET } from './economy';
 import { parseEffects, type ParseIssue } from '../content/loader';
 import { BILL_ROWS, ORDER_ROWS, CATEGORIES, CATEGORY_LABEL, type PolicyCategory } from './catalog';
 import { addHeadline } from './retention';
+import { b4 } from './build4';
 export { CATEGORIES, CATEGORY_LABEL, type PolicyCategory };
 
 /* ================================ State ================================ */
@@ -14,7 +15,7 @@ export const METRIC_KEYS: MetricKey[] = ['economy', 'approval', 'partyUnity', 'c
 export interface FiscalLevers { incomeTax: number; corporateTax: number; tariffs: number; defence: number; healthcare: number; infrastructure: number; education: number; cyberIntel: number; safetyNet: number; energyGreen: number }
 export const BASE_LEVERS: FiscalLevers = { incomeTax: 37, corporateTax: 21, tariffs: 3, defence: 850, healthcare: 300, infrastructure: 150, education: 80, cyberIntel: 90, safetyNet: 450, energyGreen: 60 };
 export const LEVER_RANGES: Record<keyof FiscalLevers, [number, number, number, string]> = {
-  incomeTax: [25, 50, 0.5, 'Income Tax (top rate %)'], corporateTax: [15, 35, 0.5, 'Corporate Tax %'], tariffs: [0, 25, 0.5, 'Tariffs (avg %)'], defence: [600, 1100, 10, 'Defence $bn'], healthcare: [200, 450, 5, 'Healthcare $bn'],
+  incomeTax: [25, 50, 0.5, 'Income Tax (top rate %)'], corporateTax: [15, 35, 0.5, 'Corporate Tax %'], tariffs: [0, 25, 0.5, 'Tariffs (avg %)'], defence: [600, 1100, 10, 'Defense $bn'], healthcare: [200, 450, 5, 'Healthcare $bn'],
   infrastructure: [80, 320, 5, 'Infrastructure $bn'], education: [40, 160, 5, 'Education $bn'], cyberIntel: [40, 200, 5, 'Cyber & Intel $bn'], safetyNet: [300, 650, 5, 'Social Safety Net $bn'], energyGreen: [10, 180, 5, 'Energy & Green $bn'],
 };
 export type WarLeverId = 'precision_strikes' | 'surge_deployment' | 'rally_coalition' | 'backchannel_talks' | 'negotiate_peace' | 'unilateral_withdrawal';
@@ -24,7 +25,7 @@ export interface B3State {
   v: 1;
   kpi: Record<MetricKey, number[]>; kpiTurns: number[]; drivers: Record<string, { label: string; v: number; turn: number }[]>;
   fiscal: { levers: FiscalLevers; draft: FiscalLevers | null; approvedFy: number; status: 'idle' | 'submitted' | 'rejected' | 'approved'; crUntilTurn: number; crCount: number; shutdownActive: boolean; shutdownMonths: number; shutdownBlame: number;
-    mods: { opposition: number; swing: number; party: number; publicPressure: number; vetoThreat: number }; lastVote: { house: [number, number]; senate: [number, number]; passed: boolean; turn: number } | null; attempts: number; extraOther: number };
+    mods: { opposition: number; swing: number; party: number; publicPressure: number; vetoThreat: number }; lastVote: { house: [number, number]; senate: [number, number]; passed: boolean; turn: number } | null; attempts: number; extraOther: number; neg?: Record<string, number>; negUses?: Record<string, number> };
   security: { tension: Record<string, number>; files: Record<string, IntelFile>; pacts: Record<string, string[]>; wars: War[]; arctic: number; cooldowns: Record<string, number>; retaliation: { enemyId: string; turn: number }[]; covertExposure: number };
   legis: { enacted: string[]; applied: string[]; overloadEvents: number };
   orders: { signedTurns: number[]; fatigue: number };
@@ -91,7 +92,7 @@ function structuralDrivers(g: GameState, k: MetricKey): { label: string; v: numb
     case 'gdpGrowth': add('Infrastructure investment', (L.infrastructure - 150) / 150 * 0.25); add('Tax drag', -((L.corporateTax - 21) * 0.02 + (L.incomeTax - 37) * 0.015)); add('Tariff drag', -Math.max(0, L.tariffs - 3) * 0.06); add('Interest rates', -(e.fedRate - e.inflation - 0.8) * 0.35); add('Shutdown drag', s.fiscal.shutdownActive ? -0.3 : 0); break;
     case 'jobs': add('Output gap', -(e.gdpGrowth - 1.9) * 0.45); add('Shutdown furloughs', s.fiscal.shutdownActive ? 0.2 : 0); break;
     case 'debt': case 'deficit': add('Annual deficit', e.deficit / 1000); add('Interest costs', e.interest / 1000); add('War spending', s.security.wars.reduce((a, w) => a + (w.ended ? 0 : w.costBn), 0) / 1000); add('Revenue vs base', -(e.revenue - 5000) / 1000); break;
-    case 'interestRate': add('Inflation vs 2% target', (e.inflation - 2) * 0.5); add('Labour market', (4.2 - e.unemployment) * 0.5); break;
+    case 'interestRate': add('Inflation vs 2% target', (e.inflation - 2) * 0.5); add('Labor market', (4.2 - e.unemployment) * 0.5); break;
     case 'cyber': case 'intel': case 'stability': { const t = pillarTargets(g); add('Budget & policy target', (t[k] - (g as unknown as Record<string, number>)[k]) / 10); add('Active wars', -wars * 2); add('Shutdown', s.fiscal.shutdownActive ? -1 : 0); break; }
     case 'partyUnity': add('Faction mood', (g.factions.reduce((a, f) => a + f.support, 0) / Math.max(1, g.factions.length) - g.partyUnity) * 0.05); break;
     case 'congressSupport': add('Congress relations', g.congressRel * 0.5); add('Party unity', (g.partyUnity - 60) * 0.2); break;
@@ -144,7 +145,7 @@ function annualDeltas(g: GameState, cur: FiscalLevers, d: FiscalLevers) {
 }
 export interface BudgetPreview {
   deltas: { inflation: number; debtTn: number; deficitBn: number; gdpGrowth: number; unemployment: number; approval: number; cyber: number; intel: number; stability: number };
-  approvalProbability: number; house: ChamberOutlook; senate: ChamberOutlook; requirements: string[]; position: number; summary: string;
+  approvalProbability: number; house: ChamberOutlook; senate: ChamberOutlook; requirements: string[]; position: number; summary: string; breakdown: { label: string; v: number }[]; control: 'friendly' | 'split' | 'hostile';
 }
 function negotiationMod(g: GameState, l: Legislator) { const m = b3(g).fiscal.mods; const same = l.party === g.settings.party; return (same ? m.party : m.opposition) + (Math.abs(l.ideology) < 0.35 ? m.swing : 0) + m.publicPressure + m.vetoThreat * (same ? 0.3 : 0.6); }
 export function previewBudgetProposal(g: GameState, draft: Partial<FiscalLevers>): BudgetPreview {
@@ -161,20 +162,44 @@ export function previewBudgetProposal(g: GameState, draft: Partial<FiscalLevers>
   const pos = leverPosition(d, partyCentre(g.settings.party)); const deficitPenalty = -Math.max(0, deficitD - 100) / 500;
   const taxHike = Math.max(0, d.incomeTax - cur.incomeTax) + Math.max(0, d.corporateTax - cur.corporateTax); const cuts = Math.max(0, cur.healthcare - d.healthcare) / 30 + Math.max(0, cur.safetyNet - d.safetyNet) / 40;
   const mod = (l: Legislator) => deficitPenalty * (l.ideology > 0.1 ? 1.6 : 0.6) - taxHike * 0.05 * (l.ideology > 0 ? 1 : 0.2) - cuts * 0.12 * (l.ideology < 0 ? 1 : 0.2) - (cur.defence - d.defence > 40 && l.ideology > 0.2 ? 0.4 : 0) + negotiationMod(g, l);
-  const house = chamberOutlook(g, 'house', pos, mod), senate = chamberOutlook(g, 'senate', pos, mod);
-  const req: string[] = [];
-  if (house.expectedYes < house.needed) req.push('Needs ' + (house.needed - house.expectedYes) + ' more House votes \u2014 ' + (deficitD > 100 ? 'trim the deficit' : 'concede on ' + (pos * partyCentre(g.settings.party) > 0 ? 'Defence / Tax' : 'spending')));
-  if (senate.expectedYes < senate.needed) req.push('Needs ' + (senate.needed - senate.expectedYes) + ' more Senate votes' + (g.filibusterActive ? ' (60 to beat a filibuster)' : '') + ' \u2014 target swing senators or compromise');
-  if (deficitD > 150) req.push('Fiscal hawks object to +$' + Math.round(deficitD) + 'bn a year on the deficit');
-  if (taxHike > 2) req.push('Tax rises of ' + taxHike.toFixed(1) + ' pts face united opposition');
-  if (cuts > 1.5) req.push('Healthcare / safety-net cuts lose progressive votes');
-  if (cur.defence - d.defence > 40) req.push('Defence hawks resist cuts above $40bn');
-  if (g.partyUnity < 45) req.push('Low party unity: whip your caucus first');
+  void mod;
+  // Build 4: calibrated, transparent passage model. Must-pass appropriations start from a fair baseline set by who controls Congress.
+  const ctl = controlContext(g); const diff = g.settings.difficulty === 'accessible' ? 1 : g.settings.difficulty === 'hardcore' ? -3 : 0;
+  const base = BUDGET_BASE[ctl] + diff; const climate = clamp((g.approval - 50) * 0.25 + (g.partyUnity - 60) * 0.1 + g.congressRel * 0.1, -6, 6);
+  const opp = oppositionParty(g); const shift = Math.abs(leverPosition(d, 0) - leverPosition(cur, 0));
+  const pen = { deficit: Math.max(0, deficitD - 60) / 20, tax: taxHike * 2.5 * (opp === 'R' ? 1.5 : 1), cuts: cuts * 3 * (opp === 'D' ? 1.5 : 1), defence: cur.defence - d.defence > 40 ? 6 : 0, shift: Math.max(0, shift - 0.1) * 30, unity: g.partyUnity < 45 ? 5 : 0 };
+  const thrift = clamp(-deficitD / 40, 0, 4); const negB = negotiationBonus(g); const shutdownPush = s.fiscal.shutdownActive ? 6 : 0;
+  const raw = base + climate + thrift + negB + shutdownPush - pen.deficit - pen.tax - pen.cuts - pen.defence - pen.shift - pen.unity;
+  const p = clamp(raw, 5, 95) / 100;
+  const sNeed = g.filibusterActive ? 60 : 51; const ph = Math.pow(p, 0.35), ps = Math.pow(p, 0.65);
+  const house: ChamberOutlook = { expectedYes: clamp(218 + Math.round(invNorm(ph) * 9), 0, 435), needed: 218, total: 435, passProb: ph };
+  const senate: ChamberOutlook = { expectedYes: clamp(sNeed + Math.round(invNorm(ps) * 2.5), 0, 100), needed: sNeed, total: 100, passProb: ps };
+  const req: string[] = []; const breakdown: { label: string; v: number }[] = [{ label: CONTROL_LABEL[ctl] + ' baseline', v: base }];
+  if (Math.abs(climate) >= 0.5) breakdown.push({ label: 'Approval, unity & Hill relations', v: r1(climate) });
+  if (thrift >= 0.5) breakdown.push({ label: 'Deficit reduction wins hawks', v: r1(thrift) });
+  if (negB) breakdown.push({ label: 'Negotiation deals', v: r1(negB) }); if (shutdownPush) breakdown.push({ label: 'Shutdown pressure to deal', v: shutdownPush });
+  const penLabel: Record<string, string> = { deficit: 'Adds $' + Math.round(deficitD) + 'bn/yr to the deficit', tax: 'Tax increases', cuts: 'Health & safety-net cuts', defence: 'Defense cuts over $40bn', shift: 'Big swing from current law', unity: 'Low party unity' };
+  for (const [k, v] of Object.entries(pen)) if (v >= 0.5) { breakdown.push({ label: penLabel[k], v: -r1(v) }); req.push(penLabel[k] + ' (\u2212' + Math.round(v) + '%)'); }
+  if (house.expectedYes < house.needed) req.unshift('Needs ' + (house.needed - house.expectedYes) + ' more House votes');
+  if (senate.expectedYes < senate.needed) req.unshift('Needs ' + (senate.needed - senate.expectedYes) + ' more Senate votes' + (g.filibusterActive ? ' (60 to beat a filibuster)' : ''));
+  if (p < 0.75) req.push('Negotiate: each move adds +8% to +18%');
   if (!req.length) req.push('On track to pass as drafted');
-  const p = house.passProb * senate.passProb;
   const deltas = { inflation: r2(inflation), debtTn: r2(deficitD / 1000), deficitBn: Math.round(deficitD), gdpGrowth: r2(growth), unemployment: r2(-growth * 0.45), approval: r2(approval), cyber: r2(cyber), intel: r2(intel), stability: r2(stability) };
-  return { deltas, approvalProbability: Math.round(p * 100), house, senate, requirements: req, position: r2(pos), summary: (deficitD >= 0 ? 'Adds $' : 'Cuts $') + Math.abs(Math.round(deficitD)) + 'bn a year to the deficit; ' + Math.round(p * 100) + '% chance Congress approves.' };
+  return { deltas, approvalProbability: Math.round(p * 100), house, senate, requirements: req, position: r2(pos), breakdown, control: ctl, summary: (deficitD >= 0 ? 'Adds $' : 'Cuts $') + Math.abs(Math.round(deficitD)) + 'bn a year to the deficit; ' + Math.round(p * 100) + '% chance Congress approves.' };
 }
+export type ControlContext = 'friendly' | 'split' | 'hostile';
+export const BUDGET_BASE: Record<ControlContext, number> = { friendly: 72, split: 63, hostile: 55 };
+const CONTROL_LABEL: Record<ControlContext, string> = { friendly: 'Friendly Congress', split: 'Split Congress', hostile: 'Hostile Congress' };
+export function oppositionParty(g: GameState): 'D' | 'R' | null { return g.settings.party === 'D' ? 'R' : g.settings.party === 'R' ? 'D' : null; }
+export function controlContext(g: GameState): ControlContext { const p = g.settings.party; if (p !== 'D' && p !== 'R') return 'split'; const n = (control(g, 'house').majority === p ? 1 : 0) + (control(g, 'senate').majority === p ? 1 : 0); return n === 2 ? 'friendly' : n === 1 ? 'split' : 'hostile'; }
+function invNorm(p: number) { p = clamp(p, 0.001, 0.999); const a = [-39.6968302866538, 220.946098424521, -275.928510446969, 138.357751867269, -30.6647980661472, 2.50662827745924], b = [-54.4760987982241, 161.585836858041, -155.698979859887, 66.8013118877197, -13.2806815528857], c = [-0.00778489400243029, -0.322396458041136, -2.40075827716184, -2.54973253934373, 4.37466414146497, 2.93816398269878], d = [0.00778469570904146, 0.32246712907004, 2.445134137143, 3.75440866190742];
+  const q = p < 0.02425 ? Math.sqrt(-2 * Math.log(p)) : p > 1 - 0.02425 ? Math.sqrt(-2 * Math.log(1 - p)) : 0;
+  if (p < 0.02425) return (((((c[0] * q + c[1]) * q + c[2]) * q + c[3]) * q + c[4]) * q + c[5]) / ((((d[0] * q + d[1]) * q + d[2]) * q + d[3]) * q + 1);
+  if (p > 1 - 0.02425) return -(((((c[0] * q + c[1]) * q + c[2]) * q + c[3]) * q + c[4]) * q + c[5]) / ((((d[0] * q + d[1]) * q + d[2]) * q + d[3]) * q + 1);
+  const qq = p - 0.5, r = qq * qq; return (((((a[0] * r + a[1]) * r + a[2]) * r + a[3]) * r + a[4]) * r + a[5]) * qq / (((((b[0] * r + b[1]) * r + b[2]) * r + b[3]) * r + b[4]) * r + 1); }
+const r1 = (x: number) => Math.round(x * 10) / 10;
+export function negotiationBonus(g: GameState) { const n = b3(g).fiscal.neg ?? {}; return Math.min(NEG_CAP, Object.values(n).reduce((a, v) => a + v, 0)); }
+export const NEG_CAP = 40;
 const r2 = (x: number) => Math.round(fin(x) * 100) / 100;
 export function setBudgetDraft(g: GameState, draft: Partial<FiscalLevers>) { const s = b3(g); s.fiscal.draft = { ...(s.fiscal.draft ?? s.fiscal.levers), ...draft }; return previewBudgetProposal(g, s.fiscal.draft); }
 /** President submits the budget; Congress votes (House majority + Senate 60 with filibuster). */
@@ -190,36 +215,54 @@ export function submitBudget(g: GameState): { ok: boolean; text: string; preview
   return { ok: false, text: (h.passed ? 'The Senate' : 'The House') + ' rejected your budget. Negotiate and resubmit.', preview: pv };
 }
 function enactBudget(g: GameState, L: FiscalLevers, pv: BudgetPreview) {
-  const s = b3(g); const f = s.fiscal; const prev = f.levers; f.levers = { ...L }; f.draft = null; f.status = 'approved'; f.approvedFy = g.year + 1; f.crUntilTurn = -1; f.crCount = 0; f.attempts = 0; f.mods = { opposition: 0, swing: 0, party: 0, publicPressure: 0, vetoThreat: 0 };
+  const s = b3(g); const f = s.fiscal; const prev = f.levers; f.levers = { ...L }; f.draft = null; f.status = 'approved'; f.approvedFy = g.year + 1; f.crUntilTurn = -1; f.crCount = 0; f.attempts = 0; f.mods = { opposition: 0, swing: 0, party: 0, publicPressure: 0, vetoThreat: 0 }; f.neg = {}; f.negUses = {}; g.capital = clamp(g.capital + 2, 0, 40); b4(g).wins.push({ label: 'Budget passed', turn: g.turn });
   Object.assign(g.budget, leversToBudgetPatch(g, L)); const extra = (L.cyberIntel - BASE_LEVERS.cyberIntel) + (L.energyGreen - BASE_LEVERS.energyGreen); g.budget.other += extra - f.extraOther; f.extraOther = extra;
   g.budgetPassedYear = g.year; g.approval = clamp(g.approval + clamp(pv.deltas.approval, -4, 4) * 0.5, 5, 95); noteDriver(g, 'approval', 'Budget enacted', pv.deltas.approval * 0.5);
   if (f.shutdownActive) endShutdown(g, 'Budget deal'); if (L.cyberIntel !== prev.cyberIntel) noteDriver(g, 'cyber', 'Cyber & Intel budget', (L.cyberIntel - prev.cyberIntel) / 20);
   log(g, 'FY' + (g.year + 1) + ' budget signed into law.'); recordPeak(g, 'budget_passed');
 }
-export type NegotiationId = 'bipartisan_compromise' | 'target_swing_senators' | 'whip_caucus' | 'bully_pulpit' | 'threaten_veto' | 'continuing_resolution';
-export const NEGOTIATIONS: Record<NegotiationId, { label: string; capital: number; text: string }> = {
-  bipartisan_compromise: { label: 'Bipartisan Compromise', capital: 2, text: 'Meet the other side halfway: draft moves 35% back toward current law, opposition warms, your base grumbles.' },
-  target_swing_senators: { label: 'Target Swing Senators', capital: 2, text: 'District projects for moderates: +$15bn pork, swing votes move your way, integrity dips.' },
-  whip_caucus: { label: 'Whip Party Caucus', capital: 2, text: 'Lean on your own party. Works best when party unity is high.' },
-  bully_pulpit: { label: 'Bully Pulpit Address', capital: 1, text: 'Take it to the public. Strong when approval is high, backfires below 40%.' },
-  threaten_veto: { label: 'Threaten Veto', capital: 1, text: 'Draw a red line. Stiffens your side; if a shutdown follows, more blame lands on Congress when you are popular.' },
-  continuing_resolution: { label: 'Pass 3-Month Continuing Resolution', capital: 2, text: 'Keep the lights on at current funding for 3 months. Each extra CR is harder.' },
+export type NegotiationId = 'bipartisan_compromise' | 'committee_concessions' | 'whip_caucus' | 'target_swing_senators' | 'executive_compromise' | 'bully_pulpit' | 'threaten_veto' | 'continuing_resolution';
+export const NEGOTIATIONS: Record<NegotiationId, { label: string; capital: number; text: string; tradeoff: string }> = {
+  bipartisan_compromise: { label: 'Bipartisan Amendments', capital: 2, text: 'Meet the other side halfway: your draft moves 35% back toward current law.', tradeoff: 'Party unity \u22123' },
+  committee_concessions: { label: 'Committee Concessions', capital: 1, text: 'Give appropriations chairs the line items they want.', tradeoff: 'Approval \u22120.5 \u00b7 Hill relations +2' },
+  whip_caucus: { label: 'Floor Whip Operation', capital: 2, text: 'Count every vote and lean on your own members. Stronger when party unity is high.', tradeoff: 'Unity \u22121 if unity is below 50' },
+  target_swing_senators: { label: 'District Riders', capital: 1, text: 'Projects back home for swing members. Effective, but it costs money and looks like pork.', tradeoff: 'Deficit +$20bn/yr \u00b7 integrity \u22122' },
+  executive_compromise: { label: 'Executive Compromise', capital: 3, text: 'Drop one of your own priorities in exchange for a deal with leadership.', tradeoff: 'Unity \u22122 \u00b7 approval \u22121 \u00b7 Hill relations +3' },
+  bully_pulpit: { label: 'Bully Pulpit Address', capital: 1, text: 'Take your case to the public. Strong when approval is 45%+, backfires below.', tradeoff: 'Media \u00b12' },
+  threaten_veto: { label: 'Veto Threat', capital: 1, text: 'Draw a red line. Your side stiffens and shutdown blame shifts to Congress.', tradeoff: 'Hill relations \u22123' },
+  continuing_resolution: { label: 'Pass 3-Month Continuing Resolution', capital: 2, text: 'Keep the lights on at current funding for 3 months. Each extra CR is harder.', tradeoff: 'No new priorities funded' },
 };
+function negGain(g: GameState, id: NegotiationId): number {
+  switch (id) { case 'bipartisan_compromise': return 14; case 'committee_concessions': return 10; case 'whip_caucus': return 8 + clamp((g.partyUnity - 50) / 5, 0, 10); case 'target_swing_senators': return 15; case 'executive_compromise': return 12; case 'bully_pulpit': return g.approval >= 45 ? 8 + clamp((g.approval - 45) * 0.8, 0, 10) : -4; case 'threaten_veto': return 8; default: return 0; }
+}
+/** What a negotiation move will do before you make it: the passage gain (halved on a second use, max two uses) and trade-offs. */
+export function previewNegotiation(g: GameState, id: NegotiationId) {
+  const f = b3(g).fiscal; const n = NEGOTIATIONS[id]; const uses = (f.negUses ?? {})[id] ?? 0; const cur = previewBudgetProposal(g, f.draft ?? f.levers).approvalProbability;
+  if (id === 'continuing_resolution') { const odds = clamp(cur + 20 - f.crCount * 10, 5, 95); return { ...n, id, gain: 0, uses, newOdds: odds, current: cur, allowed: g.capital >= n.capital && g.office === 'president', reason: g.capital < n.capital ? 'Needs ' + n.capital + ' capital' : '' }; }
+  const room = NEG_CAP - negotiationBonus(g); let gain = negGain(g, id) * (uses >= 1 ? 0.5 : 1); if (gain > 0) gain = Math.min(gain, room); gain = Math.round(gain);
+  const allowed = g.capital >= n.capital && uses < 2 && g.office === 'president';
+  return { ...n, id, gain, uses, current: cur, newOdds: clamp(cur + gain, 5, 95), allowed, reason: uses >= 2 ? 'Used twice already' : g.capital < n.capital ? 'Needs ' + n.capital + ' capital' : '' };
+}
 export function negotiate(g: GameState, id: NegotiationId): { ok: boolean; text: string } {
   const s = b3(g); const f = s.fiscal; const n = NEGOTIATIONS[id]; if (!n || g.office !== 'president') return { ok: false, text: 'Not available.' };
-  if (g.capital < n.capital) return { ok: false, text: 'Not enough political capital.' }; g.capital -= n.capital; const d = f.draft ?? { ...f.levers };
-  switch (id) {
-    case 'bipartisan_compromise': { const base = f.levers; for (const k of Object.keys(d) as (keyof FiscalLevers)[]) d[k] = d[k] + (base[k] - d[k]) * 0.35; const pc = partyCentre(g.settings.party); for (const k of Object.keys(d) as (keyof FiscalLevers)[]) void k; f.draft = d; f.mods.opposition = Math.min(1.2, f.mods.opposition + 0.35); g.partyUnity = clamp(g.partyUnity - 3, 0, 100); g.congressRel = clamp(g.congressRel + 2, -50, 50); noteDriver(g, 'partyUnity', 'Budget compromise', -3); void pc; return { ok: true, text: 'Compromise tabled: opposition leaders soften.' }; }
-    case 'target_swing_senators': f.mods.swing = Math.min(1.5, f.mods.swing + 0.45); g.budget.other += 15; g.integrity = clamp(g.integrity - 1, 0, 100); return { ok: true, text: 'Swing members won over with district projects.' };
-    case 'whip_caucus': { const eff = (g.partyUnity - 35) / 60; f.mods.party = Math.min(1.5, f.mods.party + 0.3 * eff); g.partyUnity = clamp(g.partyUnity + (eff > 0.4 ? 1 : -1), 0, 100); return { ok: true, text: eff > 0.4 ? 'Your caucus falls in line.' : 'The whip count is shaky; some members resent the pressure.' }; }
-    case 'bully_pulpit': { const eff = (g.approval - 42) / 25; f.mods.publicPressure = clamp(f.mods.publicPressure + 0.25 * eff, -0.8, 1.2); g.media = clamp(g.media + (eff > 0 ? 2 : -2), -50, 50); return { ok: true, text: eff > 0 ? 'Calls flood Capitol Hill switchboards.' : 'The address lands badly; members feel safer opposing you.' }; }
-    case 'threaten_veto': f.mods.vetoThreat = Math.min(1, f.mods.vetoThreat + 0.3); g.congressRel = clamp(g.congressRel - 3, -50, 50); f.shutdownBlame = clamp(f.shutdownBlame - (g.approval > 50 ? 0.15 : -0.1), 0, 1); return { ok: true, text: 'You drew a red line on the budget.' };
-    case 'continuing_resolution': {
-      const pv = previewBudgetProposal(g, f.levers); const bonus = 0.25 - f.crCount * 0.12; const h = drawVote(g, { ...pv.house, passProb: clamp(pv.house.passProb + bonus + 0.25, 0.05, 0.97) }); const sn = drawVote(g, { ...pv.senate, passProb: clamp(pv.senate.passProb + bonus + 0.25, 0.05, 0.97) });
-      if (h.passed && sn.passed) { f.crCount++; f.crUntilTurn = g.turn + 3; if (f.shutdownActive) endShutdown(g, 'Continuing resolution'); log(g, 'Congress passed a 3-month continuing resolution.'); return { ok: true, text: 'Continuing resolution passed: funded for 3 months.' }; }
-      return { ok: false, text: 'The continuing resolution failed (House ' + h.yes + '-' + h.no + ', Senate ' + sn.yes + '-' + sn.no + ').' };
-    }
+  const pv = previewNegotiation(g, id); if (!pv.allowed) return { ok: false, text: pv.reason || 'Not enough political capital.' }; g.capital -= n.capital;
+  if (id === 'continuing_resolution') {
+    const pb = previewBudgetProposal(g, f.levers); const odds = clamp(pb.approvalProbability + 20 - f.crCount * 10, 5, 95) / 100; const passed = next(g.rng) < odds;
+    const hy = passed ? 218 + Math.floor(next(g.rng) * 40) : 200 + Math.floor(next(g.rng) * 17); const sy = passed ? (g.filibusterActive ? 60 : 51) + Math.floor(next(g.rng) * 12) : 45 + Math.floor(next(g.rng) * 10);
+    if (passed) { f.crCount++; f.crUntilTurn = g.turn + 3; if (f.shutdownActive) endShutdown(g, 'Continuing resolution'); log(g, 'Congress passed a 3-month continuing resolution.'); return { ok: true, text: 'Continuing resolution passed (House ' + hy + '-' + (435 - hy) + '): funded for 3 months.' }; }
+    return { ok: false, text: 'The continuing resolution failed (House ' + hy + '-' + (435 - hy) + ', Senate ' + sy + '-' + (100 - sy) + ').' };
   }
+  const neg = (f.neg ??= {}); const uses = (f.negUses ??= {}); neg[id] = (neg[id] ?? 0) + pv.gain; uses[id] = (uses[id] ?? 0) + 1; const d = f.draft ?? { ...f.levers };
+  switch (id) {
+    case 'bipartisan_compromise': { const base = f.levers; for (const k of Object.keys(d) as (keyof FiscalLevers)[]) d[k] = d[k] + (base[k] - d[k]) * 0.35; f.draft = d; g.partyUnity = clamp(g.partyUnity - 3, 0, 100); noteDriver(g, 'partyUnity', 'Budget compromise', -3); break; }
+    case 'committee_concessions': g.approval = clamp(g.approval - 0.5, 5, 95); g.congressRel = clamp(g.congressRel + 2, -50, 50); break;
+    case 'whip_caucus': if (g.partyUnity < 50) g.partyUnity = clamp(g.partyUnity - 1, 0, 100); break;
+    case 'target_swing_senators': g.budget.other += 20; g.integrity = clamp(g.integrity - 2, 0, 100); break;
+    case 'executive_compromise': g.partyUnity = clamp(g.partyUnity - 2, 0, 100); g.approval = clamp(g.approval - 1, 5, 95); g.congressRel = clamp(g.congressRel + 3, -50, 50); break;
+    case 'bully_pulpit': g.media = clamp(g.media + (pv.gain > 0 ? 2 : -2), -50, 50); break;
+    case 'threaten_veto': g.congressRel = clamp(g.congressRel - 3, -50, 50); f.shutdownBlame = clamp(f.shutdownBlame - (g.approval > 50 ? 0.15 : -0.1), 0, 1); break;
+  }
+  return { ok: pv.gain > 0, text: n.label + (pv.gain > 0 ? ': passage odds +' + pv.gain + '%' : ': it backfired (' + pv.gain + '%)') };
 }
 export function isFunded(g: GameState) { const f = b3(g).fiscal; return f.approvedFy >= g.year + (g.month >= 10 ? 1 : 0) || f.crUntilTurn > g.turn; }
 function startShutdown(g: GameState) {
@@ -257,7 +300,7 @@ export type DiplomacyId = 'trade_deal' | 'intel_pact' | 'defence_alliance' | 'sa
 export const DIPLOMACY: Record<DiplomacyId, { label: string; capital: number; minRelation: number; text: string }> = {
   trade_deal: { label: 'Trade Deal', capital: 2, minRelation: 15, text: 'Lowers barriers: growth and stability up, tension down.' },
   intel_pact: { label: 'Intelligence Sharing Pact', capital: 2, minRelation: 35, text: 'Pooled intelligence: Intel and Stability up.' },
-  defence_alliance: { label: 'Defence Alliance', capital: 3, minRelation: 45, text: 'Mutual defence: stability and deterrence up; rivals of your ally grow tense.' },
+  defence_alliance: { label: 'Defense Alliance', capital: 3, minRelation: 45, text: 'Mutual defense: stability and deterrence up; rivals of your ally grow tense.' },
   sanctions: { label: 'Economic Sanctions', capital: 1, minRelation: -100, text: 'Pressure a rival economy. Raises tension and trims trade.' },
   summit: { label: 'Diplomatic Summit', capital: 1, minRelation: -100, text: 'Talks lower tension and lift relations.' },
   foreign_aid: { label: 'Foreign Aid', capital: 1, minRelation: -20, text: 'Aid package: target stability and relations up, costs $8bn.' },
@@ -309,7 +352,7 @@ export function covertOp(g: GameState, id: CovertId, targetId: string): { ok: bo
   log(g, pv.label + ' vs ' + f.name + ': ' + (success ? 'success' : 'failure') + (detected ? ', exposed' : ''));
   return { ok: true, success, detected, text, revealed };
 }
-function plotsFor(f: ForeignActor, g: GameState): string[] { const t = b3(g).security.tension[f.id] ?? 0; const p: string[] = []; if (f.cyberThreat > 50) p.push('Pre-positioned malware in US utilities'); if (t > 55) p.push('Contingency mobilisation plans'); if (f.stability < 50) p.push('Elite infighting in the leadership'); if (f.relation < -30) p.push('Disinformation campaign targeting US voters'); return p.length ? p : ['No active plots detected']; }
+function plotsFor(f: ForeignActor, g: GameState): string[] { const t = b3(g).security.tension[f.id] ?? 0; const p: string[] = []; if (f.cyberThreat > 50) p.push('Pre-positioned malware in US utilities'); if (t > 55) p.push('Contingency mobilization plans'); if (f.stability < 50) p.push('Elite infighting in the leadership'); if (f.relation < -30) p.push('Disinformation campaign targeting US voters'); return p.length ? p : ['No active plots detected']; }
 const THEATRE: Record<string, string> = { china: 'Taiwan Strait & South China Sea', russia: 'Baltic & Eastern Europe', nkorea: 'Korean Peninsula', mideast: 'Persian Gulf', denmark: 'North Atlantic' };
 function warEligible(f: ForeignActor) { return !f.ally && f.military >= 40; }
 function startWar(g: GameState, f: ForeignActor) {
@@ -334,12 +377,12 @@ function stepSecurity(g: GameState) {
     if (w.leverage >= 88 && chance(g.rng, 0.3)) endWar(g, w, 'victory'); else if (w.exhaustion >= 100 && chance(g.rng, 0.3)) endWar(g, w, 'stalemate'); }
   const sw = s as B3State & { warOther?: number }; g.budget.other += warCost - (sw.warOther ?? 0); sw.warOther = warCost;
 }
-function endWar(g: GameState, w: War, outcome: 'victory' | 'favourable' | 'stalemate' | 'concessions' | 'withdrawal') {
+function endWar(g: GameState, w: War, outcome: 'victory' | 'favorable' | 'stalemate' | 'concessions' | 'withdrawal') {
   const s = b3(g); w.ended = true; w.outcome = outcome; const f = g.foreign.find((x) => x.id === w.enemyId)!; s.security.tension[f.id] = outcome === 'withdrawal' ? 55 : 45;
-  const A = { victory: [6, 6, 8], favourable: [4, 4, 5], stalemate: [0, 1, 0], concessions: [-3, -2, -4], withdrawal: [-6, -8, -12] }[outcome];
+  const A = { victory: [6, 6, 8], favorable: [4, 4, 5], stalemate: [0, 1, 0], concessions: [-3, -2, -4], withdrawal: [-6, -8, -12] }[outcome];
   g.approval = clamp(g.approval + A[0], 5, 95); g.stability = clamp(g.stability + A[1], 0, 100); g.deterrence = clamp(g.deterrence + A[2], 0, 100); f.relation = clamp(f.relation + (outcome === 'withdrawal' ? 10 : 15), -100, 100);
   if (outcome === 'withdrawal') for (const a of g.foreign) if (a.ally) a.relation = clamp(a.relation - 10, -100, 100);
-  log(g, 'The war with ' + f.name + ' is over: ' + outcome + '.'); addHeadline(g, outcome === 'victory' || outcome === 'favourable' ? 'windfall' : 'crisis', 'PEACE: war with ' + f.name + ' ends in ' + outcome + '.'); if (outcome === 'victory' || outcome === 'favourable') recordPeak(g, 'war_won');
+  log(g, 'The war with ' + f.name + ' is over: ' + outcome + '.'); addHeadline(g, outcome === 'victory' || outcome === 'favorable' ? 'windfall' : 'crisis', 'PEACE: war with ' + f.name + ' ends in ' + outcome + '.'); if (outcome === 'victory' || outcome === 'favorable') recordPeak(g, 'war_won');
 }
 export const WAR_LEVERS: Record<WarLeverId, { label: string; capital: number; text: string }> = {
   precision_strikes: { label: 'Precision Cyber/Drone Strikes', capital: 1, text: 'Low-casualty strikes: leverage up, intensity up a little. Needs Cyber & Intel.' },
@@ -349,7 +392,7 @@ export const WAR_LEVERS: Record<WarLeverId, { label: string; capital: number; te
   negotiate_peace: { label: 'Negotiate Peace Treaty', capital: 2, text: 'Terms depend on leverage, intel, coalition and ceasefire progress.' },
   unilateral_withdrawal: { label: 'Unilateral Withdrawal', capital: 0, text: 'Ends it now. Allies and deterrence suffer.' },
 };
-export function peaceOutlook(g: GameState, w: War) { const score = w.leverage * 0.5 + g.intel * 0.15 + w.coalition * 0.15 + w.ceasefireTalks * 0.2; const accept = clamp((score - 25) / 50 + (w.exhaustion > 60 ? 0.1 : 0), 0.05, 0.95); const terms = score >= 70 ? 'favourable' : score >= 50 ? 'stalemate' : 'concessions'; return { acceptance: Math.round(accept * 100), terms }; }
+export function peaceOutlook(g: GameState, w: War) { const score = w.leverage * 0.5 + g.intel * 0.15 + w.coalition * 0.15 + w.ceasefireTalks * 0.2; const accept = clamp((score - 25) / 50 + (w.exhaustion > 60 ? 0.1 : 0), 0.05, 0.95); const terms = score >= 70 ? 'favorable' : score >= 50 ? 'stalemate' : 'concessions'; return { acceptance: Math.round(accept * 100), terms }; }
 export function warLever(g: GameState, warId: string, id: WarLeverId): { ok: boolean; text: string } {
   const s = b3(g); const w = s.security.wars.find((x) => x.id === warId && !x.ended); const L = WAR_LEVERS[id]; if (!w || !L) return { ok: false, text: 'No such active war.' }; if (g.capital < L.capital) return { ok: false, text: 'Not enough capital.' }; g.capital -= L.capital;
   switch (id) {
@@ -357,7 +400,7 @@ export function warLever(g: GameState, warId: string, id: WarLeverId): { ok: boo
     case 'surge_deployment': w.leverage = clamp(w.leverage + 12, 0, 100); w.intensity = clamp(w.intensity + 15, 0, 100); w.exhaustion = clamp(w.exhaustion + 6, 0, 100); g.budget.other += 40; return { ok: true, text: 'Additional brigades and carrier groups surge to the theatre.' };
     case 'rally_coalition': { const allies = g.foreign.filter((a) => a.ally && a.relation > 40).length; w.coalition = clamp(w.coalition + 5 + allies * 3, 0, 100); w.leverage = clamp(w.leverage + allies, 0, 100); return { ok: true, text: allies + ' allies commit forces and funding.' }; }
     case 'backchannel_talks': w.intensity = clamp(w.intensity - 10, 5, 100); w.ceasefireTalks = clamp(w.ceasefireTalks + 12 + g.intel / 8, 0, 100); return { ok: true, text: 'Envoys open a quiet channel.' };
-    case 'negotiate_peace': { const p = peaceOutlook(g, w); if (next(g.rng) < p.acceptance / 100) { endWar(g, w, p.terms as 'favourable' | 'stalemate' | 'concessions'); return { ok: true, text: 'Peace treaty signed on ' + p.terms + ' terms.' }; } w.ceasefireTalks = clamp(w.ceasefireTalks + 8, 0, 100); return { ok: false, text: 'Talks collapsed, but channels remain open.' }; }
+    case 'negotiate_peace': { const p = peaceOutlook(g, w); if (next(g.rng) < p.acceptance / 100) { endWar(g, w, p.terms as 'favorable' | 'stalemate' | 'concessions'); return { ok: true, text: 'Peace treaty signed on ' + p.terms + ' terms.' }; } w.ceasefireTalks = clamp(w.ceasefireTalks + 8, 0, 100); return { ok: false, text: 'Talks collapsed, but channels remain open.' }; }
     case 'unilateral_withdrawal': endWar(g, w, 'withdrawal'); return { ok: true, text: 'US forces withdraw.' };
   }
 }
@@ -388,7 +431,11 @@ export const BILL_BY_ID: Record<string, CatalogBill> = Object.fromEntries(BILLS3
 export function billsByCategory(c: PolicyCategory) { return BILLS3.filter((b) => b.category === c); } export function ordersByCategory(c: PolicyCategory) { return ORDERS3.filter((o) => o.category === c); }
 const ACTIVE: Bill['stage'][] = ['drafted', 'committee', 'house', 'senate', 'desk'];
 export function activePlayerBills(g: GameState) { return g.bills.filter((b) => b.sponsor === 'player' && b.templateId && BILL_BY_ID[b.templateId] && ACTIVE.includes(b.stage)); }
-export function overloadPenalty(g: GameState, extraIncoming = 0) { const n = activePlayerBills(g).length + extraIncoming; const extra = Math.max(0, n - 2); return { activeBills: n, extra, passagePenalty: extra * 0.1, capitalPenalty: extra * 2, unityPenalty: extra * 2 }; }
+/** Build 4: hard docket cap. Congress debates at most 4 of your bills at once; 3 is the sweet spot and the 4th slot strains leadership. */
+export const DOCKET_CAP = 4; export const DOCKET_SWEET_SPOT = 3;
+export function docket(g: GameState) { const n = activePlayerBills(g).length; return { active: n, cap: DOCKET_CAP, full: n >= DOCKET_CAP, open: Math.max(0, DOCKET_CAP - n) }; }
+export function overloadPenalty(g: GameState, extraIncoming = 0) { const n = activePlayerBills(g).length + extraIncoming; const extra = Math.max(0, n - DOCKET_SWEET_SPOT); return { activeBills: n, extra, passagePenalty: extra * 0.06, capitalPenalty: extra, unityPenalty: extra * 2 }; }
+export function withdrawBill(g: GameState, billId: string): { ok: boolean; text: string } { const b = activePlayerBills(g).find((x) => x.id === billId); if (!b || b.stage === 'desk') return { ok: false, text: 'That bill cannot be withdrawn now.' }; b.stage = 'failed'; b.history.push('Withdrawn by the White House'); g.congressRel = clamp(g.congressRel - 1, -50, 50); log(g, 'Withdrew: ' + b.title); return { ok: true, text: 'Withdrawn: ' + b.title + '. A docket slot is open.' }; }
 export function pipelineStage(b: Bill): PipelineStage { return ({ drafted: 'drafting', committee: 'committee', house: 'house_floor', senate: 'senate_floor', desk: 'presidents_desk', law: 'signed', overridden: 'signed', vetoed: 'vetoed', failed: 'failed' } as const)[b.stage]; }
 export const PIPELINE: PipelineStage[] = ['drafting', 'committee', 'house_floor', 'senate_floor', 'presidents_desk', 'signed'];
 export function pipelineProgress(b: Bill) { const st = pipelineStage(b); const i = PIPELINE.indexOf(st); return { stage: st, progress: i < 0 ? 1 : i / (PIPELINE.length - 1), houseVote: b.houseVote ?? null, senateVote: b.senateVote ?? null, cloture: b.cloture ?? null }; }
@@ -397,8 +444,8 @@ export function inspectBill(g: GameState, id: string) {
   const t = BILL_BY_ID[id]; if (!t) return null; const ov = overloadPenalty(g, 1); const fake = { lobbying: {}, amendments: 0 } as unknown as Bill;
   const h = chamberOutlook(g, 'house', t.position, billMod(g, fake)); const s = chamberOutlook(g, 'senate', t.position, billMod(g, fake), t.reconciliation || !g.filibusterActive ? 51 : 60);
   const odds = clamp(h.passProb * s.passProb - ov.passagePenalty, 0.01, 0.99); const already = g.bills.some((b) => b.templateId === id && ACTIVE.includes(b.stage));
-  const enacted = b3(g).legis.enacted.includes(id); const cost = t.politicalCapitalCost + ov.capitalPenalty;
-  return { ...t, liveOdds: Math.round(odds * 100), house: h, senate: s, overload: ov, capitalCost: cost, canIntroduce: g.office === 'president' && !already && !enacted && g.capital >= cost, blocker: already ? 'Already moving through Congress' : enacted ? 'Already law' : g.capital < cost ? 'Needs ' + cost + ' political capital' : g.office !== 'president' ? 'Only the President can send bills to Congress here' : null, overloadWarning: ov.extra > 0 ? 'Agenda overload: ' + ov.activeBills + ' active bills. -' + Math.round(ov.passagePenalty * 100) + '% passage on ALL bills, +' + ov.capitalPenalty + ' capital, -' + ov.unityPenalty + ' party unity.' : null };
+  const enacted = b3(g).legis.enacted.includes(id); const cost = t.politicalCapitalCost + ov.capitalPenalty; const dk = docket(g);
+  return { ...t, liveOdds: Math.round(odds * 100), house: h, senate: s, overload: ov, capitalCost: cost, docket: dk, canIntroduce: g.office === 'president' && !already && !enacted && !dk.full && g.capital >= cost, blocker: already ? 'Already moving through Congress' : enacted ? 'Already law' : dk.full ? 'Docket Full (' + dk.active + '/' + DOCKET_CAP + ')' : g.capital < cost ? 'Needs ' + cost + ' political capital' : g.office !== 'president' ? 'Only the President can send bills to Congress here' : null, overloadWarning: ov.extra > 0 && !dk.full ? 'Filling the 4th docket slot strains Congress: −' + Math.round(ov.passagePenalty * 100) + '% passage on all your bills, +' + ov.capitalPenalty + ' capital, −' + ov.unityPenalty + ' party unity.' : null };
 }
 export function introduceBill(g: GameState, id: string): { ok: boolean; text: string; bill?: Bill } {
   const ins = inspectBill(g, id); if (!ins) return { ok: false, text: 'Unknown bill.' }; if (!ins.canIntroduce) return { ok: false, text: ins.blocker ?? 'Cannot introduce.' }; const t = BILL_BY_ID[id]; const ov = ins.overload;
@@ -415,8 +462,10 @@ function stepCatalogBills(g: GameState) {
     if (b.stage === 'house') { const v = drawVote(g, chamberOutlook(g, 'house', t.position, billMod(g, b)), pen); b.houseVote = [v.yes, v.no]; b.stage = v.passed ? 'senate' : 'failed'; b.history.push('House ' + v.yes + '-' + v.no); log(g, t.title + ' House vote ' + v.yes + '-' + v.no + (v.passed ? ' (passed)' : ' (failed)')); if (!v.passed) g.stats.billsFailed++; continue; }
     if (b.stage === 'senate') { const v = drawVote(g, chamberOutlook(g, 'senate', t.position, billMod(g, b), t.reconciliation || !g.filibusterActive ? 51 : 60), pen); b.senateVote = [v.yes, v.no]; b.stage = v.passed ? 'desk' : 'failed'; (b as Bill & { deskTurn?: number }).deskTurn = g.turn; b.history.push('Senate ' + v.yes + '-' + v.no); log(g, t.title + ' Senate vote ' + v.yes + '-' + v.no + (v.passed ? ' (passed)' : ' (failed)')); if (!v.passed) g.stats.billsFailed++; continue; }
   }
-  const s = b3(g); for (const b of g.bills) if (b.templateId && BILL_BY_ID[b.templateId] && (b.stage === 'law' || b.stage === 'overridden') && !s.legis.applied.includes(b.id)) { s.legis.applied.push(b.id); if (!s.legis.enacted.includes(b.templateId)) s.legis.enacted.push(b.templateId); const t = BILL_BY_ID[b.templateId]; for (const e of t.effects) { const m = statToMetric(e.s); if (m) noteDriver(g, m, t.title, e.v); } if (b.sponsor === 'player') recordPeak(g, 'landmark_bill'); }
+  const s = b3(g); for (const b of g.bills) if (b.templateId && BILL_BY_ID[b.templateId] && (b.stage === 'law' || b.stage === 'overridden') && !s.legis.applied.includes(b.id)) { s.legis.applied.push(b.id); if (!s.legis.enacted.includes(b.templateId)) s.legis.enacted.push(b.templateId); const t = BILL_BY_ID[b.templateId]; for (const e of t.effects) { const m = statToMetric(e.s); if (m) noteDriver(g, m, t.title, e.v); } if (b.sponsor === 'player') { recordPeak(g, 'landmark_bill'); g.capital = clamp(g.capital + 2, 0, 40); onLawEnacted?.(g, t); } }
 }
+/** Build 4 hook: election groups and momentum react when one of your bills becomes law. */
+export let onLawEnacted: ((g: GameState, t: CatalogBill) => void) | null = null; export function setLawHook(f: (g: GameState, t: CatalogBill) => void) { onLawEnacted = f; }
 export function recentOrderCount(g: GameState, months = 6) { return b3(g).orders.signedTurns.filter((t) => g.turn - t < months).length; }
 export function inspectOrder(g: GameState, id: string) {
   const o = ORDER_BY_ID[id]; if (!o) return null; const n = recentOrderCount(g) + 1; const extra = Math.max(0, n - 3); const active = g.executiveOrders.some((e) => e.id === id && e.active);
@@ -449,21 +498,24 @@ export const OPS_ACTIONS: OpsAction[] = [
   A('tech_hub', 'visits', 'Tech Hub Visit', 1, 0.5, 3, 'Showcase innovation and jobs.', 'businessConf+2', { youth: 4, business: 2 }),
   A('ceo_roundtable', 'business', 'CEO Roundtable', 1, 0, 2, 'Hear out the Fortune 100.', 'businessConf+3 stockIndex+40', { business: 5, base: -1 }),
   A('small_biz_summit', 'business', 'Small Business Summit', 1, 0, 2, 'Main Street gets the spotlight.', 'businessConf+2 approval+0.5', { business: 3, independents: 1 }),
+  A('business_council', 'business', 'Business Council Dinner', 1, 0, 3, 'Court executives over dinner and open checkbooks.', 'funds+3 businessConf+1', { business: 2, independents: -1 }, 0.1, 'scandal+2'),
   A('dereg_signal', 'business', 'Deregulation Signal', 1, 0, 3, 'Tell agencies to ease off.', 'businessConf+4 integrity-1', { business: 5, youth: -2 }, 0.1, 'scandal+3'),
   A('wall_st_reassure', 'business', 'Wall Street Reassurance', 1, 0, 3, 'Calm the markets.', 'stockIndex+80 businessConf+2', { business: 3, base: -1 }),
   A('lobby_energy', 'lobby', 'Energy Lobby', 1, 0, 3, 'Align with oil, gas and utilities.', 'energyPrice-1 funds+1 fac.activists-2', { business: 2, youth: -2 }, 0.1, 'scandal+2'),
   A('lobby_tech', 'lobby', 'Tech Lobby', 1, 0, 3, 'Align with big tech.', 'funds+1.5 cyber+1', { business: 2, independents: -1 }, 0.1, 'scandal+2'),
-  A('lobby_defence', 'lobby', 'Defence Lobby', 1, 0, 3, 'Align with defence contractors.', 'funds+1 stability+1', { base: 1 }, 0.1, 'scandal+2'),
-  A('lobby_unions', 'lobby', 'Labour Unions', 1, 0, 3, 'Stand with organised labour.', 'fac.labor+4 businessConf-1', { swingStates: 2, business: -2 }),
+  A('lobby_defense', 'lobby', 'Defense Lobby', 1, 0, 3, 'Align with defense contractors.', 'funds+1 stability+1', { base: 1 }, 0.1, 'scandal+2'),
+  A('lobby_unions', 'lobby', 'Labor Unions', 1, 0, 3, 'Stand with organized labor.', 'fac.labor+4 businessConf-1', { swingStates: 2, business: -2 }),
   A('lobby_health', 'lobby', 'Healthcare Lobby', 1, 0, 3, 'Deal with hospitals and insurers.', 'funds+1', { seniors: 2 }, 0.1, 'scandal+2'),
   A('lobby_agri', 'lobby', 'Agriculture Lobby', 1, 0, 3, 'Stand with farmers.', 'fac.populists+2', { swingStates: 2, seniors: 1 }),
   A('caucus_whip', 'party', 'Caucus Whip Session', 1, 0, 2, 'Lay down the law with your members.', 'partyUnity+3 congressRel+1', { base: 1 }),
   A('primary_endorse', 'party', 'Primary Endorsements', 1, 1, 4, 'Back loyal members in their primaries.', 'partyUnity+4', { base: 2, independents: -1 }),
   A('donor_gala', 'party', 'Donor Gala', 0, 0, 3, 'Black-tie fundraising.', 'funds+4 partyUnity+1', { base: 1, independents: -1 }, 0.1, 'scandal+3'),
+  A('bipartisan_breakfast', 'party', 'Bipartisan Leadership Breakfast', 0, 0.5, 3, 'Coffee with leaders from both parties builds goodwill you can spend.', 'capital+2 congressRel+2', { independents: 1 }),
   A('unity_compromise', 'party', 'Unity Compromise', 2, 0, 4, 'Give each faction a win.', 'partyUnity+6', { base: 2 }),
   A('state_dinner', 'events', 'State Dinner', 1, 1, 4, 'Host a foreign leader.', 'stability+1 media+2', { independents: 1, seniors: 1 }),
-  A('rose_garden', 'events', 'Rose Garden Ceremony', 1, 0, 2, 'Celebrate a win in the sun.', 'approval+1 media+1', { independents: 1 }),
-  A('medal_freedom', 'events', 'Medal of Freedom', 1, 0, 6, 'Honour American heroes.', 'approval+1.5 integrity+1', { seniors: 2, independents: 1 }),
+  A('rose_garden', 'events', 'Rose Garden Ceremony', 0, 0.5, 2, 'Celebrate a win in the sun and bank the momentum.', 'approval+1 media+1 capital+1', { independents: 1 }),
+  A('congress_picnic', 'events', 'Congressional Picnic', 0, 1, 4, 'Host members and their families on the South Lawn.', 'capital+3 congressRel+3 partyUnity+1', { base: 1 }),
+  A('medal_freedom', 'events', 'Medal of Freedom', 1, 0, 6, 'Honor American heroes.', 'approval+1.5 integrity+1', { seniors: 2, independents: 1 }),
   A('national_address', 'events', 'National Address', 2, 0, 4, 'Speak to the nation from the Oval Office.', 'approval+2 media+2', { independents: 3, swingStates: 2 }, 0.15, 'approval-2'),
   A('press_briefing', 'press', 'Press Briefing', 0, 0, 1, 'Face the briefing room (opens the full Q&A).', 'media+1', {}, 0.15, 'media-2'),
   A('exclusive_interview', 'press', 'Exclusive Interview', 1, 0, 3, 'Sit down with a top anchor.', 'approval+1 media+3', { independents: 2, youth: 1 }, 0.2, 'approval-1.5 media-3'),
@@ -555,7 +607,7 @@ export function performScenarioAction(g: GameState, id: string): { ok: boolean; 
     case 'pf_chip_airlift': F.chipShock = clamp(Number(F.chipShock) - 7, 0, 100); g.budget.other += 10; return { ok: true, text: 'Airlift eases shortages.' };
     case 'pf_rally_allies': F.cohesion = clamp(Number(F.cohesion) + 10, 0, 100); for (const id2 of ['japan', 'skorea', 'india']) { const f = g.foreign.find((x) => x.id === id2); if (f) f.relation = clamp(f.relation + 4, -100, 100); } return { ok: true, text: 'Allies close ranks.' };
     case 'pf_backchannel': s.security.tension.china = clamp((s.security.tension.china ?? 50) - 10, 0, 100); F.cohesion = clamp(Number(F.cohesion) - 3, 0, 100); return { ok: true, text: 'Quiet talks lower the temperature.' };
-    case 'pf_onshore': F.onshore = true; g.budget.other += 20; return { ok: true, text: 'Onshoring programme launched.' };
+    case 'pf_onshore': F.onshore = true; g.budget.other += 20; return { ok: true, text: 'Onshoring program launched.' };
   }
   return { ok: false, text: 'Unknown action.' };
 }
@@ -572,7 +624,7 @@ function stepScenario(g: GameState) {
     if (Number(F.goodMonths) >= 3) { sc.completed = true; sc.outcome = 'The dollar is safe'; recordPeak(g, 'scenario_complete'); } else if (Number(F.confidence) <= 5) { sc.completed = true; sc.outcome = 'Technical default'; g.approval = clamp(g.approval - 10, 5, 95); e.shock -= 1.5; } else if (months >= 36) { sc.completed = true; sc.outcome = 'Crisis contained'; } }
   if (sc.id === 'pacific_flashpoint') { const t = s.security.tension.china ?? 50; F.chipShock = clamp(Number(F.chipShock) - (F.onshore ? 2 : 0.5) + (F.blockade ? 0.5 : -3), 0, 100); e.manufacturing = clamp(e.manufacturing - Number(F.chipShock) * 0.004, 35, 65); e.inflation = clamp(e.inflation + Number(F.chipShock) * 0.0008, -2, 15); F.cohesion = clamp(Number(F.cohesion) - 0.5, 0, 100);
     if (F.blockade) { F.blockadeMonths = Number(F.blockadeMonths) + 1; s.security.tension.china = clamp(t + 0.5, 0, 100); if (t < 50 && Number(F.cohesion) > 60) { F.blockade = false; log(g, 'The blockade has been lifted.'); } }
-    const war = s.security.wars.find((w) => w.enemyId === 'china'); if (!F.blockade || (war?.ended && (war.outcome === 'victory' || war.outcome === 'favourable'))) { sc.completed = true; sc.outcome = 'Blockade broken'; recordPeak(g, 'scenario_complete'); } else if (Number(F.blockadeMonths) >= 30 || (war?.ended && war.outcome === 'withdrawal')) { sc.completed = true; sc.outcome = 'The blockade holds'; } }
+    const war = s.security.wars.find((w) => w.enemyId === 'china'); if (!F.blockade || (war?.ended && (war.outcome === 'victory' || war.outcome === 'favorable'))) { sc.completed = true; sc.outcome = 'Blockade broken'; recordPeak(g, 'scenario_complete'); } else if (Number(F.blockadeMonths) >= 30 || (war?.ended && war.outcome === 'withdrawal')) { sc.completed = true; sc.outcome = 'The blockade holds'; } }
 }
 
 /* ================================ Retention: rate-us & share ================================ */
