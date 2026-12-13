@@ -71,7 +71,8 @@ const BASE_BILL_ROWS: BillRow[] = [
 export const BILL_ROWS: BillRow[] = [...BASE_BILL_ROWS, ...BILL_ROWS_4];
 // [id, title, category, secondaryTags, position, effects, pillar, legalStrength 0..1, summary, approvalIssues]
 export type OrderRow = [string, string, PolicyCategory, PolicyCategory[], number, string, string, number, string, string];
-export const ORDER_ROWS: OrderRow[] = [
+import { ORDER_ROWS_5 } from './catalog5';
+const BASE_ORDER_ROWS: OrderRow[] = [
   ['xo-hiring-freeze','Federal Hiring Freeze','economy',[],0.4,'deficitBn-12 approval-0.5 fac.labor-3','',0.85,'Freezes civilian federal hiring.','Unions object'],
   ['xo-student-debt','Student Debt Relief Order','economy',['society'],-0.6,'approval+2 fac.activists+4 deficitBn+30','',0.35,'Cancels some federal student debt.','Legal challenge likely;Cost'],
   ['xo-price-gouging','Price Gouging Crackdown Order','economy',['business'],-0.2,'inflation-0.1 approval+2 businessConf-1','',0.6,'Directs agencies to pursue price gouging.','Business calls it overreach'],
@@ -103,5 +104,6 @@ export const ORDER_ROWS: OrderRow[] = [
   ['xo-police-standards','Police Standards Order','society',['security'],-0.2,'approval+1 stability+1','',0.75,'Federal use-of-force standards.','Police unions object'],
   ['xo-opioids','Opioid Emergency Order','society',['security'],0,'approval+2 stability+1','',0.9,'Declares opioids a public health emergency.','Little'],
   ['xo-housing','Federal Land for Housing Order','society',['energy'],-0.1,'housingAfford+2 approval+1','',0.85,'Releases surplus federal land for homes.','Local objections'],
-  ['xo-veterans-jobs','Veterans Hiring Order','society',['security'],0,'approval+1 unemployment-0.02','',0.95,'Prioritises veterans in federal hiring.','Little'],
+  ['xo-veterans-jobs','Veterans Hiring Order','society',['security'],0,'approval+1 unemployment-0.02','',0.95,'Prioritizes veterans in federal hiring.','Little'],
 ];
+export const ORDER_ROWS: OrderRow[] = [...BASE_ORDER_ROWS, ...ORDER_ROWS_5];
