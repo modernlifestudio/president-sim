@@ -28,7 +28,10 @@ export function lockReason(e: Entitlements, s: Partial<GameSettings> & { scenari
 /** True when a free campaign has reached the end of the free tier. */
 export function isCareerLocked(e: Entitlements) { return !e.fullUnlock; }
 export const CAREER_BADGE = 'Pro · Full Unlock';
-export function freeLimitReached(g: GameState): boolean { if (g.settings.fullGameUnlocked) return false; if (!FREE_SCENARIOS.includes(g.settings.scenario)) return true; return g.turn >= FREE_TURN_LIMIT || g.monthsAsPresident >= FREE_PRESIDENT_MONTHS; }
+/** Build 7: an owned scenario pack that is still in progress plays on past the free two years (to the end of the first term), so a pack bought without the Full Game is never cut off mid-mission. */
+export const SCENARIO_FREE_PRESIDENT_MONTHS = 48;
+export function scenarioExtends(g: GameState): boolean { const sc = (g as unknown as { b3?: { scenario?: { completed?: boolean } | null } }).b3?.scenario; return !!sc && sc.completed !== true && g.monthsAsPresident < SCENARIO_FREE_PRESIDENT_MONTHS; }
+export function freeLimitReached(g: GameState): boolean { if (g.settings.fullGameUnlocked) return false; if (!FREE_SCENARIOS.includes(g.settings.scenario)) return true; if (g.turn >= FREE_TURN_LIMIT) return true; if (g.monthsAsPresident >= FREE_PRESIDENT_MONTHS) return !scenarioExtends(g); return false; }
 export function applyEntitlements(g: GameState, e: Entitlements) { g.settings.fullGameUnlocked = e.fullUnlock; }
 export type PurchaseResult = 'purchased' | 'restored' | 'cancelled' | 'unavailable' | 'error' | 'nothing-to-restore';
 /** Store bridge. The native StoreKit / Play Billing implementation plugs in here; the game never crashes if it is missing. */

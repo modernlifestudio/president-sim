@@ -20,4 +20,4 @@ export function reminderText(g: GameState | null): { title: string; body: string
   if (toElection >= 0 && toElection <= 3) return { title: toElection === 0 ? 'Election month' : 'Election Day in ' + toElection + ' month' + (toElection === 1 ? '' : 's'), body: 'Check your swing states and the Election Office before voters decide.' };
   return { title: 'A new month in Washington', body: 'Approval is ' + Math.round(g.approval) + '%. See what your next move does.' };
 }
-export const SUPPORT = { email: 'hello@modernlife.studio', privacyUrl: 'https://modernlife.studio/privacy-policy/', termsUrl: 'https://modernlife.studio/terms/', appStoreId: '' };
+export const SUPPORT = { email: 'hello@modernlife.studio', privacyUrl: 'https://modernlife.studio/privacy-policy/', termsUrl: 'https://modernlife.studio/terms/', appStoreId: '6846552727' };

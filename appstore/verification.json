@@ -1,0 +1,102 @@
+{
+ "name": [
+  26,
+  30,
+  true
+ ],
+ "subtitle": [
+  28,
+  30,
+  true
+ ],
+ "keywords": [
+  98,
+  100,
+  true
+ ],
+ "promo": [
+  156,
+  170,
+  true
+ ],
+ "description": [
+  2645,
+  4000,
+  true
+ ],
+ "whatsnew": [
+  171,
+  4000,
+  true
+ ],
+ "com.modernlifestudio.presidentsim.fullunlock:display": [
+  9,
+  35,
+  true
+ ],
+ "com.modernlifestudio.presidentsim.fullunlock:desc": [
+  49,
+  55,
+  true
+ ],
+ "com.modernlifestudio.presidentsim.scenario.greenland:display": [
+  21,
+  35,
+  true
+ ],
+ "com.modernlifestudio.presidentsim.scenario.greenland:desc": [
+  47,
+  55,
+  true
+ ],
+ "com.modernlifestudio.presidentsim.scenario.debtcrisis:display": [
+  19,
+  35,
+  true
+ ],
+ "com.modernlifestudio.presidentsim.scenario.debtcrisis:desc": [
+  50,
+  55,
+  true
+ ],
+ "com.modernlifestudio.presidentsim.scenario.pacificflashpoint:display": [
+  11,
+  35,
+  true
+ ],
+ "com.modernlifestudio.presidentsim.scenario.pacificflashpoint:desc": [
+  52,
+  55,
+  true
+ ],
+ "com.modernlifestudio.presidentsim.scenarios.bundle:display": [
+  19,
+  35,
+  true
+ ],
+ "com.modernlifestudio.presidentsim.scenarios.bundle:desc": [
+  48,
+  55,
+  true
+ ],
+ "banned_word_AI": [
+  0,
+  0,
+  true
+ ],
+ "british_spellings": [
+  0,
+  0,
+  true
+ ],
+ "kw_no_dupes": [
+  0,
+  0,
+  true
+ ],
+ "kw_not_in_name_subtitle": [
+  0,
+  0,
+  true
+ ]
+}

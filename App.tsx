@@ -35,6 +35,8 @@ type GovSeg = 'Budget' | 'Congress' | 'Orders' | 'Situation Room' | 'Cabinet';
 const GOV_SEGS: GovSeg[] = ['Budget', 'Congress', 'Orders', 'Situation Room', 'Cabinet'];
 type Overlay = null | { kind: 'event'; id: string } | { kind: 'result'; r: E.DecisionReport } | { kind: 'election'; n: E.ElectionNight } | { kind: 'briefing' } | { kind: 'paywall' };
 /** Build 5: exactly four KPI boxes per screen width (no half-cut box at the edge on any iPhone); swipe for the rest. */
+/** Build 7: iPad and wide windows get a centered phone-width column, matching the 560 pt cap used by the KPI strip and map. */
+const COLUMN_MAX = 560;
 const KPI_W = () => Math.floor((Math.min(Dimensions.get('window').width, 560) - 28 - 18) / 4);
 const TOP_KPIS: E.MetricKey[] = ['approval', 'economy', 'partyUnity', 'congressSupport', 'gdpGrowth', 'jobs', 'inflation', 'deficit', 'debt', 'interestRate', 'cyber', 'stability', 'intel'];
 const SHORT: Partial<Record<E.MetricKey, string>> = { partyUnity: 'Unity', congressSupport: 'Congress', gdpGrowth: 'Growth', interestRate: 'Rate', jobs: 'Jobless' };
@@ -126,7 +128,7 @@ export default function App() {
     <Btn testID="buy" label={ent.fullUnlock ? 'Unlocked \u2014 thank you' : 'Unlock Full Game' + (price ? ' \u2014 ' + price : '')} disabled={ent.fullUnlock} onPress={doBuy} />
     <Btn kind="ghost" testID="paywall-restore" label="Restore Purchases" onPress={doRestore} /><Btn kind="quiet" testID="paywall-dismiss" label="Not now" onPress={() => setOverlay(null)} />
     <T s={12} c={K.faint} center mt={10}>{(price ? 'One-time purchase of ' + price + '. ' : 'One-time purchase; the App Store shows the price before you confirm. ') + 'Non-consumable, not a subscription: no recurring charges. Payment is charged to your Apple ID at confirmation. Bought it on another device? Tap Restore Purchases.'}</T>
-    <Card bar={K.ink}><Caps>Optional add-on missions</Caps><T s={13} c={K.sub} mt={4}>Three scenario packs with their own objectives, levers and endings. Sold separately from the Full Game.</T>
+    <Card bar={K.ink}><Caps>Optional add-on missions</Caps><T s={13} c={K.sub} mt={4}>Three scenario packs with their own objectives, levers and endings. Sold separately from the Full Game; each one plays to its ending, up to your full first term.</T>
       {E.ALL_PACKS.map((id) => { const sp = E.SCENARIO_PACKS[id]; const has = E.isPackUnlocked(ent, id, { preview: SCENARIO_PREVIEW }); return <Pressable key={id} testID={'paywall-pack-' + id} accessibilityRole="button" onPress={() => { if (!has) setPeek(id); }} style={{ flexDirection: 'row', alignItems: 'center', paddingVertical: 10, borderBottomWidth: 1, borderColor: K.border, minHeight: 48 }}><View style={{ flex: 1, marginRight: 8 }}><T s={15} b>{sp.title}</T><T s={12} c={K.sub}>{sp.subtitle}</T></View><Chip tone={has ? 'green' : 'ink'} label={has ? 'OWNED' : E.priceFor(prices, sp.productId)} /></Pressable>; })}
       {!E.ALL_PACKS.every((x) => (ent.scenarioPacks ?? []).includes(x)) ? <Pressable testID="paywall-bundle" accessibilityRole="button" onPress={() => doBuyPack('bundle')} style={{ flexDirection: 'row', alignItems: 'center', marginTop: 10, borderWidth: 2, borderColor: K.gold, borderRadius: 12, padding: 12 }}><View style={{ flex: 1, marginRight: 8 }}><View style={{ flexDirection: 'row' }}><Chip tone="gold" label="BEST VALUE" /></View><T s={15} b mt={2}>All three scenarios</T></View><T s={16} b c={K.gold}>{E.priceFor(prices, E.SCENARIO_BUNDLE_PRODUCT)}</T></Pressable> : null}</Card>
     <Links open={openLink} /></View>);
@@ -136,7 +138,7 @@ export default function App() {
   }, [g, g?.turn, g?.stats?.lawsPassed, g?.budgetPassedYear, overlay, sheet, upgrade, peek, ent.fullUnlock]);
 
   // ---------- Title ----------
-  if (!g && screen === 'title') { const auto = slots.find((m) => m?.slot === 'autosave'); return (<SafeAreaView style={{ flex: 1, backgroundColor: K.bg }}><StatusBar style={K.mode === 'oval' ? 'light' : 'dark'} />
+  if (!g && screen === 'title') { const auto = slots.find((m) => m?.slot === 'autosave'); return (<SafeAreaView style={{ flex: 1, backgroundColor: K.bg }}><View testID="app-column" style={{ flex: 1, width: '100%', maxWidth: COLUMN_MAX, alignSelf: 'center' }}><StatusBar style={K.mode === 'oval' ? 'light' : 'dark'} />
     {overlay?.kind === 'paywall' ? <ScrollView>{Paywall()}</ScrollView> : <ScrollView contentContainerStyle={{ paddingBottom: 40 }}>
       <HeroHook w={W} reduce={settings.reduceMotion} />
       <View style={{ paddingHorizontal: 20 }}>
@@ -152,12 +154,12 @@ export default function App() {
         <Btn kind="quiet" label="Restore Purchases" onPress={doRestore} />
         <T s={11} c={K.faint} center mt={10}>{DISCLAIMER}</T><Links open={openLink} />
       </View></ScrollView>}
-    {modals}{msg ? <Toast m={msg} /> : null}</SafeAreaView>); }
+    {modals}{msg ? <Toast m={msg} /> : null}</View></SafeAreaView>); }
 
   // ---------- Setup ----------
   if (!g) { const bg = E.BACKGROUNDS[profile.background]; const hs = E.STATE_BY_CODE[home]; const setP = (o: Partial<E.PresidentProfile>) => setProfile({ ...profile, ...o });
     const inputStyle = { color: K.text, fontSize: 17, backgroundColor: K.card2, borderWidth: 1, borderColor: K.border, borderRadius: 12, paddingVertical: 11, paddingHorizontal: 12, marginTop: 6 } as const;
-    return (<SafeAreaView style={{ flex: 1, backgroundColor: K.bg }}><StatusBar style={K.mode === 'oval' ? 'light' : 'dark'} />
+    return (<SafeAreaView style={{ flex: 1, backgroundColor: K.bg }}><View testID="app-column" style={{ flex: 1, width: '100%', maxWidth: COLUMN_MAX, alignSelf: 'center' }}><StatusBar style={K.mode === 'oval' ? 'light' : 'dark'} />
       {overlay?.kind === 'paywall' ? <ScrollView>{Paywall()}</ScrollView> : <><ScrollView contentContainerStyle={{ padding: 16, paddingBottom: 30 }}>
         <Pressable accessibilityRole="button" onPress={() => setScreen('title')} style={{ flexDirection: 'row', alignItems: 'center', minHeight: 40 }}><Icon name="back" size={18} color={K.gold} /><Text style={{ color: K.gold, fontSize: 15, marginLeft: 4 }}>Back</Text></Pressable>
         <Caps c={K.gold}>{'Inauguration Day \u00b7 January 20, 2029'}</Caps><T s={30} serif b mt={4}>Who takes the oath?</T>
@@ -180,7 +182,7 @@ export default function App() {
         {!ent.fullUnlock ? <T s={13} c={K.sub} mt={14} center>Free: your first two years in office, through the Midterms. The Full Game is a one-time unlock.</T> : null}
       </ScrollView>
       <View style={{ paddingHorizontal: 16, paddingBottom: 12, borderTopWidth: 1, borderColor: K.border, backgroundColor: K.bg }}><Btn testID="start" label={'Take the Oath \u00b7 President ' + E.cleanName(profile.lastName, 'Whitmore')} onPress={startPresidency} /></View></>}
-      {modals}{msg ? <Toast m={msg} /> : null}</SafeAreaView>); }
+      {modals}{msg ? <Toast m={msg} /> : null}</View></SafeAreaView>); }
 
   // ---------- Game ----------
   const db = loadContent(); const h = E.hud(g); const pr = E.profileOf(g); const pres = g.office === 'president'; const urgent = (id: string) => { const ev = db.events[id]; return !!ev && (ev.category === 'crisis' || ev.category === 'decision' || ev.category === 'chain'); };
@@ -259,10 +261,10 @@ export default function App() {
     if (overlay.kind === 'briefing') return <BriefingView g={g} onDone={() => { setOverlay(null); bump(); }} />;
     return null; };
 
-  const ov = overlayView(); const content = ov ?? (tab === 'desk' ? <><ScenarioBanner c={ctx} />{E.b3(g).fiscal.shutdownActive ? <ShutdownBanner c={ctx} /> : null}{E.activeWars(g).length ? <Banner tone="danger" title={'AT WAR \u00b7 ' + E.activeWars(g).length + ' ACTIVE CONFLICT' + (E.activeWars(g).length > 1 ? 'S' : '')} text="Your generals need decisions in the Situation Room." action="Open War Room" onPress={() => { setTab('gov'); setSeg('Situation Room'); }} /> : null}{(() => { const dl = E.budgetDeadlineMonths(g); return pres && dl !== null && dl <= 3 && !E.b3(g).fiscal.shutdownActive ? <Banner tone="warn" title={'BUDGET DEADLINE \u00b7 ' + (dl === 0 ? 'NOW' : dl + ' MONTH' + (dl === 1 ? '' : 'S'))} text={'FY' + (g.year + 1) + ' funding lapses on 1 October without a Congress-approved budget.'} action="Open Budget" onPress={() => { setTab('gov'); setSeg('Budget'); }} /> : null; })()}{(() => { const t = E.transitionDue(g) ? E.b4(g).transition : null; return t || E.transitionDue(g) ? <Banner tone="ink" testID="transition-banner" title={t?.chosen ? 'SUCCESSOR \u00b7 ' + t.chosen.name.toUpperCase() : '22ND AMENDMENT \u00b7 YOUR FINAL YEAR'} text={t?.chosen ? 'Win November to keep governing as ' + t.chosen.name + '.' : 'Endorse a successor to keep playing, or retire to your Presidential Library.'} action="Legacy & Transition" onPress={() => setSheet({ kind: 'transition' })} /> : null; })()}{deskView()}</> : tab === 'gov' ? govView() : tab === 'america' ? americaView() : tab === 'approval' ? approvalView() : moreView());
+  const ov = overlayView(); const content = ov ?? (tab === 'desk' ? <><ScenarioBanner c={ctx} />{E.b3(g).fiscal.shutdownActive ? <ShutdownBanner c={ctx} /> : null}{E.activeWars(g).length ? <Banner tone="danger" title={'AT WAR \u00b7 ' + E.activeWars(g).length + ' ACTIVE CONFLICT' + (E.activeWars(g).length > 1 ? 'S' : '')} text="Your generals need decisions in the Situation Room." action="Open War Room" onPress={() => { setTab('gov'); setSeg('Situation Room'); }} /> : null}{(() => { const dl = E.budgetDeadlineMonths(g); return pres && dl !== null && dl <= 3 && !E.b3(g).fiscal.shutdownActive ? <Banner tone="warn" title={'BUDGET DEADLINE \u00b7 ' + (dl === 0 ? 'NOW' : dl + ' MONTH' + (dl === 1 ? '' : 'S'))} text={'FY' + (g.year + 1) + ' funding lapses on October 1 without a Congress-approved budget.'} action="Open Budget" onPress={() => { setTab('gov'); setSeg('Budget'); }} /> : null; })()}{(() => { const t = E.transitionDue(g) ? E.b4(g).transition : null; return t || E.transitionDue(g) ? <Banner tone="ink" testID="transition-banner" title={t?.chosen ? 'SUCCESSOR \u00b7 ' + t.chosen.name.toUpperCase() : '22ND AMENDMENT \u00b7 YOUR FINAL YEAR'} text={t?.chosen ? 'Win November to keep governing as ' + t.chosen.name + '.' : 'Endorse a successor to keep playing, or retire to your Presidential Library.'} action="Legacy & Transition" onPress={() => setSheet({ kind: 'transition' })} /> : null; })()}{deskView()}</> : tab === 'gov' ? govView() : tab === 'america' ? americaView() : tab === 'approval' ? approvalView() : moreView());
   const full = !!(overlay && overlay.kind !== 'event' && overlay.kind !== 'result' && ov);
   const sheetView = () => { if (!sheet) return null; switch (sheet.kind) { case 'metric': return <MetricSheet c={ctx} k={sheet.key} />; case 'bill': return <BillSheet c={ctx} id={sheet.id} />; case 'order': return <OrderSheet c={ctx} id={sheet.id} />; case 'country': return <CountrySheet c={ctx} id={sheet.id} />; case 'negotiate': return <NegotiateSheet c={ctx} />; case 'ops': return <OpsSheet c={ctx} id={sheet.id} />; case 'scenario': return <ScenarioSheet c={ctx} />; case 'transition': return <TransitionSheet c={ctx} onRetire={() => { E.retireToLibrary(g); setSheet(null); setTab('desk'); bump(); }} />; case 'legal': return <LegalSheet doc={sheet.doc} onClose={() => setSheet(null)} open={openLink} />; } };
-  return (<SafeAreaView style={{ flex: 1, backgroundColor: K.bg }}><StatusBar style={K.mode === 'oval' ? 'light' : 'dark'} />
+  return (<SafeAreaView style={{ flex: 1, backgroundColor: K.bg }}><View testID="app-column" style={{ flex: 1, width: '100%', maxWidth: COLUMN_MAX, alignSelf: 'center' }}><StatusBar style={K.mode === 'oval' ? 'light' : 'dark'} />
     {!full ? hud : null}
     <ScrollView ref={scrollRef} style={{ flex: 1 }} contentContainerStyle={{ padding: ov ? 0 : 14, paddingBottom: 30 }}>{content}</ScrollView>
     {banner ? <View pointerEvents="none" style={{ position: 'absolute', bottom: 132, left: 16, right: 16, backgroundColor: K.brass, padding: 12, borderRadius: 4 }}><Text style={{ color: '#FFFFFF', fontWeight: '700', fontSize: 15 }}>{banner}</Text></View> : null}
@@ -270,7 +272,7 @@ export default function App() {
     {!full ? <View style={{ flexDirection: 'row', borderTopWidth: 1, borderColor: K.border, backgroundColor: K.tabBg, paddingBottom: 4 }}>{TABS.map((t) => { const on = tab === t.id && !ov; return <Pressable key={t.id} testID={'tab-' + t.id} accessibilityRole="tab" accessibilityLabel={t.label} onPress={() => { setOverlay(null); setMorePage(null); setTab(t.id); }} style={{ flex: 1, alignItems: 'center', paddingTop: 6, paddingBottom: 4, minHeight: 52 }}><View style={{ height: 3, width: 28, backgroundColor: on ? K.accent : 'transparent', marginBottom: 5, borderRadius: 2 }} /><View><Icon name={t.icon} size={22} color={on ? K.accent : K.faint} />{t.id === 'desk' && g.inbox.length ? <View style={{ position: 'absolute', top: -5, right: -10, backgroundColor: K.accent, borderRadius: 9, minWidth: 18, height: 18, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 4 }}><Text style={{ color: '#fff', fontSize: 11, fontWeight: '800' }}>{g.inbox.length}</Text></View> : null}</View><Text style={{ color: on ? K.accent : K.faint, fontSize: 11, fontWeight: '700', marginTop: 3 }}>{t.label}</Text></Pressable>; })}</View> : null}
     {sheetView()}
     {modals}{msg ? <Toast m={msg} /> : null}
-  </SafeAreaView>);
+  </View></SafeAreaView>);
 }
 
 function FrontPageView(p: { paper: string; kicker: string; headline: string; deck: string; date: string }) {
