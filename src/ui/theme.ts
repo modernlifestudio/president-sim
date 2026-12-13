@@ -4,7 +4,7 @@
  */
 export const BRIEF = {
   ivory: '#F6F3EC', paper: '#FFFFFF', hairline: '#DED7C8', slate: '#162A45', slateSoft: '#4A5A70', crimson: '#B8292F', brass: '#9A7B2C', forest: '#1F6E4A', amber: '#C47A12',
-  // party colours (data only)
+  // party colors (data only)
   dem: '#2463B5', gop: '#B8292F', ind: '#6B5B95', battle: '#7A5BA6',
 } as const;
 export const FONTS = { headline: 'Georgia', headlineBold: 'Georgia-Bold', data: 'System', mono: 'Menlo' } as const;

@@ -9,7 +9,7 @@ export const FREE_MODES: GameMode[] = ['presidential'];
 export const FREE_DIFFICULTIES: Difficulty[] = ['accessible', 'standard'];
 /** Free players get their first two years as President (24 months, through the Midterms), or 12 years of career climb. */
 export const FREE_TURN_LIMIT = 144; export const FREE_PRESIDENT_MONTHS = 24;
-export const UNLOCK_VALUE = ['Career Climb: rise from citizen to Congress, the Senate or a governorship, then the White House', 'Your full four-year term: re-election campaign and Election Night', 'A second term, then endorse a successor and keep governing', 'Crisis Mode: start in a bank run and a port shutdown', 'Every future content update, free', 'One payment. No ads, no subscriptions, ever'];
+export const UNLOCK_VALUE = ['Career Climb: rise from citizen to Congress, the Senate or a governorship, then the White House', 'Your full four-year term: re-election campaign and Election Night', 'A second term, then endorse a successor and keep governing', 'Crisis Mode: start in a bank run and a port shutdown', 'Free updates to the Full Game', 'One payment. No ads, no subscriptions, ever'];
 export interface Entitlements { fullUnlock: boolean; purchasedAt?: number; source?: 'purchase' | 'restore' | 'promo'; scenarioPacks?: string[] }
 export const FREE_ENTITLEMENTS: Entitlements = { fullUnlock: false };
 const KEY = 'potus-entitlements';

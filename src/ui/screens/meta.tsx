@@ -1,5 +1,6 @@
 import React from 'react';
-import { View, Text, Pressable, Switch, useWindowDimensions } from 'react-native';
+import { View, Text, Pressable, Switch, useWindowDimensions, ScrollView } from 'react-native';
+import { Icon } from '../Icon';
 import * as E from '../../engine';
 import { K, T, Caps, Card, Btn, Chip, Bar, Progress, Sheet, Banner, Impacts, KV, Section, Sparkline, Row, R, sgn, withDeltas } from '../kit';
 import { type Ctx, fb, metricTone } from './government';
@@ -53,19 +54,19 @@ export function MetricSheet({ c, k }: { c: Ctx; k: E.MetricKey }) {
 
 /* ================= Scenarios ================= */
 export interface StoreProps { ent: E.Entitlements; preview: boolean; prices: Record<string, string | null>; buy: (id: E.ScenarioPackId | 'bundle') => void; restore: () => void; start?: (id: E.ScenarioPackId) => void; selected?: E.ScenarioPackId | null; testPrefix?: string }
-const FEATURES: Record<E.ScenarioPackId, string[]> = { greenland: ['Purchase offer path: talks, $700bn or $1.2T offers, Senate treaty (67)', 'Covert path: undermine Nuuk, then win a referendum', 'Arctic security & rare earths vs debt, inflation and NATO strain'], debt_crisis: ['Failed auctions, 7% inflation, a looming shutdown', 'Respect or pressure the Fed; austerity vs stimulus', 'Win: confidence above 70 for 3 months'], pacific_flashpoint: ['A blockade chokes chip supplies', 'Convoys, chip airlifts, allied coalition, cyber ops', 'Deterrence, backchannel or war'] };
+export const FEATURES: Record<E.ScenarioPackId, string[]> = { greenland: ['Purchase offer path: talks, $700bn or $1.2T offers, Senate treaty (67)', 'Covert path: undermine Nuuk, then win a referendum', 'Arctic security & rare earths vs debt, inflation and NATO strain'], debt_crisis: ['Failed auctions, 7% inflation, a looming shutdown', 'Respect or pressure the Fed; austerity vs stimulus', 'Win: confidence above 70 for 3 months'], pacific_flashpoint: ['A blockade chokes chip supplies', 'Convoys, chip airlifts, allied coalition, cyber ops', 'Deterrence, backchannel or war'] };
 export function ScenarioStore(p: StoreProps) {
   const owned = (id: E.ScenarioPackId) => E.isPackUnlocked(p.ent, id, { preview: p.preview }); const all = E.ALL_PACKS.every((x) => (p.ent.scenarioPacks ?? []).includes(x));
   return <>
     {p.preview ? <Banner tone="warn" title="TESTFLIGHT PREVIEW" text="All scenario packs are unlocked for testing in this build. App Store builds require purchase." /> : null}
     {E.ALL_PACKS.map((id) => { const s = E.SCENARIO_PACKS[id]; const has = owned(id); const sel = p.selected === id; return <Card key={id} bar={id === 'greenland' ? K.blue : id === 'debt_crisis' ? K.brass : K.accent} tint={sel ? K.accent : undefined}>
-      <View style={{ flexDirection: 'row', alignItems: 'center' }}><View style={{ flex: 1 }}><Caps c={K.sub}>{s.subtitle}</Caps><T s={19} serif b mt={2}>{s.title}</T></View>{has ? <Chip tone="green" label={p.preview && !(p.ent.scenarioPacks ?? []).includes(id) ? 'PREVIEW' : 'OWNED'} /> : <Chip tone="ink" label={p.prices[s.productId] ?? s.price} />}</View>
+      <View style={{ flexDirection: 'row', alignItems: 'center' }}><View style={{ flex: 1 }}><Caps c={K.sub}>{s.subtitle}</Caps><T s={19} serif b mt={2}>{s.title}</T></View>{has ? <Chip tone="green" label={p.preview && !(p.ent.scenarioPacks ?? []).includes(id) ? 'PREVIEW' : 'OWNED'} /> : <Chip tone="ink" label={E.priceFor(p.prices, s.productId)} />}</View>
       <T s={14} c={K.sub} mt={6}>{s.blurb}</T>{FEATURES[id].map((f) => <T key={f} s={13} mt={3}>{'\u2022 ' + f}</T>)}
-      {has ? (p.start ? <Btn small testID={(p.testPrefix ?? 'play-') + id} kind={sel ? 'primary' : 'ink'} label={sel ? 'Selected for this presidency' : 'Play this scenario'} onPress={() => p.start!(id)} /> : null) : <Btn small testID={'buy-' + id} label={'Unlock \u00b7 ' + (p.prices[s.productId] ?? s.price)} onPress={() => p.buy(id)} />}
+      {has ? (p.start ? <Btn small testID={(p.testPrefix ?? 'play-') + id} kind={sel ? 'primary' : 'ink'} label={sel ? 'Selected for this presidency' : 'Play this scenario'} onPress={() => p.start!(id)} /> : null) : <Btn small testID={'buy-' + id} label={'Unlock \u00b7 ' + E.priceFor(p.prices, s.productId)} onPress={() => p.buy(id)} />}
     </Card>; })}
-    <Card bar={K.ink}><View style={{ flexDirection: 'row', alignItems: 'center' }}><View style={{ flex: 1 }}><Caps>Best value</Caps><T s={19} serif b mt={2}>Scenario Pack Bundle</T></View><Chip tone="ink" label={p.prices[E.SCENARIO_BUNDLE_PRODUCT] ?? '\u00a34.99 / $4.99'} /></View><T s={14} c={K.sub} mt={6}>All three scenarios, including any you already own being restored together.</T><Btn small testID="buy-bundle" label={all ? 'Bundle owned' : 'Unlock all three'} disabled={all} onPress={() => p.buy('bundle')} /></Card>
+    <Card bar={K.gold}><View style={{ flexDirection: 'row', alignItems: 'center' }}><View style={{ flex: 1 }}><View style={{ flexDirection: 'row' }}><Chip tone="gold" label="BEST VALUE" /></View><T s={19} serif b mt={2}>Scenario Pack Bundle</T></View><Chip tone="ink" label={E.priceFor(p.prices, E.SCENARIO_BUNDLE_PRODUCT)} /></View><T s={14} c={K.sub} mt={6}>{'All three missions in one purchase. Costs less than buying them one by one (' + E.priceFor(p.prices, E.SCENARIO_PRODUCTS.greenland) + ' each).'}</T><Btn small testID="buy-bundle" label={all ? 'Bundle owned' : 'Unlock all three \u00b7 ' + E.priceFor(p.prices, E.SCENARIO_BUNDLE_PRODUCT)} disabled={all} onPress={() => p.buy('bundle')} /></Card>
     <Btn kind="ghost" small label="Restore Purchases" onPress={p.restore} />
-    <T s={11} c={K.faint} center mt={6}>One-time, non-consumable purchases charged to your Apple ID. No subscriptions. Prices shown by the App Store before you confirm.</T>
+    <T s={11} c={K.faint} center mt={6}>One-time, non-consumable purchases charged to your Apple ID at confirmation. No subscriptions, no recurring charges. The App Store shows the final price before you confirm.</T>
   </>;
 }
 export function ScenarioBanner({ c }: { c: Ctx }) {
@@ -92,8 +93,8 @@ export function SettingsPanel(p: SettingsProps) {
     <Section title="Appearance" mt={6} /><Toggle testID="toggle-theme" label="Dark Oval Office theme" sub="Off: Presidential Daily Brief daylight theme" v={s.themeMode === 'oval'} set={(v) => p.set({ themeMode: v ? 'oval' : 'daylight' })} />
     <Toggle label="Reduce motion" sub="Calmer animations" v={s.reduceMotion} set={(v) => p.set({ reduceMotion: v })} />
     <Section title="Feedback" /><Toggle label="Haptics" sub="Taps and success buzzes" v={s.haptics} set={(v) => p.set({ haptics: v })} />
-    <Section title="Daily briefing reminder" /><Toggle testID="toggle-notif" label="Daily Briefing notification" sub={p.notifNote} v={s.notificationsEnabled} set={(v) => p.set({ notificationsEnabled: v })} />
-    {s.notificationsEnabled ? <View style={{ flexDirection: 'row', flexWrap: 'wrap', marginTop: 6 }}>{hours.map((h) => <Pressable key={h} accessibilityRole="button" onPress={() => p.set({ reminderHour: h })} style={{ paddingVertical: 9, paddingHorizontal: 12, margin: 3, borderRadius: 3, borderWidth: 1, borderColor: s.reminderHour === h ? K.ink : K.border, backgroundColor: s.reminderHour === h ? K.ink : K.card, minHeight: 40 }}><Text style={{ color: s.reminderHour === h ? K.onInk : K.text, fontWeight: '700' }}>{(h % 12 || 12) + (h < 12 ? ' am' : ' pm')}</Text></Pressable>)}</View> : null}
+    <Section title="Daily briefing reminder" /><Toggle testID="toggle-notif" label="Daily Oval Office Briefing" sub={p.notifNote} v={s.notificationsEnabled} set={(v) => p.set({ notificationsEnabled: v })} />
+    {s.notificationsEnabled ? <View style={{ flexDirection: 'row', flexWrap: 'wrap', marginTop: 6 }}>{hours.map((h) => <Pressable key={h} accessibilityRole="button" onPress={() => p.set({ reminderHour: h })} style={{ paddingVertical: 9, paddingHorizontal: 12, margin: 3, borderRadius: 3, borderWidth: 1, borderColor: s.reminderHour === h ? K.ink : K.border, backgroundColor: s.reminderHour === h ? K.ink : K.card, minHeight: 40 }}><Text style={{ color: s.reminderHour === h ? K.onInk : K.text, fontWeight: '700' }}>{(h % 12 || 12) + (h < 12 ? ' a.m.' : ' p.m.')}</Text></Pressable>)}</View> : null}
     <Section title="Game" />{p.diff ? <KV k="Difficulty (this presidency)" v={p.diff} /> : null}<KV k="Scenario packs" v={p.preview ? 'TestFlight preview' : 'Store'} />
     <Row><Btn flex small kind="ghost" label="Restore Purchases" onPress={p.onRestore} /><Btn flex small kind="danger" label="Reset save" onPress={p.onReset} /></Row>
     <Section title="Support us" /><Row><Btn flex small testID="rate-us" label="Rate President Sim" onPress={p.onRate} />{p.onShare ? <Btn flex small kind="ink" testID="share-legacy" label="Share Legacy Card" onPress={p.onShare} /> : null}</Row>
@@ -106,3 +107,38 @@ export const LEGAL: Record<'privacy' | 'terms', { title: string; body: string[] 
   terms: { title: 'Terms of Use', body: ['President Sim is a work of fiction for entertainment. Characters, politicians and events are fictional or simplified. It is not political, legal or financial advice, and is not affiliated with any government, party or official.', 'Purchases (Full Game and Scenario Packs) are one-time, non-consumable unlocks for your Apple ID, governed by the Apple Media Services Terms and the Apple Standard EULA. Use Restore Purchases on a new device.', 'Do not reverse engineer or redistribute the game. Content and design are \u00a9 Modern Life Studio.', 'Contact: ' + E.SUPPORT.email + '. Full terms: ' + E.SUPPORT.termsUrl] },
 };
 export function LegalSheet({ doc, onClose, open }: { doc: 'privacy' | 'terms'; onClose: () => void; open: (u: string) => void }) { const L = LEGAL[doc]; return <Sheet testID="legal-sheet" kicker="Legal" title={L.title} onClose={onClose}>{L.body.map((b, i) => <T key={i} s={14} mt={i ? 10 : 0}>{b}</T>)}<Btn small kind="ghost" label="Open full version online" onPress={() => open(doc === 'privacy' ? E.SUPPORT.privacyUrl : E.SUPPORT.termsUrl)} /></Sheet>; }
+
+/* ================= Build 6: value prompt, scenario preview and reminder offer ================= */
+const Backdrop = ({ children, testID }: { children: React.ReactNode; testID?: string }) => <View testID={testID} style={{ position: 'absolute', left: 0, right: 0, top: 0, bottom: 0, backgroundColor: 'rgba(10,16,28,0.62)', justifyContent: 'center', padding: 16 }}><View style={{ backgroundColor: K.bg, borderRadius: 16, borderWidth: 1, borderColor: K.border, maxHeight: '92%', overflow: 'hidden', width: '100%', maxWidth: 520, alignSelf: 'center' }}><ScrollView contentContainerStyle={{ padding: 18 }}>{children}</ScrollView></View></View>;
+const Check = ({ t }: { t: string }) => <View style={{ flexDirection: 'row', alignItems: 'flex-start', marginTop: 8 }}><View style={{ marginTop: 2 }}><Icon name="check" size={16} color={K.gold} /></View><Text style={{ color: K.text, fontSize: 15, marginLeft: 10, flex: 1, lineHeight: 21 }}>{t}</Text></View>;
+/** Soft, dismissible Full Game prompt shown at a peak moment (capped by E.nextUpgradePrompt). */
+export function UpgradePrompt(p: { milestone: E.UpgradeMilestone; g: E.GameState | null; price: string | null; onUnlock: () => void; onSeeAll: () => void; onDismiss: () => void }) {
+  const c = E.promptCopy(p.milestone, p.g);
+  return <Backdrop testID="upgrade-prompt">
+    <Caps c={K.gold}>{c.kicker}</Caps><T s={24} serif b mt={4}>{c.title}</T><T s={15} c={K.sub} mt={8}>{c.body}</T>
+    <View style={{ marginTop: 6 }}>{E.PROMPT_VALUE.map((v) => <Check key={v} t={v} />)}</View>
+    <Btn testID="upgrade-unlock" label={'Unlock Full Game' + (p.price ? ' \u00b7 ' + p.price : '')} onPress={p.onUnlock} />
+    <Btn kind="ghost" testID="upgrade-see-all" label="See everything included" onPress={p.onSeeAll} />
+    <Btn kind="quiet" testID="upgrade-dismiss" label="Not now" onPress={p.onDismiss} />
+    <T s={11} c={K.faint} center mt={6}>One-time purchase. No ads, no subscriptions.</T>
+  </Backdrop>;
+}
+/** A locked scenario explains itself before any App Store sheet appears. */
+export function ScenarioPeek(p: { id: E.ScenarioPackId; prices: Record<string, string | null>; ownedAll: boolean; buy: (id: E.ScenarioPackId | 'bundle') => void; restore: () => void; onClose: () => void; links: React.ReactNode }) {
+  const s = E.SCENARIO_PACKS[p.id];
+  return <Backdrop testID="scenario-peek">
+    <Caps c={K.gold}>{'Scenario pack \u00b7 ' + s.subtitle}</Caps><T s={24} serif b mt={4}>{s.title}</T><T s={15} c={K.sub} mt={8}>{s.blurb}</T>
+    <View style={{ marginTop: 4 }}>{FEATURES[p.id].map((f) => <Check key={f} t={f} />)}</View>
+    <Btn testID={'peek-buy-' + p.id} label={'Unlock this scenario \u00b7 ' + E.priceFor(p.prices, s.productId)} onPress={() => p.buy(p.id)} />
+    {!p.ownedAll ? <Pressable testID="peek-bundle" accessibilityRole="button" onPress={() => p.buy('bundle')} style={{ marginTop: 10, borderWidth: 2, borderColor: K.gold, borderRadius: 12, padding: 12 }}><View style={{ flexDirection: 'row', alignItems: 'center' }}><View style={{ flex: 1 }}><View style={{ flexDirection: 'row' }}><Chip tone="gold" label="BEST VALUE" /></View><T s={16} b mt={2}>All three scenarios</T><T s={12} c={K.sub} mt={2}>Greenland, Debt Crisis and Pacific Flashpoint</T></View><T s={16} b c={K.gold}>{E.priceFor(p.prices, E.SCENARIO_BUNDLE_PRODUCT)}</T></View></Pressable> : null}
+    <Btn kind="ghost" small label="Restore Purchases" onPress={p.restore} /><Btn kind="quiet" testID="peek-dismiss" label="Not now" onPress={p.onClose} />
+    <T s={11} c={K.faint} center mt={6}>One-time, non-consumable purchase charged to your Apple ID at confirmation. Not a subscription.</T>{p.links}
+  </Backdrop>;
+}
+/** One-time, opt-in offer for the daily reminder. iOS only asks for permission after "Turn on". */
+export function ReminderOffer(p: { hour: number; onAccept: () => void; onDismiss: () => void }) {
+  const h = (p.hour % 12 || 12) + (p.hour < 12 ? ' a.m.' : ' p.m.');
+  return <Card bar={K.gold}><View style={{ flexDirection: 'row', alignItems: 'center' }}><Icon name="inbox" size={18} color={K.gold} /><Caps c={K.gold}>{'  Daily Oval Office Briefing'}</Caps></View>
+    <T s={15} mt={6}>{'Want a short reminder at ' + h + ' with what is waiting on your desk?'}</T><T s={12} c={K.sub} mt={4}>One local notification a day. Change the time or turn it off anytime in Settings.</T>
+    <Row><Btn flex small testID="reminder-accept" label="Turn on reminder" onPress={p.onAccept} /><Btn flex small kind="quiet" testID="reminder-dismiss" label="No thanks" onPress={p.onDismiss} /></Row></Card>;
+}

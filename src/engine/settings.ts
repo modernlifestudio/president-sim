@@ -15,7 +15,9 @@ export function reminderText(g: GameState | null): { title: string; body: string
   if (x.b3?.fiscal?.shutdownActive) return { title: 'The government is shut down', body: 'Federal workers are furloughed. Get a deal through Congress.' };
   if (x.b3?.security?.wars?.some((w) => !w.ended)) return { title: 'Situation Room update', body: 'Your generals need a decision on the war.' };
   if (g.inbox.length) return { title: g.inbox.length + ' decisions on your desk', body: 'Your Chief of Staff has items waiting for your signature.' };
-  if (x.b3?.fiscal?.approvedFy !== undefined && x.b3.fiscal.approvedFy < g.year + 1 && g.month >= 6) return { title: 'Budget deadline approaching', body: 'FY' + (g.year + 1) + ' funding runs out on 1 October.' };
+  if (x.b3?.fiscal?.approvedFy !== undefined && x.b3.fiscal.approvedFy < g.year + 1 && g.month >= 6) return { title: 'Budget deadline approaching', body: 'FY' + (g.year + 1) + ' funding runs out on October 1. Get a budget through Congress.' };
+  const toElection = g.month <= 11 && g.year % 2 === 0 ? 11 - g.month : -1;
+  if (toElection >= 0 && toElection <= 3) return { title: toElection === 0 ? 'Election month' : 'Election Day in ' + toElection + ' month' + (toElection === 1 ? '' : 's'), body: 'Check your swing states and the Election Office before voters decide.' };
   return { title: 'A new month in Washington', body: 'Approval is ' + Math.round(g.approval) + '%. See what your next move does.' };
 }
 export const SUPPORT = { email: 'hello@modernlife.studio', privacyUrl: 'https://modernlife.studio/privacy-policy/', termsUrl: 'https://modernlife.studio/terms/', appStoreId: '' };
