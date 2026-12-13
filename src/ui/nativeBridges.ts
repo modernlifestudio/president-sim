@@ -17,6 +17,7 @@ export function storeKitAdapter(rn: IapModule, productId = FULL_UNLOCK_PRODUCT_I
   return {
     isAvailable: connect,
     priceLabel: async () => { if (!(await connect())) return null; try { const p = (await rn.getProducts({ skus: [productId] }))?.find((x) => x.productId === productId); return p?.localizedPrice || null; } catch { return null; } },
+    prices: async (ids) => { const out: Record<string, string | null> = {}; if (!(await connect())) return out; try { for (const p of (await rn.getProducts({ skus: ids })) ?? []) out[p.productId] = p.localizedPrice || null; } catch { /* keep fallbacks */ } return out; },
     purchase: async (id) => {
       if (!(await connect())) return 'error';
       try {

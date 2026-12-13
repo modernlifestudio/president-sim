@@ -12,7 +12,10 @@ const parse = <T>(s: string | null): T | null => { if (!s) return null; try { re
 /** Achievement union: keep every unlock, earliest timestamp wins. */
 export function mergeAchievements(a: Record<string, number>, b: Record<string, number>): Record<string, number> { const out: Record<string, number> = { ...a }; for (const [k, t] of Object.entries(b)) out[k] = out[k] ? Math.min(out[k], t) : t; return out; }
 /** Unlock state can only be granted by sync, never revoked. */
-export function mergeEntitlements(a: { fullUnlock: boolean; purchasedAt?: number } | null, b: { fullUnlock: boolean; purchasedAt?: number } | null) { const unlocked = !!(a?.fullUnlock || b?.fullUnlock); const at = [a, b].filter((x) => x?.fullUnlock).map((x) => x!.purchasedAt ?? 0); return { fullUnlock: unlocked, purchasedAt: unlocked ? Math.min(...at) : undefined, source: unlocked ? ('restore' as const) : undefined }; }
+type EntLike = { fullUnlock: boolean; purchasedAt?: number; scenarioPacks?: string[] };
+/** Union merge: purchases on either side are never lost (Full Game and every Scenario Pack). */
+export function mergeEntitlements(a: EntLike | null, b: EntLike | null): ReturnType<typeof mergeFull> & { scenarioPacks?: string[] } { const base = mergeFull(a, b); const packs = Array.from(new Set([...(a?.scenarioPacks ?? []), ...(b?.scenarioPacks ?? [])])).sort(); return packs.length ? { ...base, scenarioPacks: packs } : base; }
+function mergeFull(a: EntLike | null, b: EntLike | null) { const unlocked = !!(a?.fullUnlock || b?.fullUnlock); const at = [a, b].filter((x) => x?.fullUnlock).map((x) => x!.purchasedAt ?? 0); return { fullUnlock: unlocked, purchasedAt: unlocked ? Math.min(...at) : undefined, source: unlocked ? ('restore' as const) : undefined }; }
 /** Last-write-wins on save slots by savedAt timestamp. */
 export function newerSide(local: SlotMeta | null, cloud: SlotMeta | null): 'local' | 'cloud' | 'same' | 'none' { if (!local && !cloud) return 'none'; if (!cloud) return 'local'; if (!local) return 'cloud'; return local.savedAt > cloud.savedAt ? 'local' : cloud.savedAt > local.savedAt ? 'cloud' : 'same'; }
 export async function syncAll(local: StorageAdapter, cloud: CloudKV, now = Date.now()): Promise<SyncReport> {
