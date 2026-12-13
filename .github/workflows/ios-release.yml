@@ -15,7 +15,7 @@ concurrency:
 
 jobs:
   ios:
-    runs-on: macos-latest
+    runs-on: macos-15
     timeout-minutes: 90
     env:
       TEAM_ID: S9T6GF59C6
@@ -30,7 +30,10 @@ jobs:
           cache: npm
 
       - name: Xcode
-        run: xcodebuild -version
+        run: |
+          sudo xcode-select -s /Applications/Xcode_26.3.app
+          xcodebuild -version
+          xcodebuild -showsdks
 
       - name: Install JS dependencies
         run: npm ci
