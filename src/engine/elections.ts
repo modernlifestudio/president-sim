@@ -7,13 +7,26 @@ export function playerLean(party: PartyId, stateLean: number, ideologyAvg: numbe
   return -Math.abs(stateLean) * 0.4 - 7 - Math.abs(ideologyAvg) * 4; // independents/third parties start behind but appeal across lines
 }
 export function avgIdeology(g: GameState): number { const v = Object.values(g.playerIdeology); return v.reduce((a, b) => a + b, 0) / v.length; }
+/** Build 5: a polarized electorate caps landslides; approval above 54% helps less per point. */
+export function approvalLift(a: number) { return a <= 54 ? (a - 47) * 0.45 : 7 * 0.45 + (a - 54) * 0.08; }
+export const GROUNDWORK_CAP = 1.6;
+/** Build 5: the other party's counter-campaign ramps up in the final year before a presidential election, and voters tire of the party in power after year two. */
+export function incumbentHeadwind(g: GameState): { total: number; counter: number; fatigue: number } {
+  if (g.office !== 'president') return { total: 0, counter: 0, fatigue: 0 };
+  const y = g.year % 4 === 0 && g.month <= 11 ? g.year : g.year + (4 - (g.year % 4)); const away = (y * 12 + 11) - (g.year * 12 + g.month);
+  const k = g.settings.difficulty === 'accessible' ? 0.8 : g.settings.difficulty === 'hardcore' ? 1.1 : 1;
+  const counter = away <= 12 ? (HEADWIND.counterBase + HEADWIND.counterRamp * (1 - away / 12)) * k : 0;
+  const fatigue = clamp((g.monthsAsPresident % 48 - 24) / 24, 0, 1) * HEADWIND.fatigue * k;
+  const r = (x: number) => Math.round(x * 10) / 10; return { total: r(counter + fatigue), counter: r(counter), fatigue: r(fatigue) };
+}
+export const HEADWIND = { counterBase: 0.6, counterRamp: 1.7, fatigue: 0.8 };
 /** National environment for the player: approval, economy, opponent, difficulty. */
 export function nationalEnvironment(g: GameState): number {
   const e = g.economy; const misery = e.inflation + e.unemployment;
-  let m = (g.approval - 47) * 0.45 - (misery - 7) * 0.8 + (e.gdpGrowth - 2) * 0.6 - g.scandal * 0.08 + g.media * 0.03 - g.opponentStrength;
-  const diff = g.settings.difficulty; m += diff === 'accessible' ? 2.6 : diff === 'hardcore' ? -2.5 : 0;
+  let m = approvalLift(g.approval) - (misery - 7) * 0.8 + (e.gdpGrowth - 2) * 0.6 - g.scandal * 0.08 + g.media * 0.03 - g.opponentStrength;
+  const diff = g.settings.difficulty; m += diff === 'accessible' ? 0.8 : diff === 'hardcore' ? -0.6 : 0;
   const b4 = (g as GameState & { b4?: { campaign?: { momentum: number; registration: number; endorsements: number }; transition?: { chosen?: { edge: number } | null } | null } }).b4;
-  if (b4?.campaign && g.office === 'president') m += Math.min(3.5, b4.campaign.momentum * 0.35) + b4.campaign.registration * 0.2 + b4.campaign.endorsements * 0.2 + (b4.transition?.chosen?.edge ?? 0);
+  if (b4?.campaign && g.office === 'president') m += Math.min(GROUNDWORK_CAP, Math.min(1.5, b4.campaign.momentum * 0.25) + b4.campaign.registration * 0.15 + b4.campaign.endorsements * 0.15) + (b4.transition?.chosen?.edge ?? 0) - incumbentHeadwind(g).total;
   return clamp(m, -25, 25);
 }
 export function statePoll(g: GameState, code: string, lean: number): number { return playerLean(g.settings.party, lean, avgIdeology(g)) + nationalEnvironment(g) + (g.states[code]?.campaign ?? 0) + (g.settings.stateBonus?.[code] ?? 0); }

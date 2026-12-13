@@ -3,7 +3,7 @@ import type { GameState } from './types';
 import { log, canSeekReelection } from './core';
 import { b3, BILLS3, BILL_BY_ID, activePlayerBills, approvalBreakdown, GROUP_LABEL, type GroupId, type CatalogBill, setLawHook, inspectBill } from './build3';
 import { control, seatDemProb, districtLean, partyCentre } from './congress';
-import { nationalEnvironment, statePoll } from './elections';
+import { nationalEnvironment, statePoll, GROUNDWORK_CAP } from './elections';
 import { STATES, STATE_BY_CODE } from './data/states';
 import { next, clamp } from './rng';
 import { addHeadline } from './retention';
@@ -29,28 +29,29 @@ export interface IncomeLine { label: string; v: number }
 /** Monthly Political Capital income, itemized so the player can see exactly how it grows. */
 export function capitalIncome(g: GameState): { total: number; lines: IncomeLine[] } {
   const h = g.settings.difficulty === 'accessible' ? 0.7 : g.settings.difficulty === 'hardcore' ? 1.4 : 1; const sc = 1 / Math.sqrt(h); const L: IncomeLine[] = [];
-  L.push({ label: 'Office of the President', v: r1(1 * sc) });
-  L.push({ label: 'Approval ' + Math.round(g.approval) + '%', v: r1(clamp((g.approval - 45) / 10, -0.5, 2) * (g.approval >= 45 ? sc : 1)) });
-  L.push({ label: 'Party unity ' + Math.round(g.partyUnity), v: r1(clamp((g.partyUnity - 50) / 30, -0.5, 1) * (g.partyUnity >= 50 ? sc : 1)) });
+  L.push({ label: 'Office of the President', v: r1(0.8 * sc) });
+  L.push({ label: 'Approval ' + Math.round(g.approval) + '%', v: r1(clamp((g.approval - 45) / 12, -0.75, 1.5) * (g.approval >= 45 ? sc : 1)) });
+  L.push({ label: 'Party unity ' + Math.round(g.partyUnity), v: r1(clamp((g.partyUnity - 50) / 35, -0.5, 0.75) * (g.partyUnity >= 50 ? sc : 1)) });
   const p = g.settings.party; const maj = (control(g, 'house').majority === p ? 1 : 0) + (control(g, 'senate').majority === p ? 1 : 0); if (maj) L.push({ label: maj === 2 ? 'Your party runs Congress' : 'Your party holds one chamber', v: maj === 2 ? 0.5 : 0.25 });
-  const w = recentWins(g); if (w) L.push({ label: 'Recent wins (' + w + ')', v: Math.min(1, w * 0.5) });
+  const w = recentWins(g); if (w) L.push({ label: 'Recent wins (' + w + ')', v: Math.min(0.75, w * 0.25) });
   if (b3(g).fiscal.shutdownActive) L.push({ label: 'Government shutdown', v: -1 });
   const total = r1(Math.max(0, L.reduce((a, x) => a + x.v, 0))); return { total, lines: L.filter((x) => x.v !== 0) };
 }
 /** Monthly Campaign Funds income ($m). */
 export function fundsIncome(g: GameState): { total: number; lines: IncomeLine[] } {
-  const c = b4(g).campaign; const L: IncomeLine[] = [{ label: 'Donor network', v: 0.5 }];
-  const donors = g.factions.find((f) => f.id === 'donors')?.support ?? 50; L.push({ label: 'Party donors (' + Math.round(donors) + '% happy)', v: r1(donors / 100 * 0.8) });
-  const ab = clamp((g.approval - 45) / 20, 0, 0.75); if (ab > 0) L.push({ label: 'Approval bump', v: r1(ab) });
+  const c = b4(g).campaign; const L: IncomeLine[] = [{ label: 'Donor network', v: 0.4 }];
+  const donors = g.factions.find((f) => f.id === 'donors')?.support ?? 50; L.push({ label: 'Party donors (' + Math.round(donors) + '% happy)', v: r1(donors / 100 * 0.6) });
+  const ab = clamp((g.approval - 45) / 25, 0, 0.5); if (ab > 0) L.push({ label: 'Approval bump', v: r1(ab) });
   const net = Math.min(1, c.registration * 0.15 + c.fieldOffices * 0.05); if (net > 0) L.push({ label: 'Grassroots network', v: r1(net) });
   const lob = Math.min(0.6, Object.values(b3(g).ops.lobbies).reduce((a, v) => a + v, 0) * 0.1); if (lob > 0) L.push({ label: 'Lobby relationships', v: r1(lob) });
-  let total = L.reduce((a, x) => a + x.v, 0); if (inCampaignSeason(g)) { L.push({ label: 'Campaign season (x1.5)', v: r1(total * 0.5) }); total *= 1.5; }
+  let total = L.reduce((a, x) => a + x.v, 0); if (inCampaignSeason(g)) { L.push({ label: 'Campaign season (x' + SEASON_BOOST + ')', v: r1(total * (SEASON_BOOST - 1)) }); total *= SEASON_BOOST; }
   return { total: r1(total), lines: L };
 }
 export function nextElection(g: GameState) { const y = g.year % 2 === 0 && g.month <= 11 ? g.year : g.year + (g.year % 2 === 0 ? 2 : 1); const monthsAway = (y * 12 + 11) - (g.year * 12 + g.month); return { year: y, kind: (y % 4 === 0 ? 'president' : 'midterm') as 'president' | 'midterm', monthsAway, label: (y % 4 === 0 ? 'General Election' : 'Midterms') + ' \u00b7 Nov ' + y }; }
 export function inCampaignSeason(g: GameState) { return g.office === 'president' && nextElection(g).monthsAway <= 6; }
 /** Election groundwork boosts national margin (read by elections.ts via g.b4). */
-export function groundworkEdge(g: GameState) { const c = b4(g).campaign; return Math.min(3.5, c.momentum * 0.35) + c.registration * 0.2 + c.endorsements * 0.2; }
+export function groundworkEdge(g: GameState) { const c = b4(g).campaign; return Math.min(GROUNDWORK_CAP, Math.min(1.5, c.momentum * 0.25) + c.registration * 0.15 + c.endorsements * 0.15); }
+export const SEASON_BOOST = 1.25;
 export function genericBallot(g: GameState) { const v = clamp(50 + nationalEnvironment(g) * 0.4, 25, 75); return { you: r1(v), them: r1(100 - v) }; }
 export function projectedMap(g: GameState) {
   const out = { safeFor: 0, leanFor: 0, swing: 0, leanAgainst: 0, safeAgainst: 0, ev: 0, swingStates: [] as { code: string; margin: number; ev: number }[] };
@@ -68,35 +69,35 @@ export function projectedSeats(g: GameState) {
 }
 export interface ElectionAction { id: string; label: string; text: string; capital: number; funds: number; cooldown: number; result: string; seasonOnly?: boolean; risk?: number }
 export const ELECTION_ACTIONS: ElectionAction[] = [
-  { id: 'grassroots', label: 'Grassroots Digital Drive', text: 'Small-dollar emails, texts and livestreams.', capital: 0, funds: 0, cooldown: 2, result: '+$2.5m funds \u00b7 Youth +1' },
-  { id: 'donor_retreat', label: 'Major Donor Retreat', text: 'A weekend with the party\'s biggest givers.', capital: 1, funds: 0, cooldown: 3, result: '+$6m funds \u00b7 integrity \u22121', risk: 0.1 },
-  { id: 'field_offices', label: 'Build Swing-State Field Offices', text: 'Staff up in the closest battlegrounds. Lasting: adds polling every month.', capital: 0, funds: 4, cooldown: 3, result: 'Field offices +1 \u00b7 momentum +1 \u00b7 Swing States +2' },
-  { id: 'registration', label: 'Voter Registration Drive', text: 'Sign up new voters on campuses and in growing suburbs.', capital: 0, funds: 2, cooldown: 2, result: 'Registration +1 \u00b7 momentum +0.5 \u00b7 Youth +2' },
-  { id: 'recruit', label: 'Recruit Strong Candidates', text: 'Persuade popular mayors and veterans to run for Congress.', capital: 2, funds: 2, cooldown: 4, result: 'Candidate quality +1 (more House & Senate seats) \u00b7 unity +1' },
-  { id: 'ad_blitz', label: 'Launch Issue Ad Blitz', text: 'Saturate swing-state airwaves with your record.', capital: 0, funds: 5, cooldown: 2, result: 'Momentum +1.5 \u00b7 approval +0.5 \u00b7 Swing States +2', risk: 0.15 },
-  { id: 'endorsements', label: 'Lock In Key Endorsements', text: 'Unions, sheriffs, governors and local leaders sign on.', capital: 2, funds: 0, cooldown: 4, result: 'Endorsements +1 \u00b7 momentum +1 \u00b7 Base +2 \u00b7 unity +2' },
-  { id: 'barnstorm', label: 'Barnstorming Tour', text: 'Ten states in ten days. Campaign season only.', capital: 1, funds: 3, cooldown: 1, result: 'Momentum +2 \u00b7 Swing States +2', seasonOnly: true },
+  { id: 'grassroots', label: 'Grassroots Digital Drive', text: 'Small-dollar emails, texts and livestreams.', capital: 0, funds: 0, cooldown: 2, result: '+$2m funds \u00b7 Youth +1' },
+  { id: 'donor_retreat', label: 'Major Donor Retreat', text: 'A weekend with the party\'s biggest givers.', capital: 1, funds: 0, cooldown: 3, result: '+$4.5m funds \u00b7 integrity \u22121', risk: 0.15 },
+  { id: 'field_offices', label: 'Build Swing-State Field Offices', text: 'Staff up in the closest battlegrounds. Lasting: adds polling every month.', capital: 0, funds: 5, cooldown: 3, result: 'Field offices +1 \u00b7 momentum +0.6 \u00b7 Swing States +2' },
+  { id: 'registration', label: 'Voter Registration Drive', text: 'Sign up new voters on campuses and in growing suburbs.', capital: 0, funds: 3, cooldown: 3, result: 'Registration +1 \u00b7 momentum +0.3 \u00b7 Youth +2' },
+  { id: 'recruit', label: 'Recruit Strong Candidates', text: 'Persuade popular mayors and veterans to run for Congress.', capital: 2, funds: 3, cooldown: 4, result: 'Candidate quality +1 (more House & Senate seats) \u00b7 unity +1' },
+  { id: 'ad_blitz', label: 'Launch Issue Ad Blitz', text: 'Saturate swing-state airwaves with your record.', capital: 0, funds: 6, cooldown: 3, result: 'Momentum +0.8 \u00b7 approval +0.3 \u00b7 Swing States +2', risk: 0.2 },
+  { id: 'endorsements', label: 'Lock In Key Endorsements', text: 'Unions, sheriffs, governors and local leaders sign on.', capital: 3, funds: 0, cooldown: 4, result: 'Endorsements +1 \u00b7 momentum +0.6 \u00b7 Base +2 \u00b7 unity +1' },
+  { id: 'barnstorm', label: 'Barnstorming Tour', text: 'Ten states in ten days. Campaign season only.', capital: 1, funds: 4, cooldown: 2, result: 'Momentum +1 \u00b7 Swing States +2', seasonOnly: true },
 ];
 export function previewElectionAction(g: GameState, id: string) {
   const a = ELECTION_ACTIONS.find((x) => x.id === id); if (!a) return null; const c = b4(g).campaign; const cd = c.cooldowns[id] ?? -99; const ready = cd <= g.turn; const season = inCampaignSeason(g);
   const reason = g.office !== 'president' ? 'President only' : a.seasonOnly && !season ? 'Campaign season only' : !ready ? 'Ready in ' + (cd - g.turn) + ' mo' : g.capital < a.capital ? 'Needs ' + a.capital + ' capital' : g.funds < a.funds ? 'Needs $' + a.funds + 'm' : '';
-  return { ...a, ready, season, boost: season ? 1.5 : 1, allowed: !reason, reason };
+  return { ...a, ready, season, boost: season ? SEASON_BOOST : 1, allowed: !reason, reason };
 }
 function grp(g: GameState, k: GroupId, v: number) { const o = b3(g).ops.groups; o[k] = clamp((o[k] ?? 0) + v, -25, 25); }
 export function performElectionAction(g: GameState, id: string): { ok: boolean; text: string } {
   const pv = previewElectionAction(g, id); if (!pv) return { ok: false, text: 'Unknown action.' }; if (!pv.allowed) return { ok: false, text: pv.reason };
   const c = b4(g).campaign; const k = pv.boost; g.capital -= pv.capital; g.funds -= pv.funds; c.cooldowns[id] = g.turn + pv.cooldown;
-  const mom = (v: number) => { c.momentum = clamp(c.momentum + v * k, 0, 10); };
+  const mom = (v: number) => { c.momentum = clamp(c.momentum + v * k * Math.max(0.2, 1 - c.momentum / 12), 0, 10); }; // diminishing returns when stacked
   if (pv.risk && next(g.rng) < pv.risk) { if (id === 'donor_retreat') { g.funds = clamp(g.funds + 3, 0, FUNDS_CAP); g.scandal = clamp(g.scandal + 4, 0, 100); } else { g.media = clamp(g.media - 2, -50, 50); mom(0.5); } log(g, pv.label + ' drew bad press.'); return { ok: true, text: pv.label + ' drew bad press, but still helped a little.' }; }
   switch (id) {
-    case 'grassroots': g.funds = clamp(g.funds + 2.5 * k, 0, FUNDS_CAP); grp(g, 'youth', 1); break;
-    case 'donor_retreat': g.funds = clamp(g.funds + 6 * k, 0, FUNDS_CAP); g.integrity = clamp(g.integrity - 1, 0, 100); break;
-    case 'field_offices': c.fieldOffices = Math.min(5, c.fieldOffices + 1); mom(1); grp(g, 'swingStates', 2); break;
-    case 'registration': c.registration = Math.min(5, c.registration + 1); mom(0.5); grp(g, 'youth', 2); break;
+    case 'grassroots': g.funds = clamp(g.funds + 2 * k, 0, FUNDS_CAP); grp(g, 'youth', 1); break;
+    case 'donor_retreat': g.funds = clamp(g.funds + 4.5 * k, 0, FUNDS_CAP); g.integrity = clamp(g.integrity - 1, 0, 100); break;
+    case 'field_offices': c.fieldOffices = Math.min(5, c.fieldOffices + 1); mom(0.6); grp(g, 'swingStates', 2); break;
+    case 'registration': c.registration = Math.min(5, c.registration + 1); mom(0.3); grp(g, 'youth', 2); break;
     case 'recruit': c.candidates = Math.min(5, c.candidates + 1); g.partyUnity = clamp(g.partyUnity + 1, 0, 100); break;
-    case 'ad_blitz': mom(1.5); g.approval = clamp(g.approval + 0.5, 5, 95); grp(g, 'swingStates', 2); break;
-    case 'endorsements': c.endorsements = Math.min(5, c.endorsements + 1); mom(1); grp(g, 'base', 2); g.partyUnity = clamp(g.partyUnity + 2, 0, 100); break;
-    case 'barnstorm': mom(2); grp(g, 'swingStates', 2); break;
+    case 'ad_blitz': mom(0.8); g.approval = clamp(g.approval + 0.3, 5, 95); grp(g, 'swingStates', 2); break;
+    case 'endorsements': c.endorsements = Math.min(5, c.endorsements + 1); mom(0.6); grp(g, 'base', 2); g.partyUnity = clamp(g.partyUnity + 1, 0, 100); break;
+    case 'barnstorm': mom(1); grp(g, 'swingStates', 2); break;
   }
   log(g, 'Election Office: ' + pv.label + '.'); return { ok: true, text: pv.label + ': ' + pv.result + (k > 1 ? ' (campaign season x1.5)' : '') };
 }
@@ -135,7 +136,7 @@ export function billSuggestions(g: GameState, n = 4) {
   const out: typeof scored = []; const cats = new Set<string>(); for (const x of scored) { if (out.length >= n) break; if (cats.has(x.category) && scored.length > n * 2) continue; cats.add(x.category); out.push(x); }
   return { weakest: weak.map((w) => ({ id: w.k, label: GROUP_LABEL[w.k], value: Math.round(w.v) })), bills: out };
 }
-setLawHook((g, t) => { const aff = billGroupAffinity(t, g.settings.party); for (const [k, v] of Object.entries(aff)) grp(g, k as GroupId, (v ?? 0) * 0.7); const c = b4(g).campaign; c.momentum = clamp(c.momentum + 0.5, 0, 10); b4(g).wins.push({ label: t.title, turn: g.turn }); });
+setLawHook((g, t) => { const aff = billGroupAffinity(t, g.settings.party); for (const [k, v] of Object.entries(aff)) grp(g, k as GroupId, (v ?? 0) * 0.7); const c = b4(g).campaign; c.momentum = clamp(c.momentum + 0.3, 0, 10); b4(g).wins.push({ label: t.title, turn: g.turn }); });
 
 /* ---------------- 22nd Amendment: successor continuation ---------------- */
 export function transitionDue(g: GameState) { return g.office === 'president' && !g.gameOver && !canSeekReelection(g) && g.year % 4 === 0 && g.month <= 10; }
@@ -168,8 +169,8 @@ export function swearInSuccessor(g: GameState) {
 }
 /** Monthly Build 4 step: decay, field offices, auto-endorse if a term-limited President never chose. */
 export function stepBuild4(g: GameState) {
-  if (g.office !== 'president') return; const s = b4(g); const c = s.campaign; c.momentum = clamp(c.momentum * 0.96, 0, 10);
-  if (c.fieldOffices) { const sw = projectedMap(g).swingStates.slice(0, 6); for (const x of sw) g.states[x.code].campaign += 0.25 * c.fieldOffices; }
+  if (g.office !== 'president') return; const s = b4(g); const c = s.campaign; c.momentum = clamp(c.momentum * 0.92, 0, 10);
+  if (c.fieldOffices) { const sw = projectedMap(g).swingStates.slice(0, 6); for (const x of sw) g.states[x.code].campaign += 0.04 * c.fieldOffices; }
   s.wins = s.wins.filter((w) => g.turn - w.turn < 12);
   const t = ensureTransition(g); if (t && !t.chosen && g.month >= 10) { endorseSuccessor(g, 'vp'); log(g, 'With no endorsement from you, the party nominated the Vice President.'); }
 }

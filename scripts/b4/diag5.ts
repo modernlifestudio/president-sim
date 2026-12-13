@@ -1,0 +1,3 @@
+import * as E from '../../src/engine';
+import { inaug, smartTurn } from '../../tests/balanceHarness';
+for (const [nm, fn] of [['auto', E.autoTurn], ['smart', smartTurn]] as const) { let ap = 0, ge = 0, camp = 0, env = 0; const n = 16; for (let i = 0; i < n; i++) { const g = inaug(i % 2 ? 'R' : 'D', 'standard', 100 + i); for (let t = 0; t < 46; t++) fn(g); ap += g.approval; ge += E.groundworkEdge(g); env += E.nationalEnvironment(g); camp += Object.values(g.states).reduce((a, s) => Math.max(a, s.campaign), 0); } console.log(nm, 'approval', (ap / n).toFixed(1), 'gw', (ge / n).toFixed(2), 'env', (env / n).toFixed(2), 'maxStateCampaign', (camp / n).toFixed(2)); }

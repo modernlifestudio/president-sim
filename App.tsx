@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { SafeAreaView, View, Text, Pressable, ScrollView, AppState, useWindowDimensions, TextInput, Linking, Platform, Share, Animated } from 'react-native';
+import { SafeAreaView, View, Text, Pressable, ScrollView, AppState, useWindowDimensions, Dimensions, TextInput, Linking, Platform, Share, Animated } from 'react-native';
 import { StatusBar } from 'expo-status-bar';
 import * as FileSystem from 'expo-file-system';
 import * as Sharing from 'expo-sharing';
@@ -34,6 +34,8 @@ const TABS: { id: Tab; label: string; icon: IconName }[] = [{ id: 'desk', label:
 type GovSeg = 'Budget' | 'Congress' | 'Orders' | 'Situation Room' | 'Cabinet';
 const GOV_SEGS: GovSeg[] = ['Budget', 'Congress', 'Orders', 'Situation Room', 'Cabinet'];
 type Overlay = null | { kind: 'event'; id: string } | { kind: 'result'; r: E.DecisionReport } | { kind: 'election'; n: E.ElectionNight } | { kind: 'briefing' } | { kind: 'paywall' };
+/** Build 5: exactly four KPI boxes per screen width (no half-cut box at the edge on any iPhone); swipe for the rest. */
+const KPI_W = () => Math.floor((Math.min(Dimensions.get('window').width, 560) - 28 - 18) / 4);
 const TOP_KPIS: E.MetricKey[] = ['approval', 'economy', 'partyUnity', 'congressSupport', 'gdpGrowth', 'jobs', 'inflation', 'deficit', 'debt', 'interestRate', 'cyber', 'stability', 'intel'];
 const SHORT: Partial<Record<E.MetricKey, string>> = { partyUnity: 'Unity', congressSupport: 'Congress', gdpGrowth: 'Growth', interestRate: 'Rate', jobs: 'Jobless' };
 const SCENARIO_PREVIEW = process.env.EXPO_PUBLIC_SCENARIO_PREVIEW === 'true';
@@ -173,7 +175,7 @@ export default function App() {
     <View style={{ flexDirection: 'row', alignItems: 'center', paddingHorizontal: 14 }}><Seal profile={pr} size={38} />
       <View style={{ marginLeft: 10, flex: 1 }}><Text testID="hud-name" style={{ color: K.text, fontSize: 19, fontFamily: SERIF, fontWeight: '700' }} numberOfLines={1} adjustsFontSizeToFit>{pres ? h.name : pr.firstName + ' ' + pr.lastName}</Text><Text style={{ color: K.sub, fontSize: 11, fontWeight: '700', letterSpacing: 0.6 }} numberOfLines={1}>{(pres ? 'President' : cap(g.office)) + ' \u00b7 ' + PARTY_LABEL[g.settings.party] + ' \u00b7 Capital ' + Math.floor(g.capital)}</Text></View>
       <View testID="hud-date" style={{ alignItems: 'flex-end', borderLeftWidth: 1, borderColor: K.border, paddingLeft: 10, marginLeft: 6 }}><Text style={{ color: K.text, fontSize: 16, fontWeight: '800' }} numberOfLines={1}>{h.dateLabel}</Text><Text style={{ color: K.accent, fontSize: 11, fontWeight: '800', letterSpacing: 0.6 }} numberOfLines={1}>{pres ? yrQ : h.termLabel}</Text></View></View>
-    <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ marginTop: 8 }} contentContainerStyle={{ paddingHorizontal: 14 }}>{TOP_KPIS.map((k) => { const d = E.getMetricDetail(g, k); return <KpiBox key={k} testID={'top-' + k} w={88} k={SHORT[k] ?? d.label} v={d.formattedValue} sub={(d.delta >= 0 ? '+' : '') + d.delta} trend={d.trend} c={metricTone(d)} onPress={() => setSheet({ kind: 'metric', key: k })} />; })}</ScrollView></View>);
+    <ScrollView horizontal showsHorizontalScrollIndicator={false} snapToInterval={(KPI_W() + 6) * 4} decelerationRate="fast" style={{ marginTop: 8, marginRight: 14 - 6 }} contentContainerStyle={{ paddingLeft: 14 }}>{TOP_KPIS.map((k) => { const d = E.getMetricDetail(g, k); return <KpiBox key={k} testID={'top-' + k} w={KPI_W()} k={SHORT[k] ?? d.label} v={d.formattedValue} sub={(d.delta >= 0 ? '+' : '') + d.delta} trend={d.trend} c={metricTone(d)} onPress={() => setSheet({ kind: 'metric', key: k })} />; })}</ScrollView></View>);
 
   const sender = (src: string) => E.senderOf(g, src);
   const eventCard = (id: string) => { const ev = db.events[id]; if (!ev) return null; const s = sender(ev.source); return (<Pressable key={id} testID={'ev-' + id} accessibilityRole="button" onPress={() => { FX.tap(); setOverlay({ kind: 'event', id }); }} style={({ pressed }) => ({ opacity: pressed ? 0.85 : 1 })}><View style={{ backgroundColor: K.card, borderRadius: 14, borderWidth: 1, borderColor: ev.category === 'crisis' ? K.red : K.border, padding: 14, marginTop: 10 }}>
