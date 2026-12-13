@@ -5,10 +5,11 @@
     "reference_name": "Full Game Unlock",
     "display_name": "Full Game",
     "description": "Full term, re-election, Career Climb and Hardcore",
-    "price_us": "$7.99",
-    "price_uk": "£6.99",
+    "price_us": "$1.99",
+    "price_uk": "£1.99",
     "family_sharing": true,
-    "note": "Already in ASC as READY_TO_SUBMIT per the 13 Dec ASO pack read; re-check, set price, add review screenshot."
+    "note": "Already in ASC as READY_TO_SUBMIT per the 13 Dec ASO pack read; re-check, set price, add review screenshot.",
+    "price_status": "Set by Tom on 13 Dec 2026. No launch price."
   },
   {
     "product_id": "com.modernlifestudio.presidentsim.scenario.greenland",
@@ -19,7 +20,8 @@
     "price_us": "$1.99",
     "price_uk": "£1.99",
     "family_sharing": true,
-    "note": "Create."
+    "note": "Create.",
+    "price_status": "Set by Tom on 13 Dec 2026. No launch price."
   },
   {
     "product_id": "com.modernlifestudio.presidentsim.scenario.debtcrisis",
@@ -30,7 +32,8 @@
     "price_us": "$1.99",
     "price_uk": "£1.99",
     "family_sharing": true,
-    "note": "Create."
+    "note": "Create.",
+    "price_status": "Set by Tom on 13 Dec 2026. No launch price."
   },
   {
     "product_id": "com.modernlifestudio.presidentsim.scenario.pacificflashpoint",
@@ -41,7 +44,8 @@
     "price_us": "$1.99",
     "price_uk": "£1.99",
     "family_sharing": true,
-    "note": "Create."
+    "note": "Create.",
+    "price_status": "Set by Tom on 13 Dec 2026. No launch price."
   },
   {
     "product_id": "com.modernlifestudio.presidentsim.scenarios.bundle",
@@ -52,6 +56,7 @@
     "price_us": "$3.99",
     "price_uk": "£3.99",
     "family_sharing": true,
-    "note": "Create. Unlocks all three packs in code (packsFromProducts)."
+    "note": "Create. Unlocks all three packs in code (packsFromProducts).",
+    "price_status": "Set by Tom on 13 Dec 2026. No launch price."
   }
 ]

@@ -17,5 +17,7 @@ iCLOUD: Optional iCloud key-value sync of save slots, achievements and the unloc
 
 CONTENT: An original, nonpartisan political simulation set from 2029. Every politician and character is fictional and randomly named; no real living politician appears. Real parties (Democratic, Republican, Independent) and real countries are used only as the setting, as in other political strategy games. A disclaimer is on the title screen and in More > About.
 
+PRICES (set by the developer): Full Game $1.99 / £1.99; each of the three scenarios $1.99 / £1.99; all three scenarios bundle $3.99 / £3.99. All one-time purchases. No launch discount.
+
 Contact: Tom Cox, hello@modernlife.studio
 

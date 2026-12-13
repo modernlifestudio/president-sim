@@ -106,3 +106,5 @@ The loop is short (a week takes 1–3 minutes), every tap has a visible result, 
 5. **Elections:** full-screen Election Night overlay — states called east-to-west with a running count to 270 (re-election) or seat changes (Midterms).
 6. **Monetisation clarity:** free through the Midterms (24 months as President), stated up front; Full Game £4.99 one-time; Restore always available.
 7. **Keep all plumbing:** 1,360-event library, bills, EOs, crises, chains; StoreKit, iCloud KVS, privacy manifest, icon, splash, CI workflow; \`buildNumber\` → 2.
+
+> Update 13 Dec 2026: Tom set the Full Game at £1.99 / $1.99, each scenario at £1.99 / $1.99 and the bundle at £3.99 / $3.99, with no launch price. Older price recommendations in this file are superseded.

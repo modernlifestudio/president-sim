@@ -26,3 +26,5 @@
 ## QA
 - `tests/build6.test.ts` (22 tests): milestones, day 1/3/7/weekly cadence, 60-day simulation, per-session cap, paid-user suppression, state sanitizing, reminder offer and copy, IAP IDs, StoreKit prices and fallbacks, preview default, legal links, build number, zero-overflow report.
 - Visual QA: `scripts/qa-v6.cjs` (port 8794) walks fresh install → title → setup → locked Hardcore tap → paywall → locked scenario preview → first months → reminder offer → budget → bill → More → Settings, plus a second fresh session that plays a full year to trigger exactly one value prompt and confirms no second prompt that session. 390×844 and 375×667: 32 screenshots, 0 overflow, 0 console errors.
+
+> Update 13 Dec 2026: Tom set the Full Game at £1.99 / $1.99, each scenario at £1.99 / $1.99 and the bundle at £3.99 / $3.99, with no launch price. Older price recommendations in this file are superseded.
