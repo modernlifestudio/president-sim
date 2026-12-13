@@ -327,7 +327,7 @@ export const COVERT: Record<CovertId, { label: string; intelReq: number; capital
   spy_mission: { label: 'Spy Mission / Asset Recruitment', intelReq: 35, capital: 1, detection: 0.18, blowback: 8, text: 'Reveals military readiness, internal vulnerability and covert plots. Raises Intel.' },
   cyber_attack: { label: 'Cyber Attack', intelReq: 50, capital: 2, detection: 0.3, blowback: 14, text: 'Disrupts the rival economy and capability. Raises tension; risks cyber retaliation.' },
   sabotage: { label: 'Infrastructure / Supply Sabotage', intelReq: 60, capital: 3, detection: 0.4, blowback: 22, text: 'Degrades rival military and economic power. High escalation risk.' },
-  political_undermining: { label: 'Political / Media Undermining', intelReq: 45, capital: 2, detection: 0.32, blowback: 16, text: 'Destabilises the target government. Feeds the Greenland referendum path.' },
+  political_undermining: { label: 'Political / Media Undermining', intelReq: 45, capital: 2, detection: 0.32, blowback: 16, text: 'Destabilizes the target government. Feeds the Greenland referendum path.' },
 };
 export function previewCovertOp(g: GameState, id: CovertId, targetId: string) {
   const op = COVERT[id]; const f = g.foreign.find((x) => x.id === targetId); const s = b3(g); if (!f || !op) return { ...COVERT.spy_mission, allowed: false, reason: 'Unknown target', success: 0, detection: 0 };
@@ -357,7 +357,7 @@ function plotsFor(f: ForeignActor, g: GameState): string[] { const t = b3(g).sec
 const THEATRE: Record<string, string> = { china: 'Taiwan Strait & South China Sea', russia: 'Baltic & Eastern Europe', nkorea: 'Korean Peninsula', mideast: 'Persian Gulf', denmark: 'North Atlantic' };
 function warEligible(f: ForeignActor) { return !f.ally && f.military >= 40; }
 function startWar(g: GameState, f: ForeignActor) {
-  const s = b3(g); if (s.security.wars.some((w) => !w.ended && w.enemyId === f.id)) return; const w: War = { id: 'war-' + f.id + '-' + g.turn, enemyId: f.id, theatre: THEATRE[f.id] ?? f.name + ' theatre', startTurn: g.turn, months: 0, intensity: 45, morale: 70, exhaustion: 0, casualties: 0, monthlyCasualties: 0, leverage: clamp(50 + (g.deterrence - f.military) * 0.4 + (g.intel - 50) * 0.2, 15, 85), coalition: clamp(30 + g.foreign.filter((x) => x.ally && x.relation > 50).length * 6, 0, 100), ceasefireTalks: 0, costBn: 0 };
+  const s = b3(g); if (s.security.wars.some((w) => !w.ended && w.enemyId === f.id)) return; const w: War = { id: 'war-' + f.id + '-' + g.turn, enemyId: f.id, theatre: THEATRE[f.id] ?? f.name + ' theater', startTurn: g.turn, months: 0, intensity: 45, morale: 70, exhaustion: 0, casualties: 0, monthlyCasualties: 0, leverage: clamp(50 + (g.deterrence - f.military) * 0.4 + (g.intel - 50) * 0.2, 15, 85), coalition: clamp(30 + g.foreign.filter((x) => x.ally && x.relation > 50).length * 6, 0, 100), ceasefireTalks: 0, costBn: 0 };
   s.security.wars.push(w); g.economy.stockIndex *= 0.9; g.economy.energyPrice = clamp(g.economy.energyPrice + 18, 20, 200); g.approval = clamp(g.approval + 4, 5, 95); noteDriver(g, 'approval', 'Rally round the flag', 4);
   log(g, 'WAR: conflict with ' + f.name + ' has broken out in the ' + w.theatre + '.'); addHeadline(g, 'crisis', 'WAR: US forces engaged in the ' + w.theatre + '.');
 }
@@ -398,7 +398,7 @@ export function warLever(g: GameState, warId: string, id: WarLeverId): { ok: boo
   const s = b3(g); const w = s.security.wars.find((x) => x.id === warId && !x.ended); const L = WAR_LEVERS[id]; if (!w || !L) return { ok: false, text: 'No such active war.' }; if (g.capital < L.capital) return { ok: false, text: 'Not enough capital.' }; g.capital -= L.capital;
   switch (id) {
     case 'precision_strikes': { const q = (g.cyber + g.intel) / 200; w.leverage = clamp(w.leverage + 4 + q * 8, 0, 100); w.intensity = clamp(w.intensity + 4, 0, 100); return { ok: true, text: 'Strikes hit command and logistics targets.' }; }
-    case 'surge_deployment': w.leverage = clamp(w.leverage + 12, 0, 100); w.intensity = clamp(w.intensity + 15, 0, 100); w.exhaustion = clamp(w.exhaustion + 6, 0, 100); g.budget.other += 40; return { ok: true, text: 'Additional brigades and carrier groups surge to the theatre.' };
+    case 'surge_deployment': w.leverage = clamp(w.leverage + 12, 0, 100); w.intensity = clamp(w.intensity + 15, 0, 100); w.exhaustion = clamp(w.exhaustion + 6, 0, 100); g.budget.other += 40; return { ok: true, text: 'Additional brigades and carrier groups surge to the theater.' };
     case 'rally_coalition': { const allies = g.foreign.filter((a) => a.ally && a.relation > 40).length; w.coalition = clamp(w.coalition + 5 + allies * 3, 0, 100); w.leverage = clamp(w.leverage + allies, 0, 100); return { ok: true, text: allies + ' allies commit forces and funding.' }; }
     case 'backchannel_talks': w.intensity = clamp(w.intensity - 10, 5, 100); w.ceasefireTalks = clamp(w.ceasefireTalks + 12 + g.intel / 8, 0, 100); return { ok: true, text: 'Envoys open a quiet channel.' };
     case 'negotiate_peace': { const p = peaceOutlook(g, w); if (next(g.rng) < p.acceptance / 100) { endWar(g, w, p.terms as 'favorable' | 'stalemate' | 'concessions'); return { ok: true, text: 'Peace treaty signed on ' + p.terms + ' terms.' }; } w.ceasefireTalks = clamp(w.ceasefireTalks + 8, 0, 100); return { ok: false, text: 'Talks collapsed, but channels remain open.' }; }

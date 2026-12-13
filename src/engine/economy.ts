@@ -3,7 +3,7 @@ import { type Rng, gauss, clamp } from './rng';
 export const BASE_BUDGET: Budget = { incomeTax: 37, corporateTax: 21, capitalGainsTax: 20, payrollTax: 15.3, tariffs: 3, excise: 1, defence: 850, healthcare: 300, education: 80, infrastructure: 150, socialSecurity: 1450, medicare: 870, medicaid: 620, welfare: 450, other: 900 };
 export const METRIC_LABELS: Record<string, [string, string]> = {
   gdp: ['GDP', 'Total annual output of the economy, in trillions of dollars.'], gdpGrowth: ['GDP growth', 'Annualised real growth. Around 2% is normal; below 0% means contraction.'],
-  inflation: ['Inflation', 'Yearly rise in prices. The Federal Reserve targets 2%.'], unemployment: ['Unemployment', 'Share of the labour force looking for work. About 4% is considered full employment.'],
+  inflation: ['Inflation', 'Yearly rise in prices. The Federal Reserve targets 2%.'], unemployment: ['Unemployment', 'Share of the labor force looking for work. About 4% is considered full employment.'],
   debt: ['Federal debt', 'Debt held by the public, trillions.'], debtToGdp: ['Debt-to-GDP', 'Debt compared with the size of the economy. Higher means more interest costs and less room in a crisis.'],
   deficit: ['Deficit', 'Spending minus revenue this year, billions.'], revenue: ['Revenue', 'Federal tax receipts per year, billions.'], expenditure: ['Expenditure', 'Federal outlays per year including interest, billions.'],
   treasury10y: ['10-year Treasury yield', 'What markets charge to lend to the government. Rises with Fed rates and debt worries.'], fedRate: ['Fed funds rate', 'Set independently by the Federal Reserve to steer inflation and jobs. You cannot set it.'],

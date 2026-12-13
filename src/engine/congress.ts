@@ -60,7 +60,7 @@ export function lobby(g: GameState, b: Bill, legislatorId: string, turn: number)
   if (g.capital < 2) return false; const l = g.legislators.find((x) => x.id === legislatorId); if (!l) return false;
   g.capital -= 2; b.lobbying[l.id] = (b.lobbying[l.id] ?? 0) + 1; l.lobbied++; l.memory.push({ turn, tag: 'lobbied on ' + b.title, delta: 0.3 }); if (l.memory.length > 10) l.memory.shift(); return true;
 }
-/** Negotiated amendment: pulls bill to the centre and trims cost; base allies cool slightly. */
+/** Negotiated amendment: pulls bill to the center and trims cost; base allies cool slightly. */
 export function amend(g: GameState, b: Bill): void { b.position *= 0.8; b.costBn *= 0.85; b.amendments++; g.partyUnity = Math.max(0, g.partyUnity - 2); b.history.push('Amended (moderated)'); }
 /** Simulate every seat election with a national D margin. Senate: only the given class. */
 export function reelect(g: GameState, rng: Rng, natD: number, senateClass: 1 | 2 | 3 | null): void {

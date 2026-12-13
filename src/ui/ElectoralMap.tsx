@@ -6,7 +6,7 @@ import { US_PATHS } from './usMapPaths';
 import { US_BOXES } from './usMapBoxes';
 export type MapColorMode = 'poll' | 'lean' | 'battleground' | 'results';
 /** States too small to tap reliably on a phone get callout pills beside the map. */
-/** Label anchors (fraction of bounding box) for states whose box centre falls outside the state. */
+/** Label anchors (fraction of bounding box) for states whose box center falls outside the state. */
 const LABEL_POS: Record<string, [number, number]> = { FL: [0.8, 0.5], MI: [0.68, 0.68], LA: [0.38, 0.45], ID: [0.4, 0.62], KY: [0.6, 0.55], VA: [0.62, 0.55], OK: [0.6, 0.45], TX: [0.55, 0.42], CA: [0.38, 0.5], MN: [0.45, 0.6] };
 export const SMALL_STATES = ['VT', 'NH', 'MA', 'RI', 'CT', 'NJ', 'DE', 'MD', 'DC'];
 /** Dem-style blue / GOP-style red with a purple toss-up band (player perspective in poll mode). */
