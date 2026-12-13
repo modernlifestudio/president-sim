@@ -39,7 +39,7 @@ describe('Congress', () => {
 });
 describe('constitution', () => {
   it('22nd Amendment: two elected terms max', () => { const g = g0(); g.termsWonPresident = 2; expect(E.canSeekReelection(g)).toBe(false); g.termsWonPresident = 1; expect(E.canSeekReelection(g)).toBe(true); g.inheritedMonths = 30; expect(E.canSeekReelection(g)).toBe(false); });
-  it('president campaign ends by 22nd Amendment or defeat within 8 years', () => { const g = E.autoplay(g0({ mode: 'presidential' }), 120); expect(g.gameOver).toBe(true); expect(g.monthsAsPresident).toBeLessThanOrEqual(96); });
+  it('president campaign ends by 22nd Amendment or defeat within 8 years', () => { const g = E.autoplay(g0({ mode: 'presidential' }), 120); const handedOn = E.b4(g).presidents.length > 1; expect(g.gameOver || handedOn).toBe(true); if (!handedOn) expect(g.monthsAsPresident).toBeLessThanOrEqual(96); });
   it('only the President can issue EOs or veto', () => { const g = E.newGame({ scenario: 'senator', seed: 1 }); expect(E.issueEO(g, 'eo-hire')).toBe(false); const p = g0(); expect(E.issueEO(p, 'eo-hire')).toBe(true); });
   it('courts strike weak, ideologically distant measures more often', () => { expect(E.strikeProbability(0.3, -0.8, 0.4)).toBeGreaterThan(E.strikeProbability(0.9, 0.3, 0.4)); });
   it('9 justices, 20 cabinet roles', () => { const g = g0(); expect(g.justices.length).toBe(9); expect(Object.keys(g.cabinet).length).toBe(20); });

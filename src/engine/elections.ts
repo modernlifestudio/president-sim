@@ -12,6 +12,8 @@ export function nationalEnvironment(g: GameState): number {
   const e = g.economy; const misery = e.inflation + e.unemployment;
   let m = (g.approval - 47) * 0.45 - (misery - 7) * 0.8 + (e.gdpGrowth - 2) * 0.6 - g.scandal * 0.08 + g.media * 0.03 - g.opponentStrength;
   const diff = g.settings.difficulty; m += diff === 'accessible' ? 2.6 : diff === 'hardcore' ? -2.5 : 0;
+  const b4 = (g as GameState & { b4?: { campaign?: { momentum: number; registration: number; endorsements: number }; transition?: { chosen?: { edge: number } | null } | null } }).b4;
+  if (b4?.campaign && g.office === 'president') m += Math.min(3.5, b4.campaign.momentum * 0.35) + b4.campaign.registration * 0.2 + b4.campaign.endorsements * 0.2 + (b4.transition?.chosen?.edge ?? 0);
   return clamp(m, -25, 25);
 }
 export function statePoll(g: GameState, code: string, lean: number): number { return playerLean(g.settings.party, lean, avgIdeology(g)) + nationalEnvironment(g) + (g.states[code]?.campaign ?? 0) + (g.settings.stateBonus?.[code] ?? 0); }

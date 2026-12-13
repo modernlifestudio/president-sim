@@ -1,3 +1,4 @@
+import { capitalIncome, fundsIncome, stepBuild4, swearInSuccessor, afterElection, b4 } from './build4';
 import type { GameState, GameSettings, Effect, Bill, Office, PartyId, Objective, Person, Ideology } from './types';
 import { ISSUES } from './types';
 import { makeRng, next, pick, gauss, clamp, chance, int, type Rng } from './rng';
@@ -71,7 +72,7 @@ export function applyEffects(g: GameState, effects: Effect[], scale = 1) {
     if (e.faction) { const f = g.factions.find((x) => x.id === e.faction); if (f) f.support = clamp(f.support + v, 0, 100); else g.partyUnity = clamp(g.partyUnity + v * 0.3, 0, 100); continue; }
     const ec = g.economy;
     switch (e.s) {
-      case 'approval': g.approval = clamp(g.approval + v, 5, 95); break; case 'capital': g.capital = clamp(g.capital + v, 0, 40); break; case 'funds': g.funds = clamp(g.funds + v, 0, 60); break;
+      case 'approval': g.approval = clamp(g.approval + v, 5, 95); break; case 'capital': g.capital = clamp(g.capital + v, 0, 40); break; case 'funds': g.funds = clamp(g.funds + v, 0, 100); break;
       case 'gdpGrowth': ec.shock += v; break; case 'inflation': ec.inflation = clamp(ec.inflation + v, -2, 15); break; case 'unemployment': ec.unemployment = clamp(ec.unemployment + v, 2.5, 18); break;
       case 'deficitBn': g.budget.other += v / 2; break; case 'consumerConf': ec.consumerConf = clamp(ec.consumerConf + v, 40, 140); break; case 'businessConf': ec.businessConf = clamp(ec.businessConf + v, 40, 140); break;
       case 'stockIndex': ec.stockIndex = Math.max(500, ec.stockIndex + v); break; case 'energyPrice': ec.energyPrice = clamp(ec.energyPrice + v, 20, 200); break;
@@ -186,7 +187,7 @@ function drawEvents(g: GameState) {
   }
 }
 function natDFor(g: GameState, rng: Rng, midtermPenalty: boolean): number {
-  const env = nationalEnvironment(g); const pres = g.office === 'president'; let forPlayer = env * 0.5 - (midtermPenalty && pres ? 2.5 : 0) + gauss(rng) * 2;
+  const env = nationalEnvironment(g); const pres = g.office === 'president'; let forPlayer = env * 0.5 - (midtermPenalty && pres ? 2.5 : 0) + gauss(rng) * 2 + (pres ? Math.min(2, b4(g).campaign.candidates * 0.4) : 0);
   if (!pres) forPlayer = gauss(rng) * 3 + (midtermPenalty ? 2 : 0) + env * 0.2;
   return g.settings.party === 'R' ? -forPlayer : g.settings.party === 'D' ? forPlayer : gauss(rng) * 3;
 }
@@ -201,7 +202,7 @@ function runElections(g: GameState) {
     log(g, 'Election night: ' + r.evFor + ' to ' + r.evAgainst + ' electoral votes. ' + (r.won ? 'You won!' : 'You lost.')); addHeadline(g, 'election', (r.won ? 'VICTORY' : 'DEFEAT') + ': ' + r.evFor + '-' + r.evAgainst + ' in the Electoral College'); (g as GameState & { presElect?: boolean }).presElect = r.won; if (!r.won) setOffice(g, 'citizen');
   } else if (g.office === 'president' && presYear) {
     if (canSeekReelection(g)) { const r = simulateGeneral(g, rng); g.elections.push({ year: y, kind: 'president', won: r.won, evFor: r.evFor, evAgainst: r.evAgainst, popular: r.popular, states: r.states, note: r.won ? 'Re-elected' : 'Defeated for re-election' }); log(g, 'Re-election: ' + r.evFor + '-' + r.evAgainst + (r.won ? ' — four more years.' : ' — defeated.')); addHeadline(g, 'election', (r.won ? 'FOUR MORE YEARS' : 'ONE-TERM PRESIDENT') + ': ' + r.evFor + '-' + r.evAgainst); if (r.won) g.termsWonPresident++; else (g as GameState & { leaving?: string }).leaving = 'Defeated for re-election'; }
-    else (g as GameState & { leaving?: string }).leaving = 'Term-limited by the 22nd Amendment';
+    else { const t = b4(g).transition; if (t?.chosen) { const r = simulateGeneral(g, rng); const nm = t.chosen.name; g.elections.push({ year: y, kind: 'president', won: r.won, evFor: r.evFor, evAgainst: r.evAgainst, popular: r.popular, states: r.states, note: r.won ? 'Your successor ' + nm + ' was elected' : 'Your successor ' + nm + ' was defeated' }); log(g, 'Election: ' + nm + ' ' + r.evFor + '-' + r.evAgainst + (r.won ? ' — your party keeps the White House.' : ' — defeated.')); addHeadline(g, 'election', (r.won ? 'SUCCESSION: ' + nm.toUpperCase() + ' WINS' : 'WHITE HOUSE FLIPS: ' + nm.toUpperCase() + ' DEFEATED') + ', ' + r.evFor + '-' + r.evAgainst); if (r.won) (g as GameState & { successorElect?: boolean }).successorElect = true; else (g as GameState & { leaving?: string }).leaving = 'Term-limited; your successor lost the election'; } else (g as GameState & { leaving?: string }).leaving = 'Term-limited by the 22nd Amendment'; }
   } else if (g.office === 'president') { g.elections.push({ year: y, kind: 'midterm', won: control(g, 'house').majority === g.settings.party, note: 'Midterms: House ' + control(g, 'house').D + 'D-' + control(g, 'house').R + 'R, Senate ' + control(g, 'senate').D + 'D-' + control(g, 'senate').R + 'R' }); }
   else if (g.office === 'citizen' || (g.office === 'representative' && t !== 'senate')) {
     const m = raceMargin(g, rng, districtLean(home.code, 1, home.lean), g.office === 'representative' ? 4 : 0); const won = m > 0; g.elections.push({ year: y, kind: 'house', won, note: (won ? 'Won' : 'Lost') + ' House race in ' + home.code + '-1 by ' + Math.abs(m).toFixed(1) + ' pts' });
@@ -211,7 +212,7 @@ function runElections(g: GameState) {
   } else if ((t === 'governor' || g.office === 'governor') && y % 4 === 2 && (g.office !== 'governor' || yrs >= 3.5)) {
     const m = raceMargin(g, rng, home.lean * 0.6, g.office === 'governor' ? 5 : 0); const won = m > 0; g.elections.push({ year: y, kind: 'governor', won, note: (won ? 'Won' : 'Lost') + ' race for Governor of ' + home.name }); setOffice(g, won ? 'governor' : 'citizen'); if (won) g.officeSince = g.turn;
   }
-  (g as GameState & { target?: string }).target = undefined;
+  (g as GameState & { target?: string }).target = undefined; if (g.office === 'president') afterElection(g);
 }
 function primaries(g: GameState) {
   const rng = rngOf(g); if (g.settings.party !== 'D' && g.settings.party !== 'R') { if (g.month === 6) { if (g.funds >= 3) { g.funds -= 3; setOffice(g, 'nominee'); log(g, 'Ballot access secured in all 50 states + DC.'); } else { g.approval -= 3; setOffice(g, 'nominee'); log(g, 'Ballot access is patchy: you are missing from several state ballots.'); } } return; }
@@ -262,7 +263,8 @@ export function advanceTurn(g: GameState): void {
   if (g.office === 'nominee' && (g.month === 9 || g.month === 10)) g.inbox.push({ eventId: 'ev-camp-debate', arrivedTurn: g.turn });
   if (g.month === 11 && g.year % 2 === 0) runElections(g);
   if (g.month === 1 && g.year % 4 === 1) { const ext = g as GameState & { presElect?: boolean; leaving?: string };
-    if (ext.presElect) { ext.presElect = false; setOffice(g, 'president'); g.termsWonPresident++; if (g.promotion) g.promotion.chapter = careerChapter(g); g.approval = Math.max(g.approval, 52); g.cabinet = {}; buildCabinet(g, rng, partyCentre(g.settings.party)); log(g, 'You took the oath of office as President of the United States.'); }
+    const sx = g as GameState & { successorElect?: boolean }; if (sx.successorElect && g.office === 'president') { sx.successorElect = false; ext.leaving = undefined; swearInSuccessor(g); }
+    else if (ext.presElect) { ext.presElect = false; setOffice(g, 'president'); g.termsWonPresident++; if (g.promotion) g.promotion.chapter = careerChapter(g); g.approval = Math.max(g.approval, 52); g.cabinet = {}; buildCabinet(g, rng, partyCentre(g.settings.party)); log(g, 'You took the oath of office as President of the United States.'); }
     else if (ext.leaving) { g.gameOver = g.settings.mode !== 'sandbox'; g.endReason = ext.leaving; ext.leaving = undefined; setOffice(g, 'retired'); if (!g.gameOver) setOffice(g, 'citizen'); }
   }
   if (g.office === 'president' && g.month === 1 && g.year % 4 === 1 && g.settings.mode === 'sandbox' && (g as GameState & { leaving?: string }).leaving) setOffice(g, 'citizen');
@@ -271,10 +273,11 @@ export function advanceTurn(g: GameState): void {
   const e = g.economy; const dPen = g.settings.difficulty === 'accessible' ? 3.5 : g.settings.difficulty === 'hardcore' ? -4 : 1.2;
   const target = 47 + dPen - (e.inflation - 2.2) * 2 - (e.unemployment - 4.2) * 2.4 + (e.gdpGrowth - 2) * 1.4 - g.scandal * 0.2 + (g.integrity - 55) * 0.1 + g.media * 0.1 + (g.shutdown ? -4 : 0) + (g.stability - 60) * 0.05;
   const tgt = g.office === 'governor' && g.stateGov ? target * 0.4 + g.stateGov.approval * 0.6 : target; g.approval = clamp(g.approval + (tgt - g.approval) * 0.1 + gauss(rng) * 0.8, 5, 95); g.stats.maxScandal = Math.max(g.stats.maxScandal ?? 0, g.scandal); g.scandal = clamp(g.scandal * 0.95, 0, 100);
-  g.capital = clamp(g.capital + clamp((g.approval - 35) / 10, 0, 3) / Math.sqrt(h), 0, 40); g.funds = clamp(g.funds + 0.25 + (g.office === 'president' || g.office === 'nominee' ? 0.5 : 0), 0, 60);
+  if (g.office === 'president') { g.capital = clamp(g.capital + capitalIncome(g).total, 0, 40); g.funds = clamp(g.funds + fundsIncome(g).total, 0, 100); }
+  else { g.capital = clamp(g.capital + clamp((g.approval - 35) / 10, 0, 3) / Math.sqrt(h), 0, 40); g.funds = clamp(g.funds + 0.25 + (g.office === 'nominee' ? 0.5 : 0), 0, 60); }
   g.partyUnity = clamp(g.partyUnity * 0.95 + (g.factions.reduce((a, f) => a + f.support, 0) / g.factions.length) * 0.05, 0, 100);
   const avgI = Object.values(g.playerIdeology).reduce((a, b) => a + b, 0) / ISSUES.length; for (const c of g.coalitions) c.support = clamp(50 - Math.abs(c.lean - avgI) * 30 + (g.approval - 45) * 0.5, 0, 100);
-  stepBuild3(g);
+  stepBuild3(g); stepBuild4(g);
   drawEvents(g); updateObjectives(g); refreshPolls(g);
   g.history.push({ turn: g.turn, approval: Math.round(g.approval * 10) / 10, gdpGrowth: Math.round(e.gdpGrowth * 100) / 100, inflation: Math.round(e.inflation * 100) / 100, unemployment: Math.round(e.unemployment * 100) / 100, debtToGdp: Math.round(e.debtToGdp * 10) / 10, fedRate: Math.round(e.fedRate * 100) / 100 }); if (g.history.length > 600) g.history.shift();
   if (g.settings.mode === 'crisis' && g.turn >= 24) { g.gameOver = true; g.endReason = 'Crisis Mode complete'; }

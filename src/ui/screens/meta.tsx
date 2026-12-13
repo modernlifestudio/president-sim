@@ -3,18 +3,27 @@ import { View, Text, Pressable, Switch, useWindowDimensions } from 'react-native
 import * as E from '../../engine';
 import { K, T, Caps, Card, Btn, Chip, Bar, Progress, Sheet, Banner, Impacts, KV, Section, Sparkline, Row, R, sgn, withDeltas } from '../kit';
 import { type Ctx, fb, metricTone } from './government';
+import { ResourceGuide, ElectionOffice, gainBadges } from './election';
+import { Pills } from '../kit';
 import * as FX from '../feedback';
 
 /* ================= Approval (replaces Press) ================= */
 const SECTIONS: [E.OpsSection, string][] = [['visits', 'Domestic Visits'], ['business', 'Business & Industry'], ['lobby', 'Lobbyists'], ['party', 'Party Unity'], ['events', 'White House Events'], ['press', 'Press & Media']];
 export function ApprovalPanel({ c }: { c: Ctx }) {
+  const [sub, setSub] = React.useState<'Approval' | 'Election Office'>('Approval');
+  const head = <Pills testPrefix="appr-" opts={['Approval', 'Election Office'] as const} v={sub} set={setSub} />;
+  if (sub === 'Election Office') return <>{head}<ElectionOffice c={c} /></>;
+  return <>{head}<ApprovalMain c={c} /></>;
+}
+function ApprovalMain({ c }: { c: Ctx }) {
   const { g } = c; const ab = E.approvalBreakdown(g); const groups = Object.keys(E.GROUP_LABEL) as E.GroupId[]; const d = E.getMetricDetail(g, 'approval');
   return <>
     <Pressable testID="approval-hero" accessibilityRole="button" onPress={() => c.open({ kind: 'metric', key: 'approval' })}><Card bar={metricTone(d)}><Caps>Public approval</Caps><View style={{ flexDirection: 'row', alignItems: 'flex-end' }}><Text style={{ color: g.approval >= 50 ? K.green : g.approval < 40 ? K.red : K.text, fontSize: 44, fontWeight: '800' }}>{Math.round(g.approval) + '%'}</Text><Text style={{ color: K.sub, fontSize: 14, marginLeft: 8, marginBottom: 10 }}>{sgn(d.delta) + ' this month \u00b7 ' + d.trend + ' \u203a'}</Text></View>
       {groups.map((k) => { const v = ab[k]; return <View key={k} style={{ marginTop: 6 }}><View style={{ flexDirection: 'row', justifyContent: 'space-between' }}><T s={13}>{E.GROUP_LABEL[k]}</T><T s={13} b c={v >= 50 ? K.green : v < 40 ? K.red : K.text}>{Math.round(v) + '%'}</T></View><Bar v={v} max={100} color={v >= 50 ? K.green : v < 40 ? K.red : K.amber} mark={50} h={6} /></View>; })}</Card></Pressable>
-    <Row mt={6}><View style={{ flex: 1 }}><KV k="Capital" v={String(Math.floor(g.capital))} /></View><View style={{ flex: 1 }}><KV k="Funds" v={'$' + g.funds.toFixed(1) + 'm'} /></View></Row>
+    <ResourceGuide c={c} />
     {SECTIONS.map(([sec, title]) => <View key={sec}><Section title={title} />{E.OPS_ACTIONS.filter((a) => a.section === sec).map((a) => { const pv = E.previewOpsAction(g, a.id)!; return <Pressable key={a.id} testID={'ops-' + a.id} accessibilityRole="button" onPress={() => { FX.tap(); if (a.id === 'press_briefing' && E.canBrief(g) && c.briefing) { c.briefing(); return; } c.open({ kind: 'ops', id: a.id }); }} style={({ pressed }) => ({ backgroundColor: pressed ? K.card2 : K.card, borderRadius: R, borderWidth: 1, borderColor: K.border, padding: 12, marginTop: 8, minHeight: 52, opacity: pv.ready ? 1 : 0.6 })}>
-      <View style={{ flexDirection: 'row', alignItems: 'center' }}><Text style={{ color: K.text, fontSize: 15, fontWeight: '700', flex: 1 }}>{a.label}</Text><Text style={{ color: pv.ready ? K.accent : K.sub, fontSize: 12, fontWeight: '800' }}>{pv.ready ? (a.capital ? a.capital + ' CAP' : 'FREE') + ' \u203a' : 'IN ' + pv.readyInMonths + ' MO'}</Text></View>
+      <View style={{ flexDirection: 'row', alignItems: 'center' }}><Text style={{ color: K.text, fontSize: 15, fontWeight: '700', flex: 1 }}>{a.label}</Text><Text style={{ color: pv.ready ? K.accent : K.sub, fontSize: 12, fontWeight: '800' }}>{pv.ready ? '\u203a' : 'IN ' + pv.readyInMonths + ' MO'}</Text></View>
+      <View style={{ flexDirection: 'row', flexWrap: 'wrap' }}>{a.capital ? <Chip tone="ink" label={'\u2212' + a.capital + ' CAP'} /> : null}{a.funds ? <Chip tone="ink" label={'\u2212$' + a.funds + 'm'} /> : null}{!a.capital && !a.funds ? <Chip tone="grey" label="NO COST" /> : null}{(() => { const gb = gainBadges(a.effects); return <>{gb.cap > 0 ? <Chip tone="green" label={'+' + gb.cap + ' CAP'} /> : null}{gb.funds > 0 ? <Chip tone="green" label={'+$' + gb.funds + 'm'} /> : null}</>; })()}</View>
       <T s={12} c={K.sub} mt={2} lines={1}>{a.text + (pv.riskPercent ? ' \u00b7 ' + pv.riskPercent + '% backfire risk' : '')}</T></Pressable>; })}</View>)}
   </>;
 }

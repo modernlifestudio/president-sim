@@ -1,0 +1,13 @@
+const { chromium } = require('playwright-core'); const fs = require('fs');
+const OUT = 'qa-v4'; const URL = 'http://localhost:8781/'; const SAVE = JSON.parse(fs.readFileSync('/tmp/b4save.json', 'utf8'));
+(async () => { const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome', args: ['--no-sandbox'] }); const errs = [];
+  const ctx = await b.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true });
+  await ctx.addInitScript((s) => { if (!sessionStorage.getItem('seeded')) { sessionStorage.setItem('seeded', '1'); localStorage.clear(); localStorage.setItem('potus-entitlements', JSON.stringify({ fullUnlock: true })); for (const [k, v] of Object.entries(s)) localStorage.setItem(k, v); } }, SAVE);
+  const p = await ctx.newPage(); p.on('pageerror', (e) => errs.push(String(e)));
+  const shot = async (n) => { await p.waitForTimeout(500); await p.screenshot({ path: OUT + '/' + n }); console.log('shot', n); };
+  await p.goto(URL); await p.waitForTimeout(1500); await p.getByText(/^Continue/).first().click(); await p.waitForTimeout(900); await shot('17-desk-transition-banner.png');
+  await p.getByTestId('transition-banner').first().click(); await p.waitForTimeout(500); await shot('18-successor-modal.png');
+  await p.getByTestId('succ-governor').first().click(); await p.getByTestId('succ-leader').first().evaluate((el) => el.scrollIntoView({ block: 'center' })); await shot('19-successor-pick.png');
+  await p.getByTestId('endorse').first().click(); await p.waitForTimeout(500); await shot('20-successor-endorsed-desk.png');
+  await p.getByTestId('tab-more').first().click(); await p.waitForTimeout(400); await p.getByText('Career Climb', { exact: true }).first().evaluate((el) => el.scrollIntoView({ block: 'center' })); await shot('21-more-career-unlocked.png');
+  console.log('ERRORS', errs.length, errs.slice(0, 5).join('\n')); await b.close(); })().catch((e) => { console.error('QA FAILED', e); process.exit(1); });
