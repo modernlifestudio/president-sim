@@ -20,7 +20,7 @@ import { TransitionSheet } from './src/ui/screens/election';
 import { ApprovalPanel, OpsSheet, MetricSheet, ScenarioStore, ScenarioBanner, ScenarioSheet, SettingsPanel, LegalSheet, UpgradePrompt, ScenarioPeek, ReminderOffer } from './src/ui/screens/meta';
 import { requestReview, enableDailyReminder, disableDailyReminder, nativeAvailable } from './src/ui/native';
 
-const PRIVACY_URL = 'https://modernlife.studio/privacy-policy/'; const TERMS_URL = 'https://modernlife.studio/terms/'; const EULA_URL = 'https://www.apple.com/legal/internet-services/itunes/dev/stdeula/';
+const PRIVACY_URL = 'https://modernlife.studio/president-sim-privacy-policy/'; const TERMS_URL = 'https://modernlife.studio/terms/'; const EULA_URL = 'https://www.apple.com/legal/internet-services/itunes/dev/stdeula/';
 const DISCLAIMER = 'A work of fiction. All characters, politicians and events in this game are fictional or simplified for gameplay. Not affiliated with or endorsed by the United States Government, any political party, candidate or official. Not political, legal or financial advice.';
 const ACCENTS: Record<E.SealAccent, string> = { navy: '#1E3A6E', crimson: '#8E1F2F', gold: '#8A6A1F', emerald: '#1F6B4A' };
 const PARTY_COLOR: Record<string, string> = { D: '#3D7BE0', R: '#E0483D', I: '#9B7BE8', T: '#9B7BE8', C: '#9B7BE8' };

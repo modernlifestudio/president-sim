@@ -1,6 +1,8 @@
-# DRAFT (not published) — Privacy Policy: President Sim
+# PUBLISHED 13 Dec 2026 — Privacy Policy: President Sim
 
-Suggested URL: https://modernlife.studio/president-sim-privacy-policy/ (must go live before submission; then update SUPPORT.privacyUrl in src/engine/settings.ts and the ASC Privacy Policy URL).
+Live at https://modernlife.studio/president-sim-privacy-policy/ (HTTP 200). The published page is appstore/privacy-page/index.html, which uses the site's own header, footer and stylesheet. Source for that page is kept on branch site-privacy-president-sim.
+
+Suggested URL: https://modernlife.studio/president-sim-privacy-policy/ (now live; SUPPORT.privacyUrl, the App.tsx privacy link and metadata.json point here).
 
 **Privacy Policy – President Sim**
 Effective date: [publish date]

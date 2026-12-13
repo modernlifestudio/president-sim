@@ -9,7 +9,7 @@
     "ios": {
       "bundleIdentifier": "com.modernlifestudio.presidentsim",
       "supportsTablet": true,
-      "buildNumber": "7",
+      "buildNumber": "8",
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false,
         "UISupportedInterfaceOrientations": [

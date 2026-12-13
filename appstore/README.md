@@ -1,4 +1,4 @@
-# President Sim 1.0.0 (7) — App Store package
+# President Sim 1.0.0 (8) — App Store package
 
 Prepared 13 Dec 2026 (UK time). Nothing here has been entered in App Store Connect or submitted.
 
@@ -6,7 +6,7 @@ Prepared 13 Dec 2026 (UK time). Nothing here has been entered in App Store Conne
 - metadata.json — name, subtitle, keywords, promo text, description, What's New, categories, URLs (limits checked in verification.json: all PASS, 0 uses of the banned word, 0 British spellings)
 - iap-specs.json — the 5 in-app purchases
 - review-notes.md, age-rating.md, app-privacy.md, featuring-nomination.md
-- privacy-policy-draft.md — **must be published before submission**
+- privacy-policy-draft.md and privacy-page/index.html — published 13 Dec 2026 at https://modernlife.studio/president-sim-privacy-policy/
 - screenshots-6.9/ (1320×2868) and screenshots-6.5/ (1284×2778): 7 each, real gameplay from the Build 7 web export, captions 2–4 words
 - app-preview/president-sim-preview-886x1920.mp4 — 25.8 s, H.264 30 fps, silent stereo AAC, captured gameplay, end card discloses in-app purchases, no prices
 - raw-69/, raw-65/ — uncaptioned captures. Scripts: scripts/capture-appstore.cjs, scripts/compose-screenshots.py, scripts/record-preview.cjs
@@ -33,7 +33,7 @@ Optional: a 14-day launch price of $4.99/£4.99 on the Full Game as a scheduled 
 | Area | Result |
 |---|---|
 | 2.3 Metadata accuracy | Copy rewritten to match Build 7 (24 free months, Hardcore Crisis Mode, packs play to their ending). Counts checked in code: 13 indicators, 10 levers, 41 achievements, 20 cabinet roles, 1,363 events / 55 crises / 50 chains (content audit), 120-bill library (on screen), 7 diplomacy / 4 covert / 6 war levers. The 72-orders figure comes from the Build 5 commit. |
-| 5.1.1 Privacy manifest | PASS (verified by local prebuild). **Privacy policy URL is wrong**: it points to the Catholic Prayer Life policy. |
+| 5.1.1 Privacy manifest | PASS (verified by local prebuild). Privacy policy URL fixed in Build 8: the app now links to https://modernlife.studio/president-sim-privacy-policy/ (live, HTTP 200). |
 | Export compliance | ITSAppUsesNonExemptEncryption = false, confirmed in prebuilt Info.plist. Answer "No" to non-exempt encryption. |
 | 3.1.1 Restore | Restore on title, paywall, scenario preview, scenario store. |
 | 3.1.1 IAP value | FIXED: a scenario pack bought without the Full Game used to be cut off at month 24. It now plays to its ending, up to month 48. |
@@ -44,13 +44,13 @@ Optional: a 14-day launch price of $4.99/£4.99 on the Full Game as a scheduled 
 | American English | FIXED "1 October" → "October 1" (2 UI strings) and "Purchase cancelled" → "canceled". |
 
 ## Still to do in App Store Connect (needs Tom's go-ahead)
-1. Publish a President Sim privacy policy (draft ready), then set its URL in ASC and in src/engine/settings.ts (SUPPORT.privacyUrl), then make a new build.
+1. Privacy policy is published. Set the ASC Privacy Policy URL to https://modernlife.studio/president-sim-privacy-policy/.
 2. Create the 4 scenario/bundle IAPs, confirm the Full Game IAP, set prices, add review screenshots, attach all 5 to version 1.0.
 3. Paste metadata, categories, age rating, App Privacy ("Data Not Collected"), review notes, screenshots and preview. Set the primary language to English (U.S.) if allowed.
 4. Turn on iCloud (key-value storage) for the App ID if it isn't already, so the entitlement signs.
 5. Availability: all territories except mainland China.
 6. Featuring nomination at least 3 weeks before release.
-7. Test Build 7 on a real iPhone (sandbox purchase + restore), then submit.
+7. Test Build 8 (includes the new privacy link) on a real iPhone (sandbox purchase + restore), then submit.
 
 ## Caveats
 Screenshots and the preview come from the React Native web export in Chrome at iPhone sizes, not from the iOS simulator. The UI is the same, but fonts render slightly differently. If Apple pushes back, recapture on a device or simulator. The app icon still needs the redraw from the ASO pack (section 6).
