@@ -150,7 +150,7 @@ export function diplomacy(g: GameState, id: string, action: 'visit' | 'sanction'
   if (action === 'aid') { f.stability = clamp(f.stability + 6, 0, 100); f.relation += 4; g.budget.other += 5; }
   if (lead) remember(lead, g.turn, action, action === 'sanction' ? -0.5 : 0.3); log(g, 'Diplomacy with ' + f.name + ': ' + action); return true;
 }
-export function campaignIn(g: GameState, code: string): boolean { if (g.funds < 1 || !g.states[code]) return false; g.funds -= 1; g.states[code].campaign += 1.5; return true; }
+export function campaignIn(g: GameState, code: string): boolean { if (Math.round(g.funds * 10) < 10 || !g.states[code]) return false; g.funds = Math.max(0, g.funds - (1)); g.states[code].campaign += 1.5; return true; }
 export function fundraise(g: GameState) { g.funds = clamp(g.funds + 2 + g.factions.find((f) => f.id === 'donors')!.support / 50, 0, 60); g.approval -= 0.5; }
 export function chooseRunningMate(g: GameState, id: string) { const p = person(g, id); if (!p) return false; g.runningMate = id; g.approval += p.popularity * 2; return true; }
 export function declareCandidacy(g: GameState, target: 'house' | 'senate' | 'governor' | 'president'): boolean {
@@ -216,7 +216,7 @@ function runElections(g: GameState) {
   (g as GameState & { target?: string }).target = undefined; if (g.office === 'president') afterElection(g);
 }
 function primaries(g: GameState) {
-  const rng = rngOf(g); if (g.settings.party !== 'D' && g.settings.party !== 'R') { if (g.month === 6) { if (g.funds >= 3) { g.funds -= 3; setOffice(g, 'nominee'); log(g, 'Ballot access secured in all 50 states + DC.'); } else { g.approval -= 3; setOffice(g, 'nominee'); log(g, 'Ballot access is patchy: you are missing from several state ballots.'); } } return; }
+  const rng = rngOf(g); if (g.settings.party !== 'D' && g.settings.party !== 'R') { if (g.month === 6) { if (Math.round(g.funds * 10) >= 30) { g.funds = Math.max(0, g.funds - (3)); setOffice(g, 'nominee'); log(g, 'Ballot access secured in all 50 states + DC.'); } else { g.approval -= 3; setOffice(g, 'nominee'); log(g, 'Ballot access is patchy: you are missing from several state ballots.'); } } return; }
   const contests = STATES.filter((s) => s.primary === g.month); const dz = (g.settings.difficulty === 'accessible' ? 0.015 : g.settings.difficulty === 'hardcore' ? -0.04 : 0) + officeBonus(g);
   for (const s of contests) { const share = clamp(0.47 + (g.approval - 45) / 120 + (g.partyUnity - 60) / 300 + g.funds / 80 + g.media / 300 + dz + gauss(rng) * 0.08, 0.05, 0.95); g.primaryDelegates += s.ev * share; }
   if (contests.length) log(g, 'Primary results: you hold about ' + Math.round(g.primaryDelegates / 538 * 100) + '% of delegates.');

@@ -64,7 +64,7 @@ describe('Build 10: house rules', () => {
     expect(/defence|programme|organis|mobilis|labour|honour|prioritis|subsidis|neighbour|\bAI\b|artificial intelligence/i.test(txt)).toBe(false);
   });
   it('ships as build 10 with unchanged prices', () => {
-    const app = JSON.parse(fs.readFileSync('app.json', 'utf8')); expect(app.expo.ios.buildNumber).toBe('10');
+    const app = JSON.parse(fs.readFileSync('app.json', 'utf8')); expect(Number(app.expo.ios.buildNumber)).toBeGreaterThanOrEqual(10);
     for (const s of Object.values(E.SCENARIO_PACKS)) expect(s.price).toBe('\u00a31.99 / $1.99');
   });
   it('the standard soak stays in band after the Build 10 security changes', () => { const sl = reelectionRate(sloppyTurn); const sm = reelectionRate(smartTurn); expect(sl).toBeLessThanOrEqual(0.32); expect(sm).toBeGreaterThanOrEqual(0.6); }, 120000);

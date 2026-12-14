@@ -1,7 +1,7 @@
 // Build 4: resource economy (Capital & Funds), Election Office, bill suggestions and two-term successor continuation.
 import type { GameState } from './types';
 import { log, canSeekReelection } from './core';
-import { b3, BILLS3, BILL_BY_ID, activePlayerBills, approvalBreakdown, GROUP_LABEL, type GroupId, type CatalogBill, setLawHook, inspectBill } from './build3';
+import { b3, BILLS3, BILL_BY_ID, activePlayerBills, approvalBreakdown, GROUP_LABEL, type GroupId, type CatalogBill, setLawHook, inspectBill, meets } from './build3';
 import { control, seatDemProb, districtLean, partyCentre } from './congress';
 import { nationalEnvironment, statePoll, GROUNDWORK_CAP } from './elections';
 import { STATES, STATE_BY_CODE } from './data/states';
@@ -80,13 +80,13 @@ export const ELECTION_ACTIONS: ElectionAction[] = [
 ];
 export function previewElectionAction(g: GameState, id: string) {
   const a = ELECTION_ACTIONS.find((x) => x.id === id); if (!a) return null; const c = b4(g).campaign; const cd = c.cooldowns[id] ?? -99; const ready = cd <= g.turn; const season = inCampaignSeason(g);
-  const reason = g.office !== 'president' ? 'President only' : a.seasonOnly && !season ? 'Campaign season only' : !ready ? 'Ready in ' + (cd - g.turn) + ' mo' : g.capital < a.capital ? 'Needs ' + a.capital + ' capital' : g.funds < a.funds ? 'Needs $' + a.funds + 'm' : '';
+  const reason = g.office !== 'president' ? 'President only' : a.seasonOnly && !season ? 'Campaign season only' : !ready ? 'Ready in ' + (cd - g.turn) + ' mo' : g.capital < a.capital ? 'Needs ' + a.capital + ' capital' : !meets(g.funds, a.funds, 1) ? 'Needs $' + a.funds + 'm' : '';
   return { ...a, ready, season, boost: season ? SEASON_BOOST : 1, allowed: !reason, reason };
 }
 function grp(g: GameState, k: GroupId, v: number) { const o = b3(g).ops.groups; o[k] = clamp((o[k] ?? 0) + v, -25, 25); }
 export function performElectionAction(g: GameState, id: string): { ok: boolean; text: string } {
   const pv = previewElectionAction(g, id); if (!pv) return { ok: false, text: 'Unknown action.' }; if (!pv.allowed) return { ok: false, text: pv.reason };
-  const c = b4(g).campaign; const k = pv.boost; g.capital -= pv.capital; g.funds -= pv.funds; c.cooldowns[id] = g.turn + pv.cooldown;
+  const c = b4(g).campaign; const k = pv.boost; g.capital -= pv.capital; g.funds = Math.max(0, g.funds - (pv.funds)); c.cooldowns[id] = g.turn + pv.cooldown;
   const mom = (v: number) => { c.momentum = clamp(c.momentum + v * k * Math.max(0.2, 1 - c.momentum / 12), 0, 10); }; // diminishing returns when stacked
   if (pv.risk && next(g.rng) < pv.risk) { if (id === 'donor_retreat') { g.funds = clamp(g.funds + 3, 0, FUNDS_CAP); g.scandal = clamp(g.scandal + 4, 0, 100); } else { g.media = clamp(g.media - 2, -50, 50); mom(0.5); } log(g, pv.label + ' drew bad press.'); return { ok: true, text: pv.label + ' drew bad press, but still helped a little.' }; }
   switch (id) {

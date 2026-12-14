@@ -363,7 +363,23 @@ export const DIPLOMACY: Record<DiplomacyId, { label: string; capital: number; mi
   foreign_aid: { label: 'Foreign Aid', capital: 1, minRelation: -20, text: 'Aid package: target stability and relations up, costs $8bn.' },
   show_of_force: { label: 'Naval Show of Force', capital: 1, minRelation: -100, text: 'Signals resolve: deterrence up, tension sharply up.' },
 };
-export function previewDiplomacy(g: GameState, id: DiplomacyId, targetId: string) { const f = g.foreign.find((x) => x.id === targetId); const d = DIPLOMACY[id]; const has = (b3(g).security.pacts[targetId] ?? []).includes(id); return { allowed: !!f && f.relation >= d.minRelation && g.capital >= d.capital && !has && g.office === 'president', reason: !f ? 'Unknown country' : has ? 'Already in force' : f.relation < d.minRelation ? 'Relations too poor (need ' + d.minRelation + ')' : g.capital < d.capital ? 'Not enough capital' : '', ...d }; }
+/** True when a stat meets a requirement as the player sees it (stats are shown rounded). */
+export function meets(v: number, need: number, dp = 0) { const k = 10 ** dp; return Math.round(v * k) >= Math.round(need * k); }
+/** Build 11: what each diplomatic action does for the United States, in plain numbers, shown on every action card. */
+export function diplomacyEffects(g: GameState, id: DiplomacyId, targetId: string): { pros: string[]; cons: string[] } {
+  const f = g.foreign.find((x) => x.id === targetId); if (!f) return { pros: [], cons: [] }; const bn = (v: number) => '$' + (Math.round(v * 10) / 10) + 'bn';
+  const rivals = g.foreign.filter((r) => !r.ally && r.relation < -20 && r.id !== f.id).length;
+  switch (id) {
+    case 'trade_deal': return { pros: ['Trade +' + bn(f.tradeBn * 0.12) + ' a year', 'GDP growth +0.12 pts', 'Stability +2', 'Relations +6', 'Tension −8'], cons: ['Costs ' + DIPLOMACY[id].capital + ' Political Capital'] };
+    case 'intel_pact': return { pros: ['Intel +4', 'Stability +2', 'Relations +4'], cons: ['Costs ' + DIPLOMACY[id].capital + ' Political Capital'] };
+    case 'defence_alliance': return { pros: ['Deterrence +4', 'Stability +3', 'Relations +8', 'They fight beside you in a war'], cons: ['Costs ' + DIPLOMACY[id].capital + ' Political Capital', rivals ? 'Tension +4 with ' + rivals + ' hostile ' + (rivals === 1 ? 'nation' : 'nations') : 'Hostile nations grow tense'] };
+    case 'sanctions': return f.sanctions ? { pros: ['Relations +8', 'Trade +10% (' + bn(f.tradeBn * 0.1) + ')', 'Tension −6'], cons: ['Hawks call it weak'] } : { pros: ['Their stability −4', 'Pressure without firing a shot'], cons: ['Our trade with them −20% (' + bn(f.tradeBn * 0.2) + ')', 'Inflation +0.05 pts', 'Relations −14', 'Tension +10'] };
+    case 'summit': return { pros: ['Tension −12', 'Relations +7', 'Stability +1', 'Approval +0.5'], cons: ['Costs ' + DIPLOMACY[id].capital + ' Political Capital'] };
+    case 'foreign_aid': return { pros: ['Relations +5', 'Tension −4', 'Their stability +6'], cons: ['Costs $8bn from the budget', 'Costs ' + DIPLOMACY[id].capital + ' Political Capital'] };
+    case 'show_of_force': return { pros: ['Deterrence +3', 'Approval +0.5'], cons: ['Tension +14', 'Relations −6'] };
+  }
+}
+export function previewDiplomacy(g: GameState, id: DiplomacyId, targetId: string) { const f = g.foreign.find((x) => x.id === targetId); const d = DIPLOMACY[id]; const has = (b3(g).security.pacts[targetId] ?? []).includes(id); return { allowed: !!f && meets(f.relation, d.minRelation) && g.capital >= d.capital && !has && g.office === 'president', reason: !f ? 'Unknown country' : has ? 'Already in force' : !meets(f.relation, d.minRelation) ? 'Relations too poor (need ' + d.minRelation + ')' : g.capital < d.capital ? 'Not enough capital' : '', ...d }; }
 export function diplomaticLever(g: GameState, id: DiplomacyId, targetId: string): { ok: boolean; text: string } {
   const pv = previewDiplomacy(g, id, targetId); if (!pv.allowed) return { ok: false, text: pv.reason || 'Not available.' }; const s = b3(g); const f = g.foreign.find((x) => x.id === targetId)!; g.capital -= pv.capital;
   const T = s.security.tension; const pacts = (s.security.pacts[targetId] ??= []); const t = (v: number) => { T[targetId] = clamp((T[targetId] ?? 20) + v, 0, 100); };
@@ -390,7 +406,7 @@ export function previewCovertOp(g: GameState, id: CovertId, targetId: string) {
   const file = s.security.files[targetId]; const known = file && g.turn - file.turn < 24 ? 0.12 : 0;
   const success = clamp(0.45 + (g.intel - op.intelReq) / 80 + known - f.cyberThreat / 400 + (id === 'cyber_attack' ? (g.cyber - 50) / 150 : 0), 0.08, 0.95);
   const detection = clamp(op.detection * (1.2 - g.intel / 120) + f.cyberThreat / 600 - known * 0.5, 0.03, 0.9); const cd = (s.security.cooldowns[id + ':' + targetId] ?? -99) > g.turn;
-  const reason = g.office !== 'president' ? 'Only the President can order covert action' : g.intel < op.intelReq ? 'Needs Intel ' + op.intelReq + ' (you have ' + Math.round(g.intel) + ')' : g.capital < op.capital ? 'Not enough capital' : cd ? 'Assets still exposed: wait a few months' : f.ally && id !== 'spy_mission' && targetId !== 'denmark' ? 'Will not target a treaty ally' : '';
+  const reason = g.office !== 'president' ? 'Only the President can order covert action' : !meets(g.intel, op.intelReq) ? 'Needs Intel ' + op.intelReq + ' (you have ' + Math.round(g.intel) + ')' : g.capital < op.capital ? 'Not enough capital' : cd ? 'Assets still exposed: wait a few months' : f.ally && id !== 'spy_mission' && targetId !== 'denmark' ? 'Will not target a treaty ally' : '';
   return { ...op, allowed: !reason, reason, success: Math.round(success * 100), detection: Math.round(detection * 100) };
 }
 export function covertOp(g: GameState, id: CovertId, targetId: string): { ok: boolean; success: boolean; detected: boolean; text: string; revealed?: IntelFile } {
@@ -497,7 +513,7 @@ export function relationFallout(g: GameState, id: string): string { const t = re
 export function previewForce(g: GameState, id: ForceId, targetId: string) {
   const d = FORCE_POSTURE[id]; const f = g.foreign.find((x) => x.id === targetId); const s = secX(g); const cd = (s.cooldowns['force:' + id + ':' + targetId] ?? -99) > g.turn; const atWar = activeWars(g).some((w) => w.enemyId === targetId);
   const T = s.tension[targetId] ?? 0; const incident = Math.round(Math.min(0.6, d.incident * (T >= 75 ? 2 : 1)) * 100);
-  const reason = !f ? 'Unknown country' : g.office !== 'president' ? 'Only the President commands the military' : f.ally ? 'Not against a treaty ally' : atWar && id !== 'stand_down' ? 'Already at war: use the War Room' : g.capital < d.capital ? 'Not enough capital' : cd ? 'Forces still repositioning' : id === 'joint_exercises' && !g.foreign.some((a) => a.ally && a.relation > 40) ? 'Needs a treaty ally' : id === 'cyber_warning' && g.cyber < 50 ? 'Needs Cyber 50 (you have ' + Math.round(g.cyber) + ')' : id === 'troop_deployment' && s.troops![targetId] ? 'Troops already deployed' : id === 'stand_down' && T < 25 && !s.troops![targetId] ? 'Nothing to stand down' : '';
+  const reason = !f ? 'Unknown country' : g.office !== 'president' ? 'Only the President commands the military' : f.ally ? 'Not against a treaty ally' : atWar && id !== 'stand_down' ? 'Already at war: use the War Room' : g.capital < d.capital ? 'Not enough capital' : cd ? 'Forces still repositioning' : id === 'joint_exercises' && !g.foreign.some((a) => a.ally && a.relation > 40) ? 'Needs a treaty ally' : id === 'cyber_warning' && !meets(g.cyber, 50) ? 'Needs Cyber 50 (you have ' + Math.round(g.cyber) + ')' : id === 'troop_deployment' && s.troops![targetId] ? 'Troops already deployed' : id === 'stand_down' && T < 25 && !s.troops![targetId] ? 'Nothing to stand down' : '';
   return { ...d, id, allowed: !reason, reason, incidentRisk: incident, tension: Math.round(T) };
 }
 export function forceAction(g: GameState, id: ForceId, targetId: string): { ok: boolean; text: string; incident?: boolean } {
@@ -663,10 +679,10 @@ export const OPS_ACTIONS: OpsAction[] = [
   A('exclusive_interview', 'press', 'Exclusive Interview', 1, 0, 3, 'Sit down with a top anchor.', 'approval+1 media+3', { independents: 2, youth: 1 }, 0.2, 'approval-1.5 media-3'),
   A('crisis_spin', 'press', 'Crisis Spin', 1, 0, 2, 'Reframe bad news.', 'scandal-5 media+1 integrity-1', {}, 0.2, 'scandal+4'),
 ];
-export function previewOpsAction(g: GameState, id: string) { const a = OPS_ACTIONS.find((x) => x.id === id); if (!a) return null; const cd = b3(g).ops.cooldowns[id] ?? -99; const ready = cd <= g.turn; return { ...a, impacts: impactsOf(tok(a.effects, a.id), {}, 0, 0), ready, readyInMonths: ready ? 0 : cd - g.turn, allowed: ready && g.capital >= a.capital && g.funds >= a.funds && g.office === 'president', riskPercent: Math.round(a.risk * 100) }; }
+export function previewOpsAction(g: GameState, id: string) { const a = OPS_ACTIONS.find((x) => x.id === id); if (!a) return null; const cd = b3(g).ops.cooldowns[id] ?? -99; const ready = cd <= g.turn; return { ...a, impacts: impactsOf(tok(a.effects, a.id), {}, 0, 0), ready, readyInMonths: ready ? 0 : cd - g.turn, allowed: ready && g.capital >= a.capital && meets(g.funds, a.funds, 1) && g.office === 'president', riskPercent: Math.round(a.risk * 100) }; }
 export function performOpsAction(g: GameState, id: string): { ok: boolean; text: string; backfired?: boolean } {
   const pv = previewOpsAction(g, id); if (!pv) return { ok: false, text: 'Unknown action.' }; if (!pv.allowed) return { ok: false, text: !pv.ready ? 'Available again in ' + pv.readyInMonths + ' months.' : 'Not enough capital or funds.' }; const s = b3(g);
-  g.capital -= pv.capital; g.funds -= pv.funds; s.ops.cooldowns[id] = g.turn + pv.cooldown; const back = pv.risk > 0 && next(g.rng) < pv.risk * (g.scandal > 40 ? 1.5 : 1);
+  g.capital -= pv.capital; g.funds = Math.max(0, g.funds - (pv.funds)); s.ops.cooldowns[id] = g.turn + pv.cooldown; const back = pv.risk > 0 && next(g.rng) < pv.risk * (g.scandal > 40 ? 1.5 : 1);
   if (back) { fx(g, tok(pv.riskEffects, id), pv.label + ' backfired'); log(g, pv.label + ' backfired.'); return { ok: true, backfired: true, text: pv.label + ' backfired.' }; }
   fx(g, tok(pv.effects, id), pv.label); for (const [k, v] of Object.entries(pv.groups)) s.ops.groups[k] = clamp((s.ops.groups[k] ?? 0) + (v ?? 0), -25, 25); if (pv.section === 'lobby') s.ops.lobbies[id] = (s.ops.lobbies[id] ?? 0) + 1;
   log(g, pv.label + '.'); return { ok: true, text: pv.label + ' went well.' };
