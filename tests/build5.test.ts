@@ -3,23 +3,23 @@ import * as E from '../src/engine';
 import { budgetPassRate, RECKLESS, MODEST, reelectionRate, sloppyTurn, smartTurn, inaug, withControl } from './balanceHarness';
 
 describe('Build 5: budget sweet spot', () => {
-  it('status-quo odds: friendly ~62, split ~55, hostile ~49-50', () => {
+  it('status-quo odds (Build 9): friendly ~36, split ~28, hostile ~21', () => {
     const f = budgetPassRate({ ctl: 'friendly', draft: () => ({}), moves: [], seeds: 10 }).avgOdds, s = budgetPassRate({ ctl: 'split', draft: () => ({}), moves: [], seeds: 10 }).avgOdds, h = budgetPassRate({ ctl: 'hostile', draft: () => ({}), moves: [], seeds: 10 }).avgOdds;
-    expect(f).toBeGreaterThanOrEqual(59); expect(f).toBeLessThanOrEqual(65); expect(s).toBeGreaterThanOrEqual(52); expect(s).toBeLessThanOrEqual(58); expect(h).toBeGreaterThanOrEqual(46); expect(h).toBeLessThanOrEqual(52);
-    expect(E.BUDGET_BASE).toEqual({ friendly: 60, split: 54, hostile: 48 });
+    expect(f).toBeGreaterThanOrEqual(32); expect(f).toBeLessThanOrEqual(40); expect(s).toBeGreaterThanOrEqual(24); expect(s).toBeLessThanOrEqual(32); expect(h).toBeGreaterThanOrEqual(17); expect(h).toBeLessThanOrEqual(25);
+    expect(E.BUDGET_BASE).toEqual({ friendly: 52, split: 44, hostile: 37 });
   });
-  it('a normal start lands between 56% and 62%', () => { for (const p of ['D', 'R', 'I'] as const) { const o = E.previewBudgetProposal(inaug(p), {}).approvalProbability; expect(o).toBeGreaterThanOrEqual(56); expect(o).toBeLessThanOrEqual(62); } });
-  it('negotiation moves give +5% to +11%, halve on reuse, and cap at +24%', () => {
-    expect(E.NEG_CAP).toBe(24); const g = withControl('D', 'hostile', 4); g.capital = 40; g.approval = 60; g.partyUnity = 80; E.setBudgetDraft(g, RECKLESS(g));
+  it('a normal status-quo start lands between 25% and 40%', () => { for (const p of ['D', 'R', 'I'] as const) { const o = E.previewBudgetProposal(inaug(p), {}).approvalProbability; expect(o).toBeGreaterThanOrEqual(25); expect(o).toBeLessThanOrEqual(40); } });
+  it('negotiation moves give +5% to +11%, halve on reuse, and cap at +18%', () => {
+    expect(E.NEG_CAP).toBe(18); const g = withControl('D', 'hostile', 4); g.capital = 40; g.approval = 60; g.partyUnity = 80; E.setBudgetDraft(g, RECKLESS(g));
     const ids: E.NegotiationId[] = ['bipartisan_compromise', 'committee_concessions', 'whip_caucus', 'target_swing_senators', 'executive_compromise', 'bully_pulpit', 'threaten_veto'];
     for (const id of ids) { const pv = E.previewNegotiation(g, id); expect(pv.capital).toBeGreaterThanOrEqual(1); expect(pv.tradeoff.length).toBeGreaterThan(3); }
     for (const id of ids) { const h = withControl('D', 'hostile', 4); h.capital = 40; h.approval = 60; h.partyUnity = 80; const pv = E.previewNegotiation(h, id); expect(pv.gain).toBeGreaterThanOrEqual(5); expect(pv.gain).toBeLessThanOrEqual(11); }
-    for (const id of ids) { E.negotiate(g, id); E.negotiate(g, id); } expect(E.negotiationBonus(g)).toBeLessThanOrEqual(24);
+    for (const id of ids) { E.negotiate(g, id); E.negotiate(g, id); } expect(E.negotiationBonus(g)).toBeLessThanOrEqual(18);
   });
-  it('40-run soak: reckless unnegotiated budgets often fail (25-48% pass)', () => { for (const ctl of ['friendly', 'split', 'hostile'] as const) { const r = budgetPassRate({ ctl, draft: RECKLESS, moves: [] }).rate; expect(r).toBeGreaterThanOrEqual(0.15); expect(r).toBeLessThanOrEqual(0.48); } });
-  it('40-run soak: compromise + 2 smart moves passes ~70-80% (hostile ~55-72%)', () => {
+  it('40-run soak: reckless unnegotiated budgets usually fail (5-40% pass)', () => { for (const ctl of ['friendly', 'split', 'hostile'] as const) { const r = budgetPassRate({ ctl, draft: RECKLESS, moves: [] }).rate; expect(r).toBeGreaterThanOrEqual(0.05); expect(r).toBeLessThanOrEqual(0.4); } });
+  it('40-run soak: a modest draft that ignores the blocs + 2 moves passes only ~35-55%', () => {
     const f = budgetPassRate({ ctl: 'friendly', draft: MODEST, moves: ['bipartisan_compromise', 'whip_caucus'] }).rate; const s = budgetPassRate({ ctl: 'split', draft: MODEST, moves: ['bipartisan_compromise', 'whip_caucus'] }).rate; const h = budgetPassRate({ ctl: 'hostile', draft: MODEST, moves: ['bipartisan_compromise', 'whip_caucus'] }).rate;
-    expect(f).toBeGreaterThanOrEqual(0.65); expect(f).toBeLessThanOrEqual(0.88); expect(s).toBeGreaterThanOrEqual(0.62); expect(s).toBeLessThanOrEqual(0.85); expect(h).toBeGreaterThanOrEqual(0.52); expect(h).toBeLessThanOrEqual(0.75);
+    expect(f).toBeGreaterThanOrEqual(0.42); expect(f).toBeLessThanOrEqual(0.7); expect(s).toBeGreaterThanOrEqual(0.25); expect(s).toBeLessThanOrEqual(0.55); expect(h).toBeGreaterThanOrEqual(0.2); expect(h).toBeLessThanOrEqual(0.5);
   });
 });
 

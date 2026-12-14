@@ -38,9 +38,9 @@ describe('Build 4: Capital & Funds loop', () => {
 describe('Build 4: rebalanced budget & negotiations', () => {
   it('baseline odds track Congressional control', () => {
     for (const party of ['D', 'R'] as const) { const g = inaug(party); setControl(g, true, true); const f = E.previewBudgetProposal(g, {}).approvalProbability; setControl(g, true, false); const s = E.previewBudgetProposal(g, {}).approvalProbability; setControl(g, false, false); const h = E.previewBudgetProposal(g, {}).approvalProbability;
-      expect(f).toBeGreaterThanOrEqual(58); expect(f).toBeLessThanOrEqual(66); expect(s).toBeGreaterThanOrEqual(51); expect(s).toBeLessThanOrEqual(59); expect(h).toBeGreaterThanOrEqual(45); expect(h).toBeLessThanOrEqual(53); expect(f).toBeGreaterThan(s); expect(s).toBeGreaterThan(h); }
+      expect(f).toBeGreaterThanOrEqual(32); expect(f).toBeLessThanOrEqual(40); expect(s).toBeGreaterThanOrEqual(24); expect(s).toBeLessThanOrEqual(32); expect(h).toBeGreaterThanOrEqual(17); expect(h).toBeLessThanOrEqual(25); expect(f).toBeGreaterThan(s); expect(s).toBeGreaterThan(h); }
   });
-  it('a starting budget is winnable but not automatic (Build 5: 54-64% for a standard D, R or I start)', () => { for (const p of ['D', 'R', 'I'] as const) { const o = E.previewBudgetProposal(inaug(p), {}).approvalProbability; expect(o).toBeGreaterThanOrEqual(54); expect(o).toBeLessThanOrEqual(64); } });
+  it('a starting budget is winnable but not automatic (Build 9: status quo 25-40%, a whip-count draft 55-70%)', () => { for (const p of ['D', 'R', 'I'] as const) { const g = inaug(p); const o = E.previewBudgetProposal(g, {}).approvalProbability; expect(o).toBeGreaterThanOrEqual(25); expect(o).toBeLessThanOrEqual(40); const w = E.previewBudgetProposal(g, E.draftMeetingDemands(g)).approvalProbability; expect(w).toBeGreaterThanOrEqual(55); expect(w).toBeLessThanOrEqual(70); } });
   it('reckless budgets face pushback and the breakdown explains why', () => { const g = inaug(); const base = E.previewBudgetProposal(g, {}); const wild = E.previewBudgetProposal(g, { incomeTax: 30, defence: 1100, healthcare: 450, safetyNet: 650 }); expect(wild.approvalProbability).toBeLessThan(base.approvalProbability - 15); expect(wild.breakdown.some((x) => x.v < 0)).toBe(true); expect(base.breakdown[0].label).toMatch(/Congress baseline/); });
   it('each negotiation move adds +5% to +11% with a visible trade-off, halves on reuse, max twice', () => {
     const g = inaug(); g.capital = 40; g.approval = 55; g.partyUnity = 70; setControl(g, false, false); E.setBudgetDraft(g, { healthcare: 400, safetyNet: 560 });
@@ -48,11 +48,11 @@ describe('Build 4: rebalanced budget & negotiations', () => {
     const before = E.previewBudgetProposal(g, E.b3(g).fiscal.draft!).approvalProbability; const p1 = E.previewNegotiation(g, 'target_swing_senators'); E.negotiate(g, 'target_swing_senators'); const after1 = E.previewBudgetProposal(g, E.b3(g).fiscal.draft!).approvalProbability; expect(after1 - before).toBeGreaterThanOrEqual(p1.gain - 1);
     const p2 = E.previewNegotiation(g, 'target_swing_senators'); expect(p2.gain).toBeLessThanOrEqual(Math.ceil(p1.gain / 2)); E.negotiate(g, 'target_swing_senators'); expect(E.previewNegotiation(g, 'target_swing_senators').allowed).toBe(false);
   });
-  it('a smart negotiator reliably passes a budget even with a hostile Congress (soak)', () => {
-    let passed = 0; for (let seed = 1; seed <= 40; seed++) { const g = inaug('D', 'standard', seed); setControl(g, false, false); g.capital = 20;
-      for (const id of ['bipartisan_compromise', 'whip_caucus', 'target_swing_senators', 'committee_concessions'] as E.NegotiationId[]) E.negotiate(g, id);
-      let ok = false; for (let k = 0; k < 2 && !ok; k++) { g.capital = Math.max(1, g.capital); ok = E.submitBudget(g).ok; } if (ok) passed++; }
-    expect(passed).toBeGreaterThanOrEqual(36);
+  it('a smart negotiator usually passes a budget even with a hostile Congress, over two monthly votes (soak)', () => {
+    let passed = 0; for (let seed = 1; seed <= 40; seed++) { const g = inaug('D', 'standard', seed); setControl(g, false, false); g.capital = 20; E.setBudgetDraft(g, E.draftMeetingDemands(g));
+      for (const id of ['whip_caucus', 'target_swing_senators', 'committee_concessions'] as E.NegotiationId[]) E.negotiate(g, id);
+      let ok = false; for (let k = 0; k < 2 && !ok; k++) { g.capital = Math.max(4, g.capital); ok = E.submitBudget(g).ok; if (!ok) E.advanceTurn(g); } if (ok) passed++; }
+    expect(passed).toBeGreaterThanOrEqual(26); expect(passed).toBeLessThanOrEqual(39);
   });
   it('vote tallies match the outcome and the odds', () => { const g = inaug(); const pv = E.previewBudgetProposal(g, {}); expect(pv.house.passProb * pv.senate.passProb).toBeCloseTo(pv.approvalProbability / 100, 1); });
 });

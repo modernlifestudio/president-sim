@@ -4,7 +4,7 @@ import { loadContent } from '../content/loader';
 import { swingStates } from './elections';
 import { lobby, partyCentre } from './congress';
 import { setStateBudget } from './governor';
-import { b3, BILLS3, inspectBill, introduceBill, ORDERS3, inspectOrder, signOrder, submitBudget, negotiate, setBudgetDraft, activeWars, warLever, peaceOutlook, previewBudgetProposal, scenarioActions, performScenarioAction, OPS_ACTIONS, performOpsAction, previewOpsAction, diplomaticLever, previewDiplomacy, covertOp, previewCovertOp, activePlayerBills } from './build3';
+import { b3, BILLS3, inspectBill, introduceBill, ORDERS3, inspectOrder, signOrder, submitBudget, negotiate, setBudgetDraft, activeWars, warLever, peaceOutlook, previewBudgetProposal, scenarioActions, performScenarioAction, draftMeetingDemands, OPS_ACTIONS, performOpsAction, previewOpsAction, diplomaticLever, previewDiplomacy, covertOp, previewCovertOp, activePlayerBills } from './build3';
 /** Heuristic score of an option's effects for headless playtests. */
 export function scoreEffects(effects: Effect[]): number { let s = 0; for (const e of effects) { const w = e.s === 'approval' ? 3 : e.s === 'scandal' ? -0.6 : e.s === 'integrity' ? 0.6 : e.s === 'gdpGrowth' ? 6 : e.s === 'inflation' ? -6 : e.s === 'unemployment' ? -6 : e.s === 'deficitBn' ? -0.03 : e.s === 'capital' ? 1 : e.s === 'stockIndex' ? 0.005 : e.rel ? 0.1 : e.faction ? 0.15 : 0.3; s += e.v * w; } return s; }
 /** One autopilot decision pass + advance. Same policy for every difficulty, so difficulty separation comes from the rules. */
@@ -37,7 +37,7 @@ export function autoplay(g: GameState, turns: number): GameState { for (let i = 
 export function autoBuild3(g: GameState, pc: number) {
   const s = b3(g); const f = s.fiscal;
   if (f.approvedFy < g.year + 1 && g.month >= 2) {
-    if (!f.draft) { const d = g.economy.deficit > 2200 ? { incomeTax: f.levers.incomeTax + 0.5, defence: f.levers.defence - 10 } : g.economy.unemployment > 6 ? { infrastructure: f.levers.infrastructure + 20 } : {}; setBudgetDraft(g, d); }
+    if (!f.draft) setBudgetDraft(g, draftMeetingDemands(g));
     const pv = previewBudgetProposal(g, f.draft ?? {});
     if (pv.approvalProbability < 55 && g.capital >= 3) { const order = ['whip_caucus', 'bipartisan_compromise', 'target_swing_senators', 'bully_pulpit'] as const; negotiate(g, order[g.turn % order.length]); }
     if ((g.month >= 5 || pv.approvalProbability >= 60) && (g.turn % 2 === 0 || f.shutdownActive || g.month >= 9)) submitBudget(g);
@@ -50,5 +50,5 @@ export function autoBuild3(g: GameState, pc: number) {
   if (g.turn % 4 === 3 && g.capital >= 5) { const rival = g.foreign.filter((x) => !x.ally).sort((a, b) => (s.security.tension[b.id] ?? 0) - (s.security.tension[a.id] ?? 0))[0]; if (rival && (s.security.tension[rival.id] ?? 0) > 55 && previewDiplomacy(g, 'summit', rival.id).allowed) diplomaticLever(g, 'summit', rival.id); else if (rival && previewCovertOp(g, 'spy_mission', rival.id).allowed) covertOp(g, 'spy_mission', rival.id); }
   if (g.turn % 37 === 0 && g.capital >= 6) { const ch = g.foreign.find((x) => x.id === 'russia'); if (ch && previewCovertOp(g, 'cyber_attack', ch.id).allowed) covertOp(g, 'cyber_attack', ch.id); }
   for (const w of activeWars(g)) { if (w.months >= 2 && peaceOutlook(g, w).acceptance >= 45) warLever(g, w.id, 'negotiate_peace'); else if (w.months % 2 === 0) warLever(g, w.id, w.ceasefireTalks < 50 ? 'backchannel_talks' : 'rally_coalition'); else warLever(g, w.id, 'precision_strikes'); if (w.months > 18) warLever(g, w.id, 'unilateral_withdrawal'); }
-  if (s.scenario && !s.scenario.completed && g.capital >= 3) { const acts = scenarioActions(g).filter((a) => a.available); if (acts.length) performScenarioAction(g, acts[g.turn % acts.length].id); }
+  if (s.scenario && !s.scenario.completed && g.capital >= 3) { const F = s.scenario.flags; const acts = scenarioActions(g).filter((a) => a.available && !(F.path === 'purchase' && (a.id === 'gl_call_referendum' || a.id === 'gl_influence'))); if (acts.length) performScenarioAction(g, acts[g.turn % acts.length].id); }
 }
