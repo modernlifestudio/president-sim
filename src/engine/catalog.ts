@@ -6,6 +6,7 @@ export const CATEGORIES: PolicyCategory[] = ['economy', 'security', 'business', 
 // [id, title, category, secondaryTags, position(-1 prog..+1 cons), costBn/yr, revenueBn/yr, effects, pillar, summary, approvalIssues(;)]
 export type BillRow = [string, string, PolicyCategory, PolicyCategory[], number, number, number, string, string, string, string];
 import { BILL_ROWS_4 } from './catalog4';
+import { BILL_ROWS_10 } from './catalog10';
 const BASE_BILL_ROWS: BillRow[] = [
   // Economy & Tax (9)
   ['cb-middle-tax','Middle-Class Tax Relief Act','economy',[],0.25,0,-160,'approval+3 consumerConf+3 gdpGrowth+0.12 inflation+0.1','','Cuts income tax for households earning under $150k.','Deficit hawks object to lost revenue;Seen as pre-election giveaway'],
@@ -68,7 +69,7 @@ const BASE_BILL_ROWS: BillRow[] = [
   ['cb-rail','High-Speed Rail Act','energy',['economy'],-0.4,40,0,'approval+1 gdpGrowth+0.04','','Funds three high-speed rail corridors.','Boondoggle attacks'],
   ['cb-critical-minerals','Critical Minerals Security Act','energy',['security'],0.2,15,0,'manufacturing+1 stability+2 rel.china-3','stability+2','Secures domestic rare-earth supply chains.','Mining opposition'],
 ];
-export const BILL_ROWS: BillRow[] = [...BASE_BILL_ROWS, ...BILL_ROWS_4];
+export const BILL_ROWS: BillRow[] = [...BASE_BILL_ROWS, ...BILL_ROWS_4, ...BILL_ROWS_10];
 // [id, title, category, secondaryTags, position, effects, pillar, legalStrength 0..1, summary, approvalIssues]
 export type OrderRow = [string, string, PolicyCategory, PolicyCategory[], number, string, string, number, string, string];
 import { ORDER_ROWS_5 } from './catalog5';

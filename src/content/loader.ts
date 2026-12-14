@@ -21,11 +21,12 @@ import { CRISES3 } from './crises3';
 import { CHAINS3 } from './chains3';
 import { EV3H } from './events3h.txt';
 import { EV3I } from './events3i.txt';
+import { EV10 } from './events10.txt';
 import { PRESIDENCY_EVENTS } from './presidency.txt';
-const EVENTS: EvT[] = [...V1, ...CRISES2, ...CHAINS2, ...CRISES3, ...CHAINS3, ...parsePipe(EV2A), ...parsePipe(EV2B), ...parsePipe(EV2C), ...parsePipe(EV2D), ...parsePipe(EV3A), ...parsePipe(EV3B), ...parsePipe(EV3C), ...parsePipe(EV3D), ...parsePipe(EV3E), ...parsePipe(EV3F), ...parsePipe(EV3G), ...parsePipe(EV3H), ...parsePipe(EV3I), ...parsePipe(PRESIDENCY_EVENTS)];
+const EVENTS: EvT[] = [...V1, ...CRISES2, ...CHAINS2, ...CRISES3, ...CHAINS3, ...parsePipe(EV2A), ...parsePipe(EV2B), ...parsePipe(EV2C), ...parsePipe(EV2D), ...parsePipe(EV3A), ...parsePipe(EV3B), ...parsePipe(EV3C), ...parsePipe(EV3D), ...parsePipe(EV3E), ...parsePipe(EV3F), ...parsePipe(EV3G), ...parsePipe(EV3H), ...parsePipe(EV3I), ...parsePipe(PRESIDENCY_EVENTS), ...parsePipe(EV10)];
 const BILLS = [...B1, ...BILLS2]; const EOS = [...E1, ...EOS2];
 export const STAT_KEYS: StatKey[] = ['approval','capital','funds','gdpGrowth','inflation','unemployment','deficitBn','consumerConf','businessConf','stockIndex','energyPrice','stability','cyber','intel','partyUnity','integrity','scandal','media','congressRel','housingAfford','manufacturing'];
-export const FOREIGN_IDS = ['china','russia','uk','eu','canada','mexico','india','japan','skorea','mideast','africa','latam'];
+export const FOREIGN_IDS = ['china','russia','uk','eu','canada','mexico','india','japan','skorea','mideast','africa','latam','denmark','nkorea'];
 export const FACTION_IDS = ['progressives','moderates','labor','donors','activists','freedom','establishment','populists','centrists','localists','civic'];
 const SOURCES: EventSource[] = ['Chief of Staff','Cabinet','Intelligence','Congress','Governors','Diplomacy','Scandals','Media','Economy','Lobbyists','Emergencies','Campaign','District','Party Whips'];
 const OFF: Record<string, Office[]> = { P: ['president'], L: ['representative', 'senator'], G: ['governor'], C: ['citizen', 'candidate', 'nominee'], R: ['representative'], S: ['senator'], A: ['citizen','representative','senator','governor','candidate','nominee','president'] };
@@ -36,6 +37,7 @@ export function parseEffects(s: string, where: string, issues: ParseIssue[]): Ef
     const m = /^([a-zA-Z.]+)([+-]\d+(?:\.\d+)?)$/.exec(tok); if (!m) { issues.push({ where, msg: 'bad effect token ' + tok }); continue; }
     const [, k, v] = m; const n = parseFloat(v);
     if (k.startsWith('rel.')) { const id = k.slice(4); if (!FOREIGN_IDS.includes(id)) issues.push({ where, msg: 'unknown foreign actor ' + id }); out.push({ rel: id, v: n }); }
+    else if (k.startsWith('tension.')) { const id = k.slice(8); if (!FOREIGN_IDS.includes(id)) issues.push({ where, msg: 'unknown foreign actor ' + id }); out.push({ tension: id, v: n }); }
     else if (k.startsWith('fac.')) { const id = k.slice(4); if (!FACTION_IDS.includes(id)) issues.push({ where, msg: 'unknown faction ' + id }); out.push({ faction: id, v: n }); }
     else { if (!STAT_KEYS.includes(k as StatKey)) issues.push({ where, msg: 'unknown stat ' + k }); out.push({ s: k as StatKey, v: n }); }
   }
@@ -54,7 +56,7 @@ export function loadContent(): ContentDB {
     if (!SOURCES.includes(source as EventSource)) issues.push({ where: id, msg: 'unknown source ' + source });
     const offs = Array.from(new Set(offices.split(/\s+/).flatMap((o) => OFF[o] ?? (issues.push({ where: id, msg: 'bad office code ' + o }), []))));
     if (options.length < 2) issues.push({ where: id, msg: 'needs at least 2 options' });
-    const ev: GameEvent = { id, category: cat as EventCategory, source: source as EventSource, title, body, offices: offs, weight: id.startsWith('pv-') ? 0 : cat === 'inbox' ? 3 : cat === 'decision' ? 2 : 1, options: options.map(([label, explain, eff, nextId, delay], i) => ({ label, explain, effects: parseEffects(eff, id + '#' + i, issues), next: nextId, delay })), crisis: cat === 'crisis' ? id.split('-').slice(0, 2).join('-') : undefined };
+    const ev: GameEvent = { id, category: cat as EventCategory, source: source as EventSource, title, body, offices: offs, weight: id.startsWith('pv-') ? 0 : id.startsWith('fp-') ? 1 : cat === 'inbox' ? 3 : cat === 'decision' ? 2 : 1, options: options.map(([label, explain, eff, nextId, delay], i) => ({ label, explain, effects: parseEffects(eff, id + '#' + i, issues), next: nextId, delay })), crisis: cat === 'crisis' ? id.split('-').slice(0, 2).join('-') : undefined };
     events[id] = ev; list.push(ev);
   }
   for (const e of list) for (const o of e.options) if (o.next && !events[o.next]) issues.push({ where: e.id, msg: 'broken link to ' + o.next });

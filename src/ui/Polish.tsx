@@ -10,15 +10,15 @@ export function DeltaPills({ deltas, turn }: { deltas?: Record<string, number>; 
   const items = Object.entries(deltas).filter(([, v]) => Math.abs(v) >= 0.1);
   if (!items.length) return null;
   return (<Animated.View style={{ flexDirection: 'row', flexWrap: 'wrap', opacity: a, transform: [{ translateY: a.interpolate({ inputRange: [0, 1], outputRange: [6, 0] }) }] }}>
-    {items.map(([k, v]) => <View key={k} style={{ backgroundColor: good(k, v) ? PALETTE.ok : PALETTE.danger, borderRadius: 12, paddingHorizontal: 9, paddingVertical: 4, margin: 2 }}><Text style={{ color: '#fff', fontWeight: '700', fontSize: 13 }}>{labels[k]} {v > 0 ? '+' : ''}{v}</Text></View>)}
+    {items.map(([k, v]) => <View key={k} style={{ backgroundColor: good(k, v) ? PALETTE.ok : PALETTE.danger, borderRadius: 12, paddingHorizontal: 9, paddingVertical: 4, margin: 2 }}><Text maxFontSizeMultiplier={1.35} style={{ color: '#fff', fontWeight: '700', fontSize: 13 }}>{labels[k]} {v > 0 ? '+' : ''}{v}</Text></View>)}
   </Animated.View>);
 }
 /** Front-page Gazette banner for crises, scandals and election nights. */
 export function Gazette({ text, kind, date }: { text: string; kind: string; date: string }) {
   const tone = kind === 'crisis' || kind === 'scandal' || kind === 'leak' ? PALETTE.danger : kind === 'election' ? PALETTE.battle : PALETTE.gold;
   return (<View style={{ backgroundColor: PALETTE.ivory, borderWidth: 1, borderColor: PALETTE.ink, borderRadius: 4, padding: 10, marginVertical: 6 }}>
-    <View style={{ borderBottomWidth: 2, borderColor: PALETTE.ink, paddingBottom: 4, marginBottom: 6, flexDirection: 'row', justifyContent: 'space-between' }}><Text style={{ fontFamily: 'Georgia', fontSize: 18, fontWeight: '900', color: PALETTE.ink }}>The Capitol Gazette</Text><Text style={{ fontSize: 12, color: PALETTE.inkSoft }}>{date}</Text></View>
-    <Text style={{ color: tone, fontWeight: '900', fontSize: 12, letterSpacing: 1 }}>{kind === 'election' ? 'ELECTION NIGHT' : kind === 'crisis' ? 'BREAKING NEWS' : kind.toUpperCase()}</Text>
-    <Text style={{ fontFamily: 'Georgia', fontSize: 19, fontWeight: '700', color: PALETTE.ink, marginTop: 2 }}>{text}</Text>
+    <View style={{ borderBottomWidth: 2, borderColor: PALETTE.ink, paddingBottom: 4, marginBottom: 6, flexDirection: 'row', justifyContent: 'space-between' }}><Text maxFontSizeMultiplier={1.35} style={{ fontFamily: 'Georgia', fontSize: 18, fontWeight: '900', color: PALETTE.ink }}>The Capitol Gazette</Text><Text maxFontSizeMultiplier={1.35} style={{ fontSize: 12, color: PALETTE.inkSoft }}>{date}</Text></View>
+    <Text maxFontSizeMultiplier={1.35} style={{ color: tone, fontWeight: '900', fontSize: 12, letterSpacing: 1 }}>{kind === 'election' ? 'ELECTION NIGHT' : kind === 'crisis' ? 'BREAKING NEWS' : kind.toUpperCase()}</Text>
+    <Text maxFontSizeMultiplier={1.35} style={{ fontFamily: 'Georgia', fontSize: 19, fontWeight: '700', color: PALETTE.ink, marginTop: 2 }}>{text}</Text>
   </View>);
 }

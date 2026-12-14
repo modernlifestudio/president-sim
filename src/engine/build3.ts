@@ -219,7 +219,7 @@ export function previewBudgetProposal(g: GameState, draft: Partial<FiscalLevers>
   const ctl = controlContext(g); const diff = g.settings.difficulty === 'accessible' ? 5 : g.settings.difficulty === 'hardcore' ? 0 : 0;
   const base = BUDGET_BASE[ctl] + diff; const climate = clamp((g.approval - 50) * 0.25 + (g.partyUnity - 65) * 0.1 + g.congressRel * 0.1, -9, 5);
   const opp = oppositionParty(g); const shift = Math.abs(leverPosition(d, 0) - leverPosition(cur, 0));
-  const scenNow = s.scenario && !s.scenario.completed ? s.scenario.id : null; const pen = { deficit: Math.max(0, deficitD - 40) / 16 * (scenNow === 'debt_crisis' ? 2 : 1), tax: taxHike * 3 * (opp === 'R' ? 1.5 : 1), cuts: cuts * 3.5 * (opp === 'D' ? 1.5 : 1), defence: cur.defence - d.defence > 40 ? 7 : 0, shift: Math.max(0, shift - 0.08) * 38, unity: g.partyUnity < 45 ? 6 : 0 };
+  const scenNow = s.scenario && !s.scenario.completed ? s.scenario.id : null; const pen = { deficit: Math.max(0, deficitD - 40) / 16 * (scenNow === 'debt_crisis' ? TUNE.debtDeficitPen : 1), tax: taxHike * 3 * (opp === 'R' ? 1.5 : 1), cuts: cuts * 3.5 * (opp === 'D' ? 1.5 : 1), defence: cur.defence - d.defence > 40 ? 7 : 0, shift: Math.max(0, shift - 0.08) * 38, unity: g.partyUnity < 45 ? 6 : 0 };
   const thrift = clamp(-deficitD / 40, 0, 3); const negB = negotiationBonus(g); const shutdownPush = s.fiscal.shutdownActive ? Math.min(18, 6 + 3 * s.fiscal.shutdownMonths) : 0; const blocs = budgetBlocs(g, d, deficitD); const blocV = blocs.reduce((a, b) => a + b.v, 0); const fatigue = s.fiscal.fatigue ?? 0;
   const raw = base + climate + thrift + negB + shutdownPush + blocV - fatigue - pen.deficit - pen.tax - pen.cuts - pen.defence - pen.shift - pen.unity;
   const p = clamp(raw, 5, 95) / 100;
@@ -414,6 +414,7 @@ const THEATRE: Record<string, string> = { china: 'Taiwan Strait & South China Se
 function warEligible(f: ForeignActor) { return !f.ally && f.military >= 40; }
 function startWar(g: GameState, f: ForeignActor) {
   const s = b3(g); if (s.security.wars.some((w) => !w.ended && w.enemyId === f.id)) return; const w: War = { id: 'war-' + f.id + '-' + g.turn, enemyId: f.id, theatre: THEATRE[f.id] ?? f.name + ' theater', startTurn: g.turn, months: 0, intensity: 45, morale: 70, exhaustion: 0, casualties: 0, monthlyCasualties: 0, leverage: clamp(50 + (g.deterrence - f.military) * 0.4 + (g.intel - 50) * 0.2, 15, 85), coalition: clamp(30 + g.foreign.filter((x) => x.ally && x.relation > 50).length * 6, 0, 100), ceasefireTalks: 0, costBn: 0 };
+  const sx = secX(g); if ((sx.exercises![f.id] ?? -99) >= g.turn - 12) w.coalition = clamp(w.coalition + 10, 0, 100); if (sx.troops![f.id]) w.leverage = clamp(w.leverage + 6, 0, 100); f.tradeBn = (sx.tradeBase![f.id] ?? f.tradeBn) * 0.05; for (const a of g.foreign) if (NONALIGNED.includes(a.id) && a.id !== f.id) a.relation = clamp(a.relation - 2, -100, 100);
   s.security.wars.push(w); g.economy.stockIndex *= 0.9; g.economy.energyPrice = clamp(g.economy.energyPrice + 18, 20, 200); g.approval = clamp(g.approval + 4, 5, 95); noteDriver(g, 'approval', 'Rally round the flag', 4);
   log(g, 'WAR: conflict with ' + f.name + ' has broken out in the ' + w.theatre + '.'); addHeadline(g, 'crisis', 'WAR: US forces engaged in the ' + w.theatre + '.');
 }
@@ -423,23 +424,30 @@ function stepSecurity(g: GameState) {
   for (const f of g.foreign) { const base = baseTension(f); T[f.id] = clamp((T[f.id] ?? base) + (base - (T[f.id] ?? base)) * 0.04 + (next(g.rng) - 0.5) * 2, 0, 100);
     if (warEligible(f) && !s.security.wars.some((w) => !w.ended && w.enemyId === f.id)) { const t = T[f.id]; if (t >= 96 || (t >= 90 && chance(g.rng, 0.5))) startWar(g, f); } }
   for (const r of s.security.retaliation.filter((x) => x.turn <= g.turn)) { const def = g.cyber / 100; if (!chance(g.rng, def * 0.7)) { g.cyber = clamp(g.cyber - 6, 0, 100); g.economy.shock -= 0.1; noteDriver(g, 'cyber', 'Cyber retaliation', -6); addHeadline(g, 'crisis', 'Cyber retaliation hits US banks and pipelines.'); } }
-  s.security.retaliation = s.security.retaliation.filter((x) => x.turn > g.turn); s.security.covertExposure *= 0.95;
+  s.security.retaliation = s.security.retaliation.filter((x) => x.turn > g.turn); s.security.covertExposure *= 0.95; stepRelations(g); rivalProvocation(g);
   let warCost = 0;
   for (const w of s.security.wars.filter((x) => !x.ended)) { const f = g.foreign.find((x) => x.id === w.enemyId)!; w.months++;
     w.monthlyCasualties = Math.round(w.intensity * (f.military / 100) * 30 * (1.2 - w.leverage / 120)); w.casualties += w.monthlyCasualties; w.exhaustion = clamp(w.exhaustion + 2 + w.intensity / 25 + w.monthlyCasualties / 400, 0, 100);
-    w.leverage = clamp(w.leverage + (g.deterrence - f.military) * 0.03 + (w.coalition - 50) * 0.02 + (g.intel - 55) * 0.02 - (w.exhaustion - 40) * 0.02, 0, 100); w.costBn = 80 + w.intensity * 3; warCost += w.costBn;
+    w.leverage = clamp(w.leverage + (g.deterrence - f.military) * 0.03 + (w.coalition - 50) * 0.02 + (g.intel - 55) * 0.02 - (w.exhaustion - 40) * 0.02, 0, 100); w.leverage = clamp(w.leverage - (f.military / 100) * (w.intensity / 50) * TUNE.enemyPressure * (f.military / Math.max(40, g.deterrence)), 0, 100); w.costBn = 80 + w.intensity * 3; warCost += w.costBn;
     g.economy.inflation = clamp(g.economy.inflation + 0.025 * w.intensity / 50, -2, 15); g.economy.shock -= 0.04 * w.intensity / 50; f.military = clamp(f.military - w.intensity * 0.02, 0, 100);
     const ap = w.months <= 3 ? 0.4 : -(w.exhaustion / 40); g.approval = clamp(g.approval + ap, 5, 95); noteDriver(g, 'approval', w.months <= 3 ? 'Rally round the flag' : 'War weariness', ap);
     if (chance(g.rng, 0.15)) { g.cyber = clamp(g.cyber - 3, 0, 100); } T[f.id] = clamp(Math.max(T[f.id], 80), 0, 100);
-    if (w.leverage >= 88 && chance(g.rng, 0.3)) endWar(g, w, 'victory'); else if (w.exhaustion >= 100 && chance(g.rng, 0.3)) endWar(g, w, 'stalemate'); }
+    if (TUNE.debug) console.log('WAR', w.enemyId, 'm', w.months, 'lev', w.leverage.toFixed(1), 'exh', w.exhaustion.toFixed(1), 'int', w.intensity.toFixed(1), 'coal', w.coalition.toFixed(0), 'det', g.deterrence.toFixed(0));
+    if (w.leverage >= 88 && chance(g.rng, 0.3)) endWar(g, w, 'victory');
+    else if (w.leverage <= TUNE.defeatLeverage && w.months >= 3 && chance(g.rng, 0.35)) endWar(g, w, 'defeat');
+    else if (w.exhaustion >= 85 && g.approval < 40 && w.months >= 6 && chance(g.rng, 0.2)) { addHeadline(g, 'crisis', 'CONGRESS CUTS OFF WAR FUNDING under the War Powers Resolution.'); endWar(g, w, w.leverage >= 45 ? 'concessions' : 'withdrawal'); }
+    else if (w.exhaustion >= 90 && w.leverage < 45 && chance(g.rng, 0.25)) endWar(g, w, 'defeat');
+    else if (w.exhaustion >= 100 && chance(g.rng, 0.3)) endWar(g, w, w.leverage >= 65 ? 'stalemate' : w.leverage >= 40 ? 'concessions' : 'defeat'); }
   const sw = s as B3State & { warOther?: number }; g.budget.other += warCost - (sw.warOther ?? 0); sw.warOther = warCost;
 }
-function endWar(g: GameState, w: War, outcome: 'victory' | 'favorable' | 'stalemate' | 'concessions' | 'withdrawal') {
-  const s = b3(g); w.ended = true; w.outcome = outcome; const f = g.foreign.find((x) => x.id === w.enemyId)!; s.security.tension[f.id] = outcome === 'withdrawal' ? 55 : 45;
-  const A = { victory: [6, 6, 8], favorable: [4, 4, 5], stalemate: [0, 1, 0], concessions: [-3, -2, -4], withdrawal: [-6, -8, -12] }[outcome];
+export type WarOutcome = 'victory' | 'favorable' | 'stalemate' | 'concessions' | 'withdrawal' | 'defeat';
+function endWar(g: GameState, w: War, outcome: WarOutcome) {
+  const s = b3(g); w.ended = true; w.outcome = outcome; const f = g.foreign.find((x) => x.id === w.enemyId)!; s.security.tension[f.id] = outcome === 'defeat' ? 65 : outcome === 'withdrawal' || outcome === 'concessions' ? 58 : 45; const sx = secX(g); f.tradeBn = Math.max(f.tradeBn, (sx.tradeBase![f.id] ?? 0) * 0.5);
+  const A = { victory: [6, 6, 8], favorable: [4, 4, 5], stalemate: [0, 1, 0], concessions: [-3, -2, -4], withdrawal: [-6, -8, -12], defeat: [-12, -12, -20] }[outcome];
   g.approval = clamp(g.approval + A[0], 5, 95); g.stability = clamp(g.stability + A[1], 0, 100); g.deterrence = clamp(g.deterrence + A[2], 0, 100); f.relation = clamp(f.relation + (outcome === 'withdrawal' ? 10 : 15), -100, 100);
   if (outcome === 'withdrawal') for (const a of g.foreign) if (a.ally) a.relation = clamp(a.relation - 10, -100, 100);
-  log(g, 'The war with ' + f.name + ' is over: ' + outcome + '.'); addHeadline(g, outcome === 'victory' || outcome === 'favorable' ? 'windfall' : 'crisis', 'PEACE: war with ' + f.name + ' ends in ' + outcome + '.'); if (outcome === 'victory' || outcome === 'favorable') recordPeak(g, 'war_won');
+  if (outcome === 'defeat') { sx.defeats = (sx.defeats ?? 0) + 1; for (const a of g.foreign) { if (a.ally) a.relation = clamp(a.relation - 12, -100, 100); else if (a.id !== f.id && AXIS.includes(a.id)) s.security.tension[a.id] = clamp((s.security.tension[a.id] ?? 30) + 6, 0, 100); } g.economy.stockIndex *= 0.9; g.scandal = clamp(g.scandal + 6, 0, 100); g.partyUnity = clamp(g.partyUnity - 8, 0, 100); g.capital = Math.max(0, g.capital - 3); noteDriver(g, 'approval', 'Lost the war', -12); addHeadline(g, 'crisis', 'DEFEAT: US forces forced to accept ' + f.name + '’s terms in the ' + w.theatre + '.'); }
+  log(g, 'The war with ' + f.name + ' is over: ' + outcome + '.'); if (outcome !== 'defeat') addHeadline(g, outcome === 'victory' || outcome === 'favorable' ? 'windfall' : 'crisis', 'PEACE: war with ' + f.name + ' ends in ' + outcome + '.'); if (outcome === 'victory' || outcome === 'favorable') recordPeak(g, 'war_won');
 }
 export const WAR_LEVERS: Record<WarLeverId, { label: string; capital: number; text: string }> = {
   precision_strikes: { label: 'Precision Cyber/Drone Strikes', capital: 1, text: 'Low-casualty strikes: leverage up, intensity up a little. Needs Cyber & Intel.' },
@@ -462,6 +470,83 @@ export function warLever(g: GameState, warId: string, id: WarLeverId): { ok: boo
   }
 }
 export function activeWars(g: GameState) { return b3(g).security.wars.filter((w) => !w.ended); }
+
+/* ================================ Build 10: show of force, relations fallout, brink events ================================ */
+export type ForceId = 'naval_patrol' | 'air_patrols' | 'troop_deployment' | 'joint_exercises' | 'missile_test' | 'cyber_warning' | 'targeted_sanctions' | 'arm_partners' | 'stand_down';
+export interface ForceDef { label: string; capital: number; costBn: number; cooldown: number; incident: number; pros: string; cons: string }
+export const FORCE_POSTURE: Record<ForceId, ForceDef> = {
+  naval_patrol: { label: 'Carrier Group Patrol', capital: 1, costBn: 2, cooldown: 2, incident: 0.08, pros: 'Deterrence +3, approval +0.5', cons: 'Tension +12, relations \u22125' },
+  air_patrols: { label: 'Bomber & Air Patrols', capital: 1, costBn: 1, cooldown: 2, incident: 0.15, pros: 'Deterrence +2, cheap and fast', cons: 'Tension +8, relations \u22124; intercepts can go wrong' },
+  troop_deployment: { label: 'Forward Troop Deployment', capital: 2, costBn: 15, cooldown: 3, incident: 0.05, pros: 'Deterrence +6; nearby allies +4; leverage if war comes', cons: 'Tension +14, relations \u22128, $15bn a year while deployed, approval \u22120.5' },
+  joint_exercises: { label: 'Joint Exercises with Allies', capital: 2, costBn: 3, cooldown: 3, incident: 0.04, pros: 'Deterrence +3, every ally +2, bigger coalition if war comes', cons: 'Tension +7, relations \u22123; needs a treaty ally' },
+  missile_test: { label: 'Missile Defense Test', capital: 1, costBn: 2, cooldown: 4, incident: 0, pros: 'Deterrence +4', cons: 'Tension +10, relations \u22125; Europe and neutral nations object; stability \u22121' },
+  cyber_warning: { label: 'Cyber Warning Shot', capital: 1, costBn: 0, cooldown: 3, incident: 0.3, pros: 'Their cyber threat \u22124; no troops at risk', cons: 'Tension +6; 30% chance they hit back at US networks. Needs Cyber 50' },
+  targeted_sanctions: { label: 'Sanctions on Leaders & Elites', capital: 1, costBn: 0, cooldown: 6, incident: 0, pros: 'Their stability \u22123 without hurting US trade', cons: 'Relations \u22126, tension +5' },
+  arm_partners: { label: 'Arm Regional Partners', capital: 2, costBn: 10, cooldown: 6, incident: 0, pros: 'Deterrence +2; frontline partners +5', cons: 'Tension +9, relations \u22126, $10bn' },
+  stand_down: { label: 'Stand Down Forces', capital: 1, costBn: 0, cooldown: 3, incident: 0, pros: 'Tension \u221210, relations +4; brings troops home', cons: 'Deterrence \u22123, approval \u22120.5; hawks call it weakness' },
+};
+const PARTNERS: Record<string, string[]> = { china: ['japan', 'skorea', 'india'], russia: ['eu', 'uk', 'denmark'], nkorea: ['skorea', 'japan'], mideast: ['uk', 'eu'], india: ['japan'], mexico: ['canada'] };
+const AXIS = ['china', 'russia', 'nkorea'];
+const NONALIGNED = ['india', 'mideast', 'africa', 'latam', 'mexico'];
+type SecX = B3State['security'] & { tradeBase?: Record<string, number>; relTier?: Record<string, number>; troops?: Record<string, number>; exercises?: Record<string, number>; defeats?: number };
+export function secX(g: GameState): SecX { const s = b3(g).security as SecX; s.tradeBase ??= {}; if (!s.relTier) { s.relTier = {}; for (const f of g.foreign) s.relTier[f.id] = f.relation <= -70 ? 2 : f.relation <= -40 ? 1 : 0; } s.troops ??= {}; s.exercises ??= {}; for (const f of g.foreign) if (s.tradeBase[f.id] === undefined) s.tradeBase[f.id] = Math.max(f.tradeBn, 0); return s; }
+/** 0 = normal, 1 = hostile (relations at or below \u221240), 2 = ties cut (\u221270 or below). */
+export function relationTier(g: GameState, id: string) { return secX(g).relTier![id] ?? 0; }
+export const TIER_LABEL = ['Normal', 'Hostile', 'Ties cut'];
+export function relationFallout(g: GameState, id: string): string { const t = relationTier(g, id); return t === 2 ? 'Ties cut: embassy closed, trade embargo, tension spikes. Allies and neutral nations are uneasy.' : t === 1 ? 'Hostile: trade is shrinking and tension rises each month. Below \u221270 they cut ties.' : 'Below \u221240 relations turn hostile: trade shrinks and tension rises toward war.'; }
+export function previewForce(g: GameState, id: ForceId, targetId: string) {
+  const d = FORCE_POSTURE[id]; const f = g.foreign.find((x) => x.id === targetId); const s = secX(g); const cd = (s.cooldowns['force:' + id + ':' + targetId] ?? -99) > g.turn; const atWar = activeWars(g).some((w) => w.enemyId === targetId);
+  const T = s.tension[targetId] ?? 0; const incident = Math.round(Math.min(0.6, d.incident * (T >= 75 ? 2 : 1)) * 100);
+  const reason = !f ? 'Unknown country' : g.office !== 'president' ? 'Only the President commands the military' : f.ally ? 'Not against a treaty ally' : atWar && id !== 'stand_down' ? 'Already at war: use the War Room' : g.capital < d.capital ? 'Not enough capital' : cd ? 'Forces still repositioning' : id === 'joint_exercises' && !g.foreign.some((a) => a.ally && a.relation > 40) ? 'Needs a treaty ally' : id === 'cyber_warning' && g.cyber < 50 ? 'Needs Cyber 50 (you have ' + Math.round(g.cyber) + ')' : id === 'troop_deployment' && s.troops![targetId] ? 'Troops already deployed' : id === 'stand_down' && T < 25 && !s.troops![targetId] ? 'Nothing to stand down' : '';
+  return { ...d, id, allowed: !reason, reason, incidentRisk: incident, tension: Math.round(T) };
+}
+export function forceAction(g: GameState, id: ForceId, targetId: string): { ok: boolean; text: string; incident?: boolean } {
+  const pv = previewForce(g, id, targetId); if (!pv.allowed) return { ok: false, text: pv.reason }; const s = secX(g); const f = g.foreign.find((x) => x.id === targetId)!; g.capital -= pv.capital; s.cooldowns['force:' + id + ':' + targetId] = g.turn + pv.cooldown;
+  const T = s.tension; const t = (v: number) => { T[targetId] = clamp((T[targetId] ?? 20) + v, 0, 100); }; const rel = (v: number, who = f) => { who.relation = clamp(who.relation + v, -100, 100); }; const det = (v: number) => { g.deterrence = clamp(g.deterrence + v, 0, 100); };
+  if (pv.costBn && id !== 'troop_deployment') { g.economy.debt += pv.costBn / 1000; }
+  let text = '';
+  switch (id) {
+    case 'naval_patrol': det(3); t(12); rel(-5); g.approval = clamp(g.approval + 0.5, 5, 95); text = 'A carrier strike group sails near ' + f.name + '.'; break;
+    case 'air_patrols': det(2); t(8); rel(-4); text = 'Bombers and fighters fly patrols along ' + f.name + '\u2019s airspace.'; break;
+    case 'troop_deployment': det(6); t(14); rel(-8); s.troops![targetId] = g.turn; g.budget.other += 15; g.approval = clamp(g.approval - 0.5, 5, 95); for (const pid of PARTNERS[targetId] ?? []) { const p = g.foreign.find((x) => x.id === pid); if (p) rel(4, p); } text = 'US troops deploy to the front line facing ' + f.name + '.'; break;
+    case 'joint_exercises': det(3); t(7); rel(-3); s.exercises![targetId] = g.turn; for (const a of g.foreign) if (a.ally) rel(2, a); text = 'Allied forces drill together, a clear message to ' + f.name + '.'; break;
+    case 'missile_test': det(4); t(10 + (f.nuclear ? 4 : 0)); rel(-5); g.stability = clamp(g.stability - 1, 0, 100); for (const x of g.foreign) if (x.id === 'eu' || (NONALIGNED.includes(x.id) && x.id !== targetId)) rel(x.id === 'eu' ? -2 : -1, x); text = 'A successful missile-defense test, aimed squarely at ' + f.name + '.'; break;
+    case 'cyber_warning': f.cyberThreat = clamp(f.cyberThreat - 4, 0, 100); t(6); rel(-3); if (chance(g.rng, 0.3)) s.retaliation.push({ enemyId: targetId, turn: g.turn + 1 }); text = 'US Cyber Command briefly takes down ' + f.name + ' state networks as a warning.'; break;
+    case 'targeted_sanctions': f.stability = clamp(f.stability - 3, 0, 100); rel(-6); t(5); text = 'Asset freezes and travel bans hit ' + f.name + '\u2019s leaders.'; break;
+    case 'arm_partners': det(2); t(9); rel(-6); for (const pid of PARTNERS[targetId] ?? g.foreign.filter((a) => a.ally).map((a) => a.id).slice(0, 2)) { const p = g.foreign.find((x) => x.id === pid); if (p) rel(5, p); } text = 'Weapons packages go to ' + f.name + '\u2019s neighbors.'; break;
+    case 'stand_down': t(-10); det(-3); rel(4); g.approval = clamp(g.approval - 0.5, 5, 95); if (s.troops![targetId]) { delete s.troops![targetId]; g.budget.other -= 15; } text = 'US forces near ' + f.name + ' stand down.'; break;
+  }
+  let incident = false; if (pv.incidentRisk && next(g.rng) < pv.incidentRisk / 100) { incident = true; t(8); rel(-4); addHeadline(g, 'crisis', 'INCIDENT: a ' + (id === 'cyber_warning' ? 'cyber counterstrike' : 'near-collision') + ' with ' + f.name + ' forces raises fears of war.'); text += ' It went wrong: an incident with ' + f.name + ' forces pushed tension higher.'; }
+  log(g, pv.label + ' vs ' + f.name + (incident ? ' (incident)' : '') + '.'); return { ok: true, text, incident };
+}
+function setTier(g: GameState, f: ForeignActor, tier: number) {
+  const s = secX(g); const old = s.relTier![f.id] ?? 0; if (old === tier) return; s.relTier![f.id] = tier; const base = s.tradeBase![f.id] ?? f.tradeBn; const e = g.economy;
+  if (tier > old) { s.tension[f.id] = clamp((s.tension[f.id] ?? 30) + (tier === 2 ? 12 : 8), 0, 100);
+    if (tier === 1) { e.shock -= base / 4000; e.stockIndex *= 1 - base / 40000; noteDriver(g, 'gdpGrowth', 'Hostile relations with ' + f.name, -base / 4000); addHeadline(g, 'crisis', 'Relations with ' + f.name + ' turn hostile; trade is drying up.'); }
+    if (tier === 2) { e.shock -= base / 2000; e.stockIndex *= 1 - base / 12000; e.inflation = clamp(e.inflation + base / 5000, -2, 15); if (f.id === 'russia' || f.id === 'mideast') e.energyPrice = clamp(e.energyPrice + 8, 20, 200); g.approval = clamp(g.approval - TUNE.tierApproval, 5, 95); noteDriver(g, 'approval', f.name + ' cuts ties', -TUNE.tierApproval);
+      for (const a of g.foreign) { if (a.id === f.id) continue; if (a.ally && (s.tradeBase![a.id] ?? 0) > 100 && f.id !== 'nkorea') a.relation = clamp(a.relation - 3, -100, 100); if (AXIS.includes(f.id) && AXIS.includes(a.id)) { a.relation = clamp(a.relation - 4, -100, 100); s.tension[a.id] = clamp((s.tension[a.id] ?? 30) + 4, 0, 100); } if (NONALIGNED.includes(a.id)) a.relation = clamp(a.relation - 2, -100, 100); }
+      addHeadline(g, 'crisis', f.name.toUpperCase() + ' CUTS TIES: embassy closed, trade embargo declared. Markets slide.'); log(g, f.name + ' cut diplomatic ties.'); }
+  } else addHeadline(g, 'windfall', tier === 0 ? 'Relations with ' + f.name + ' are back to normal.' : f.name + ' restores diplomatic ties; the embargo eases.');
+}
+function stepRelations(g: GameState) {
+  const s = secX(g); const wars = activeWars(g);
+  for (const f of g.foreign) { const base = s.tradeBase![f.id] ?? f.tradeBn; const atWar = wars.some((w) => w.enemyId === f.id); const tier = relationTier(g, f.id);
+    const want = f.relation <= -70 ? 2 : f.relation <= -40 ? 1 : 0; const nt = want > tier ? want : (tier === 2 && f.relation > -60) ? 1 : (tier === 1 && f.relation > -30) ? 0 : tier; setTier(g, f, nt);
+    const floor = atWar ? 0.05 : nt === 2 ? 0.1 : nt === 1 ? 0.5 : 1; if (f.tradeBn > base * floor) f.tradeBn = Math.max(base * floor, f.tradeBn * (nt ? 0.97 : 1)); else if (nt === 0 && !atWar && f.tradeBn < base) f.tradeBn = Math.min(base, f.tradeBn * 1.03 + 0.5);
+    if (f.ally && f.relation < 0 && f.id !== 'denmark') { f.ally = false; const p = s.pacts[f.id]; if (p) s.pacts[f.id] = p.filter((x) => x !== 'defence_alliance'); g.deterrence = clamp(g.deterrence - 4, 0, 100); addHeadline(g, 'crisis', f.name + ' walks away from its alliance with the United States.'); log(g, f.name + ' left the alliance.'); }
+    if (!f.ally && !atWar && warEligibleX(f) && (s.tension[f.id] ?? 0) >= 80 && (s.cooldowns['brink:' + f.id] ?? -99) <= g.turn && ['china', 'russia', 'nkorea', 'mideast'].includes(f.id) && !g.inbox.some((x) => x.eventId === 'pv-brink-' + f.id)) { s.cooldowns['brink:' + f.id] = g.turn + 12; g.inbox.push({ eventId: 'pv-brink-' + f.id, arrivedTurn: g.turn }); addHeadline(g, 'crisis', 'ON THE BRINK: the Joint Chiefs warn of imminent war with ' + f.name + '.'); }
+  }
+}
+const PROVOCATIONS: Record<string, string[]> = { china: ['fp-jets-buzz', 'fp-strait-collision', 'fp-balloon', 'fp-journalist', 'fp-spy-ring', 'fp-border-clash'], russia: ['fp-baltic-buildup', 'fp-pipeline-hack', 'fp-sub-sighting', 'fp-grain-blockade', 'fp-arms-race'], nkorea: ['fp-nk-missile', 'fp-ally-troops'], mideast: ['fp-gulf-drone', 'fp-embassy-protest', 'fp-hostage-video'] };
+/** Rivals under strain provoke: tense relations bring flashpoint events, which can lead to the brink and to war. */
+function rivalProvocation(g: GameState) {
+  const s = b3(g); if (g.inbox.length >= 4) return;
+  for (const id of Object.keys(PROVOCATIONS)) { const T = s.security.tension[id] ?? 0; if (T < 62 || activeWars(g).some((w) => w.enemyId === id)) continue; if (!chance(g.rng, (0.04 + (T - 62) / 400) * TUNE.provocation)) continue;
+    const pool = PROVOCATIONS[id].filter((e) => (g.turn - (g.seen[e] ?? -99)) > 12 && !g.inbox.some((x) => x.eventId === e)); if (!pool.length) continue; const e = pool[Math.floor(next(g.rng) * pool.length)]; g.inbox.push({ eventId: e, arrivedTurn: g.turn }); g.seen[e] = g.turn; return; }
+}
+function warEligibleX(f: ForeignActor) { return !f.ally && f.military >= 40; }
+export function warCount(g: GameState) { return { active: activeWars(g).length, fought: b3(g).security.wars.length, defeats: secX(g).defeats ?? 0 }; }
+
 
 /* ================================ Bills & Orders ================================ */
 export type PipelineStage = 'drafting' | 'committee' | 'house_floor' | 'senate_floor' | 'presidents_desk' | 'signed' | 'vetoed' | 'failed';
@@ -588,6 +673,8 @@ export function performOpsAction(g: GameState, id: string): { ok: boolean; text:
 }
 
 /* ================================ Scenario packs ================================ */
+/** Build 10 balance knobs (tuned with scripts/balance-v10.ts). */
+export const TUNE = { enemyPressure: 1.7, defeatLeverage: 25, provocation: 1, tierApproval: 1.5, debtDeficitPen: 2, debug: false };
 export type ScenarioPackId = 'greenland' | 'debt_crisis' | 'pacific_flashpoint';
 export const SCENARIO_PRODUCTS: Record<ScenarioPackId, string> = { greenland: 'com.modernlifestudio.presidentsim.scenario.greenland', debt_crisis: 'com.modernlifestudio.presidentsim.scenario.debtcrisis', pacific_flashpoint: 'com.modernlifestudio.presidentsim.scenario.pacificflashpoint' };
 export const SCENARIO_BUNDLE_PRODUCT = 'com.modernlifestudio.presidentsim.scenarios.bundle';
@@ -677,11 +764,12 @@ function stepScenario(g: GameState) {
     if (!sc.completed && (Number(F.natoStrain) >= 95 || months >= 48)) { sc.completed = true; sc.outcome = Number(F.natoStrain) >= 95 ? 'NATO crisis: the bid collapsed' : 'Time ran out'; } }
   if (sc.id === 'debt_crisis') { const c = Number(F.confidence); const drift = (e.deficit < 2000 ? 1 : -1) + (e.inflation < 4 ? 1 : -1) + (Number(F.fedIndependence) - 60) / 40 - (Number(F.auctionStress) - 40) / 40 + (s.fiscal.shutdownActive ? -3 : 0);
     F.confidence = clamp(c + drift, 0, 100); F.auctionStress = clamp(Number(F.auctionStress) - 1.5 + (c < 30 ? 3 : 0), 0, 100); e.treasury10y = clamp(e.treasury10y + (50 - Number(F.confidence)) * 0.004, 0.3, 14); noteDriver(g, 'interestRate', 'Reserve-currency confidence', (50 - Number(F.confidence)) * 0.004);
-    F.goodMonths = Number(F.confidence) > 70 && e.inflation < 5.5 && e.deficit < 3000 ? Number(F.goodMonths) + 1 : 0;
-    if (Number(F.goodMonths) >= 3) { sc.completed = true; sc.outcome = 'The dollar is safe'; g.approval = clamp(g.approval + 4, 5, 95); e.treasury10y = clamp(e.treasury10y - 0.6, 0.3, 14); recordPeak(g, 'scenario_complete'); } else if (Number(F.confidence) <= 5) { sc.completed = true; sc.outcome = 'Technical default'; g.approval = clamp(g.approval - 10, 5, 95); e.shock -= 1.5; } else if (months >= 36) { sc.completed = true; sc.outcome = 'Crisis contained'; } }
+    if (Number(F.confidence) >= 50) { e.inflation = clamp(e.inflation - 0.12, -2, 15); e.expectedInflation = clamp(e.expectedInflation - 0.1, -2, 15); g.approval = clamp(g.approval + 0.25, 5, 95); noteDriver(g, 'inflation', 'Markets trust the dollar again', -0.12); noteDriver(g, 'approval', 'Steady hand on the dollar', 0.25); }
+    F.goodMonths = Number(F.confidence) > 65 && e.inflation < 6 && e.deficit < 3000 ? Number(F.goodMonths) + 1 : 0;
+    if (Number(F.goodMonths) >= 3) { sc.completed = true; sc.outcome = 'The dollar is safe'; g.approval = clamp(g.approval + 4, 5, 95); e.treasury10y = clamp(e.treasury10y - 0.6, 0.3, 14); recordPeak(g, 'scenario_complete'); } else if (Number(F.confidence) <= 5) { sc.completed = true; sc.outcome = 'Technical default'; g.approval = clamp(g.approval - 10, 5, 95); e.shock -= 1.5; } else if (months >= 36) { sc.completed = true; sc.outcome = 'Crisis contained'; g.approval = clamp(g.approval + 2, 5, 95); recordPeak(g, 'scenario_complete'); } }
   if (sc.id === 'pacific_flashpoint') { const t = s.security.tension.china ?? 50; F.chipShock = clamp(Number(F.chipShock) - (F.onshore ? 2 : 0.5) + (F.blockade ? 0.5 : -3), 0, 100); e.manufacturing = clamp(e.manufacturing - Number(F.chipShock) * 0.004, 35, 65); e.inflation = clamp(e.inflation + Number(F.chipShock) * 0.0008, -2, 15); F.cohesion = clamp(Number(F.cohesion) - 0.5, 0, 100);
     if (F.blockade) { F.blockadeMonths = Number(F.blockadeMonths) + 1; const incident = chance(g.rng, 0.1); s.security.tension.china = clamp(t + 0.5 + (incident ? 8 : 0), 0, 100); if (incident) addHeadline(g, 'crisis', 'INCIDENT: a Chinese patrol and an allied convoy collide near the blockade line.'); if (t < 50 && Number(F.cohesion) > 60) { F.blockade = false; log(g, 'The blockade has been lifted.'); } }
-    const war = s.security.wars.find((w) => w.enemyId === 'china'); if (!F.blockade || (war?.ended && (war.outcome === 'victory' || war.outcome === 'favorable'))) { sc.completed = true; sc.outcome = 'Blockade broken'; recordPeak(g, 'scenario_complete'); } else if (Number(F.blockadeMonths) >= 30 || (war?.ended && war.outcome === 'withdrawal')) { sc.completed = true; sc.outcome = 'The blockade holds'; } }
+    const war = s.security.wars.find((w) => w.enemyId === 'china'); if (!F.blockade || (war?.ended && (war.outcome === 'victory' || war.outcome === 'favorable'))) { sc.completed = true; sc.outcome = 'Blockade broken'; recordPeak(g, 'scenario_complete'); } else if (Number(F.blockadeMonths) >= 30 || (war?.ended && (war.outcome === 'withdrawal' || war.outcome === 'concessions' || war.outcome === 'defeat'))) { sc.completed = true; sc.outcome = 'The blockade holds'; } }
 }
 
 /* ================================ Retention: rate-us & share ================================ */

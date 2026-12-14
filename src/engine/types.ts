@@ -23,7 +23,7 @@ export interface Bill {
 }
 export interface CourtCase { id: string; subject: string; position: number; strength: number; filedTurn: number; resolveTurn: number; kind: 'eo' | 'law'; refId: string; outcome?: 'upheld' | 'struck' }
 export type StatKey = 'approval' | 'capital' | 'funds' | 'gdpGrowth' | 'inflation' | 'unemployment' | 'deficitBn' | 'consumerConf' | 'businessConf' | 'stockIndex' | 'energyPrice' | 'stability' | 'cyber' | 'intel' | 'partyUnity' | 'integrity' | 'scandal' | 'media' | 'congressRel' | 'housingAfford' | 'manufacturing';
-export interface Effect { s?: StatKey; rel?: string; faction?: string; v: number }
+export interface Effect { s?: StatKey; rel?: string; faction?: string; tension?: string; v: number }
 export interface EventOption { label: string; explain: string; effects: Effect[]; next?: string; delay?: number; remember?: string }
 export type EventCategory = 'inbox' | 'decision' | 'crisis' | 'chain';
 export type EventSource = 'Chief of Staff' | 'Cabinet' | 'Intelligence' | 'Congress' | 'Governors' | 'Diplomacy' | 'Scandals' | 'Media' | 'Economy' | 'Lobbyists' | 'Emergencies' | 'Campaign' | 'District' | 'Party Whips';

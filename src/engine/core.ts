@@ -69,6 +69,7 @@ export function applyEffects(g: GameState, effects: Effect[], scale = 1) {
   for (const e of effects) {
     const v = e.v * scale * (e.v < 0 ? h : 1 / Math.sqrt(h));
     if (e.rel) { const f = g.foreign.find((x) => x.id === e.rel); if (f) f.relation = clamp(f.relation + v, -100, 100); continue; }
+    if (e.tension) { const T = (g as GameState & { b3?: { security: { tension: Record<string, number> } } }).b3?.security.tension; if (T) T[e.tension] = clamp((T[e.tension] ?? 30) + e.v * scale, 0, 100); continue; }
     if (e.faction) { const f = g.factions.find((x) => x.id === e.faction); if (f) f.support = clamp(f.support + v, 0, 100); else g.partyUnity = clamp(g.partyUnity + v * 0.3, 0, 100); continue; }
     const ec = g.economy;
     switch (e.s) {

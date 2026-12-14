@@ -100,8 +100,8 @@ describe('Build 9: scenario fixes', () => {
 });
 
 describe('Build 9: release', () => {
-  it('build number is 9 and no copy uses the banned abbreviation', () => {
-    const a = JSON.parse(fs.readFileSync('app.json', 'utf8')).expo; expect(Number(a.ios.buildNumber)).toBe(9);
+  it('build number is at least 9 and no copy uses the banned abbreviation', () => {
+    const a = JSON.parse(fs.readFileSync('app.json', 'utf8')).expo; expect(Number(a.ios.buildNumber)).toBeGreaterThanOrEqual(9);
     const src = fs.readFileSync('src/engine/build3.ts', 'utf8') + fs.readFileSync('src/ui/screens/government.tsx', 'utf8'); expect(/\bAI\b/.test(src)).toBe(false);
   });
 });
