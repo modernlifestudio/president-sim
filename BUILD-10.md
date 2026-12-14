@@ -26,5 +26,9 @@ This build covers Tom's Build 9 playtest feedback (14 Dec 2026).
 - **Text overflow.** Rows wrap the way they will on the phone. Text scales with Dynamic Type up to 1.35×. Tab labels and stat labels are capped at 1.1×.
 - **Screen check.** `scripts/qa-v10.cjs` checks every screen and pop-up at 320, 375 and 430 widths, at 100% and 135% text, mimicking the phone's text layout. Result: 0 issues, 0 console errors.
 
+## Final tuning
+- **Wars.** North Korea, China and Russia now have backers that wear down your position, and long wars add attrition. A reckless player loses or is forced into concessions in every scenario (base: concessions 100, withdrawal 23, defeat 17 per 100 runs). A careful hawk still holds, mostly with stalemates.
+- **Debt Crisis.** Inflation relief and approval gains once markets trust the dollar again, +6 approval for containing the crisis. Smart play re-elected 35%, sloppy and reckless 0%.
+
 ## Numbers
 Balance figures are in `scripts/balance-v10.ts` output; see the release report.
