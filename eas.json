@@ -1,0 +1,30 @@
+{
+  "cli": {
+    "version": ">= 16.0.0",
+    "appVersionSource": "local"
+  },
+  "build": {
+    "production": {
+      "distribution": "store",
+      "credentialsSource": "local",
+      "env": {
+        "CI": "1",
+        "EXPO_PUBLIC_SCENARIO_PREVIEW": "false"
+      },
+      "ios": {
+        "image": "latest"
+      }
+    }
+  },
+  "submit": {
+    "production": {
+      "ios": {
+        "ascAppId": "6846552727",
+        "appleTeamId": "S9T6GF59C6",
+        "ascApiKeyPath": "./credentials/AuthKey_5VAJ24U9FG.p8",
+        "ascApiKeyId": "5VAJ24U9FG",
+        "ascApiKeyIssuerId": "becf87af-3bd2-42c3-9dc6-bdbda9b256b6"
+      }
+    }
+  }
+}
