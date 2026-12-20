@@ -1,0 +1,141 @@
+import { Platform } from 'react-native';
+import type { GameState } from '../engine/types';
+import type { GameCenterDashboardState, GameCenterNative } from '../../modules/game-center';
+
+export const GAME_CENTER_LEADERBOARD_ID = 'presidentsim_end_of_term_approval';
+export const GAME_CENTER_CHALLENGE_ID = 'presidentsim_crisis_term_challenge';
+
+export interface GameCenterAchievementDef {
+  id: string;
+  title: string;
+  points: number;
+  progress: (g: GameState) => number;
+}
+
+/** Seven Game Center achievements mapped to real President Sim triggers (575 points total, max 100 each). */
+export const GAME_CENTER_ACHIEVEMENTS: GameCenterAchievementDef[] = [
+  {
+    id: 'presidentsim_sworn_in',
+    title: 'Sworn In',
+    points: 50,
+    progress: (g) => (g.office === 'president' || g.monthsAsPresident > 0 ? 100 : 0),
+  },
+  {
+    id: 'presidentsim_first_100_days',
+    title: 'First 100 Days',
+    points: 75,
+    progress: (g) => Math.min(100, Math.round((g.monthsAsPresident / 4) * 100)),
+  },
+  {
+    id: 'presidentsim_crisis_manager',
+    title: 'Crisis Manager',
+    points: 100,
+    progress: (g) => (g.stats.crisesResolved >= 1 ? 100 : 0),
+  },
+  {
+    id: 'presidentsim_balanced_books',
+    title: 'Balanced Books',
+    points: 75,
+    progress: (g) => (g.office === 'president' && g.economy.deficit <= 0 ? 100 : 0),
+  },
+  {
+    id: 'presidentsim_steady_approval',
+    title: 'Steady Approval',
+    points: 100,
+    progress: (g) => ((g.office === 'president' && g.approval >= 70) || (g.monthsAsPresident >= 48 && g.approval >= 50) ? 100 : 0),
+  },
+  {
+    id: 'presidentsim_reelected',
+    title: 'Re-elected',
+    points: 75,
+    progress: (g) => (g.termsWonPresident >= 2 ? 100 : 0),
+  },
+  {
+    id: 'presidentsim_two_full_terms',
+    title: 'Two Full Terms',
+    points: 100,
+    progress: (g) => Math.min(100, Math.round((g.monthsAsPresident / 96) * 100)),
+  },
+];
+
+let cachedNative: GameCenterNative | null | undefined;
+function getNative(): GameCenterNative | null {
+  if (Platform.OS !== 'ios') return null;
+  if (cachedNative !== undefined) return cachedNative;
+  try {
+    // eslint-disable-next-line @typescript-eslint/no-require-imports
+    const mod = require('../../modules/game-center') as { GameCenterNativeModule?: GameCenterNative | null };
+    cachedNative = mod.GameCenterNativeModule ?? null;
+  } catch {
+    cachedNative = null;
+  }
+  return cachedNative;
+}
+
+const reportedProgress = new Map<string, number>();
+let lastEndOfTermKey = '';
+
+export function evaluateGameCenterAchievements(g: GameState): { id: string; percent: number }[] {
+  return GAME_CENTER_ACHIEVEMENTS
+    .map((a) => ({ id: a.id, percent: Math.max(0, Math.min(100, a.progress(g))) }))
+    .filter((x) => x.percent > 0);
+}
+
+export function isEndOfTermApprovalEligible(g: GameState): boolean {
+  return g.monthsAsPresident > 0 && (g.monthsAsPresident % 48 === 0 || g.gameOver || g.office === 'retired');
+}
+
+export async function authenticateGameCenter(): Promise<boolean> {
+  const n = getNative();
+  if (!n) return false;
+  try {
+    return await n.authenticate();
+  } catch {
+    return false;
+  }
+}
+
+export function setGameCenterAccessPoint(visible: boolean): void {
+  const n = getNative();
+  if (!n) return;
+  try {
+    n.setAccessPointVisible(visible);
+  } catch {
+    /* ignore */
+  }
+}
+
+export async function openGameCenterDashboard(state: GameCenterDashboardState = 'default'): Promise<boolean> {
+  const n = getNative();
+  if (!n) return false;
+  try {
+    if (!n.isAuthenticated()) {
+      const ok = await n.authenticate();
+      if (!ok) return false;
+    }
+    return await n.showDashboard(state);
+  } catch {
+    return false;
+  }
+}
+
+export async function syncGameCenter(g: GameState): Promise<void> {
+  const n = getNative();
+  if (!n || !n.isAuthenticated()) return;
+  const items = evaluateGameCenterAchievements(g);
+  for (const item of items) {
+    const prev = reportedProgress.get(item.id) ?? 0;
+    if (item.percent > prev) {
+      reportedProgress.set(item.id, item.percent);
+      n.reportAchievement(item.id, item.percent).catch(() => undefined);
+    }
+  }
+  if (isEndOfTermApprovalEligible(g)) {
+    const score = Math.max(0, Math.min(100, Math.round(g.approval)));
+    const key = g.monthsAsPresident + ':' + score + ':' + (g.gameOver ? '1' : '0');
+    if (key !== lastEndOfTermKey) {
+      lastEndOfTermKey = key;
+      n.submitScore(GAME_CENTER_LEADERBOARD_ID, score).catch(() => undefined);
+    }
+  }
+}

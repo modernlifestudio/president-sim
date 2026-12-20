@@ -15,7 +15,7 @@
 	<key>provisioningProfiles</key>
 	<dict>
 		<key>com.modernlifestudio.presidentsim</key>
-		<string>GHA President Sim AppStore iCloud</string>
+		<string>GHA President Sim AppStore GameCenter</string>
 	</dict>
 	<key>uploadSymbols</key>
 	<true/>

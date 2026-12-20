@@ -85,7 +85,7 @@ export function ScenarioSheet({ c }: { c: Ctx }) {
 }
 
 /* ================= Settings & legal ================= */
-export interface SettingsProps { s: E.AppSettings; set: (p: Partial<E.AppSettings>) => void; diff?: string; onRestore: () => void; onReset: () => void; onRate: () => void; onShare?: () => void; onLegal: (d: 'privacy' | 'terms') => void; onContact: () => void; onCopyEmail: () => void; notifNote: string; preview: boolean }
+export interface SettingsProps { s: E.AppSettings; set: (p: Partial<E.AppSettings>) => void; diff?: string; onRestore: () => void; onReset: () => void; onRate: () => void; onShare?: () => void; onLegal: (d: 'privacy' | 'terms') => void; onContact: () => void; onCopyEmail: () => void; onGameCenter?: () => void; notifNote: string; preview: boolean }
 const Toggle = (p: { label: string; sub?: string; v: boolean; set: (v: boolean) => void; testID?: string }) => <View style={{ flexDirection: 'row', alignItems: 'center', paddingVertical: 10, borderBottomWidth: 1, borderColor: K.border, minHeight: 52 }}><View style={{ flex: 1, marginRight: 8 }}><T s={15} b>{p.label}</T>{p.sub ? <T s={12} c={K.sub} mt={1}>{p.sub}</T> : null}</View><Switch testID={p.testID} value={p.v} onValueChange={(v) => { FX.tap(); p.set(v); }} trackColor={{ true: K.accent, false: K.border }} thumbColor="#FFFFFF" /></View>;
 export function SettingsPanel(p: SettingsProps) {
   const s = p.s; const hours = [7, 9, 12, 18, 19, 21];
@@ -96,6 +96,7 @@ export function SettingsPanel(p: SettingsProps) {
     <Section title="Daily briefing reminder" /><Toggle testID="toggle-notif" label="Daily Oval Office Briefing" sub={p.notifNote} v={s.notificationsEnabled} set={(v) => p.set({ notificationsEnabled: v })} />
     {s.notificationsEnabled ? <View style={{ flexDirection: 'row', flexWrap: 'wrap', marginTop: 6 }}>{hours.map((h) => <Pressable key={h} accessibilityRole="button" onPress={() => p.set({ reminderHour: h })} style={{ paddingVertical: 9, paddingHorizontal: 12, margin: 3, borderRadius: 3, borderWidth: 1, borderColor: s.reminderHour === h ? K.ink : K.border, backgroundColor: s.reminderHour === h ? K.ink : K.card, minHeight: 40 }}><Text maxFontSizeMultiplier={1.35} style={{ color: s.reminderHour === h ? K.onInk : K.text, fontWeight: '700' }}>{(h % 12 || 12) + (h < 12 ? ' a.m.' : ' p.m.')}</Text></Pressable>)}</View> : null}
     <Section title="Game" />{p.diff ? <KV k="Difficulty (this presidency)" v={p.diff} /> : null}<KV k="Scenario packs" v={p.preview ? 'TestFlight preview' : 'Store'} />
+    {p.onGameCenter ? <Row><Btn flex small kind="ghost" testID="game-center" label="Game Center" onPress={p.onGameCenter} /></Row> : null}
     <Row><Btn flex small kind="ghost" label="Restore Purchases" onPress={p.onRestore} /><Btn flex small kind="danger" label="Reset save" onPress={p.onReset} /></Row>
     <Section title="Support us" /><Row><Btn flex small testID="rate-us" label="Rate President Sim" onPress={p.onRate} />{p.onShare ? <Btn flex small kind="ink" testID="share-legacy" label="Share Legacy Card" onPress={p.onShare} /> : null}</Row>
     <Section title="Legal & support" /><Row><Btn flex small kind="ghost" testID="privacy" label="Privacy Policy" onPress={() => p.onLegal('privacy')} /><Btn flex small kind="ghost" label="Terms of Use" onPress={() => p.onLegal('terms')} /></Row>
