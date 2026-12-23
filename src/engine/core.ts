@@ -13,6 +13,9 @@ import { initStateGov, stepGovernor } from './governor';
 import { evaluateAchievements } from './achievements';
 import { surprise, addHeadline } from './retention';
 import { stepBuild3, b3 } from './build3';
+import { ensureScenariosRegistered } from './scenarios/library';
+import { stepScenarioExpansion } from './scenarios/engine';
+ensureScenariosRegistered();
 export const SAVE_VERSION = 2;
 export const HARDNESS = { accessible: 0.7, standard: 1, hardcore: 1.4 } as const;
 export const SCENARIOS: Record<GameSettings['scenario'], { title: string; blurb: string; office: Office; year: number; month: number }> = {
@@ -278,7 +281,7 @@ export function advanceTurn(g: GameState): void {
   else { g.capital = clamp(g.capital + clamp((g.approval - 35) / 10, 0, 3) / Math.sqrt(h), 0, 40); g.funds = clamp(g.funds + 0.25 + (g.office === 'nominee' ? 0.5 : 0), 0, 60); }
   g.partyUnity = clamp(g.partyUnity * 0.95 + (g.factions.reduce((a, f) => a + f.support, 0) / g.factions.length) * 0.05, 0, 100);
   const avgI = Object.values(g.playerIdeology).reduce((a, b) => a + b, 0) / ISSUES.length; for (const c of g.coalitions) c.support = clamp(50 - Math.abs(c.lean - avgI) * 30 + (g.approval - 45) * 0.5, 0, 100);
-  stepBuild3(g); stepBuild4(g);
+  stepBuild3(g); stepBuild4(g); stepScenarioExpansion(g);
   drawEvents(g); updateObjectives(g); refreshPolls(g);
   g.history.push({ turn: g.turn, approval: Math.round(g.approval * 10) / 10, gdpGrowth: Math.round(e.gdpGrowth * 100) / 100, inflation: Math.round(e.inflation * 100) / 100, unemployment: Math.round(e.unemployment * 100) / 100, debtToGdp: Math.round(e.debtToGdp * 10) / 10, fedRate: Math.round(e.fedRate * 100) / 100 }); if (g.history.length > 600) g.history.shift();
   if (g.settings.mode === 'crisis' && g.turn >= 24) { g.gameOver = true; g.endReason = 'Crisis Mode complete'; }
