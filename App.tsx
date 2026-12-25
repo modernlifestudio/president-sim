@@ -45,6 +45,8 @@ const SHORT: Partial<Record<E.MetricKey, string>> = { partyUnity: 'Unity', congr
 /** Defaults to false: only the CI input scenario_preview=true (TestFlight) unlocks the packs without purchase. */
 const SCENARIO_PREVIEW = E.scenarioPreviewFrom(process.env.EXPO_PUBLIC_SCENARIO_PREVIEW);
 const APP_VERSION = '1.0.0';
+/** App Store page added to shared legacy cards so a share leads straight to the App Store. */
+const APP_STORE_LINK = 'https://apps.apple.com/app/id6846552727';
 const RATE_KEY = 'potus-rate-store';
 const STATE_LIST = E.STATES.filter((s) => s.code !== 'DC').sort((a, b) => a.name.localeCompare(b.name));
 
@@ -93,7 +95,7 @@ export default function App() {
   const updateSettings = async (p: Partial<E.AppSettings>) => { const n = E.sanitizeSettings({ ...settings, ...p }); setSettings(n); E.saveSettings(asyncStorageAdapter, n);
     if (p.notificationsEnabled !== undefined || p.reminderHour !== undefined) { if (n.notificationsEnabled) { const rt = E.reminderText(gRef.current); const r = await enableDailyReminder(n.reminderHour, rt.title, rt.body); if (r === 'denied') { toast('Notifications are off for President Sim in iOS Settings.'); const m = { ...n, notificationsEnabled: false }; setSettings(m); E.saveSettings(asyncStorageAdapter, m); } else toast(r === 'scheduled' ? 'Daily briefing reminder set for ' + ((n.reminderHour % 12) || 12) + (n.reminderHour < 12 ? ' a.m.' : ' p.m.') + '.' : 'Reminders work in the iOS app.'); } else disableDailyReminder(); } };
   const doBuyPack = async (id: E.ScenarioPackId | 'bundle') => { const r = await E.buyScenarioPack(store, asyncStorageAdapter, id); setEnt(r.ent); if (r.result === 'purchased') setPeek(null); toast(r.result === 'purchased' ? 'Scenario unlocked. Enjoy!' : r.result === 'unavailable' ? 'The App Store is not available right now.' : r.result === 'cancelled' ? 'Purchase canceled.' : 'Purchase could not be completed.'); if (r.result === 'purchased') FX.success(); };
-  const doShare = async () => { const s = gRef.current; if (!s) return; const card = E.legacyShareCard(s); try { await Share.share({ message: card.text, title: card.title }); } catch { toast('Sharing is not available here.'); } };
+  const doShare = async () => { const s = gRef.current; if (!s) return; const card = E.legacyShareCard(s); try { await Share.share({ message: card.text + '\n' + APP_STORE_LINK, title: card.title }); } catch { toast('Sharing is not available here.'); } };
   const doRate = () => openLink('https://apps.apple.com/app/id' + (E.SUPPORT.appStoreId || '6846552727') + '?action=write-review');
   const maybeRate = async () => { const s = gRef.current; if (!s) return; try { const raw = await asyncStorageAdapter.getItem(RATE_KEY); const st: E.RateStore = raw ? JSON.parse(raw) : { promptedVersions: [] }; if (E.shouldPromptRating(s, st, APP_VERSION)) { const n = E.markRatingPrompted(s, st, APP_VERSION); await asyncStorageAdapter.setItem(RATE_KEY, JSON.stringify(n)); setTimeout(() => { requestReview(); }, 1200); } } catch { /* never block play */ } };
   const doContact = () => { Linking.openURL('mailto:' + E.SUPPORT.email + '?subject=' + encodeURIComponent('President Sim support (1.0.0)')).catch(() => toast('Email us at ' + E.SUPPORT.email)); };
