@@ -1,0 +1,912 @@
+{
+  "c3-deb-prep": {
+    "title": "Strategie für die Debattenvorbereitung",
+    "body": "Ihr Team ist sich uneins, wie man sich auf die erste Vorwahldebatte vorbereiten soll.",
+    "options": [
+      {
+        "label": "Jede Nacht Probe-Debatten",
+        "explain": "Die Reflexe schärfen."
+      },
+      {
+        "label": "Politik-Ordner studieren",
+        "explain": "Inhaltliche Substanz."
+      }
+    ]
+  },
+  "c3-deb-zinger": {
+    "title": "Vorbereiteter Seitenhieb",
+    "body": "Texter haben einen scharfen Einzeiler gegen den Favoriten verfasst.",
+    "options": [
+      {
+        "label": "Ihn verwenden",
+        "explain": "In die Höhepunkte kommen."
+      },
+      {
+        "label": "Ihn zurückhalten",
+        "explain": "Präsidial bleiben."
+      }
+    ]
+  },
+  "c3-deb-pile": {
+    "title": "Alle greifen Sie auf der Bühne an",
+    "body": "Als neuer Favorit sind Sie in der Debatte das Ziel aller Rivalen.",
+    "options": [
+      {
+        "label": "Hart zurückschlagen",
+        "explain": "Stärke zeigen."
+      },
+      {
+        "label": "Darüberstehen",
+        "explain": "Gelassenheit des Favoriten."
+      }
+    ]
+  },
+  "c3-deb-moderator": {
+    "title": "Zusammenstoß mit einem Debattenmoderator",
+    "body": "Sie haben die Frage eines Moderators als unfair zurückgewiesen.",
+    "options": [
+      {
+        "label": "Danach nachlegen",
+        "explain": "Die Basis mobilisieren."
+      },
+      {
+        "label": "Darüber hinweggehen",
+        "explain": "Die Geschichte vermeiden."
+      }
+    ]
+  },
+  "c3-deb-skip": {
+    "title": "Eine Debatte auslassen?",
+    "body": "Sie führen deutlich, und Berater sagen, das Auslassen der nächsten Debatte sei ungefährlich.",
+    "options": [
+      {
+        "label": "Sie auslassen",
+        "explain": "Den Vorsprung schützen."
+      },
+      {
+        "label": "Antreten",
+        "explain": "Die Wähler respektieren."
+      }
+    ]
+  },
+  "c3-deb-general": {
+    "title": "Format der Debatte zur Hauptwahl",
+    "body": "Unterhändler feilschen um Debattenregeln und stummgeschaltete Mikrofone.",
+    "options": [
+      {
+        "label": "Stummgeschaltete Mikrofone akzeptieren",
+        "explain": "Geordnete Debatte."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Freien Lauf lassen."
+      }
+    ]
+  },
+  "c3-deb-freeze": {
+    "title": "Aussetzer in der Debatte",
+    "body": "Bei einer Sachfrage sind Sie vor Millionen Zuschauern ins Stocken geraten.",
+    "options": [
+      {
+        "label": "Am nächsten Tag einen detaillierten Plan veröffentlichen",
+        "explain": "Mit Substanz zurückkommen."
+      },
+      {
+        "label": "Darüber scherzen",
+        "explain": "Menschlichkeit zeigen."
+      }
+    ]
+  },
+  "c3-end-senator": {
+    "title": "Unterstützung durch einen Senator",
+    "body": "Ein beliebter Senator bietet an, Sie vor dem ersten Urnengang zu unterstützen.",
+    "options": [
+      {
+        "label": "Annehmen und gemeinsam Wahlkampf machen",
+        "explain": "Rückenwind."
+      },
+      {
+        "label": "Um Aufschub bitten",
+        "explain": "Nicht als Teil des Establishments wirken."
+      }
+    ]
+  },
+  "c3-end-paper": {
+    "title": "Wahlempfehlung einer Zeitung",
+    "body": "Eine einflussreiche Zeitung spricht sich für Ihren Rivalen aus.",
+    "options": [
+      {
+        "label": "Es abtun",
+        "explain": "Zeitungen wählen nicht."
+      },
+      {
+        "label": "Um die nächste Redaktion werben",
+        "explain": "Respekt verdienen."
+      }
+    ]
+  },
+  "c3-end-union": {
+    "title": "Unterstützung einer nationalen Gewerkschaft",
+    "body": "Eine große Gewerkschaft verlangt vor ihrer Unterstützung ein Versprechen zum Handel.",
+    "options": [
+      {
+        "label": "Das Versprechen geben",
+        "explain": "Die Arbeitnehmer gewinnen."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Flexibel bleiben."
+      }
+    ]
+  },
+  "c3-end-celebrity": {
+    "title": "Unterstützung durch einen Prominenten",
+    "body": "Ein weltweit bekannter Popstar bekundet öffentlich seine Unterstützung für Sie.",
+    "options": [
+      {
+        "label": "Ihn bei einer Kundgebung auftreten lassen",
+        "explain": "Energie."
+      },
+      {
+        "label": "Sich still bedanken",
+        "explain": "Ablenkung vermeiden."
+      }
+    ]
+  },
+  "c3-end-rival": {
+    "title": "Unterstützung eines besiegten Rivalen",
+    "body": "Ein ausgeschiedener Rivale will Sie unterstützen, wenn er einen Redeplatz erhält.",
+    "options": [
+      {
+        "label": "Zustimmen",
+        "explain": "Die Partei einen."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Keine Absprachen."
+      }
+    ]
+  },
+  "c3-end-former": {
+    "title": "Rückendeckung eines früheren Präsidenten",
+    "body": "Ein früherer Präsident Ihrer Partei bietet an, für Sie Wahlkampf zu machen.",
+    "options": [
+      {
+        "label": "Begeistert annehmen",
+        "explain": "Strahleffekt."
+      },
+      {
+        "label": "Abstand halten",
+        "explain": "Eigene Marke."
+      }
+    ]
+  },
+  "c3-end-governor": {
+    "title": "Unterstützung eines Gouverneurs aus einem Swing State",
+    "body": "Ein Gouverneur aus einem umkämpften Bundesstaat will Sie unterstützen, wenn Sie ein regionales Projekt befürworten.",
+    "options": [
+      {
+        "label": "Das Projekt befürworten",
+        "explain": "Den Bundesstaat gewinnen."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Kein Kuhhandel."
+      }
+    ]
+  },
+  "c3-rally-pa": {
+    "title": "Kundgebung in Pennsylvania",
+    "body": "Sie können eine große Kundgebung in Pittsburgh oder ein kleines Bürgergespräch in Scranton abhalten.",
+    "options": [
+      {
+        "label": "Große Kundgebung in Pittsburgh",
+        "explain": "Energie."
+      },
+      {
+        "label": "Bürgergespräch in Scranton",
+        "explain": "Nähe."
+      }
+    ]
+  },
+  "c3-rally-mi": {
+    "title": "Wahlkampftour durch Michigan",
+    "body": "Ihr Team diskutiert Detroit gegen die Vororte.",
+    "options": [
+      {
+        "label": "Detroit wählen",
+        "explain": "Wahlbeteiligung."
+      },
+      {
+        "label": "Vororte",
+        "explain": "Überzeugung."
+      }
+    ]
+  },
+  "c3-rally-wi": {
+    "title": "Vorwurf der Missachtung Wisconsins",
+    "body": "Die Lokalpresse sagt, Sie hätten Wisconsin ignoriert.",
+    "options": [
+      {
+        "label": "Drei Auftritte ansetzen",
+        "explain": "Respekt zeigen."
+      },
+      {
+        "label": "Dort stattdessen Werbung schalten",
+        "explain": "Effizient."
+      }
+    ]
+  },
+  "c3-rally-az": {
+    "title": "Grenzbesuch in Arizona",
+    "body": "Ein Besuch an der Grenze würde enorme Aufmerksamkeit bringen.",
+    "options": [
+      {
+        "label": "Die Grenze besuchen",
+        "explain": "Das Thema aufgreifen."
+      },
+      {
+        "label": "Die Vororte von Phoenix besuchen",
+        "explain": "Über Lebenshaltungskosten sprechen."
+      }
+    ]
+  },
+  "c3-rally-ga": {
+    "title": "Besuch einer Kirche in Georgia",
+    "body": "Eine große Kirche in Atlanta lädt Sie zum Sprechen ein.",
+    "options": [
+      {
+        "label": "Annehmen",
+        "explain": "Gläubige Wähler erreichen."
+      },
+      {
+        "label": "Einen Stellvertreter schicken",
+        "explain": "Voller Terminkalender."
+      }
+    ]
+  },
+  "c3-rally-nv": {
+    "title": "Dienstleistungsbeschäftigte in Nevada",
+    "body": "Casinomitarbeiter laden Sie in ein Gewerkschaftshaus ein.",
+    "options": [
+      {
+        "label": "Hingehen",
+        "explain": "Die Beschäftigten zuerst."
+      },
+      {
+        "label": "Absagen",
+        "explain": "Terminkonflikt."
+      }
+    ]
+  },
+  "c3-rally-nc": {
+    "title": "Kundgebung an einer Hochschule in North Carolina",
+    "body": "Eine Universität bietet ihre Arena für eine Jugendkundgebung an.",
+    "options": [
+      {
+        "label": "Sie dort abhalten",
+        "explain": "Junge Wähler mobilisieren."
+      },
+      {
+        "label": "Eine Veranstaltung auf dem Land abhalten",
+        "explain": "Die Anziehungskraft verbreitern."
+      }
+    ]
+  },
+  "c3-rally-crowd": {
+    "title": "Streit um die Teilnehmerzahl",
+    "body": "Medien berichten, Ihre Kundgebung sei halb leer gewesen.",
+    "options": [
+      {
+        "label": "Drohnenaufnahmen veröffentlichen",
+        "explain": "Die Darstellung richtigstellen."
+      },
+      {
+        "label": "Es ignorieren",
+        "explain": "Menschenmengen wählen nicht."
+      }
+    ]
+  },
+  "c3-rally-weather": {
+    "title": "Gewitter über der Kundgebung im Freien",
+    "body": "Ein Gewitter bedroht Ihre Kundgebung im Freien.",
+    "options": [
+      {
+        "label": "Im Regen sprechen",
+        "explain": "Unvergesslicher Moment."
+      },
+      {
+        "label": "Verschieben",
+        "explain": "Sicherheit."
+      }
+    ]
+  },
+  "c3-oppo-file": {
+    "title": "Veröffentlichung von Recherchen über den Gegner",
+    "body": "Ihr Team hat belastendes Material über die geschäftliche Vergangenheit eines Rivalen.",
+    "options": [
+      {
+        "label": "Es durchsickern lassen",
+        "explain": "Politik ist ein Kontaktsport."
+      },
+      {
+        "label": "Es zurückhalten",
+        "explain": "Sauber gewinnen."
+      }
+    ]
+  },
+  "c3-oppo-against": {
+    "title": "Angriff auf Ihre Steuererklärungen",
+    "body": "Ein Rivale lässt Einzelheiten Ihrer früheren Steuererklärungen durchsickern.",
+    "options": [
+      {
+        "label": "Die vollständigen Erklärungen veröffentlichen",
+        "explain": "Transparenz."
+      },
+      {
+        "label": "Sich weigern",
+        "explain": "Privatsphäre."
+      }
+    ]
+  },
+  "c3-oppo-college": {
+    "title": "Foto aus der Studienzeit taucht auf",
+    "body": "Ein peinliches Foto aus Ihrer Studienzeit taucht wieder auf.",
+    "options": [
+      {
+        "label": "Sich aufrichtig entschuldigen",
+        "explain": "Dazu stehen."
+      },
+      {
+        "label": "Es als Schmutzkampagne bezeichnen",
+        "explain": "Kämpfen."
+      }
+    ]
+  },
+  "c3-oppo-vote": {
+    "title": "Alte Abstimmung taucht wieder auf",
+    "body": "Ein Werbespot hebt eine Abstimmung hervor, die Sie vor 15 Jahren abgegeben haben.",
+    "options": [
+      {
+        "label": "Ihre Entwicklung erklären",
+        "explain": "Persönliches Wachstum."
+      },
+      {
+        "label": "Die Quelle angreifen",
+        "explain": "Ablenken."
+      }
+    ]
+  },
+  "c3-oppo-donor": {
+    "title": "Umstrittener Spender",
+    "body": "Ein Spender Ihres Wahlkampfs hat anstößige Äußerungen gemacht.",
+    "options": [
+      {
+        "label": "Das Geld zurückgeben",
+        "explain": "Klarer Schnitt."
+      },
+      {
+        "label": "Es behalten",
+        "explain": "Er ist nur ein Spender."
+      }
+    ]
+  },
+  "c3-oppo-staff": {
+    "title": "Alte Beiträge eines Mitarbeiters",
+    "body": "Anstößige alte Beiträge eines Wahlkampfmitarbeiters tauchen auf.",
+    "options": [
+      {
+        "label": "Ihn entlassen",
+        "explain": "Null Toleranz."
+      },
+      {
+        "label": "Seine Entschuldigung annehmen",
+        "explain": "Wiedergutmachung."
+      }
+    ]
+  },
+  "c3-fund-quarter": {
+    "title": "Schlussspurt zum Quartalsende",
+    "body": "Das Spendenquartal endet in drei Tagen.",
+    "options": [
+      {
+        "label": "E-Mail-Offensive mit dringenden Appellen",
+        "explain": "Das Ziel erreichen."
+      },
+      {
+        "label": "Beständige Appelle",
+        "explain": "Die Spender respektieren."
+      }
+    ]
+  },
+  "c3-fund-super": {
+    "title": "Frage der Abstimmung mit einem Super PAC",
+    "body": "Ein befreundeter Super PAC möchte Werbespots schalten, die Sie rechtlich nicht abstimmen dürfen.",
+    "options": [
+      {
+        "label": "Sich öffentlich davon distanzieren",
+        "explain": "Saubere Hände."
+      },
+      {
+        "label": "Schweigen",
+        "explain": "Hilfe ist Hilfe."
+      }
+    ]
+  },
+  "c3-fund-gala": {
+    "title": "Spendengala in Hollywood",
+    "body": "Prominente bieten eine aufwendige Spendengala in Los Angeles an.",
+    "options": [
+      {
+        "label": "Teilnehmen",
+        "explain": "Viel Geld."
+      },
+      {
+        "label": "Sie auslassen",
+        "explain": "Schlechte Außenwirkung."
+      }
+    ]
+  },
+  "c3-fund-small": {
+    "title": "Meilenstein bei Kleinspenden",
+    "body": "Sie haben eine Million Einzelspender erreicht.",
+    "options": [
+      {
+        "label": "Es feiern",
+        "explain": "Von den Menschen getragen."
+      },
+      {
+        "label": "Still weitermachen",
+        "explain": "Konzentration."
+      }
+    ]
+  },
+  "c3-fund-self": {
+    "title": "Versuchung der Eigenfinanzierung",
+    "body": "Sie könnten Ihrem Wahlkampf 5 Millionen Dollar aus eigenem Vermögen leihen.",
+    "options": [
+      {
+        "label": "Das Darlehen gewähren",
+        "explain": "Konkurrenzfähig bleiben."
+      },
+      {
+        "label": "Sich auf Spender verlassen",
+        "explain": "Breite Unterstützung."
+      }
+    ]
+  },
+  "c3-fund-burn": {
+    "title": "Warnung zur Ausgabenquote",
+    "body": "Ihr Wahlkampf gibt schneller Geld aus, als er einnimmt.",
+    "options": [
+      {
+        "label": "Personal abbauen",
+        "explain": "Disziplin."
+      },
+      {
+        "label": "Weiter ausgeben",
+        "explain": "Jetzt gewinnen."
+      }
+    ]
+  },
+  "c3-oct-surprise": {
+    "title": "Oktoberüberraschung",
+    "body": "Zwei Wochen vor dem Wahltag erscheint eine belastende Geschichte über Ihre Geschäfte.",
+    "options": [
+      {
+        "label": "Eine Pressekonferenz abhalten",
+        "explain": "Sich der Sache stellen."
+      },
+      {
+        "label": "Bei der Botschaft bleiben",
+        "explain": "Sie nicht verstärken."
+      }
+    ]
+  },
+  "c3-oct-leak": {
+    "title": "Gehackte E-Mails veröffentlicht",
+    "body": "Ausländische Hacker haben interne E-Mails Ihres Wahlkampfs veröffentlicht.",
+    "options": [
+      {
+        "label": "Die Einmischung verurteilen",
+        "explain": "Sie zum Thema machen."
+      },
+      {
+        "label": "Auf die Inhalte eingehen",
+        "explain": "Transparenz."
+      }
+    ]
+  },
+  "c3-oct-rival": {
+    "title": "Später Skandal des Rivalen",
+    "body": "Ihr Gegner steckt wenige Tage vor der Wahl in einem Skandal.",
+    "options": [
+      {
+        "label": "Nachlegen",
+        "explain": "Den Sieg perfekt machen."
+      },
+      {
+        "label": "Anständig bleiben",
+        "explain": "Die Wähler urteilen lassen."
+      }
+    ]
+  },
+  "c3-oct-storm": {
+    "title": "Hurrikan vor dem Wahltag",
+    "body": "Wenige Tage vor der Wahl trifft ein Hurrikan einen umkämpften Bundesstaat.",
+    "options": [
+      {
+        "label": "Den Wahlkampf aussetzen und helfen",
+        "explain": "Führungsstärke."
+      },
+      {
+        "label": "Anderswo weiter Wahlkampf machen",
+        "explain": "Die Zeit ist knapp."
+      }
+    ]
+  },
+  "c3-oct-econ": {
+    "title": "Börseneinbruch im Oktober",
+    "body": "Eine Woche vor der Wahl stürzen die Märkte ab.",
+    "options": [
+      {
+        "label": "Einen besonnenen Wirtschaftsplan vorlegen",
+        "explain": "Beständigkeit."
+      },
+      {
+        "label": "Den Amtsinhabern die Schuld geben",
+        "explain": "Wandel."
+      }
+    ]
+  },
+  "c3-prim-iowa": {
+    "title": "Strategie für die Caucuses in Iowa",
+    "body": "Ihr Team diskutiert, ob man voll auf Iowa setzen soll.",
+    "options": [
+      {
+        "label": "Voll darauf setzen",
+        "explain": "Früh Rückenwind gewinnen."
+      },
+      {
+        "label": "Direkt nach New Hampshire gehen",
+        "explain": "Andere Stärken."
+      }
+    ]
+  },
+  "c3-prim-nh": {
+    "title": "Tour durch die Diners in New Hampshire",
+    "body": "Die Wähler erwarten Sie in jedem Diner und jedem Veteranenverein.",
+    "options": [
+      {
+        "label": "40 Stationen absolvieren",
+        "explain": "Wahlkampf von Tür zu Tür."
+      },
+      {
+        "label": "Sich auf das Fernsehen verlassen",
+        "explain": "Effizient."
+      }
+    ]
+  },
+  "c3-prim-sc": {
+    "title": "Kirchentour in South Carolina",
+    "body": "Schwarze Wähler in South Carolina werden über die Vorwahl entscheiden.",
+    "options": [
+      {
+        "label": "Eine Woche dort verbringen",
+        "explain": "Die Stimmen verdienen."
+      },
+      {
+        "label": "Stellvertreter schicken",
+        "explain": "Überlastet."
+      }
+    ]
+  },
+  "c3-prim-super": {
+    "title": "Ausgaben am Super Tuesday",
+    "body": "Sie können viel Geld in Texas oder in Kalifornien ausgeben.",
+    "options": [
+      {
+        "label": "Texas wählen",
+        "explain": "Delegierte gewinnen."
+      },
+      {
+        "label": "Kalifornien",
+        "explain": "Der größte Preis."
+      }
+    ]
+  },
+  "c3-prim-drop": {
+    "title": "Ein Rivale steigt aus",
+    "body": "Ein Rivale gibt auf, und seine Anhänger sind umworben.",
+    "options": [
+      {
+        "label": "Sein Kernthema übernehmen",
+        "explain": "Seine Wähler gewinnen."
+      },
+      {
+        "label": "Direkt um ihre Unterstützung bitten",
+        "explain": "Persönliche Note."
+      }
+    ]
+  },
+  "c3-prim-brokered": {
+    "title": "Gerüchte über einen offenen Parteitag",
+    "body": "Parteigranden tuscheln über einen Parteitag ohne feststehenden Kandidaten.",
+    "options": [
+      {
+        "label": "Um Superdelegierte werben",
+        "explain": "Spiel der Insider."
+      },
+      {
+        "label": "Die Basis mobilisieren",
+        "explain": "Energie des Außenseiters."
+      }
+    ]
+  },
+  "c3-prim-concede": {
+    "title": "Deutliche Niederlage in einem Vorwahlstaat",
+    "body": "In einem Bundesstaat, den Sie zu gewinnen hofften, wurden Sie Vierter.",
+    "options": [
+      {
+        "label": "Den Wahlkampf umkrempeln",
+        "explain": "Wandel signalisieren."
+      },
+      {
+        "label": "Den Kurs halten",
+        "explain": "Auf lange Sicht spielen."
+      }
+    ]
+  },
+  "c3-conv-speech": {
+    "title": "Dankesrede auf dem Parteitag",
+    "body": "Texter bieten eine optimistische oder eine kämpferische Rede an.",
+    "options": [
+      {
+        "label": "Optimistische Vision",
+        "explain": "Begeistern."
+      },
+      {
+        "label": "Kämpferische Rede",
+        "explain": "Die Truppen sammeln."
+      }
+    ]
+  },
+  "c3-conv-vp": {
+    "title": "Wahl eines Vizepräsidentschaftskandidaten",
+    "body": "Auf Ihrer Auswahlliste stehen ein Gouverneur aus einem Swing State und ein progressiver Senator.",
+    "options": [
+      {
+        "label": "Der Gouverneur",
+        "explain": "Die Wahlkarte gewinnen."
+      },
+      {
+        "label": "Der Senator",
+        "explain": "Die Basis begeistern."
+      }
+    ]
+  },
+  "c3-conv-platform": {
+    "title": "Streit um das Wahlprogramm",
+    "body": "Aktivisten drängen auf einen Programmpunkt, den Sie für zu extrem halten.",
+    "options": [
+      {
+        "label": "Ihn annehmen",
+        "explain": "Einigkeit."
+      },
+      {
+        "label": "Ihn abschwächen",
+        "explain": "Wählbarkeit."
+      }
+    ]
+  },
+  "c3-conv-protest": {
+    "title": "Proteste vor dem Parteitag",
+    "body": "Tausende protestieren vor Ihrer Parteitagshalle.",
+    "options": [
+      {
+        "label": "Eine Delegation empfangen",
+        "explain": "Zuhören."
+      },
+      {
+        "label": "Sie ignorieren",
+        "explain": "Bei der Botschaft bleiben."
+      }
+    ]
+  },
+  "c3-gen-ad": {
+    "title": "Werbespot zum Wahlkampfabschluss",
+    "body": "Ihr letzter Werbespot kann positiv sein oder den Kontrast betonen.",
+    "options": [
+      {
+        "label": "Positives Schlussplädoyer",
+        "explain": "Hoffnung."
+      },
+      {
+        "label": "Scharfer Kontrast",
+        "explain": "Angst vor der Alternative."
+      }
+    ]
+  },
+  "c3-gen-mail": {
+    "title": "Frühe Briefwahlstimmen sichern",
+    "body": "Ihr Team möchte frühe Stimmen per Briefwahl sichern.",
+    "options": [
+      {
+        "label": "Kräftig dafür werben",
+        "explain": "Stimmen früh sichern."
+      },
+      {
+        "label": "Sich auf die Wahlbeteiligung am Wahltag konzentrieren",
+        "explain": "Traditionell."
+      }
+    ]
+  },
+  "c3-gen-swing": {
+    "title": "Wahl des Swing States für die letzte Woche",
+    "body": "Sie können das letzte Wochenende in Pennsylvania verbringen oder drei Bundesstaaten aufteilen.",
+    "options": [
+      {
+        "label": "Voll auf Pennsylvania setzen",
+        "explain": "Der Schlüsselstaat."
+      },
+      {
+        "label": "Drei Bundesstaaten aufteilen",
+        "explain": "Das Risiko streuen."
+      }
+    ]
+  },
+  "c3-gen-poll": {
+    "title": "Umfrage zeigt Gleichstand",
+    "body": "Die letzte landesweite Umfrage zeigt ein Kopf-an-Kopf-Rennen.",
+    "options": [
+      {
+        "label": "Mit der Dringlichkeit Spenden sammeln",
+        "explain": "Mobilisieren."
+      },
+      {
+        "label": "Zuversicht ausstrahlen",
+        "explain": "Rückenwind."
+      }
+    ]
+  },
+  "c3-gen-night": {
+    "title": "Rede am Wahlabend",
+    "body": "Um Mitternacht ist das Ergebnis noch völlig offen.",
+    "options": [
+      {
+        "label": "Zu Geduld aufrufen und jede Stimme zählen lassen",
+        "explain": "Demokratie."
+      },
+      {
+        "label": "Rückenwind verkünden",
+        "explain": "Die Erzählung prägen."
+      }
+    ]
+  },
+  "c3-gen-recount": {
+    "title": "Neuauszählung in einem knappen Bundesstaat",
+    "body": "Ein wichtiger Bundesstaat liegt innerhalb der Spanne für eine automatische Neuauszählung.",
+    "options": [
+      {
+        "label": "Das Verfahren gelassen akzeptieren",
+        "explain": "Der Auszählung vertrauen."
+      },
+      {
+        "label": "Anwälte in großer Zahl schicken",
+        "explain": "Jede Stimme schützen."
+      }
+    ]
+  },
+  "c3-cit-volunteer": {
+    "title": "Ehrenamt im Wahlkampf",
+    "body": "Ein lokaler Kandidat braucht Freiwillige.",
+    "options": [
+      {
+        "label": "Jedes Wochenende an Haustüren klopfen",
+        "explain": "Das Handwerk lernen."
+      },
+      {
+        "label": "Stattdessen spenden",
+        "explain": "Die Zeit ist knapp."
+      }
+    ]
+  },
+  "c3-cit-board": {
+    "title": "Kandidatur für den Schulausschuss",
+    "body": "Nachbarn drängen Sie, für den Schulausschuss zu kandidieren.",
+    "options": [
+      {
+        "label": "Kandidieren",
+        "explain": "Erster Schritt."
+      },
+      {
+        "label": "Auf ein größeres Rennen warten",
+        "explain": "Geduld."
+      }
+    ]
+  },
+  "c3-cit-letter": {
+    "title": "Leserbrief",
+    "body": "Ihr Leserbrief zu lokalen Steuern wird veröffentlicht und löst eine Debatte aus.",
+    "options": [
+      {
+        "label": "Eine Fortsetzung schreiben",
+        "explain": "Eine eigene Stimme entwickeln."
+      },
+      {
+        "label": "Es ruhen lassen",
+        "explain": "Kontroversen vermeiden."
+      }
+    ]
+  },
+  "c3-cit-network": {
+    "title": "Einladung zum Parteidinner",
+    "body": "Die Kreispartei lädt Sie zu ihrem jährlichen Dinner ein.",
+    "options": [
+      {
+        "label": "Hingehen und Kontakte knüpfen",
+        "explain": "Netzwerken."
+      },
+      {
+        "label": "Es auslassen",
+        "explain": "Noch nicht."
+      }
+    ]
+  },
+  "c3-cit-cause": {
+    "title": "Lokales Anliegen",
+    "body": "Eine örtliche Fabrik verschmutzt einen Bach.",
+    "options": [
+      {
+        "label": "Eine öffentliche Kampagne anführen",
+        "explain": "Eine Anhängerschaft aufbauen."
+      },
+      {
+        "label": "Still mit den Behörden zusammenarbeiten",
+        "explain": "Ergebnisse."
+      }
+    ]
+  },
+  "c3-cit-mentor": {
+    "title": "Politischer Mentor",
+    "body": "Ein pensionierter Kongressabgeordneter bietet an, Sie zu fördern.",
+    "options": [
+      {
+        "label": "Annehmen",
+        "explain": "Erfahrung."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Ihr eigener Weg."
+      }
+    ]
+  },
+  "c3-cit-filing": {
+    "title": "Frist für die Kandidatur",
+    "body": "Die Frist zur Anmeldung für die Wahl zum Repräsentantenhaus endet am Freitag.",
+    "options": [
+      {
+        "label": "Jetzt antreten",
+        "explain": "Den Moment nutzen."
+      },
+      {
+        "label": "Zwei Jahre warten",
+        "explain": "Mehr Unterstützung aufbauen."
+      }
+    ]
+  },
+  "c3-cit-launch": {
+    "title": "Ort für den Wahlkampfauftakt",
+    "body": "Sie können den Wahlkampf an Ihrer alten Highschool oder vor einem Werkstor eröffnen.",
+    "options": [
+      {
+        "label": "Highschool",
+        "explain": "Heimatliche Wurzeln."
+      },
+      {
+        "label": "Werkstor",
+        "explain": "Botschaft für die Arbeiterklasse."
+      }
+    ]
+  }
+}

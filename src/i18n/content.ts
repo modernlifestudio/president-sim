@@ -69,6 +69,9 @@ import deEventsEvents2b from './locales/de/content/events/events2b.json';
 import deEventsEvents2d from './locales/de/content/events/events2d.json';
 import deEventsEvents3a from './locales/de/content/events/events3a.json';
 import deEventsEvents3b from './locales/de/content/events/events3b.json';
+import deEventsEvents3c from './locales/de/content/events/events3c.json';
+import deEventsEvents3d from './locales/de/content/events/events3d.json';
+import deEventsEvents3e from './locales/de/content/events/events3e.json';
 
 export type ContentBucket = 'events' | 'scenarios' | 'bills' | 'orders' | 'achievements' | 'catalog';
 export type ContentOverlay = Record<string, unknown>;
@@ -90,7 +93,7 @@ function mergeEventChunks(...chunks: unknown[]): Record<string, EventOverlay> {
 }
 
 // Chunked event overlays merged over the base events.json of each locale. Missing ids fall back to English.
-OVERLAYS.de.events = mergeEventChunks(deEvents, deEventsLibrary, deEventsPresidencyAnd10, deEventsCrises2, deEventsChains2, deEventsCrises3, deEventsChains3, deEventsEvents2a, deEventsEvents2c, deEventsEvents2b, deEventsEvents2d, deEventsEvents3a, deEventsEvents3b);
+OVERLAYS.de.events = mergeEventChunks(deEvents, deEventsLibrary, deEventsPresidencyAnd10, deEventsCrises2, deEventsChains2, deEventsCrises3, deEventsChains3, deEventsEvents2a, deEventsEvents2c, deEventsEvents2b, deEventsEvents2d, deEventsEvents3a, deEventsEvents3b, deEventsEvents3c, deEventsEvents3d, deEventsEvents3e);
 
 /** Event ids that have a text overlay in the given locale (used by coverage tests). */
 export function eventOverlayIds(locale: Locale): string[] {
