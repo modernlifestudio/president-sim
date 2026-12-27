@@ -1,0 +1,1598 @@
+{
+  "q3-l-shutdown-pay": {
+    "title": "Bezahlung während eines Regierungsstillstands",
+    "body": "Bundesbedienstete erhalten keinen Lohn, während die Mitglieder des Kongresses weiter bezahlt werden.",
+    "options": [
+      {
+        "label": "Ihr Gehalt spenden",
+        "explain": "Solidarität."
+      },
+      {
+        "label": "Es behalten",
+        "explain": "Rechnungen müssen bezahlt werden."
+      }
+    ]
+  },
+  "q3-l-codel-junket": {
+    "title": "Kritik an einer Vergnügungsreise",
+    "body": "Eine Watchdog-Organisation nennt Ihre Auslandsreise eine Vergnügungsreise.",
+    "options": [
+      {
+        "label": "Ihren Reiseplan veröffentlichen",
+        "explain": "Transparenz."
+      },
+      {
+        "label": "Die Reise verteidigen",
+        "explain": "Informationsreise."
+      }
+    ]
+  },
+  "q3-l-bipart-caucus": {
+    "title": "Parteiübergreifendes Baseballspiel",
+    "body": "Sie sind eingeladen, beim Baseballspiel des Kongresses mitzuspielen.",
+    "options": [
+      {
+        "label": "Mitspielen",
+        "explain": "Kameradschaft."
+      },
+      {
+        "label": "Von der Tribüne aus anfeuern",
+        "explain": "Zuschauen."
+      }
+    ]
+  },
+  "q3-l-farm-bill": {
+    "title": "Änderung am Agrargesetz",
+    "body": "Sie können eine Regelung für Sonderkulturen hinzufügen.",
+    "options": [
+      {
+        "label": "Sie hinzufügen",
+        "explain": "Lokalen Erzeugern helfen."
+      },
+      {
+        "label": "Es so lassen",
+        "explain": "Komplikationen vermeiden."
+      }
+    ]
+  },
+  "q3-l-infra-earmark": {
+    "title": "Zweckgebundene Mittel für den Nahverkehr",
+    "body": "Befürworter des Nahverkehrs wollen die Finanzierung einer Schnellbuslinie.",
+    "options": [
+      {
+        "label": "Sie beantragen",
+        "explain": "Moderner Nahverkehr."
+      },
+      {
+        "label": "Ein Autobahnprojekt beantragen",
+        "explain": "Autofahrer zuerst."
+      }
+    ]
+  },
+  "q3-l-ndaa": {
+    "title": "Abstimmung über das Verteidigungsgesetz",
+    "body": "Das jährliche Verteidigungsgesetz enthält eine umstrittene gesellschaftspolitische Bestimmung.",
+    "options": [
+      {
+        "label": "Mit Ja stimmen",
+        "explain": "Die Truppen finanzieren."
+      },
+      {
+        "label": "Mit Nein stimmen",
+        "explain": "Den Zusatz ablehnen."
+      }
+    ]
+  },
+  "q3-l-aid-vote": {
+    "title": "Abstimmung über Auslandshilfe",
+    "body": "Ein Paket zur Auslandshilfe spaltet Ihre Partei.",
+    "options": [
+      {
+        "label": "Mit Ja stimmen",
+        "explain": "Globale Führungsrolle."
+      },
+      {
+        "label": "Mit Nein stimmen",
+        "explain": "Amerika zuerst."
+      }
+    ]
+  },
+  "q3-l-censure": {
+    "title": "Rügeantrag",
+    "body": "Das Repräsentantenhaus erwägt, einen Kollegen wegen aufhetzender Äußerungen zu rügen.",
+    "options": [
+      {
+        "label": "Für die Rüge stimmen",
+        "explain": "Maßstäbe."
+      },
+      {
+        "label": "Mit Nein stimmen",
+        "explain": "Meinungsfreiheit."
+      }
+    ]
+  },
+  "q3-l-expel": {
+    "title": "Abstimmung über einen Ausschluss",
+    "body": "Ein wegen Betrugs angeklagter Kollege steht vor einer Abstimmung über seinen Ausschluss.",
+    "options": [
+      {
+        "label": "Für den Ausschluss stimmen",
+        "explain": "Aufräumen."
+      },
+      {
+        "label": "Auf die Verurteilung warten",
+        "explain": "Rechtsstaatliches Verfahren."
+      }
+    ]
+  },
+  "q3-l-statue": {
+    "title": "Austausch einer Statue im Kapitol",
+    "body": "Ihr Bundesstaat will seine Statue im Kapitol ersetzen.",
+    "options": [
+      {
+        "label": "Sich für die neue Statue einsetzen",
+        "explain": "Moderner Held."
+      },
+      {
+        "label": "Sich heraushalten",
+        "explain": "Entscheidung des Bundesstaates."
+      }
+    ]
+  },
+  "q3-l-ethics-complaint": {
+    "title": "Ethikbeschwerde eingereicht",
+    "body": "Ein Aktivist reicht eine Ethikbeschwerde gegen Sie ein.",
+    "options": [
+      {
+        "label": "Vollständig kooperieren",
+        "explain": "Nichts zu verbergen."
+      },
+      {
+        "label": "Sie als parteipolitisch bezeichnen",
+        "explain": "Kämpfen."
+      }
+    ]
+  },
+  "q3-l-lobbyist-friend": {
+    "title": "Mitbewohner ist Lobbyist",
+    "body": "Reporter enthüllen, dass Sie bei einem Lobbyisten zur Miete wohnen.",
+    "options": [
+      {
+        "label": "Ausziehen",
+        "explain": "Interessenkonflikte vermeiden."
+      },
+      {
+        "label": "Marktübliche Miete zahlen und offenlegen",
+        "explain": "Transparenz."
+      }
+    ]
+  },
+  "q3-l-hearing-absent": {
+    "title": "Versäumte Anhörung",
+    "body": "Sie haben eine wichtige Anhörung wegen einer Spendenveranstaltung verpasst.",
+    "options": [
+      {
+        "label": "Sich entschuldigen",
+        "explain": "Prioritäten."
+      },
+      {
+        "label": "Den Terminplan erklären",
+        "explain": "Viel beschäftigt."
+      }
+    ]
+  },
+  "q3-l-bill-viral": {
+    "title": "Ihr Gesetzentwurf ist online im Trend",
+    "body": "Ein von Ihnen verfasster Gesetzentwurf ist bei jungen Wählern im Trend.",
+    "options": [
+      {
+        "label": "Eine Fragerunde in den sozialen Medien machen",
+        "explain": "Ins Gespräch kommen."
+      },
+      {
+        "label": "Es laufen lassen",
+        "explain": "Von selbst entstanden."
+      }
+    ]
+  },
+  "q3-l-dc-office": {
+    "title": "Losverfahren um Büros im Kapitol",
+    "body": "Sie gewinnen bei der Verlosung ein besseres Büro.",
+    "options": [
+      {
+        "label": "Die große Suite nehmen",
+        "explain": "Platz für Mitarbeiter."
+      },
+      {
+        "label": "Sie einem dienstälteren Kollegen überlassen",
+        "explain": "Wohlwollen."
+      }
+    ]
+  },
+  "q3-l-mentor-junior": {
+    "title": "Betreuung eines Neulings",
+    "body": "Ein neues Mitglied bittet Sie um Rat.",
+    "options": [
+      {
+        "label": "Es betreuen",
+        "explain": "Verbündete gewinnen."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Zu beschäftigt."
+      }
+    ]
+  },
+  "q3-l-whip-team": {
+    "title": "Beitritt zum Team der Einpeitscher",
+    "body": "Der Einpeitscher bietet Ihnen einen Posten als stellvertretender Einpeitscher an.",
+    "options": [
+      {
+        "label": "Annehmen",
+        "explain": "Einfluss im inneren Zirkel."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Unabhängige Stimme."
+      }
+    ]
+  },
+  "q3-l-retire-rumor": {
+    "title": "Gerüchte über einen Rückzug",
+    "body": "Es kursieren Gerüchte, dass Sie sich zurückziehen werden.",
+    "options": [
+      {
+        "label": "Die Wiederwahl ankündigen",
+        "explain": "Spekulationen beenden."
+      },
+      {
+        "label": "Sich bedeckt halten",
+        "explain": "Optionen offenhalten."
+      }
+    ]
+  },
+  "q3-l-redistricted": {
+    "title": "Mit einem Kollegen zusammengelegt",
+    "body": "Neue Wahlkreiskarten legen Sie in denselben Wahlkreis wie einen Kollegen.",
+    "options": [
+      {
+        "label": "Trotzdem antreten",
+        "explain": "Um Ihren Sitz kämpfen."
+      },
+      {
+        "label": "In den neuen offenen Wahlkreis wechseln",
+        "explain": "Einen Zusammenstoß vermeiden."
+      }
+    ]
+  },
+  "q3-l-endorse-gov": {
+    "title": "Unterstützung in der Gouverneurswahl",
+    "body": "Die Vorwahl Ihrer Partei für das Amt des Gouverneurs ist hitzig.",
+    "options": [
+      {
+        "label": "Den Favoriten unterstützen",
+        "explain": "Einigkeit."
+      },
+      {
+        "label": "Neutral bleiben",
+        "explain": "Keine Feinde machen."
+      }
+    ]
+  },
+  "q3-s-filibuster-reform": {
+    "title": "Reform des Filibusters durch Dauerrede",
+    "body": "Reformer schlagen vor, das Filibuster durch Dauerrede wieder einzuführen.",
+    "options": [
+      {
+        "label": "Es unterstützen",
+        "explain": "Sie zum Reden zwingen."
+      },
+      {
+        "label": "Es ablehnen",
+        "explain": "Hergebrachte Ordnung."
+      }
+    ]
+  },
+  "q3-s-cabinet-hold": {
+    "title": "Pauschale Blockade von Beförderungen",
+    "body": "Ein Kollege blockiert militärische Beförderungen wegen eines politischen Streits.",
+    "options": [
+      {
+        "label": "Die Blockaden verurteilen",
+        "explain": "Die Truppen unterstützen."
+      },
+      {
+        "label": "Schweigen",
+        "explain": "Kollegiale Rücksicht unter Senatoren."
+      }
+    ]
+  },
+  "q3-s-appropriations": {
+    "title": "Vorsitzender eines Haushaltsunterausschusses",
+    "body": "Sie führen den Vorsitz in einem wichtigen Unterausschuss für Haushaltsbewilligungen.",
+    "options": [
+      {
+        "label": "Prioritäten des eigenen Bundesstaates finanzieren",
+        "explain": "Liefern."
+      },
+      {
+        "label": "Verschwendung kürzen",
+        "explain": "Sparsamkeit im Haushalt."
+      }
+    ]
+  },
+  "q3-s-banking": {
+    "title": "Anhörung im Bankenausschuss",
+    "body": "Bankchefs sagen nach dem Zusammenbruch einer Bank aus.",
+    "options": [
+      {
+        "label": "Rückforderungen verlangen",
+        "explain": "Rechenschaft."
+      },
+      {
+        "label": "Sich auf die Aufseher konzentrieren",
+        "explain": "Versagen des Systems."
+      }
+    ]
+  },
+  "q3-s-judiciary": {
+    "title": "Sitz im Justizausschuss",
+    "body": "Sie können dem Justizausschuss beitreten.",
+    "options": [
+      {
+        "label": "Beitreten",
+        "explain": "Die Gerichte mitgestalten."
+      },
+      {
+        "label": "Verzichten",
+        "explain": "Parteipolitische Kämpfe vermeiden."
+      }
+    ]
+  },
+  "q3-s-ambassador-hold": {
+    "title": "Botschafternominierung aus Ihrem Bundesstaat",
+    "body": "Ein Spender aus Ihrem Bundesstaat wird zum Botschafter nominiert.",
+    "options": [
+      {
+        "label": "Ihn herzlich vorstellen",
+        "explain": "Einem Freund helfen."
+      },
+      {
+        "label": "Neutral bleiben",
+        "explain": "Schlechten Eindruck vermeiden."
+      }
+    ]
+  },
+  "q3-s-statewide-ad": {
+    "title": "Werbekampagne im ganzen Bundesstaat",
+    "body": "Ihre Wiederwahl ist noch zwei Jahre entfernt, aber ein Rivale wirbt bereits.",
+    "options": [
+      {
+        "label": "Jetzt mit eigener Werbung antworten",
+        "explain": "Früh das Bild prägen."
+      },
+      {
+        "label": "Abwarten",
+        "explain": "Geld sparen."
+      }
+    ]
+  },
+  "q3-s-vp-shortlist": {
+    "title": "Auswahlliste für die Vizepräsidentschaft",
+    "body": "Sie stehen auf der Auswahlliste des Präsidentschaftskandidaten für das Amt des Vizepräsidenten.",
+    "options": [
+      {
+        "label": "Sich der Überprüfung unterziehen",
+        "explain": "Große Chance."
+      },
+      {
+        "label": "Sich zurückziehen",
+        "explain": "Im Senat bleiben."
+      }
+    ]
+  },
+  "q3-g-capital-protest": {
+    "title": "Protest vor dem Parlamentsgebäude",
+    "body": "Tausende demonstrieren vor dem Parlamentsgebäude des Bundesstaates gegen ein neues Gesetz.",
+    "options": [
+      {
+        "label": "Die Organisatoren treffen",
+        "explain": "Zuhören."
+      },
+      {
+        "label": "In Ihrem Büro bleiben",
+        "explain": "Keine Legitimität verleihen."
+      }
+    ]
+  },
+  "q3-g-eviction": {
+    "title": "Welle von Zwangsräumungen",
+    "body": "Nachdem die Hilfen ausgelaufen sind, schnellen die Zwangsräumungen in die Höhe.",
+    "options": [
+      {
+        "label": "Nothilfe für Mietzahlungen",
+        "explain": "Familien in ihren Wohnungen halten."
+      },
+      {
+        "label": "Schlichtungsprogramm",
+        "explain": "Ausgleich."
+      }
+    ]
+  },
+  "q3-g-heat-schools": {
+    "title": "Schulen ohne Klimaanlage",
+    "body": "Schüler schwitzen in Schulen ohne Kühlung.",
+    "options": [
+      {
+        "label": "Notfallfonds für Klimaanlagen",
+        "explain": "Kinder schützen."
+      },
+      {
+        "label": "Schulkalender anpassen",
+        "explain": "Günstige Lösung."
+      }
+    ]
+  },
+  "q3-g-hospital-staff": {
+    "title": "Personalschlüssel für Pflegekräfte",
+    "body": "Pflegekräfte drängen auf verbindliche Personalschlüssel.",
+    "options": [
+      {
+        "label": "Es unterzeichnen",
+        "explain": "Patientensicherheit."
+      },
+      {
+        "label": "Ein Veto einlegen",
+        "explain": "Kosten der Krankenhäuser."
+      }
+    ]
+  },
+  "q3-g-rail-safety": {
+    "title": "Gesetz zur Bahnsicherheit im Bundesstaat",
+    "body": "Nach einer Entgleisung wollen Abgeordnete strengere Regeln.",
+    "options": [
+      {
+        "label": "Es unterzeichnen",
+        "explain": "Sicherheit."
+      },
+      {
+        "label": "Den Bundesregeln den Vortritt lassen",
+        "explain": "Konflikt vermeiden."
+      }
+    ]
+  },
+  "q3-g-wildfire-insurance": {
+    "title": "Versicherungskrise nach Waldbränden",
+    "body": "Versicherer weigern sich, Häuser in Brandgebieten zu versichern.",
+    "options": [
+      {
+        "label": "Einen staatlichen Versicherer letzter Instanz schaffen",
+        "explain": "Versicherungsschutz."
+      },
+      {
+        "label": "Höhere Prämien zulassen",
+        "explain": "Versicherer halten."
+      }
+    ]
+  },
+  "q3-g-sanctuary": {
+    "title": "Gesetz zur Zufluchtspolitik",
+    "body": "Abgeordnete debattieren darüber, die Zusammenarbeit mit Bundesbeamten der Einwanderungsbehörde einzuschränken.",
+    "options": [
+      {
+        "label": "Es unterzeichnen",
+        "explain": "Gemeinden schützen."
+      },
+      {
+        "label": "Ein Veto einlegen",
+        "explain": "Rechtsstaatlichkeit."
+      }
+    ]
+  },
+  "q3-g-voter-id": {
+    "title": "Gesetz zur Wähleridentifikation",
+    "body": "Die Legislative verabschiedet ein strenges Gesetz zur Ausweispflicht für Wähler.",
+    "options": [
+      {
+        "label": "Es unterzeichnen",
+        "explain": "Sicherheit."
+      },
+      {
+        "label": "Ein Veto einlegen",
+        "explain": "Zugang zur Wahl."
+      }
+    ]
+  },
+  "q3-g-chip-plant": {
+    "title": "Wasserverbrauch einer Chipfabrik",
+    "body": "Eine Chipfabrik braucht riesige Mengen Wasser.",
+    "options": [
+      {
+        "label": "Die Wasserrechte gewähren",
+        "explain": "Arbeitsplätze."
+      },
+      {
+        "label": "Recycling vorschreiben",
+        "explain": "Nachhaltigkeit."
+      }
+    ]
+  },
+  "q3-g-ag-land": {
+    "title": "Ausländische Käufe von Ackerland",
+    "body": "Abgeordnete wollen ausländisches Eigentum an Ackerland verbieten.",
+    "options": [
+      {
+        "label": "Das Verbot unterzeichnen",
+        "explain": "Sicherheit."
+      },
+      {
+        "label": "Ein Veto einlegen",
+        "explain": "Investitionen."
+      }
+    ]
+  },
+  "q3-g-tuition": {
+    "title": "Einfrieren der Studiengebühren",
+    "body": "Studenten fordern ein Einfrieren der Studiengebühren an den staatlichen Universitäten.",
+    "options": [
+      {
+        "label": "Die Studiengebühren einfrieren",
+        "explain": "Bezahlbarkeit."
+      },
+      {
+        "label": "Stipendien ausweiten",
+        "explain": "Gezielte Hilfe."
+      }
+    ]
+  },
+  "q3-g-pothole": {
+    "title": "Schlaglochsaison",
+    "body": "Einwohner überschütten Ihr Büro mit Beschwerden über Schlaglöcher.",
+    "options": [
+      {
+        "label": "Notfalloffensive für Reparaturen",
+        "explain": "Die Straßen reparieren."
+      },
+      {
+        "label": "Langfristiger Plan für neue Beläge",
+        "explain": "Es richtig machen."
+      }
+    ]
+  },
+  "q3-g-ferry": {
+    "title": "Zusammenbruch des Fährsystems",
+    "body": "Die Fährflotte des Bundesstaates fällt auseinander.",
+    "options": [
+      {
+        "label": "Neue Fähren kaufen",
+        "explain": "Investieren."
+      },
+      {
+        "label": "Die alten notdürftig reparieren",
+        "explain": "Geld sparen."
+      }
+    ]
+  },
+  "q3-g-state-park-fee": {
+    "title": "Eintrittsgebühren für Staatsparks",
+    "body": "Die Parkverwaltung will die Eintrittsgebühren erhöhen.",
+    "options": [
+      {
+        "label": "Genehmigen",
+        "explain": "Instandhaltung finanzieren."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Parks für alle."
+      }
+    ]
+  },
+  "q3-g-hunting": {
+    "title": "Änderungen der Jagdsaison",
+    "body": "Wildtierbehörden schlagen eine längere Jagdsaison vor.",
+    "options": [
+      {
+        "label": "Genehmigen",
+        "explain": "Ländliche Tradition."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Naturschutz."
+      }
+    ]
+  },
+  "q3-g-fair-housing": {
+    "title": "Volksabstimmung über Mietpreisbindung",
+    "body": "Eine Maßnahme zur Mietpreisbindung steht zur Abstimmung.",
+    "options": [
+      {
+        "label": "Sie befürworten",
+        "explain": "Mieter schützen."
+      },
+      {
+        "label": "Sie ablehnen",
+        "explain": "Stattdessen mehr bauen."
+      }
+    ]
+  },
+  "q3-g-callcentre": {
+    "title": "Schließungen von Callcentern",
+    "body": "Callcenter schließen, weil Unternehmen automatisieren.",
+    "options": [
+      {
+        "label": "Zuschüsse für Umschulungen",
+        "explain": "Den Beschäftigten helfen."
+      },
+      {
+        "label": "Neue Arbeitgeber anwerben",
+        "explain": "Die Lücke füllen."
+      }
+    ]
+  },
+  "q3-a-heatwave-personal": {
+    "title": "Ältere Nachbarn in der Hitze",
+    "body": "Bürger melden ältere Bewohner ohne Kühlung.",
+    "options": [
+      {
+        "label": "Besuche zur Kontrolle des Wohlergehens organisieren",
+        "explain": "Fürsorge."
+      },
+      {
+        "label": "Für Kühlzentren werben",
+        "explain": "Ressourcen."
+      }
+    ]
+  },
+  "q3-a-wedding": {
+    "title": "Überraschungsbesuch bei einer Hochzeit",
+    "body": "Sie haben angehalten, um einem Paar während seiner Hochzeitsfotos zu gratulieren.",
+    "options": [
+      {
+        "label": "Das Foto posten",
+        "explain": "Freudig."
+      },
+      {
+        "label": "Es privat halten",
+        "explain": "Ihr großer Tag."
+      }
+    ]
+  },
+  "q3-a-marathon": {
+    "title": "Wohltätigkeitsmarathon",
+    "body": "Eine Wohltätigkeitsorganisation lädt Sie ein, einen Marathon zu laufen.",
+    "options": [
+      {
+        "label": "Ihn laufen",
+        "explain": "Andere begeistern."
+      },
+      {
+        "label": "Wasser verteilen",
+        "explain": "Unterstützung."
+      }
+    ]
+  },
+  "q3-a-diner": {
+    "title": "Virales Trinkgeld im Diner",
+    "body": "Sie haben in einem Diner ein riesiges Trinkgeld hinterlassen, und die Kellnerin hat es gepostet.",
+    "options": [
+      {
+        "label": "Die Geschichte teilen",
+        "explain": "Freundlichkeit."
+      },
+      {
+        "label": "Schweigen",
+        "explain": "Bescheidenheit."
+      }
+    ]
+  },
+  "q3-a-cancer": {
+    "title": "Gesundheitsschreck",
+    "body": "Sie machen einen kleineren Gesundheitsschreck öffentlich.",
+    "options": [
+      {
+        "label": "Offen darüber sprechen",
+        "explain": "Zu Vorsorgeuntersuchungen ermutigen."
+      },
+      {
+        "label": "Einzelheiten privat halten",
+        "explain": "Privatsphäre."
+      }
+    ]
+  },
+  "q3-a-grief": {
+    "title": "Todesfall in der Familie",
+    "body": "Ein naher Verwandter stirbt in einer arbeitsreichen Woche.",
+    "options": [
+      {
+        "label": "Sich freinehmen",
+        "explain": "Familie zuerst."
+      },
+      {
+        "label": "Weiterarbeiten",
+        "explain": "Pflicht."
+      }
+    ]
+  },
+  "q3-a-dog-bite": {
+    "title": "Ihr Hund beißt einen Mitarbeiter",
+    "body": "Ihr Hund hat einen Mitarbeiter gezwickt, und die Geschichte ist durchgesickert.",
+    "options": [
+      {
+        "label": "Darüber scherzen",
+        "explain": "Lockerer Umgang."
+      },
+      {
+        "label": "Den Hund zur Erziehung schicken",
+        "explain": "Verantwortung."
+      }
+    ]
+  },
+  "q3-a-car-crash": {
+    "title": "Kleiner Autounfall",
+    "body": "Ihre Wagenkolonne hatte einen Blechschaden.",
+    "options": [
+      {
+        "label": "Sich beim Fahrer entschuldigen",
+        "explain": "Höflichkeit."
+      },
+      {
+        "label": "Kein Kommentar",
+        "explain": "Sicherheit."
+      }
+    ]
+  },
+  "q3-a-cookbook": {
+    "title": "Bitte um ein Familienrezept",
+    "body": "Eine Zeitschrift möchte das Feiertagsrezept Ihrer Familie.",
+    "options": [
+      {
+        "label": "Es teilen",
+        "explain": "Nahbar."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Privatsphäre."
+      }
+    ]
+  },
+  "q3-a-playlist": {
+    "title": "Ihre Playlist wird veröffentlicht",
+    "body": "Eine Zeitschrift veröffentlicht Ihre Sommerplaylist.",
+    "options": [
+      {
+        "label": "Dazu stehen",
+        "explain": "Spaß."
+      },
+      {
+        "label": "Es ignorieren",
+        "explain": "Belanglos."
+      }
+    ]
+  },
+  "q3-a-book-rec": {
+    "title": "Sommerlektüreliste",
+    "body": "Mitarbeiter schlagen vor, eine Sommerlektüreliste zu veröffentlichen.",
+    "options": [
+      {
+        "label": "Sie veröffentlichen",
+        "explain": "Nachdenklich."
+      },
+      {
+        "label": "Darauf verzichten",
+        "explain": "Wirkt angeberisch."
+      }
+    ]
+  },
+  "q3-a-anniversary": {
+    "title": "Hochzeitstag",
+    "body": "Ihr Hochzeitstag fällt auf einen arbeitsreichen Tag.",
+    "options": [
+      {
+        "label": "Ihren Ehepartner zum Essen ausführen",
+        "explain": "Familie."
+      },
+      {
+        "label": "Bis spät arbeiten",
+        "explain": "Pflichtbewusstsein."
+      }
+    ]
+  },
+  "q3-a-alma-mater": {
+    "title": "Abschlussrede",
+    "body": "Ihre Alma Mater lädt Sie ein, die Abschlussrede zu halten.",
+    "options": [
+      {
+        "label": "Eine inspirierende Rede halten",
+        "explain": "Nächste Generation."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Proteste vermeiden."
+      }
+    ]
+  },
+  "q3-a-sports": {
+    "title": "Heimteam im Finale",
+    "body": "Ihr Heimteam erreicht das Meisterschaftsfinale.",
+    "options": [
+      {
+        "label": "Eine freundschaftliche Wette mit einem rivalisierenden Amtsinhaber abschließen",
+        "explain": "Vergnügen."
+      },
+      {
+        "label": "Neutral bleiben",
+        "explain": "Kein Pech heraufbeschwören."
+      }
+    ]
+  },
+  "q3-a-gaffe-mic": {
+    "title": "Fluch am offenen Mikrofon",
+    "body": "Ein offenes Mikrofon zeichnet auf, wie Sie über einen Kollegen fluchen.",
+    "options": [
+      {
+        "label": "Sich entschuldigen",
+        "explain": "Elegant."
+      },
+      {
+        "label": "Dazu stehen",
+        "explain": "Authentisch."
+      }
+    ]
+  },
+  "q3-a-portrait": {
+    "title": "Offizielles Porträt",
+    "body": "Ein Künstler wird mit Ihrem offiziellen Porträt beauftragt.",
+    "options": [
+      {
+        "label": "Einen modernen Stil wählen",
+        "explain": "Gewagt."
+      },
+      {
+        "label": "Einen klassischen Stil wählen",
+        "explain": "Überlieferung."
+      }
+    ]
+  },
+  "q3-a-volunteer-day": {
+    "title": "Bautag für bezahlbaren Wohnraum",
+    "body": "Eine Wohltätigkeitsorganisation lädt Sie ein, beim Bau eines Hauses zu helfen.",
+    "options": [
+      {
+        "label": "Den Tag mit Bauen verbringen",
+        "explain": "Dienst an der Gemeinschaft."
+      },
+      {
+        "label": "Für Fotos vorbeischauen",
+        "explain": "Wenig Zeit."
+      }
+    ]
+  },
+  "q3-a-blood-drive": {
+    "title": "Blutmangel",
+    "body": "Das Rote Kreuz meldet einen schweren Mangel an Blutspenden.",
+    "options": [
+      {
+        "label": "Vor der Kamera spenden",
+        "explain": "Mit gutem Beispiel vorangehen."
+      },
+      {
+        "label": "Für Spendenaktionen werben",
+        "explain": "Aufmerksamkeit."
+      }
+    ]
+  },
+  "q3-a-hurricane-relief": {
+    "title": "Hilfsaktion nach einem Hurrikan",
+    "body": "Ein Hurrikan hat eine benachbarte Region verwüstet.",
+    "options": [
+      {
+        "label": "Eine Hilfsaktion organisieren",
+        "explain": "Nachbarn helfen."
+      },
+      {
+        "label": "Zu Spenden aufrufen",
+        "explain": "Bewusstsein schaffen."
+      }
+    ]
+  },
+  "q3-a-library": {
+    "title": "Vorlesestunde in der Bibliothek",
+    "body": "Eine örtliche Bibliothek bittet Sie, Kindern vorzulesen.",
+    "options": [
+      {
+        "label": "Eine Geschichte vorlesen",
+        "explain": "Gemeinschaft."
+      },
+      {
+        "label": "Einen Mitarbeiter schicken",
+        "explain": "Keine Zeit."
+      }
+    ]
+  },
+  "q3-a-scouts": {
+    "title": "Besuch einer Pfadfindergruppe",
+    "body": "Eine Pfadfindergruppe besucht Ihr Büro.",
+    "options": [
+      {
+        "label": "Ihnen eine Führung geben",
+        "explain": "Begeistern."
+      },
+      {
+        "label": "Schnelles Foto",
+        "explain": "Beschäftigt."
+      }
+    ]
+  },
+  "q3-a-small-town": {
+    "title": "Hundertjahrfeier einer Kleinstadt",
+    "body": "Ein winziger Ort feiert seinen 100. Geburtstag.",
+    "options": [
+      {
+        "label": "Teilnehmen",
+        "explain": "Jeder Ort zählt."
+      },
+      {
+        "label": "Eine Proklamation schicken",
+        "explain": "Anerkennung."
+      }
+    ]
+  },
+  "q3-a-food-truck": {
+    "title": "Festival der Imbisswagen",
+    "body": "Ein Festival der Imbisswagen lädt Sie ein, als Juror mitzuwirken.",
+    "options": [
+      {
+        "label": "In der Jury sitzen",
+        "explain": "Spaß."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Viel zu tun."
+      }
+    ]
+  },
+  "q3-a-ballgame": {
+    "title": "Einladung zum ersten Wurf",
+    "body": "Ein Baseballteam lädt Sie ein, den ersten Wurf zu machen.",
+    "options": [
+      {
+        "label": "Üben und werfen",
+        "explain": "Brauch."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Gefahr eines schlechten Wurfs."
+      }
+    ]
+  },
+  "q3-a-graduation": {
+    "title": "Einbürgerungsfeier",
+    "body": "Sie sind eingeladen, bei einer Einbürgerungsfeier zu sprechen.",
+    "options": [
+      {
+        "label": "Eine bewegende Rede halten",
+        "explain": "Amerikanischer Traum."
+      },
+      {
+        "label": "Einen Brief schicken",
+        "explain": "Zeitmangel."
+      }
+    ]
+  },
+  "q3-a-firefighters": {
+    "title": "Gedenkstätte für Feuerwehrleute",
+    "body": "Feuerwehrleute weihen eine Gedenkstätte für gefallene Kollegen ein.",
+    "options": [
+      {
+        "label": "Teilnehmen",
+        "explain": "Ehre erweisen."
+      },
+      {
+        "label": "Einen Kranz schicken",
+        "explain": "Respekt."
+      }
+    ]
+  },
+  "q3-a-teachers-thanks": {
+    "title": "Woche der Wertschätzung für Lehrkräfte",
+    "body": "Mitarbeiter schlagen vor, den Lehrkräften vor Ort zu danken.",
+    "options": [
+      {
+        "label": "Eine Schule besuchen",
+        "explain": "Dankbarkeit."
+      },
+      {
+        "label": "Ein Video posten",
+        "explain": "Einfach."
+      }
+    ]
+  },
+  "q3-a-nurse-thanks": {
+    "title": "Woche der Pflegekräfte",
+    "body": "Krankenhäuser laden Sie ein, den Pflegekräften zu danken.",
+    "options": [
+      {
+        "label": "Ein Krankenhaus besuchen",
+        "explain": "Dank aussprechen."
+      },
+      {
+        "label": "Briefe schicken",
+        "explain": "Unkompliziert."
+      }
+    ]
+  },
+  "q3-a-earth-day": {
+    "title": "Aufräumaktion zum Tag der Erde",
+    "body": "Aktivisten laden Sie zu einer Flussreinigung ein.",
+    "options": [
+      {
+        "label": "Mitmachen",
+        "explain": "Verantwortung für die Natur."
+      },
+      {
+        "label": "Eine Erklärung abgeben",
+        "explain": "Termindruck."
+      }
+    ]
+  },
+  "q3-a-veterans-run": {
+    "title": "Wohltätigkeitslauf für Veteranen",
+    "body": "Eine Wohltätigkeitsorganisation für Veteranen lädt Sie zu ihrem 5-km-Lauf ein.",
+    "options": [
+      {
+        "label": "Mitlaufen",
+        "explain": "Veteranen unterstützen."
+      },
+      {
+        "label": "Medaillen verteilen",
+        "explain": "Unterstützung zeigen."
+      }
+    ]
+  },
+  "q3-a-small-biz-sat": {
+    "title": "Einkaufssamstag für kleine Unternehmen",
+    "body": "Örtliche Geschäfte laden Sie ein, am Einkaufssamstag für kleine Unternehmen einzukaufen.",
+    "options": [
+      {
+        "label": "Vor der Kamera lokal einkaufen",
+        "explain": "Unterstützung."
+      },
+      {
+        "label": "Eine Liste der Geschäfte posten",
+        "explain": "Werbung."
+      }
+    ]
+  },
+  "q3-a-pumpkin": {
+    "title": "Wettbewerb um den größten Kürbis",
+    "body": "Ein Landwirt lädt Sie ein, den Sieger des Wettbewerbs um den größten Kürbis zu krönen.",
+    "options": [
+      {
+        "label": "Den Sieger krönen",
+        "explain": "Ländlicher Spaß."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Keine Zeit dafür."
+      }
+    ]
+  },
+  "q3-a-chess": {
+    "title": "Schachwunderkind",
+    "body": "Ein zehnjähriger Schachmeister aus der Region fordert Sie heraus.",
+    "options": [
+      {
+        "label": "Die Partie spielen",
+        "explain": "Vergnügen."
+      },
+      {
+        "label": "Ihm gratulieren",
+        "explain": "Feiern."
+      }
+    ]
+  },
+  "q3-a-robotics": {
+    "title": "Robotikteam gewinnt",
+    "body": "Das Robotikteam einer örtlichen Highschool gewinnt die nationale Meisterschaft.",
+    "options": [
+      {
+        "label": "Es in Ihr Büro einladen",
+        "explain": "MINT-Fächer feiern."
+      },
+      {
+        "label": "Glückwünsche posten",
+        "explain": "Schlicht."
+      }
+    ]
+  },
+  "q3-a-centenarian": {
+    "title": "Bürgerin wird 110",
+    "body": "Eine Bürgerin feiert ihren 110. Geburtstag.",
+    "options": [
+      {
+        "label": "Sie besuchen",
+        "explain": "Würdigen."
+      },
+      {
+        "label": "Einen Brief schicken",
+        "explain": "Herzlich."
+      }
+    ]
+  },
+  "q3-a-veteran-medal": {
+    "title": "Verschollene Orden",
+    "body": "Ein Veteran hat nie die Orden erhalten, die er im Kampf verdient hatte.",
+    "options": [
+      {
+        "label": "Sie persönlich überreichen",
+        "explain": "Ehrung."
+      },
+      {
+        "label": "Die Zustellung veranlassen",
+        "explain": "Helfen."
+      }
+    ]
+  },
+  "q3-a-flood-volunteers": {
+    "title": "Freiwillige beim Sandsäckefüllen",
+    "body": "Freiwillige sichern eine Stadt vor einer Flut mit Sandsäcken.",
+    "options": [
+      {
+        "label": "Sich ihnen anschließen",
+        "explain": "Zusammenhalt."
+      },
+      {
+        "label": "Vorräte bringen",
+        "explain": "Unterstützung."
+      }
+    ]
+  },
+  "q3-a-spelling-bee": {
+    "title": "Sieger im Buchstabierwettbewerb",
+    "body": "Ein Schüler aus der Region gewinnt den nationalen Buchstabierwettbewerb.",
+    "options": [
+      {
+        "label": "Eine Feier ausrichten",
+        "explain": "Das Lernen feiern."
+      },
+      {
+        "label": "Glückwünsche posten",
+        "explain": "Mühelos."
+      }
+    ]
+  },
+  "q3-a-rodeo": {
+    "title": "Einladung zum Rodeo",
+    "body": "Das Rodeo des Landkreises lädt Sie ein, beim großen Einzug mitzureiten.",
+    "options": [
+      {
+        "label": "Mitreiten",
+        "explain": "Tradition des Westens."
+      },
+      {
+        "label": "Von der Tribüne aus zuschauen",
+        "explain": "Sicher."
+      }
+    ]
+  },
+  "r3-p-bipart-farm": {
+    "title": "Patt beim Agrargesetz",
+    "body": "Das Agrargesetz steckt wegen der Ernährungshilfe fest.",
+    "options": [
+      {
+        "label": "Das Gesetz aufteilen",
+        "explain": "Zuerst die Agrarhilfe verabschieden."
+      },
+      {
+        "label": "Es zusammenhalten",
+        "explain": "Koalition aus Stadt und Land."
+      }
+    ]
+  },
+  "r3-p-recess-appt": {
+    "title": "Möglichkeit von Ernennungen in der Sitzungspause",
+    "body": "Der Senat weigert sich, über Ihre Nominierungen zu entscheiden.",
+    "options": [
+      {
+        "label": "Ernennungen in der Sitzungspause vornehmen",
+        "explain": "Es erledigen."
+      },
+      {
+        "label": "Weiter verhandeln",
+        "explain": "Den Senat respektieren."
+      }
+    ]
+  },
+  "r3-p-signing-statement": {
+    "title": "Juristen drängen auf eine einschränkende Erklärung",
+    "body": "Juristen schlagen eine Erklärung zur Unterzeichnung vor, die einen Teil eines neuen Gesetzes einschränkt.",
+    "options": [
+      {
+        "label": "Sie abgeben",
+        "explain": "Die Macht der Exekutive schützen."
+      },
+      {
+        "label": "Ohne Kommentar unterzeichnen",
+        "explain": "Den Kongress respektieren."
+      }
+    ]
+  },
+  "r3-p-impound": {
+    "title": "Zurückhalten von Mitteln",
+    "body": "Das Haushaltsbüro schlägt vor, vom Kongress bewilligte Mittel zu verzögern.",
+    "options": [
+      {
+        "label": "Sie verzögern",
+        "explain": "Kontrolle über den Haushalt."
+      },
+      {
+        "label": "Wie vorgesehen ausgeben",
+        "explain": "Rechtsstaatlichkeit."
+      }
+    ]
+  },
+  "r3-p-emergency-power": {
+    "title": "Umleitung von Mitteln per Notstand",
+    "body": "Berater schlagen vor, einen nationalen Notstand auszurufen, um Mittel umzuleiten.",
+    "options": [
+      {
+        "label": "Ihn ausrufen",
+        "explain": "Allein handeln."
+      },
+      {
+        "label": "Den Kongress fragen",
+        "explain": "Verfassungsordnung."
+      }
+    ]
+  },
+  "r3-p-inspector": {
+    "title": "Entlassung eines Generalinspekteurs",
+    "body": "Der Bericht eines Generalinspekteurs bringt Ihre Regierung in Verlegenheit.",
+    "options": [
+      {
+        "label": "Den Generalinspekteur behalten",
+        "explain": "Unabhängigkeit."
+      },
+      {
+        "label": "Ihn ersetzen",
+        "explain": "Neuanfang."
+      }
+    ]
+  },
+  "r3-p-foia": {
+    "title": "Rückstau bei Anträgen auf Akteneinsicht",
+    "body": "Journalisten klagen wegen langsamer Freigaben von Unterlagen.",
+    "options": [
+      {
+        "label": "Freigaben beschleunigen",
+        "explain": "Transparenz."
+      },
+      {
+        "label": "Das Verfahren verteidigen",
+        "explain": "Begrenzte Mittel."
+      }
+    ]
+  },
+  "r3-p-whistle-protect": {
+    "title": "Schutz für Hinweisgeber",
+    "body": "Ein Gesetz würde den Schutz für Hinweisgeber im Bundesdienst stärken.",
+    "options": [
+      {
+        "label": "Es unterzeichnen",
+        "explain": "Rechenschaftspflicht."
+      },
+      {
+        "label": "Ein Veto einlegen",
+        "explain": "Sicherheitsrisiken."
+      }
+    ]
+  },
+  "r3-p-cabinet-meeting": {
+    "title": "Übertragene Kabinettssitzung",
+    "body": "Mitarbeiter schlagen vor, eine Kabinettssitzung im Fernsehen zu übertragen.",
+    "options": [
+      {
+        "label": "Es tun",
+        "explain": "Teamgeist zeigen."
+      },
+      {
+        "label": "Sie privat halten",
+        "explain": "Offenheit."
+      }
+    ]
+  },
+  "r3-p-town-hall": {
+    "title": "Bürgerforum mit dem Präsidenten",
+    "body": "Ein Sender bietet ein Bürgerforum zur besten Sendezeit mit unentschlossenen Wählern an.",
+    "options": [
+      {
+        "label": "Annehmen",
+        "explain": "Direkter Kontakt."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Riskant."
+      }
+    ]
+  },
+  "r3-p-young-voters": {
+    "title": "Plan zur Wahlbeteiligung junger Menschen",
+    "body": "Ihre Partei sorgt sich um die Wahlbeteiligung junger Wähler.",
+    "options": [
+      {
+        "label": "Schwerpunkt Klima und Schulden",
+        "explain": "Junge Menschen ansprechen."
+      },
+      {
+        "label": "Schwerpunkt Jobs und Wohnen",
+        "explain": "Wirtschaftliche Botschaft."
+      }
+    ]
+  },
+  "r3-p-governors-meeting": {
+    "title": "Gouverneure im Weißen Haus",
+    "body": "Die Gouverneure kommen zu ihrem jährlichen Treffen im Weißen Haus zusammen.",
+    "options": [
+      {
+        "label": "Ein parteiübergreifendes Abendessen ausrichten",
+        "explain": "Partnerschaft."
+      },
+      {
+        "label": "Eine Arbeitssitzung abhalten",
+        "explain": "Sacharbeit."
+      }
+    ]
+  },
+  "r3-p-mayors": {
+    "title": "Konferenz der Bürgermeister",
+    "body": "Die Bürgermeister des Landes wollen direkte Bundesmittel.",
+    "options": [
+      {
+        "label": "Direkte Zuschüsse zusagen",
+        "explain": "Städte zuerst."
+      },
+      {
+        "label": "Hilfen über die Bundesstaaten leiten",
+        "explain": "Föderalismus."
+      }
+    ]
+  },
+  "r3-p-tribal-summit": {
+    "title": "Gipfel der indigenen Nationen",
+    "body": "Stammesführer kommen zu einem Gipfel im Weißen Haus zusammen.",
+    "options": [
+      {
+        "label": "Rückgaben von Land ankündigen",
+        "explain": "Verträge einhalten."
+      },
+      {
+        "label": "Finanzierung ankündigen",
+        "explain": "Praktische Hilfe."
+      }
+    ]
+  },
+  "r3-p-hbcu": {
+    "title": "Finanzierung historisch schwarzer Hochschulen",
+    "body": "Die Präsidenten historisch schwarzer Hochschulen bitten um Investitionsmittel.",
+    "options": [
+      {
+        "label": "Eine große Investition genehmigen",
+        "explain": "Chancengleichheit."
+      },
+      {
+        "label": "Eine bescheidene Erhöhung",
+        "explain": "Haushalt."
+      }
+    ]
+  },
+  "r3-p-space-council": {
+    "title": "Nationaler Weltraumrat",
+    "body": "Der Weltraumrat will ein neues Ziel für eine Mondbasis.",
+    "options": [
+      {
+        "label": "Das Ziel verkünden",
+        "explain": "Begeistern."
+      },
+      {
+        "label": "An den bisherigen Plänen festhalten",
+        "explain": "Beständig."
+      }
+    ]
+  },
+  "r3-p-science": {
+    "title": "Kürzungen bei der Forschungsförderung vorgeschlagen",
+    "body": "Das Haushaltsbüro schlägt vor, die Grundlagenforschung zu kürzen.",
+    "options": [
+      {
+        "label": "Die Forschung schützen",
+        "explain": "Künftiges Wachstum."
+      },
+      {
+        "label": "Die Kürzungen hinnehmen",
+        "explain": "Haushaltsdisziplin."
+      }
+    ]
+  },
+  "r3-p-arts": {
+    "title": "Haushalt der Kunststiftung",
+    "body": "Kritiker wollen die nationale Stiftung für die Künste abschaffen.",
+    "options": [
+      {
+        "label": "Sie verteidigen",
+        "explain": "Kultur zählt."
+      },
+      {
+        "label": "Sie kürzen",
+        "explain": "Einsparungen."
+      }
+    ]
+  },
+  "r3-p-public-media": {
+    "title": "Finanzierung des öffentlich-rechtlichen Rundfunks",
+    "body": "Abgeordnete wollen dem öffentlich-rechtlichen Rundfunk die Mittel streichen.",
+    "options": [
+      {
+        "label": "Gegen die Kürzung ein Veto einlegen",
+        "explain": "Öffentliche Medien."
+      },
+      {
+        "label": "Sie hinnehmen",
+        "explain": "Ersparnisse."
+      }
+    ]
+  },
+  "r3-p-amtrak": {
+    "title": "Neue Amtrak-Strecken im Süden",
+    "body": "Amtrak schlägt neue Strecken im Süden vor.",
+    "options": [
+      {
+        "label": "Sie finanzieren",
+        "explain": "Gemeinden verbinden."
+      },
+      {
+        "label": "Sich auf den Nordosten konzentrieren",
+        "explain": "Fahrgastzahlen."
+      }
+    ]
+  },
+  "r3-p-fda": {
+    "title": "Tempo der Arzneimittelzulassung durch die FDA",
+    "body": "Patientengruppen wollen schnellere Zulassungen von Medikamenten.",
+    "options": [
+      {
+        "label": "Zulassungen beschleunigen",
+        "explain": "Hoffnung."
+      },
+      {
+        "label": "Die Standards beibehalten",
+        "explain": "Sicherheit."
+      }
+    ]
+  },
+  "r3-p-cdc": {
+    "title": "Reform der CDC",
+    "body": "Kritiker sagen, die Seuchenschutzbehörde CDC habe beim letzten Ausbruch versagt.",
+    "options": [
+      {
+        "label": "Die Behörde umstrukturieren",
+        "explain": "Neuordnung."
+      },
+      {
+        "label": "Ihre Mittel aufstocken",
+        "explain": "Kapazität."
+      }
+    ]
+  },
+  "r3-p-nih": {
+    "title": "Vakanz an der Spitze der NIH",
+    "body": "Sie müssen einen neuen Direktor der Nationalen Gesundheitsinstitute NIH auswählen.",
+    "options": [
+      {
+        "label": "Einen renommierten Wissenschaftler wählen",
+        "explain": "Exzellenz."
+      },
+      {
+        "label": "Einen Reformer wählen",
+        "explain": "Für frischen Wind sorgen."
+      }
+    ]
+  },
+  "r3-p-faa": {
+    "title": "Sicherheitsskandal bei einem Flugzeughersteller",
+    "body": "Ein Flugzeughersteller steht nach dem Herausbrechen einer Tür in der Kritik.",
+    "options": [
+      {
+        "label": "Eine umfassende Prüfung anordnen",
+        "explain": "Sicherheit."
+      },
+      {
+        "label": "Die FAA weitermachen lassen",
+        "explain": "Ordnungsgemäßes Verfahren."
+      }
+    ]
+  },
+  "r3-p-nuclear-waste": {
+    "title": "Lagerung von Atommüll",
+    "body": "Das Land hat noch immer keinen dauerhaften Standort für Atommüll.",
+    "options": [
+      {
+        "label": "Einen Standort festlegen",
+        "explain": "Es lösen."
+      },
+      {
+        "label": "Verfahren mit Zustimmung vor Ort",
+        "explain": "Rückhalt in der Region."
+      }
+    ]
+  },
+  "r3-p-wildfire-fs": {
+    "title": "Plan zur Waldbewirtschaftung",
+    "body": "Die Forstbehörde will kontrollierte Brände in riesigem Umfang.",
+    "options": [
+      {
+        "label": "Den Plan finanzieren",
+        "explain": "Brände verhindern."
+      },
+      {
+        "label": "Ausdünnung durch Holzfäller",
+        "explain": "Arbeitsplätze."
+      }
+    ]
+  },
+  "r3-p-salmon": {
+    "title": "Abriss von Staudämmen für Lachse",
+    "body": "Indigene Stämme drängen darauf, Staudämme abzureißen, um Lachse zu retten.",
+    "options": [
+      {
+        "label": "Den Abriss unterstützen",
+        "explain": "Flüsse wiederherstellen."
+      },
+      {
+        "label": "Die Staudämme behalten",
+        "explain": "Sauberer Strom."
+      }
+    ]
+  },
+  "r3-p-coast-guard": {
+    "title": "Finanzierung der Küstenwache",
+    "body": "Die Küstenwache sagt, ihre Kutter seien überaltert.",
+    "options": [
+      {
+        "label": "Neue Kutter finanzieren",
+        "explain": "Sicherheit."
+      },
+      {
+        "label": "Zurückstellen",
+        "explain": "Haushaltslage."
+      }
+    ]
+  },
+  "r3-p-passport": {
+    "title": "Verzögerungen bei Reisepässen",
+    "body": "Die Wartezeit auf Reisepässe erreicht drei Monate.",
+    "options": [
+      {
+        "label": "Zusätzliches Personal einsetzen",
+        "explain": "Es beheben."
+      },
+      {
+        "label": "Online-Verlängerungen",
+        "explain": "Modernisieren."
+      }
+    ]
+  },
+  "r3-p-social-security-office": {
+    "title": "Schließungen von Sozialversicherungsämtern",
+    "body": "Außenstellen schließen wegen Personalmangels.",
+    "options": [
+      {
+        "label": "Die Ämter wieder öffnen",
+        "explain": "Senioren betreuen."
+      },
+      {
+        "label": "Den Telefonservice ausweiten",
+        "explain": "Effizienz."
+      }
+    ]
+  }
+}

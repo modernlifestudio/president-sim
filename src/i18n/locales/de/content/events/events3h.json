@@ -1,0 +1,940 @@
+{
+  "p3-dom-insulin": {
+    "title": "Preissenkung eines Insulinherstellers",
+    "body": "Ein großer Insulinhersteller bietet freiwillige Preissenkungen an, um einer Regulierung zu entgehen.",
+    "options": [
+      {
+        "label": "Die freiwillige Vereinbarung annehmen",
+        "explain": "Schneller Erfolg."
+      },
+      {
+        "label": "Eine verbindliche Obergrenze durchsetzen",
+        "explain": "Die Senkung dauerhaft machen."
+      }
+    ]
+  },
+  "p3-dom-childcare": {
+    "title": "Plan für universelle Kinderbetreuung",
+    "body": "Fürsprecher fordern einen Rechtsanspruch auf universelle Kinderbetreuung.",
+    "options": [
+      {
+        "label": "Ihn vorschlagen",
+        "explain": "Familien helfen."
+      },
+      {
+        "label": "Steuergutschriften ausweiten",
+        "explain": "Günstiger."
+      }
+    ]
+  },
+  "p3-dom-paidleave": {
+    "title": "Parteiübergreifender Plan für 12 Wochen Elternzeit",
+    "body": "Eine parteiübergreifende Gruppe schlägt 12 Wochen bezahlte Freistellung vor.",
+    "options": [
+      {
+        "label": "Ihn unterstützen",
+        "explain": "Familienwerte."
+      },
+      {
+        "label": "Einen kleineren Plan vorantreiben",
+        "explain": "Bezahlbarkeit."
+      }
+    ]
+  },
+  "p3-dom-socsec": {
+    "title": "Bericht zur Finanzierung der Sozialversicherung",
+    "body": "Die Treuhänder warnen vor Leistungskürzungen innerhalb eines Jahrzehnts.",
+    "options": [
+      {
+        "label": "Die Beitragsbemessungsgrenze anheben",
+        "explain": "Die Reichen zahlen lassen."
+      },
+      {
+        "label": "Eine parteiübergreifende Kommission einsetzen",
+        "explain": "Gemeinsame Lösung."
+      }
+    ]
+  },
+  "p3-dom-medicare": {
+    "title": "Ausweitung der Medicare-Preisverhandlungen",
+    "body": "Sie könnten die Preisverhandlungen für Medikamente auf 50 Arzneimittel ausweiten.",
+    "options": [
+      {
+        "label": "Sie ausweiten",
+        "explain": "Niedrigere Preise."
+      },
+      {
+        "label": "Den bisherigen Umfang beibehalten",
+        "explain": "Innovationen schützen."
+      }
+    ]
+  },
+  "p3-dom-obamacare": {
+    "title": "Auslaufen erhöhter Krankenkassenzuschüsse",
+    "body": "Die erhöhten Zuschüsse zur Krankenversicherung laufen bald aus.",
+    "options": [
+      {
+        "label": "Eine Verlängerung durchsetzen",
+        "explain": "Den Versicherungsschutz erhalten."
+      },
+      {
+        "label": "Sie auslaufen lassen",
+        "explain": "Kosteneinsparungen."
+      }
+    ]
+  },
+  "p3-dom-mental": {
+    "title": "Finanzierung der Krisenhotline 988",
+    "body": "Die Krisenhotline für Suizidgefährdete ist überlastet.",
+    "options": [
+      {
+        "label": "Die Mittel aufstocken",
+        "explain": "Leben retten."
+      },
+      {
+        "label": "Die Bundesstaaten um Kostenbeteiligung bitten",
+        "explain": "Partnerschaft."
+      }
+    ]
+  },
+  "p3-dom-guns": {
+    "title": "Gesetz zu Hintergrundüberprüfungen",
+    "body": "Nach einem Amoklauf schlagen Senatoren allgemeine Hintergrundüberprüfungen vor.",
+    "options": [
+      {
+        "label": "Es mit Nachdruck vorantreiben",
+        "explain": "Jetzt handeln."
+      },
+      {
+        "label": "Ein enger gefasstes Gesetz unterstützen",
+        "explain": "Wenigstens etwas verabschieden."
+      }
+    ]
+  },
+  "p3-dom-guns-eo": {
+    "title": "Präsidialerlass zu Geisterwaffen",
+    "body": "Mitarbeiter entwerfen Regeln für nicht rückverfolgbare Geisterwaffen.",
+    "options": [
+      {
+        "label": "Die Regel erlassen",
+        "explain": "Öffentliche Sicherheit."
+      },
+      {
+        "label": "Auf den Kongress warten",
+        "explain": "Dauerhaftes Gesetz."
+      }
+    ]
+  },
+  "p3-dom-police": {
+    "title": "Zuschüsse für die Polizeifinanzierung",
+    "body": "Bürgermeister bitten um Bundesgeld, um Polizisten einzustellen.",
+    "options": [
+      {
+        "label": "Die Zuschüsse finanzieren",
+        "explain": "Sicherheit der Bürger."
+      },
+      {
+        "label": "Sie an Reformen knüpfen",
+        "explain": "Rechenschaftspflicht."
+      }
+    ]
+  },
+  "p3-dom-immig-dreamers": {
+    "title": "Schutz für Dreamers",
+    "body": "Ein Gerichtsurteil setzt junge Einwanderer der Gefahr einer Abschiebung aus.",
+    "options": [
+      {
+        "label": "Eine gesetzliche Lösung vorantreiben",
+        "explain": "Dauerhafter Schutz."
+      },
+      {
+        "label": "Schutz per Präsidialerlass verlängern",
+        "explain": "Sofort handeln."
+      }
+    ]
+  },
+  "p3-dom-immig-asylum": {
+    "title": "Rückstau bei Asylanträgen",
+    "body": "Der Rückstau bei Asylanträgen übersteigt drei Millionen Fälle.",
+    "options": [
+      {
+        "label": "Hunderte Richter einstellen",
+        "explain": "Schnellere Entscheidungen."
+      },
+      {
+        "label": "Die Asylregeln verschärfen",
+        "explain": "Abschreckung."
+      }
+    ]
+  },
+  "p3-dom-immig-workers": {
+    "title": "Visa für Landarbeiter",
+    "body": "Landwirte sagen, die Ernte verrotte aus Mangel an Arbeitskräften.",
+    "options": [
+      {
+        "label": "Visa für Gastarbeiter ausweiten",
+        "explain": "Die Nation ernähren."
+      },
+      {
+        "label": "Zuschüsse für Automatisierung fördern",
+        "explain": "Landwirtschaft modernisieren."
+      }
+    ]
+  },
+  "p3-dom-immig-cities": {
+    "title": "Migrantenbusse in die Großstädte",
+    "body": "Gouverneure bringen Tausende Migranten mit Bussen in nördliche Großstädte.",
+    "options": [
+      {
+        "label": "Bundesmittel für die Städte",
+        "explain": "Den Bürgermeistern helfen."
+      },
+      {
+        "label": "Die Schauaktionen verurteilen",
+        "explain": "Sie bloßstellen."
+      }
+    ]
+  },
+  "p3-dom-edu-loans": {
+    "title": "Wiederbeginn der Rückzahlung von Studienkrediten",
+    "body": "Für 40 Millionen Kreditnehmer beginnen die Rückzahlungen wieder.",
+    "options": [
+      {
+        "label": "Ein einkommensabhängiges Programm starten",
+        "explain": "Die Belastung verringern."
+      },
+      {
+        "label": "Die Rückzahlung wie gewohnt wieder aufnehmen",
+        "explain": "Fairness gegenüber denen, die zahlen."
+      }
+    ]
+  },
+  "p3-dom-edu-math": {
+    "title": "Einbruch der nationalen Mathematikergebnisse",
+    "body": "Die Mathematikleistungen fallen auf den tiefsten Stand seit 20 Jahren.",
+    "options": [
+      {
+        "label": "Eine Nachhilfeinitiative starten",
+        "explain": "Aufholen."
+      },
+      {
+        "label": "Die Bundesstaaten zum Handeln drängen",
+        "explain": "Kontrolle vor Ort."
+      }
+    ]
+  },
+  "p3-dom-edu-apprentice": {
+    "title": "Eine Million Ausbildungsplätze",
+    "body": "Das Arbeitsministerium schlägt eine Million neue Ausbildungsplätze vor.",
+    "options": [
+      {
+        "label": "Es finanzieren",
+        "explain": "Qualifikationen für Jobs."
+      },
+      {
+        "label": "Steuergutschriften für Arbeitgeber",
+        "explain": "Privatwirtschaft."
+      }
+    ]
+  },
+  "p3-dom-housing-fed": {
+    "title": "Bundesland für den Wohnungsbau",
+    "body": "Das Wohnungsbauministerium will Bundesland für den Wohnungsbau freigeben.",
+    "options": [
+      {
+        "label": "Es freigeben",
+        "explain": "Wohnungen bauen."
+      },
+      {
+        "label": "Es prüfen lassen",
+        "explain": "Umweltprüfung."
+      }
+    ]
+  },
+  "p3-dom-housing-invest": {
+    "title": "Wall Street kauft Wohnhäuser",
+    "body": "Investmentfirmen kaufen massenhaft Häuser für Erstkäufer auf.",
+    "options": [
+      {
+        "label": "Großkäufer besteuern",
+        "explain": "Familien schützen."
+      },
+      {
+        "label": "Es laufen lassen",
+        "explain": "Marktkräfte."
+      }
+    ]
+  },
+  "p3-dom-climate-corps": {
+    "title": "Klimakorps",
+    "body": "Aktivisten fordern ein nationales Freiwilligenkorps für den Klimaschutz.",
+    "options": [
+      {
+        "label": "Es gründen",
+        "explain": "Arbeitsplätze und Klima."
+      },
+      {
+        "label": "Es in bestehende Programme eingliedern",
+        "explain": "Effizienz."
+      }
+    ]
+  },
+  "p3-dom-climate-rule": {
+    "title": "Emissionsregel für Kraftwerke",
+    "body": "Die Umweltschutzbehörde EPA legt endgültige Grenzwerte für Kohlendioxid aus Kraftwerken fest.",
+    "options": [
+      {
+        "label": "Sie genehmigen",
+        "explain": "Klimaschutz."
+      },
+      {
+        "label": "Sie verschieben",
+        "explain": "Stabilität des Stromnetzes."
+      }
+    ]
+  },
+  "p3-dom-climate-cop": {
+    "title": "Zusage auf dem Klimagipfel",
+    "body": "Verbündete wollen eine ehrgeizige neue Emissionszusage.",
+    "options": [
+      {
+        "label": "Die Zusage machen",
+        "explain": "Globale Führungsrolle."
+      },
+      {
+        "label": "Eine bescheidene Zusage",
+        "explain": "Realismus."
+      }
+    ]
+  },
+  "p3-dom-water": {
+    "title": "Nationale Wasserinfrastruktur",
+    "body": "Städte brauchen Milliarden, um alte Leitungen zu ersetzen.",
+    "options": [
+      {
+        "label": "Ein Wassergesetz vorschlagen",
+        "explain": "Sauberes Wasser."
+      },
+      {
+        "label": "Auf Kredite setzen",
+        "explain": "Kostengünstiger."
+      }
+    ]
+  },
+  "p3-dom-rural": {
+    "title": "Plan zur Erneuerung des ländlichen Raums",
+    "body": "Ländliche Orte verlieren Einwohner und Dienstleistungen.",
+    "options": [
+      {
+        "label": "Einen Fonds zur Erneuerung des ländlichen Raums auflegen",
+        "explain": "Investieren."
+      },
+      {
+        "label": "Anreize für Telearbeit",
+        "explain": "Neue Einwohner."
+      }
+    ]
+  },
+  "p3-dom-opioid": {
+    "title": "Rekord bei Fentanyl-Todesfällen",
+    "body": "Die Zahl der Todesfälle durch Überdosen erreicht einen neuen Höchststand.",
+    "options": [
+      {
+        "label": "Behandlung ausweiten",
+        "explain": "Öffentliche Gesundheit."
+      },
+      {
+        "label": "Hartes Vorgehen an der Grenze",
+        "explain": "Den Nachschub stoppen."
+      }
+    ]
+  },
+  "p3-dom-veterans": {
+    "title": "Obdachlosigkeit unter Veteranen",
+    "body": "Tausende Veteranen schlafen auf der Straße.",
+    "options": [
+      {
+        "label": "Großoffensive mit Wohngutscheinen",
+        "explain": "Dem ein Ende setzen."
+      },
+      {
+        "label": "Mit Wohltätigkeitsorganisationen zusammenarbeiten",
+        "explain": "Gemeinschaft."
+      }
+    ]
+  },
+  "p3-dom-disability": {
+    "title": "Rückstau bei Erwerbsminderungsrenten",
+    "body": "Antragsteller auf Erwerbsminderungsleistungen warten über ein Jahr.",
+    "options": [
+      {
+        "label": "Sachbearbeiter einstellen",
+        "explain": "Schnellere Hilfe."
+      },
+      {
+        "label": "Abläufe reformieren",
+        "explain": "Effizientere Bearbeitung."
+      }
+    ]
+  },
+  "p3-dom-food": {
+    "title": "Strengere Arbeitspflichten für Lebensmittelhilfe",
+    "body": "Abgeordnete wollen strengere Arbeitspflichten für den Bezug von Lebensmittelhilfe.",
+    "options": [
+      {
+        "label": "Sich dagegenstellen",
+        "explain": "Familien ernähren."
+      },
+      {
+        "label": "Sie in einem Kompromiss akzeptieren",
+        "explain": "Kompromissbereitschaft."
+      }
+    ]
+  },
+  "p3-dom-wage-theft": {
+    "title": "Vorgehen gegen Lohnbetrug",
+    "body": "Das Arbeitsministerium will mehr Ermittler gegen Lohnbetrug.",
+    "options": [
+      {
+        "label": "Es finanzieren",
+        "explain": "Arbeitnehmer schützen."
+      },
+      {
+        "label": "Arbeitgeber aufklären",
+        "explain": "Zusammenarbeit."
+      }
+    ]
+  },
+  "p3-dom-noncompete": {
+    "title": "Verbot von Wettbewerbsverboten",
+    "body": "Die Wettbewerbsbehörde FTC schlägt vor, Wettbewerbsverbote zu untersagen.",
+    "options": [
+      {
+        "label": "Das Verbot unterstützen",
+        "explain": "Freiheit der Arbeitnehmer."
+      },
+      {
+        "label": "Es eingrenzen",
+        "explain": "Geschäftsgeheimnisse schützen."
+      }
+    ]
+  },
+  "p3-dom-junkfees": {
+    "title": "Vorgehen gegen versteckte Zusatzgebühren",
+    "body": "Aufsichtsbehörden nehmen versteckte Gebühren bei Tickets und Hotels ins Visier.",
+    "options": [
+      {
+        "label": "Es unterstützen",
+        "explain": "Verbraucher schützen."
+      },
+      {
+        "label": "Freiwillige Zusagen",
+        "explain": "Weniger Regulierung."
+      }
+    ]
+  },
+  "p3-dom-privacy": {
+    "title": "Online-Datenschutz für Kinder",
+    "body": "Aufsichtsbehörden schlagen neue Regeln für die Daten von Kindern vor.",
+    "options": [
+      {
+        "label": "Sie genehmigen",
+        "explain": "Kinder schützen."
+      },
+      {
+        "label": "Eine engere Regel",
+        "explain": "Überregulierung vermeiden."
+      }
+    ]
+  },
+  "p3-dom-postal": {
+    "title": "Verzögerungen bei der Post",
+    "body": "Die Briefzustellung hat sich stark verlangsamt.",
+    "options": [
+      {
+        "label": "Die Postführung austauschen",
+        "explain": "Verantwortung einfordern."
+      },
+      {
+        "label": "Die Modernisierung finanzieren",
+        "explain": "Das System reparieren."
+      }
+    ]
+  },
+  "p3-dom-census": {
+    "title": "Streit um eine Frage in der Volkszählung",
+    "body": "Eine neue Frage in der Volkszählung löst Klagen aus.",
+    "options": [
+      {
+        "label": "Sie streichen",
+        "explain": "Rechtsstreit vermeiden."
+      },
+      {
+        "label": "Sie verteidigen",
+        "explain": "Daten sind wichtig."
+      }
+    ]
+  },
+  "p3-dom-flag": {
+    "title": "Namen von Bundesgebäuden",
+    "body": "Aktivisten wollen Gebäude umbenennen, die nach umstrittenen Persönlichkeiten benannt sind.",
+    "options": [
+      {
+        "label": "Ein Prüfgremium einsetzen",
+        "explain": "Umsichtig."
+      },
+      {
+        "label": "Die Namen behalten",
+        "explain": "Geschichte."
+      }
+    ]
+  },
+  "p3-econ-wage": {
+    "title": "Reallöhne steigen",
+    "body": "Die Reallöhne sind den sechsten Monat in Folge gestiegen.",
+    "options": [
+      {
+        "label": "Es hervorheben",
+        "explain": "Gute Nachrichten."
+      },
+      {
+        "label": "Sich auf die Zurückgelassenen konzentrieren",
+        "explain": "Einfühlungsvermögen."
+      }
+    ]
+  },
+  "p3-econ-gdp": {
+    "title": "Überraschung beim BIP",
+    "body": "Das Wachstum im Quartal übertrifft die Prognosen.",
+    "options": [
+      {
+        "label": "Den Erfolg für sich beanspruchen",
+        "explain": "Ergebnisse."
+      },
+      {
+        "label": "Den amerikanischen Arbeitnehmern das Verdienst zusprechen",
+        "explain": "Bescheidenheit."
+      }
+    ]
+  },
+  "p3-econ-manufacturing": {
+    "title": "Bauboom bei Fabriken",
+    "body": "Der Bau von Fabriken erreicht einen Rekordwert.",
+    "options": [
+      {
+        "label": "Ein neues Werk besuchen",
+        "explain": "Ergebnisse zeigen."
+      },
+      {
+        "label": "Daten veröffentlichen",
+        "explain": "Fakten."
+      }
+    ]
+  },
+  "p3-econ-layoffs-tech": {
+    "title": "100.000 Entlassungen in der Techbranche",
+    "body": "Große Techkonzerne kündigen 100.000 Entlassungen an.",
+    "options": [
+      {
+        "label": "Umschulungsinitiative",
+        "explain": "Den Beschäftigten helfen."
+      },
+      {
+        "label": "Sich heraushalten",
+        "explain": "Normaler Zyklus."
+      }
+    ]
+  },
+  "p3-econ-commercial": {
+    "title": "Verwaiste Innenstädte",
+    "body": "Der Leerstand bei Büros erreicht Rekordhöhen.",
+    "options": [
+      {
+        "label": "Anreize für Umnutzungen",
+        "explain": "Neues Leben für die Innenstädte."
+      },
+      {
+        "label": "Bundesbedienstete zur Rückkehr ins Büro drängen",
+        "explain": "Mit gutem Beispiel vorangehen."
+      }
+    ]
+  },
+  "p3-econ-trucking": {
+    "title": "Mangel an Lkw-Fahrern",
+    "body": "Speditionen melden einen Mangel von 80.000 Fahrern.",
+    "options": [
+      {
+        "label": "Das Mindestalter für Fernfahrten senken",
+        "explain": "Mehr Fahrer."
+      },
+      {
+        "label": "Ausbildung finanzieren",
+        "explain": "Sichere Fahrer."
+      }
+    ]
+  },
+  "p3-econ-shipping": {
+    "title": "Frachtkosten schnellen hoch",
+    "body": "Die Containerraten verdreifachen sich innerhalb eines Monats.",
+    "options": [
+      {
+        "label": "Die Reedereien untersuchen",
+        "explain": "Faire Preise."
+      },
+      {
+        "label": "Beobachten",
+        "explain": "Vorübergehend."
+      }
+    ]
+  },
+  "p3-econ-oil-spr": {
+    "title": "Die Reserve wieder auffüllen",
+    "body": "Die Ölpreise sind gefallen, und Sie könnten die strategische Reserve wieder auffüllen.",
+    "options": [
+      {
+        "label": "Jetzt auffüllen",
+        "explain": "Günstig einkaufen."
+      },
+      {
+        "label": "Abwarten",
+        "explain": "Die Preise niedrig halten."
+      }
+    ]
+  },
+  "p3-econ-crypto-reserve": {
+    "title": "Vorschlag einer Bitcoin-Reserve",
+    "body": "Einige Berater schlagen eine nationale Bitcoin-Reserve vor.",
+    "options": [
+      {
+        "label": "Ihn ablehnen",
+        "explain": "Fiskalische Vorsicht."
+      },
+      {
+        "label": "Ihn prüfen",
+        "explain": "Offen bleiben."
+      }
+    ]
+  },
+  "p3-econ-cbdc": {
+    "title": "Debatte über den digitalen Dollar",
+    "body": "Die Fed prüft eine digitale Zentralbankwährung.",
+    "options": [
+      {
+        "label": "Sich dagegen aussprechen",
+        "explain": "Datenschutz."
+      },
+      {
+        "label": "Die Prüfung unterstützen",
+        "explain": "Modernisieren."
+      }
+    ]
+  },
+  "p3-econ-pension": {
+    "title": "Rettung von Pensionsfonds mehrerer Arbeitgeber",
+    "body": "Pensionsfonds der Gewerkschaften stehen vor dem Zusammenbruch.",
+    "options": [
+      {
+        "label": "Rettung durch den Bund",
+        "explain": "Versprechen halten."
+      },
+      {
+        "label": "Die Reformen wirken lassen",
+        "explain": "Fiskalische Grenzen."
+      }
+    ]
+  },
+  "p3-econ-tax-irs": {
+    "title": "Mittel für die Steuerprüfung",
+    "body": "Die Mittel für Prüfungen durch die Steuerbehörde stehen zur Streichung.",
+    "options": [
+      {
+        "label": "Sie verteidigen",
+        "explain": "Die Wohlhabenden zur Kasse bitten."
+      },
+      {
+        "label": "Sie kürzen",
+        "explain": "Schutz der Steuerzahler."
+      }
+    ]
+  },
+  "p3-econ-tax-corp": {
+    "title": "Globale Mindeststeuer",
+    "body": "Verbündete führen eine globale Mindeststeuer von 15 % für Unternehmen ein.",
+    "options": [
+      {
+        "label": "Sich anschließen",
+        "explain": "Den Wettlauf nach unten beenden."
+      },
+      {
+        "label": "Draußen bleiben",
+        "explain": "Souveränität."
+      }
+    ]
+  },
+  "p3-econ-tax-child": {
+    "title": "Wiederbelebung der Kindersteuergutschrift",
+    "body": "Fürsprecher drängen darauf, die ausgeweitete Kindersteuergutschrift wieder einzuführen.",
+    "options": [
+      {
+        "label": "Sich dafür starkmachen",
+        "explain": "Kinderarmut senken."
+      },
+      {
+        "label": "Eine kleinere Version",
+        "explain": "Haushalt ausgleichen."
+      }
+    ]
+  },
+  "p3-econ-tax-tips": {
+    "title": "Keine Steuer auf Trinkgelder",
+    "body": "Ein populärer Vorschlag würde Trinkgelder von der Einkommensteuer befreien.",
+    "options": [
+      {
+        "label": "Ihn unterstützen",
+        "explain": "Beschäftigten im Dienstleistungsbereich helfen."
+      },
+      {
+        "label": "Ihn ablehnen",
+        "explain": "Steuergerechtigkeit."
+      }
+    ]
+  },
+  "p3-econ-tax-salt": {
+    "title": "Obergrenze für den Abzug von Landessteuern",
+    "body": "Abgeordnete aus Vororten wollen die Obergrenze für den Abzug von Landes- und Kommunalsteuern aufheben.",
+    "options": [
+      {
+        "label": "Sie aufheben",
+        "explain": "Die Vororte gewinnen."
+      },
+      {
+        "label": "Sie beibehalten",
+        "explain": "Gerechtigkeit."
+      }
+    ]
+  },
+  "p3-econ-tariff-autos": {
+    "title": "Zölle auf ausländische Autos",
+    "body": "Gewerkschaften fordern Zölle auf importierte Autos.",
+    "options": [
+      {
+        "label": "Sie verhängen",
+        "explain": "Autoarbeiter schützen."
+      },
+      {
+        "label": "Sie ablehnen",
+        "explain": "Verbraucherpreise."
+      }
+    ]
+  },
+  "p3-econ-tariff-steel": {
+    "title": "Beschwerde über Stahldumping",
+    "body": "US-Stahlhersteller sagen, ausländischer Stahl werde zu Dumpingpreisen verkauft.",
+    "options": [
+      {
+        "label": "Zölle verhängen",
+        "explain": "Fairer Handel."
+      },
+      {
+        "label": "Verhandeln",
+        "explain": "Vergeltung vermeiden."
+      }
+    ]
+  },
+  "p3-sec-terror": {
+    "title": "Terroranschlag vereitelt",
+    "body": "Das FBI vereitelt einen Anschlagsplan gegen ein großes Stadion.",
+    "options": [
+      {
+        "label": "Sich an die Nation wenden",
+        "explain": "Beruhigen."
+      },
+      {
+        "label": "Einzelheiten geheim halten",
+        "explain": "Sicherheit der Operationen."
+      }
+    ]
+  },
+  "p3-sec-fisa": {
+    "title": "Verlängerung des Überwachungsgesetzes",
+    "body": "Eine wichtige Überwachungsbefugnis läuft nächsten Monat aus.",
+    "options": [
+      {
+        "label": "Sie unverändert verlängern",
+        "explain": "Sicherheit."
+      },
+      {
+        "label": "Richterliche Anordnungen vorschreiben",
+        "explain": "Privatsphäre."
+      }
+    ]
+  },
+  "p3-sec-drones": {
+    "title": "Entscheidung über einen Drohnenangriff",
+    "body": "Der Geheimdienst ortet einen Terroristenführer in einem dicht besiedelten Gebiet.",
+    "options": [
+      {
+        "label": "Den Angriff genehmigen",
+        "explain": "Die Bedrohung ausschalten."
+      },
+      {
+        "label": "Auf eine günstigere Gelegenheit warten",
+        "explain": "Schaden für Zivilisten vermeiden."
+      }
+    ]
+  },
+  "p3-sec-gitmo": {
+    "title": "Gefangene in Guantánamo",
+    "body": "In Guantánamo sitzen noch dreißig Gefangene ein.",
+    "options": [
+      {
+        "label": "Sie verlegen und das Lager schließen",
+        "explain": "Rechtsstaatlichkeit."
+      },
+      {
+        "label": "Es offen halten",
+        "explain": "Sicherheit."
+      }
+    ]
+  },
+  "p3-sec-cyber-command": {
+    "title": "Ausbau des Cyber Command",
+    "body": "Das Cyber Command will mehr Personal.",
+    "options": [
+      {
+        "label": "Genehmigen",
+        "explain": "Digitale Verteidigung."
+      },
+      {
+        "label": "Zurückstellen",
+        "explain": "Haushalt."
+      }
+    ]
+  },
+  "p3-sec-election": {
+    "title": "Ausländische Einflussnahme auf die Wahl",
+    "body": "Der Geheimdienst deckt eine ausländische Einflusskampagne auf, die auf die Zwischenwahlen zielt.",
+    "options": [
+      {
+        "label": "Sie öffentlich aufdecken",
+        "explain": "Transparenz."
+      },
+      {
+        "label": "Den Kongress vertraulich unterrichten",
+        "explain": "Politisierung vermeiden."
+      }
+    ]
+  },
+  "p3-sec-sanctions": {
+    "title": "Finanzministerium deckt Umgehungsnetzwerk auf",
+    "body": "Das Finanzministerium deckt ein Netzwerk zur Umgehung von Sanktionen auf.",
+    "options": [
+      {
+        "label": "Die beteiligten Banken sanktionieren",
+        "explain": "Durchsetzen."
+      },
+      {
+        "label": "Vertraulich warnen",
+        "explain": "Diplomatie."
+      }
+    ]
+  },
+  "p3-sec-spy": {
+    "title": "Spion festgenommen",
+    "body": "Das FBI nimmt einen ausländischen Spion in einem Rüstungsunternehmen fest.",
+    "options": [
+      {
+        "label": "Die Diplomaten ausweisen",
+        "explain": "Harte Antwort."
+      },
+      {
+        "label": "Still gegen eigene Agenten austauschen",
+        "explain": "Pragmatismus."
+      }
+    ]
+  },
+  "p3-sec-nuclear-material": {
+    "title": "Herrenloses Nuklearmaterial",
+    "body": "Der Geheimdienst vermutet, dass im Ausland Nuklearmaterial zum Verkauf steht.",
+    "options": [
+      {
+        "label": "Verdeckte Operation zur Sicherung",
+        "explain": "Jetzt handeln."
+      },
+      {
+        "label": "Auf internationale Inspektionen drängen",
+        "explain": "Diplomatischer Weg."
+      }
+    ]
+  },
+  "p3-sec-bio": {
+    "title": "Bericht über ein Biowaffenlabor",
+    "body": "Ein Bericht legt nahe, dass ein ausländisches Labor gefährliche Forschung betreibt.",
+    "options": [
+      {
+        "label": "Inspektionen fordern",
+        "explain": "Offenlegung."
+      },
+      {
+        "label": "Stille Diplomatie",
+        "explain": "Eskalation vermeiden."
+      }
+    ]
+  },
+  "p3-sec-satellite": {
+    "title": "Beinahe-Zusammenstoß im All",
+    "body": "Ein Satellit eines Rivalen manövriert dicht an einen US-Spionagesatelliten heran.",
+    "options": [
+      {
+        "label": "Öffentliche Warnung",
+        "explain": "Abschreckung."
+      },
+      {
+        "label": "Stiller Protest",
+        "explain": "Diskretion."
+      }
+    ]
+  },
+  "p3-sec-hypersonic": {
+    "title": "Rückstand bei Hyperschallraketen",
+    "body": "Rivalen liegen bei Hyperschallraketen vorn.",
+    "options": [
+      {
+        "label": "Schnellprogramm",
+        "explain": "Aufholen."
+      },
+      {
+        "label": "In Abwehrsysteme investieren",
+        "explain": "Zuerst der Schutzschild."
+      }
+    ]
+  },
+  "p3-sec-navy": {
+    "title": "Krise im Schiffbau",
+    "body": "Die Marine sagt, die Werften kämen nicht hinterher.",
+    "options": [
+      {
+        "label": "Investitionen in Werften",
+        "explain": "Kapazitäten wieder aufbauen."
+      },
+      {
+        "label": "Bei Verbündeten kaufen",
+        "explain": "Schnelligkeit."
+      }
+    ]
+  },
+  "p3-sec-vets-burnpit": {
+    "title": "Anträge wegen Belastung durch Giftstoffe",
+    "body": "Tausende Anträge wegen Belastung durch Giftstoffe warten auf Entscheidungen.",
+    "options": [
+      {
+        "label": "Sie beschleunigt bearbeiten",
+        "explain": "Das gegebene Wort halten."
+      },
+      {
+        "label": "Sie normal bearbeiten",
+        "explain": "Genauigkeit."
+      }
+    ]
+  }
+}

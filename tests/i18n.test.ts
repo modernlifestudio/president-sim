@@ -520,7 +520,7 @@ describe('i18n: German scenario metadata, packs, categories and stage templates'
     expect(again).toBe(localizeScenario(scenarios[0], 'de'));
   });
 
-  it('falls back to English scenario text for en, and English event text for every locale', () => {
+  it('falls back to English scenario text for en, and English event text for en, Japanese and Korean', () => {
     const def = scenarios[4];
     for (const L of ['en'] as const) {
       const loc = localizeScenario(def, L);
@@ -530,12 +530,14 @@ describe('i18n: German scenario metadata, packs, categories and stage templates'
     }
     const allEvents = Object.values(loadContent().events);
     expect(allEvents.length).toBeGreaterThan(0);
-    // The first library events now have German text, so the fallback check uses an event that is not translated yet.
+    // Every event now has German text, so the English fallback check covers en, ja and ko; German must differ.
     const translatedDe = new Set(eventOverlayIds('de'));
-    const ev = allEvents.find((e) => !translatedDe.has(e.id))!;
+    expect(allEvents.every((e) => translatedDe.has(e.id))).toBe(true);
+    const ev = allEvents[0];
     expect(ev).toBeDefined();
     const before = JSON.stringify(ev);
-    for (const L of ['en', 'de', 'ja', 'ko'] as const) {
+    expect(localizeEvent(ev, 'de').title).not.toBe(ev.title);
+    for (const L of ['en', 'ja', 'ko'] as const) {
       const loc = localizeEvent(ev, L);
       expect(loc.id).toBe(ev.id);
       expect(loc.title).toBe(ev.title);
@@ -964,10 +966,12 @@ import deEventsEvents3d from '../src/i18n/locales/de/content/events/events3d.jso
 import deEventsEvents3e from '../src/i18n/locales/de/content/events/events3e.json';
 import deEventsEvents3f from '../src/i18n/locales/de/content/events/events3f.json';
 import deEventsEvents3g from '../src/i18n/locales/de/content/events/events3g.json';
+import deEventsEvents3h from '../src/i18n/locales/de/content/events/events3h.json';
+import deEventsEvents3i from '../src/i18n/locales/de/content/events/events3i.json';
 
 type EventOverlayRec = { title?: string; body?: string; options?: { label?: string; explain?: string }[] };
 
-describe('i18n: German events, library, presidency/Build 10, crises2, chains2, crises3, chains3, events2a, events2c, events2b, events2d, events3a, events3b, events3c, events3d, events3e, events3f and events3g chunks', () => {
+describe('i18n: German events, library, presidency/Build 10, crises2, chains2, crises3, chains3, events2a, events2c, events2b, events2d, events3a, events3b, events3c, events3d, events3e, events3f, events3g, events3h and events3i chunks', () => {
   const db = loadContent();
   const libraryIds = (LIBRARY_EVENTS as unknown as [string][]).map((e) => e[0]);
   const pipeIds = (block: string) => block.split('\n').filter((l) => l.trim()).map((l) => l.split('|')[0]);
@@ -1005,11 +1009,15 @@ describe('i18n: German events, library, presidency/Build 10, crises2, chains2, c
   const e3g = deEventsEvents3g as Record<string, EventOverlayRec>;
   const events3fIds = pipeIds(EV3F);
   const events3gIds = pipeIds(EV3G);
-  const chunks = { ...lib, ...p10, ...cr2, ...ch2, ...cr3, ...ch3, ...e2a, ...e2c, ...e2b, ...e2d, ...e3a, ...e3b, ...e3c, ...e3d, ...e3e, ...e3f, ...e3g };
-  const coveredIds = [...libraryIds, ...presidencyIds, ...events10Ids, ...crises2Ids, ...chains2Ids, ...crises3Ids, ...chains3Ids, ...events2aIds, ...events2cIds, ...events2bIds, ...events2dIds, ...events3aIds, ...events3bIds, ...events3cIds, ...events3dIds, ...events3eIds, ...events3fIds, ...events3gIds];
+  const e3h = deEventsEvents3h as Record<string, EventOverlayRec>;
+  const e3i = deEventsEvents3i as Record<string, EventOverlayRec>;
+  const events3hIds = pipeIds(EV3H);
+  const events3iIds = pipeIds(EV3I);
+  const chunks = { ...lib, ...p10, ...cr2, ...ch2, ...cr3, ...ch3, ...e2a, ...e2c, ...e2b, ...e2d, ...e3a, ...e3b, ...e3c, ...e3d, ...e3e, ...e3f, ...e3g, ...e3h, ...e3i };
+  const coveredIds = [...libraryIds, ...presidencyIds, ...events10Ids, ...crises2Ids, ...chains2Ids, ...crises3Ids, ...chains3Ids, ...events2aIds, ...events2cIds, ...events2bIds, ...events2dIds, ...events3aIds, ...events3bIds, ...events3cIds, ...events3dIds, ...events3eIds, ...events3fIds, ...events3gIds, ...events3hIds, ...events3iIds];
   const eventTokens = (s: string) => [...s.matchAll(/\{\{[^{}]*\}\}|\{[^{}]*\}/g)].map((m) => m[0]).sort().join('|');
 
-  it('chunk files hold exactly the 89 library, 25 presidency and Build 10, 66 crises2, 47 chains2, 69 crises3, 72 chains3, 66 events2a, 61 events2c, 108 events2b, 68 events2d, 113 events3a, 80 events3b, 66 events3c, 65 events3d, 70 events3e, 69 events3f and 70 events3g events (1,204 in total)', () => {
+  it('chunk files hold exactly the 89 library, 25 presidency and Build 10, 66 crises2, 47 chains2, 69 crises3, 72 chains3, 66 events2a, 61 events2c, 108 events2b, 68 events2d, 113 events3a, 80 events3b, 66 events3c, 65 events3d, 70 events3e, 69 events3f, 70 events3g, 67 events3h and 114 events3i events (1,385 in total, 100%)', () => {
     expect(libraryIds.length).toBe(89);
     expect(presidencyIds).toEqual(['pv-day-one', 'pv-100-days', 'pv-sotu']);
     expect(events10Ids.length).toBe(22);
@@ -1056,7 +1064,7 @@ describe('i18n: German events, library, presidency/Build 10, crises2, chains2, c
     expect(Object.keys(e3c).length).toBe(66);
     expect(Object.keys(e3d).length).toBe(65);
     expect(Object.keys(e3e).length).toBe(70);
-    const allChunkIds = [...Object.keys(lib), ...Object.keys(p10), ...Object.keys(cr2), ...Object.keys(ch2), ...Object.keys(cr3), ...Object.keys(ch3), ...Object.keys(e2a), ...Object.keys(e2c), ...Object.keys(e2b), ...Object.keys(e2d), ...Object.keys(e3a), ...Object.keys(e3b), ...Object.keys(e3c), ...Object.keys(e3d), ...Object.keys(e3e), ...Object.keys(e3f), ...Object.keys(e3g)];
+    const allChunkIds = [...Object.keys(lib), ...Object.keys(p10), ...Object.keys(cr2), ...Object.keys(ch2), ...Object.keys(cr3), ...Object.keys(ch3), ...Object.keys(e2a), ...Object.keys(e2c), ...Object.keys(e2b), ...Object.keys(e2d), ...Object.keys(e3a), ...Object.keys(e3b), ...Object.keys(e3c), ...Object.keys(e3d), ...Object.keys(e3e), ...Object.keys(e3f), ...Object.keys(e3g), ...Object.keys(e3h), ...Object.keys(e3i)];
     expect(new Set(allChunkIds).size).toBe(allChunkIds.length);
     expect(new Set(coveredIds).size).toBe(coveredIds.length);
     expect(events3fIds.length).toBe(69);
@@ -1065,8 +1073,17 @@ describe('i18n: German events, library, presidency/Build 10, crises2, chains2, c
     expect(Object.keys(e3g).sort()).toEqual([...events3gIds].sort());
     expect(Object.keys(e3f).length).toBe(69);
     expect(Object.keys(e3g).length).toBe(70);
-    expect(coveredIds.length).toBe(89 + 25 + 66 + 47 + 69 + 72 + 66 + 61 + 108 + 68 + 113 + 80 + 66 + 65 + 70 + 69 + 70);
-    expect(coveredIds.length).toBe(1204);
+    expect(events3hIds.length).toBe(67);
+    expect(events3iIds.length).toBe(114);
+    expect(Object.keys(e3h).sort()).toEqual([...events3hIds].sort());
+    expect(Object.keys(e3i).sort()).toEqual([...events3iIds].sort());
+    expect(Object.keys(e3h)).toEqual(events3hIds);
+    expect(Object.keys(e3i)).toEqual(events3iIds);
+    expect(Object.keys(e3h).length).toBe(67);
+    expect(Object.keys(e3i).length).toBe(114);
+    expect(coveredIds.length).toBe(89 + 25 + 66 + 47 + 69 + 72 + 66 + 61 + 108 + 68 + 113 + 80 + 66 + 65 + 70 + 69 + 70 + 67 + 114);
+    expect(coveredIds.length).toBe(1385);
+    expect([...coveredIds].sort()).toEqual(db.list.map((e) => e.id).sort());
     expect(db.list.length).toBe(1385);
     expect(eventOverlayIds('de').sort()).toEqual([...coveredIds].sort());
     for (const L of ['en', 'ja', 'ko'] as const) expect(eventOverlayIds(L)).toEqual([]);
@@ -1120,7 +1137,7 @@ describe('i18n: German events, library, presidency/Build 10, crises2, chains2, c
   });
 
   it('has zero prohibited or faith wording in the German events', () => {
-    const text = JSON.stringify([deEventsLibrary, deEventsPresidencyAnd10, deEventsCrises2, deEventsChains2, deEventsCrises3, deEventsChains3, deEventsEvents2a, deEventsEvents2c, deEventsEvents2b, deEventsEvents2d, deEventsEvents3a, deEventsEvents3b, deEventsEvents3c, deEventsEvents3d, deEventsEvents3e, deEventsEvents3f, deEventsEvents3g]);
+    const text = JSON.stringify([deEventsLibrary, deEventsPresidencyAnd10, deEventsCrises2, deEventsChains2, deEventsCrises3, deEventsChains3, deEventsEvents2a, deEventsEvents2c, deEventsEvents2b, deEventsEvents2d, deEventsEvents3a, deEventsEvents3b, deEventsEvents3c, deEventsEvents3d, deEventsEvents3e, deEventsEvents3f, deEventsEvents3g, deEventsEvents3h, deEventsEvents3i]);
     expect(text).not.toMatch(AI_WORDS);
     expect(text).not.toMatch(/\bAI\b/);
     expect(text).not.toMatch(/künstliche/i);
@@ -1128,18 +1145,22 @@ describe('i18n: German events, library, presidency/Build 10, crises2, chains2, c
     expect(text).not.toMatch(/modern life/i);
   });
 
-  it('falls back to English for the remaining 181 events', () => {
+  it('covers all 1,385 events with 100% German text and zero fallback to English', () => {
+    expect(db.list.length).toBe(1385);
+    expect(coveredIds.length).toBe(1385);
+    expect(eventOverlayIds('de').length).toBe(1385);
     const covered = new Set(coveredIds);
     const rest = db.list.filter((e) => !covered.has(e.id));
-    expect(rest.length).toBe(1385 - 1204);
-    expect(rest.length).toBe(181);
+    expect(rest.map((e) => e.id)).toEqual([]);
     const events3Ids = [EV3H, EV3I].flatMap(pipeIds);
-    expect(rest.map((e) => e.id).sort()).toEqual([...events3Ids].sort());
+    expect(events3Ids.length).toBe(181);
+    expect([...events3hIds, ...events3iIds]).toEqual(events3Ids);
     const bad: string[] = [];
-    for (const ev of rest) {
+    for (const ev of db.list) {
       const de = localizeEvent(ev, 'de');
-      if (de.title !== ev.title || de.body !== ev.body) bad.push(ev.id);
-      if (de.options.some((o, i) => o.label !== ev.options[i].label || o.explain !== ev.options[i].explain)) bad.push(ev.id + '.options');
+      if (!de.title.trim() || de.title === ev.title || !de.body.trim() || de.body === ev.body) bad.push(ev.id);
+      if (de.options.length !== ev.options.length) bad.push(ev.id + '.option-count');
+      if (de.options.some((o, i) => !o.label.trim() || !o.explain.trim() || o.label === ev.options[i].label || o.explain === ev.options[i].explain)) bad.push(ev.id + '.options');
     }
     expect(bad).toEqual([]);
   });
