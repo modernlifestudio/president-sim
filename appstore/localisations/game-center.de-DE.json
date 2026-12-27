@@ -1,0 +1,66 @@
+{
+  "locale": "de-DE",
+  "achievements": [
+    {
+      "id": "presidentsim_sworn_in",
+      "points": 50,
+      "title": "Vereidigt",
+      "beforeEarnedDescription": "Legen Sie den Amtseid als Präsident ab.",
+      "afterEarnedDescription": "Sie haben den Amtseid als Präsident abgelegt."
+    },
+    {
+      "id": "presidentsim_first_100_days",
+      "points": 75,
+      "title": "Die ersten 100 Tage",
+      "beforeEarnedDescription": "Absolvieren Sie Ihre ersten 100 Tage als Präsident.",
+      "afterEarnedDescription": "Sie haben Ihre ersten 100 Tage als Präsident absolviert."
+    },
+    {
+      "id": "presidentsim_crisis_manager",
+      "points": 100,
+      "title": "Krisenmanager",
+      "beforeEarnedDescription": "Lösen Sie eine Krise.",
+      "afterEarnedDescription": "Sie haben eine Krise gelöst."
+    },
+    {
+      "id": "presidentsim_balanced_books",
+      "points": 75,
+      "title": "Ausgeglichener Haushalt",
+      "beforeEarnedDescription": "Gleichen Sie als Präsident den Bundeshaushalt aus.",
+      "afterEarnedDescription": "Sie haben als Präsident den Bundeshaushalt ausgeglichen."
+    },
+    {
+      "id": "presidentsim_steady_approval",
+      "points": 100,
+      "title": "Stabile Zustimmung",
+      "beforeEarnedDescription": "Erreichen Sie als Präsident 70 % Zustimmung oder beenden Sie eine Amtszeit mit mindestens 50 %.",
+      "afterEarnedDescription": "Sie haben die Zustimmung stabil gehalten."
+    },
+    {
+      "id": "presidentsim_reelected",
+      "points": 75,
+      "title": "Wiedergewählt",
+      "beforeEarnedDescription": "Gewinnen Sie die Wiederwahl als Präsident.",
+      "afterEarnedDescription": "Sie haben die Wiederwahl als Präsident gewonnen."
+    },
+    {
+      "id": "presidentsim_two_full_terms",
+      "points": 100,
+      "title": "Zwei volle Amtszeiten",
+      "beforeEarnedDescription": "Absolvieren Sie zwei volle Amtszeiten als Präsident.",
+      "afterEarnedDescription": "Sie haben zwei volle Amtszeiten als Präsident absolviert."
+    }
+  ],
+  "leaderboard": {
+    "id": "presidentsim_end_of_term_approval",
+    "name": "Zustimmung am Amtszeitende",
+    "scoreFormat": "Integer",
+    "scoreFormatSuffix": " %",
+    "scoreFormatSuffixPlural": " %",
+    "sortOrder": "High to Low",
+    "scoreRange": {
+      "min": 0,
+      "max": 100
+    }
+  }
+}

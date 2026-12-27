@@ -1,0 +1,42 @@
+[
+  {
+    "product_id": "com.modernlifestudio.presidentsim.fullunlock",
+    "type": "Non-Consumable",
+    "reference_name": "Full Game Unlock",
+    "locale": "ja",
+    "display_name": "フルゲーム",
+    "description": "任期全体、再選、出世街道、ハードコアを解除"
+  },
+  {
+    "product_id": "com.modernlifestudio.presidentsim.scenario.greenland",
+    "type": "Non-Consumable",
+    "reference_name": "Scenario - Operation Arctic Dawn",
+    "locale": "ja",
+    "display_name": "北極の夜明け作戦",
+    "description": "シナリオ：条約か住民投票でグリーンランドを獲得"
+  },
+  {
+    "product_id": "com.modernlifestudio.presidentsim.scenario.debtcrisis",
+    "type": "Non-Consumable",
+    "reference_name": "Scenario - Dollar on the Brink",
+    "locale": "ja",
+    "display_name": "瀬戸際のドル",
+    "description": "シナリオ：入札失敗後、ドルを守り抜く"
+  },
+  {
+    "product_id": "com.modernlifestudio.presidentsim.scenario.pacificflashpoint",
+    "type": "Non-Consumable",
+    "reference_name": "Scenario - Red Horizon",
+    "locale": "ja",
+    "display_name": "赤い地平線",
+    "description": "シナリオ：太平洋の封鎖を破り、同盟国を守る"
+  },
+  {
+    "product_id": "com.modernlifestudio.presidentsim.scenarios.bundle",
+    "type": "Non-Consumable",
+    "reference_name": "Scenario Bundle - All Three",
+    "locale": "ja",
+    "display_name": "3つのシナリオすべて",
+    "description": "北極の夜明け作戦、瀬戸際のドル、赤い地平線"
+  }
+]

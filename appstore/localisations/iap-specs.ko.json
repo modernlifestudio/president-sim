@@ -1,0 +1,42 @@
+[
+  {
+    "product_id": "com.modernlifestudio.presidentsim.fullunlock",
+    "type": "Non-Consumable",
+    "reference_name": "Full Game Unlock",
+    "locale": "ko",
+    "display_name": "전체 게임",
+    "description": "전체 임기, 재선, 정치 경력 등반, 하드코어"
+  },
+  {
+    "product_id": "com.modernlifestudio.presidentsim.scenario.greenland",
+    "type": "Non-Consumable",
+    "reference_name": "Scenario - Operation Arctic Dawn",
+    "locale": "ko",
+    "display_name": "북극의 새벽 작전",
+    "description": "시나리오: 조약이나 주민투표로 그린란드 확보"
+  },
+  {
+    "product_id": "com.modernlifestudio.presidentsim.scenario.debtcrisis",
+    "type": "Non-Consumable",
+    "reference_name": "Scenario - Dollar on the Brink",
+    "locale": "ko",
+    "display_name": "벼랑 끝의 달러",
+    "description": "시나리오: 국채 입찰 실패 후 달러 방어"
+  },
+  {
+    "product_id": "com.modernlifestudio.presidentsim.scenario.pacificflashpoint",
+    "type": "Non-Consumable",
+    "reference_name": "Scenario - Red Horizon",
+    "locale": "ko",
+    "display_name": "붉은 지평선",
+    "description": "시나리오: 태평양 봉쇄를 뚫고 동맹국 지키기"
+  },
+  {
+    "product_id": "com.modernlifestudio.presidentsim.scenarios.bundle",
+    "type": "Non-Consumable",
+    "reference_name": "Scenario Bundle - All Three",
+    "locale": "ko",
+    "display_name": "세 가지 시나리오 모두",
+    "description": "북극의 새벽 작전, 벼랑 끝의 달러, 붉은 지평선"
+  }
+]

@@ -9,6 +9,7 @@ import { Pills } from '../kit';
 import * as FX from '../feedback';
 import { t, formatHeadingLabel, type UiKey, saveLocalePreference, type LocalePreference } from '../../i18n';
 import { localizedPackPrice } from '../../i18n/format';
+import { localizedPromptCopy, localizedPromptValue } from '../../i18n/surfaces';
 import { localizeScenarioPack } from '../../i18n/content';
 import { useLocalePreference } from '../../i18n/react';
 import { asyncStorageAdapter } from '../storage';
@@ -127,10 +128,10 @@ const Backdrop = ({ children, testID }: { children: React.ReactNode; testID?: st
 const Check = ({ t }: { t: string }) => <View style={{ flexDirection: 'row', alignItems: 'flex-start', marginTop: 8 }}><View style={{ marginTop: 2 }}><Icon name="check" size={16} color={K.gold} /></View><Text maxFontSizeMultiplier={1.35} style={{ color: K.text, fontSize: 15, marginLeft: 10, flex: 1, lineHeight: 21 }}>{t}</Text></View>;
 /** Soft, dismissible Full Game prompt shown at a peak moment (capped by E.nextUpgradePrompt). */
 export function UpgradePrompt(p: { milestone: E.UpgradeMilestone; g: E.GameState | null; price: string | null; onUnlock: () => void; onSeeAll: () => void; onDismiss: () => void }) {
-  const c = E.promptCopy(p.milestone, p.g);
+  const c = localizedPromptCopy(p.milestone, p.g);
   return <Backdrop testID="upgrade-prompt">
     <Caps c={K.gold}>{c.kicker}</Caps><T s={24} serif b mt={4}>{c.title}</T><T s={15} c={K.sub} mt={8}>{c.body}</T>
-    <View style={{ marginTop: 6 }}>{E.PROMPT_VALUE.map((v) => <Check key={v} t={v} />)}</View>
+    <View style={{ marginTop: 6 }}>{localizedPromptValue().map((v) => <Check key={v} t={v} />)}</View>
     <Btn testID="upgrade-unlock" label={((p.price) ? t('meta.unlock_full_game', { p1: p.price }) : t('app.unlock_full_game'))} onPress={p.onUnlock} />
     <Btn kind="ghost" testID="upgrade-see-all" label={t('meta.see_everything_included')} onPress={p.onSeeAll} />
     <Btn kind="quiet" testID="upgrade-dismiss" label={t('app.not_now')} onPress={p.onDismiss} />

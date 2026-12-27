@@ -1,0 +1,42 @@
+[
+  {
+    "product_id": "com.modernlifestudio.presidentsim.fullunlock",
+    "type": "Non-Consumable",
+    "reference_name": "Full Game Unlock",
+    "locale": "de-DE",
+    "display_name": "Volles Spiel",
+    "description": "Amtszeit, Wiederwahl, Karriere, Hardcore"
+  },
+  {
+    "product_id": "com.modernlifestudio.presidentsim.scenario.greenland",
+    "type": "Non-Consumable",
+    "reference_name": "Scenario - Operation Arctic Dawn",
+    "locale": "de-DE",
+    "display_name": "Arktische Morgendämmerung",
+    "description": "Szenario: Grönland per Vertrag/Referendum"
+  },
+  {
+    "product_id": "com.modernlifestudio.presidentsim.scenario.debtcrisis",
+    "type": "Non-Consumable",
+    "reference_name": "Scenario - Dollar on the Brink",
+    "locale": "de-DE",
+    "display_name": "Der Dollar am Abgrund",
+    "description": "Szenario: Dollar nach Auktionsflop retten"
+  },
+  {
+    "product_id": "com.modernlifestudio.presidentsim.scenario.pacificflashpoint",
+    "type": "Non-Consumable",
+    "reference_name": "Scenario - Red Horizon",
+    "locale": "de-DE",
+    "display_name": "Roter Horizont",
+    "description": "Szenario: Blockade brechen, Verbündete halten"
+  },
+  {
+    "product_id": "com.modernlifestudio.presidentsim.scenarios.bundle",
+    "type": "Non-Consumable",
+    "reference_name": "Scenario Bundle - All Three",
+    "locale": "de-DE",
+    "display_name": "Alle drei Szenarien",
+    "description": "Arktis, Dollar am Abgrund und Roter Horizont"
+  }
+]

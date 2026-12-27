@@ -25,6 +25,7 @@ import * as GR from './src/ui/growth';
 import { asyncStorageAdapter as growthStore } from './src/ui/storage';
 import { t, isCjkLocale, formatHeadingLabel, type UiKey, loadLocalePreference } from './src/i18n';
 import { localizedPackPrice } from './src/i18n/format';
+import { localizedLegacyShareCard, localizedReminderText } from './src/i18n/surfaces';
 import { useLocale } from './src/i18n/react';
 import { localizedAchievement, localizedEventSource, localizeEvent, localizeScenarioPack, localizedEventTitleByEnglish, localizedEventChoiceByEnglish, localizedScenarioHeadlineText } from './src/i18n/content';
 
@@ -106,7 +107,7 @@ export default function App() {
   const openPaywall = (locked = false, reason: string | null = null) => { trackGrowth('paywall_view', { placement: locked ? 'locked_tap' : 'paywall' }); setPwReason(reason); session.current.paywall = true; if (locked) setPS(E.recordLockedTap(promptRef.current, ent.fullUnlock)); setUpgrade(null); setOverlay({ kind: 'paywall' }); };
   applyTheme(settings.themeMode === 'oval'); FX.setEnabled(settings.haptics);
   const updateSettings = async (p: Partial<E.AppSettings>) => { const n = E.sanitizeSettings({ ...settings, ...p }); setSettings(n); E.saveSettings(asyncStorageAdapter, n);
-    if (p.notificationsEnabled !== undefined || p.reminderHour !== undefined) { if (n.notificationsEnabled) { const rt = E.reminderText(gRef.current); const perm = await notificationPermission(); const action = GR.settingsEnableAction(perm);
+    if (p.notificationsEnabled !== undefined || p.reminderHour !== undefined) { if (n.notificationsEnabled) { const rt = localizedReminderText(gRef.current); const perm = await notificationPermission(); const action = GR.settingsEnableAction(perm);
         if (action === 'open_settings') { setNotifDenied(true); toast(t('app.notifications_are_off_for_president_sim')); const m = { ...n, notificationsEnabled: false }; setSettings(m); E.saveSettings(asyncStorageAdapter, m); return; }
         const onlyHour = p.notificationsEnabled === undefined && settings.notificationsEnabled;
         const r = onlyHour || action === 'schedule' ? ((await scheduleDailyReminder(n.reminderHour, rt.title, rt.body)) ? 'scheduled' : 'unavailable') : await enableDailyReminder(n.reminderHour, rt.title, rt.body);
@@ -115,7 +116,7 @@ export default function App() {
         if (r === 'denied') { toast(t('app.notifications_are_off_for_president_sim')); const m = { ...n, notificationsEnabled: false }; setSettings(m); E.saveSettings(asyncStorageAdapter, m); } else toast(r === 'scheduled' ? ((n.reminderHour < 12) ? t('app.daily_briefing_reminder_set_for_a', { p1: ((n.reminderHour % 12) || 12) }) : t('app.daily_briefing_reminder_set_for_p', { p1: ((n.reminderHour % 12) || 12) })) : t('app.reminders_work_in_the_ios_app')); } else { disableDailyReminder(); updateGrowth((x) => GR.setRemindersEnabled(x, false)); } } };
   const doBuyPack = async (id: E.ScenarioPackId | 'bundle') => { const r = await E.buyScenarioPack(store, asyncStorageAdapter, id); if (r.result === 'purchased') trackGrowth('purchase', { product: id === 'bundle' ? 'scenario_bundle' : 'scenario_' + id }); setEnt(r.ent); if (r.result === 'purchased') setPeek(null); toast(r.result === 'purchased' ? t('app.scenario_unlocked_enjoy') : r.result === 'unavailable' ? t('app.the_app_store_is_not_available') : r.result === 'cancelled' ? t('app.purchase_canceled') : t('app.purchase_could_not_be_completed')); if (r.result === 'purchased') FX.success(); };
   const shareElection = async (n: E.ElectionNight) => { const s = gRef.current; if (!s) return; trackGrowth('share_tap', { placement: 'election' }); try { await Share.share({ message: GR.withShareLink(GR.electionShareText(n, E.profileOf(s).lastName), 'election') }); } catch { toast(t('app.sharing_is_not_available_here')); } };
-  const doShare = async () => { const s = gRef.current; if (!s) return; const card = E.legacyShareCard(s); trackGrowth('share_tap', { placement: 'legacy' }); try { await Share.share({ message: GR.withShareLink(card.text + '\n' + APP_STORE_LINK, 'legacy'), title: card.title }); } catch { toast(t('app.sharing_is_not_available_here')); } };
+  const doShare = async () => { const s = gRef.current; if (!s) return; const card = localizedLegacyShareCard(s); trackGrowth('share_tap', { placement: 'legacy' }); try { await Share.share({ message: GR.withShareLink(card.text + '\n' + APP_STORE_LINK, 'legacy'), title: card.title }); } catch { toast(t('app.sharing_is_not_available_here')); } };
   const doRate = () => openLink('https://apps.apple.com/app/id' + (E.SUPPORT.appStoreId || '6846552727') + '?action=write-review');
   /** Positive peaks only queue the milestone; the guarded effect below decides whether Apple's native prompt may be requested. */
   const maybeRate = async () => { const s = gRef.current; if (s && GR.reviewMilestoneReached(s)) updateGrowth((x) => GR.markReviewMilestone(x)); };
@@ -146,7 +147,7 @@ export default function App() {
   useEffect(() => { syncNow(false); E.loadEntitlements(asyncStorageAdapter).then(setEnt); store.priceLabel().then(setPrice).catch(() => setPrice(null)); }, [store, syncNow]);
   useEffect(() => { E.listSlots(asyncStorageAdapter).then((x) => { setSlots(x); setSlotsReady(true); }).catch(() => setSlotsReady(true)); }, [g, tab]);
   useEffect(() => { scrollRef.current?.scrollTo({ y: 0, animated: false }); }, [tab, seg, overlay]);
-  useEffect(() => { const sub = AppState.addEventListener('change', (st) => { if (st !== 'active' && gRef.current) { E.saveSlot(asyncStorageAdapter, 'autosave', gRef.current); if (settingsRef.current.notificationsEnabled) { const rt = E.reminderText(gRef.current); rescheduleDailyReminder(settingsRef.current.reminderHour, rt.title, rt.body); } }
+  useEffect(() => { const sub = AppState.addEventListener('change', (st) => { if (st !== 'active' && gRef.current) { E.saveSlot(asyncStorageAdapter, 'autosave', gRef.current); if (settingsRef.current.notificationsEnabled) { const rt = localizedReminderText(gRef.current); rescheduleDailyReminder(settingsRef.current.reminderHour, rt.title, rt.body); } }
     if (st === 'active') updateGrowth((x) => GR.resumeSession(x, Date.now())); else updateGrowth((x) => GR.touch(x, Date.now()));
     syncNow(false); }); return () => sub.remove(); }, [syncNow]);
 
@@ -185,7 +186,7 @@ export default function App() {
 
   const acceptReminderOffer = async () => {
     setOfferOpen(false);
-    const rt = E.reminderText(gRef.current);
+    const rt = localizedReminderText(gRef.current);
     const r = await enableDailyReminder(settings.reminderHour, rt.title, rt.body);
     if (r === 'scheduled' || r === 'denied') updateGrowth((x) => GR.recordNotificationPermission(x, r === 'scheduled', Date.now(), 'card'));
     if (r === 'scheduled') { const m = { ...settingsRef.current, notificationsEnabled: true }; setSettings(m); E.saveSettings(asyncStorageAdapter, m); setNotifDenied(false); toast(((m.reminderHour < 12) ? t('app.daily_briefing_reminder_set_for_a', { p1: ((m.reminderHour % 12) || 12) }) : t('app.daily_briefing_reminder_set_for_p', { p1: ((m.reminderHour % 12) || 12) }))); }
