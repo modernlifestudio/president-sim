@@ -99,12 +99,12 @@ describe('Timed notification offer', () => {
     expect(GR.settingsEnableAction('granted')).toBe('schedule');
     expect(GR.settingsEnableAction('undetermined')).toBe('ask_system');
     expect(app).toContain('notifDeniedNote=');
-    expect(readFileSync('src/ui/screens/meta.tsx', 'utf8')).toContain('Open iOS Settings');
+    expect(readFileSync('src/ui/screens/meta.tsx', 'utf8') + readFileSync('src/i18n/locales/en/ui.json', 'utf8')).toContain('Open iOS Settings');
   });
   it('the old desk card is replaced by the timed offer, with a "Not now" button', () => {
     expect(app).not.toContain('E.shouldOfferReminder(g, promptState');
     expect(app).toContain('{offerOpen && tab === \'desk\' && !overlay && !sheet ? <ReminderOffer');
-    expect(readFileSync('src/ui/screens/meta.tsx', 'utf8')).toContain('label="Not now"');
+    expect(readFileSync('src/ui/screens/meta.tsx', 'utf8') + readFileSync('src/i18n/locales/en/ui.json', 'utf8')).toContain('Not now');
   });
   it('background rescheduling never requests permission', () => {
     const line = app.split('\n').find((l) => l.includes("AppState.addEventListener('change'"))!;

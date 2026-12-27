@@ -94,7 +94,7 @@ describe('Build 6: IAP readiness', () => {
     expect(fs.readFileSync('.github/workflows/ios-release.yml', 'utf8')).toMatch(/scenario_preview:[\s\S]*?default: false/);
   });
   it('paywalls carry Restore Purchases, Terms and Privacy (Guideline 3.1.2)', () => {
-    const app = fs.readFileSync('App.tsx', 'utf8'); const meta = fs.readFileSync('src/ui/screens/meta.tsx', 'utf8');
+    const enUi = fs.readFileSync('src/i18n/locales/en/ui.json', 'utf8'); const app = fs.readFileSync('App.tsx', 'utf8') + enUi; const meta = fs.readFileSync('src/ui/screens/meta.tsx', 'utf8') + enUi;
     expect(app).toMatch(/Privacy Policy/); expect(app).toMatch(/Terms of Use/); expect(app).toMatch(/paywall-restore/); expect(meta).toMatch(/BEST VALUE/); expect(meta).toMatch(/Restore Purchases/);
     expect(app).toMatch(/E\.scenarioPreviewFrom\(process\.env\.EXPO_PUBLIC_SCENARIO_PREVIEW\)/);
   });

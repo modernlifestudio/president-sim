@@ -1,3 +1,4 @@
+import { t } from '../i18n';
 /**
  * Cross-app growth standard for President Sim: pure, on-device logic.
  * No network, no SDK, no remote storage. Everything here is stored locally on the device
@@ -235,7 +236,7 @@ export function reviewBlockReason(g: GrowthState, c: ReviewContext): ReviewBlock
   if (c.busy) return 'busy';
   if (c.crisis) return 'crisis';
   if (g.sessionPrompt !== 'none') return 'prompt_this_session';
-  const recent = g.review.requests.filter((t) => c.now - t < REVIEW_YEAR_MS && t <= c.now);
+  const recent = g.review.requests.filter((loc) => c.now - loc < REVIEW_YEAR_MS && loc <= c.now);
   if (recent.length >= REVIEW_MAX_PER_YEAR) return 'year_cap';
   const last = g.review.requests.length ? Math.max(...g.review.requests) : 0;
   if (last && c.now - last < REVIEW_MIN_GAP_MS) return 'too_soon';
@@ -334,10 +335,10 @@ export function withShareLink(text: string, placement: 'legacy' | 'election' | '
 
 /** Neutral election-night share text. No rewards for sharing. */
 export function electionShareText(n: { kind: 'president' | 'midterm'; year: number; won: boolean; evFor?: number; evAgainst?: number }, lastName: string): string {
-  if (n.kind === 'midterm') return 'Election Night ' + n.year + ': the midterm results are in for President ' + lastName + ' in President Sim.';
+  if (n.kind === 'midterm') return t('growth.election_night_the_midterm_results_are', { p1: n.year, p2: lastName });
   return n.won
-    ? 'Election Night ' + n.year + ': President ' + lastName + ' wins re-election, ' + (n.evFor ?? 0) + ' to ' + (n.evAgainst ?? 0) + ' in the Electoral College. President Sim.'
-    : 'Election Night ' + n.year + ': President ' + lastName + ' loses re-election, ' + (n.evFor ?? 0) + ' to ' + (n.evAgainst ?? 0) + ' in the Electoral College. President Sim.';
+    ? t('growth.election_night_president_wins_re_election', { p1: n.year, p2: lastName, p3: (n.evFor ?? 0), p4: (n.evAgainst ?? 0) })
+    : t('growth.election_night_president_loses_re_election', { p1: n.year, p2: lastName, p3: (n.evFor ?? 0), p4: (n.evAgainst ?? 0) });
 }
 
 // ---------------------------------------------------------------- standalone cross-links

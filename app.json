@@ -20,6 +20,12 @@
           "UIInterfaceOrientationPortraitUpsideDown",
           "UIInterfaceOrientationLandscapeLeft",
           "UIInterfaceOrientationLandscapeRight"
+        ],
+        "CFBundleLocalizations": [
+          "en",
+          "de",
+          "ja",
+          "ko"
         ]
       },
       "entitlements": {
@@ -82,6 +88,12 @@
         "projectId": "433101bb-80d5-4973-a3da-39ca47c22aca"
       }
     },
-    "scheme": "com.modernlifestudio.presidentsim"
+    "scheme": "com.modernlifestudio.presidentsim",
+    "locales": {
+      "en": "./locales/en.json",
+      "de": "./locales/de.json",
+      "ja": "./locales/ja.json",
+      "ko": "./locales/ko.json"
+    }
   }
 }
