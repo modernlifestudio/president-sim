@@ -545,7 +545,7 @@ describe('i18n: German scenario metadata, packs, categories and stage templates'
       expect(loc.options.map((o) => o.label)).toEqual(ev.options.map((o) => o.label));
       expect(loc.options.map((o) => o.effects)).toEqual(ev.options.map((o) => o.effects));
     }
-    // Japanese covers its first 114 events; an event outside those chunks still falls back to English.
+    // Japanese covers its first 227 events; an event outside those chunks still falls back to English.
     const jaCovered = new Set(eventOverlayIds('ja'));
     const jaFallback = allEvents.find((e) => !jaCovered.has(e.id));
     expect(jaFallback).toBeDefined();
@@ -1380,8 +1380,10 @@ describe('i18n: German events, library, presidency/Build 10, crises2, chains2, c
 
 import jaEventsLibrary from '../src/i18n/locales/ja/content/events/library.json';
 import jaEventsPresidencyAnd10 from '../src/i18n/locales/ja/content/events/presidency-and-10.json';
+import jaEventsCrises2 from '../src/i18n/locales/ja/content/events/crises2.json';
+import jaEventsChains2 from '../src/i18n/locales/ja/content/events/chains2.json';
 
-describe('i18n: Japanese events, library and presidency/Build 10 chunks', () => {
+describe('i18n: Japanese events, library, presidency/Build 10, crises2 and chains2 chunks', () => {
   const db = loadContent();
   const libraryIds = (LIBRARY_EVENTS as unknown as [string][]).map((e) => e[0]);
   const pipeIds = (block: string) => block.split('\n').filter((l) => l.trim()).map((l) => l.split('|')[0]);
@@ -1389,12 +1391,15 @@ describe('i18n: Japanese events, library and presidency/Build 10 chunks', () => 
   const events10Ids = pipeIds(EV10);
   const lib = jaEventsLibrary as Record<string, EventOverlayRec>;
   const p10 = jaEventsPresidencyAnd10 as Record<string, EventOverlayRec>;
-  const chunks = { ...lib, ...p10 };
-  const coveredIds = [...libraryIds, ...presidencyIds, ...events10Ids];
+  const crises2Ids = (CRISES2 as unknown as [string][]).map((e) => e[0]);
+  const c2 = jaEventsCrises2 as Record<string, EventOverlayRec>;
+  const k2 = jaEventsChains2 as Record<string, EventOverlayRec>;
+  const chunks = { ...lib, ...p10, ...c2, ...k2 };
+  const coveredIds = [...libraryIds, ...presidencyIds, ...events10Ids, ...crises2Ids, ...Object.keys(deEventsChains2)];
   const eventTokens = (s: string) => [...s.matchAll(/\{\{[^{}]*\}\}|\{[^{}]*\}/g)].map((m) => m[0]).sort().join('|');
   const hasJapanese = (s: string) => /[\u3040-\u30ff\u4e00-\u9fff]/.test(s);
 
-  it('chunk files hold exactly the 89 library and 25 presidency and Build 10 events, matching the German chunk ids (114 in total)', () => {
+  it('chunk files hold exactly the 89 library, 25 presidency and Build 10, 66 crises2 and 47 chains2 events, matching the German chunk ids (227 in total)', () => {
     expect(libraryIds.length).toBe(89);
     expect(presidencyIds).toEqual(['pv-day-one', 'pv-100-days', 'pv-sotu']);
     expect(events10Ids.length).toBe(22);
@@ -1404,11 +1409,17 @@ describe('i18n: Japanese events, library and presidency/Build 10 chunks', () => 
     expect(Object.keys(p10).sort()).toEqual([...presidencyIds, ...events10Ids].sort());
     expect(Object.keys(lib).length).toBe(89);
     expect(Object.keys(p10).length).toBe(25);
+    expect(crises2Ids.length).toBe(66);
+    expect(Object.keys(c2)).toEqual(Object.keys(deEventsCrises2));
+    expect(Object.keys(c2).sort()).toEqual([...crises2Ids].sort());
+    expect(Object.keys(c2).length).toBe(66);
+    expect(Object.keys(k2)).toEqual(Object.keys(deEventsChains2));
+    expect(Object.keys(k2).length).toBe(47);
     expect(new Set(coveredIds).size).toBe(coveredIds.length);
-    expect(coveredIds.length).toBe(114);
+    expect(coveredIds.length).toBe(89 + 25 + 66 + 47);
     expect(db.list.length).toBe(1385);
     expect(eventOverlayIds('ja').sort()).toEqual([...coveredIds].sort());
-    expect(eventOverlayIds('ja').length).toBe(114);
+    expect(eventOverlayIds('ja').length).toBe(227);
     expect(eventOverlayIds('ko')).toEqual([]);
     expect(eventOverlayIds('en')).toEqual([]);
   });
@@ -1463,7 +1474,7 @@ describe('i18n: Japanese events, library and presidency/Build 10 chunks', () => 
   });
 
   it('has zero prohibited or faith wording in the Japanese events', () => {
-    const text = JSON.stringify([jaEventsLibrary, jaEventsPresidencyAnd10]);
+    const text = JSON.stringify([jaEventsLibrary, jaEventsPresidencyAnd10, jaEventsCrises2, jaEventsChains2]);
     expect(text).not.toMatch(AI_WORDS);
     expect(text).not.toMatch(/\bAI\b/);
     expect(text).not.toMatch(/人工知能|チャットボット|artificial intelligence|chatbot/i);
@@ -1471,11 +1482,11 @@ describe('i18n: Japanese events, library and presidency/Build 10 chunks', () => 
     expect(text).not.toMatch(/modern life/i);
   });
 
-  it('covers 114 of 1,385 events in Japanese, and the remaining 1,271 fall back to English', () => {
+  it('covers 227 of 1,385 events in Japanese, and the remaining 1,158 fall back to English', () => {
     const covered = new Set(coveredIds);
     const rest = db.list.filter((e) => !covered.has(e.id));
-    expect(rest.length).toBe(1385 - 114);
-    expect(rest.length).toBe(1271);
+    expect(rest.length).toBe(1385 - 227);
+    expect(rest.length).toBe(1158);
     const bad: string[] = [];
     for (const ev of rest) {
       const ja = localizeEvent(ev, 'ja');
