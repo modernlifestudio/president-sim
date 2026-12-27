@@ -89,7 +89,69 @@ export function localizeContentList<T extends { id: string }>(bucket: ContentBuc
 
 /** Shared catalog label (source names, category names, generated templates) with English fallback. */
 export function catalogLabel(key: string, english: string, locale: Locale = getLocale()): string {
-  const v = OVERLAYS[locale][bucketSafe()]?.[key];
+  const v = OVERLAYS[locale].catalog?.[key];
   return typeof v === 'string' && v.trim() ? v : english;
 }
-function bucketSafe(): ContentBucket { return 'catalog'; }
+
+// ---------------------------------------------------------------------------
+// Display helpers for core game content (bills, executive orders, achievements).
+//
+// Overlays are static JSON bundled at build time, so a lookup is one property read.
+// Localized copies are cached per locale and content id and rebuilt only when the
+// locale changes. The English source objects are never mutated, and ids, effects
+// and every other logic field are carried over unchanged: only display text differs.
+// ---------------------------------------------------------------------------
+
+type BillText = { id: string; title: string; summary: string; approvalIssues: string[] };
+type OrderText = { id: string; title: string; summary: string; approvalIssues: string[] };
+type AchievementText = { id: string; title: string; desc: string };
+
+const cache = new Map<string, unknown>();
+let cacheLocale: Locale | null = null;
+
+function cached<T>(bucket: ContentBucket, id: string, english: T, locale: Locale): T {
+  if (cacheLocale !== locale) { cache.clear(); cacheLocale = locale; }
+  const key = bucket + ':' + id;
+  const hit = cache.get(key);
+  if (hit !== undefined) return hit as T;
+  const value = localizeContent(bucket, id, english, locale);
+  cache.set(key, value);
+  return value;
+}
+
+/** Localized copy of a catalog bill (title, summary, approval issues). */
+export function localizedBill<T extends BillText>(bill: T, locale: Locale = getLocale()): T {
+  return cached('bills', bill.id, bill, locale);
+}
+
+/** Localized copy of a catalog executive order (title, summary, approval issues). */
+export function localizedOrder<T extends OrderText>(order: T, locale: Locale = getLocale()): T {
+  return cached('orders', order.id, order, locale);
+}
+
+/** Localized copy of an achievement (title, description). */
+export function localizedAchievement<T extends AchievementText>(a: T, locale: Locale = getLocale()): T {
+  return cached('achievements', a.id, a, locale);
+}
+
+/**
+ * Display title for a bill stored in the save. Catalog bills resolve through their templateId,
+ * so a language change also updates bills introduced earlier. Other bills keep their stored title.
+ */
+export function localizedBillTitle(bill: { title: string; templateId?: string }, locale: Locale = getLocale()): string {
+  if (!bill.templateId) return bill.title;
+  const o = OVERLAYS[locale].bills?.[bill.templateId] as { title?: unknown } | undefined;
+  return o && typeof o.title === 'string' && o.title.trim() ? o.title : bill.title;
+}
+
+/** Display title for an executive order stored in the save (its id is the catalog id). */
+export function localizedOrderTitle(order: { id: string; title: string }, locale: Locale = getLocale()): string {
+  const o = OVERLAYS[locale].orders?.[order.id] as { title?: unknown } | undefined;
+  return o && typeof o.title === 'string' && o.title.trim() ? o.title : order.title;
+}
+
+/** Localized policy category label (economy, security, business, technology, society, energy). */
+export function localizedCategoryLabel(category: string, english: string, locale: Locale = getLocale()): string {
+  return catalogLabel('category.' + category, english, locale);
+}
+

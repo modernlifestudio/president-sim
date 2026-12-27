@@ -1,1 +1,8 @@
-{}
+{
+  "category.economy": "Wirtschaft & Steuern",
+  "category.security": "Sicherheit & Verteidigung",
+  "category.business": "Unternehmen & Handel",
+  "category.technology": "Technik & Cyber",
+  "category.society": "Gesellschaft & Rechte",
+  "category.energy": "Energie & Infrastruktur"
+}

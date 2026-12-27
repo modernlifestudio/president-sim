@@ -1,1 +1,1318 @@
-{}
+{
+  "cb-middle-tax": {
+    "title": "Gesetz zur Steuerentlastung der Mittelschicht",
+    "summary": "Senkt die Einkommensteuer für Haushalte mit einem Einkommen unter 150.000 $.",
+    "approvalIssues": [
+      "Defizitfalken kritisieren die Einnahmeausfälle",
+      "Wird als Wahlgeschenk vor der Wahl gesehen"
+    ]
+  },
+  "cb-fair-share": {
+    "title": "Gesetz für einen fairen Beitrag der Milliardäre",
+    "summary": "Mindeststeuer auf Vermögen über 1 Mrd. $.",
+    "approvalIssues": [
+      "Spender und die Wall Street sind außer sich",
+      "Warnungen vor Kapitalflucht"
+    ]
+  },
+  "cb-balanced": {
+    "title": "Rahmengesetz für einen ausgeglichenen Haushalt",
+    "summary": "Deckelt das Wachstum der frei verfügbaren Ausgaben und legt einen Zehnjahrespfad zum Haushaltsausgleich fest.",
+    "approvalIssues": [
+      "Kürzungen treffen beliebte Programme",
+      "Progressive revoltieren"
+    ]
+  },
+  "cb-tax-simplify": {
+    "title": "Gesetz zur Vereinfachung des Steuerrechts",
+    "summary": "Fasst Steuerklassen zusammen und schafft Dutzende Schlupflöcher ab.",
+    "approvalIssues": [
+      "Lobbyisten verteidigen ihre Sonderregelungen"
+    ]
+  },
+  "cb-child-credit": {
+    "title": "Gesetz zur Wiederherstellung der Kindersteuervergünstigung",
+    "summary": "Stellt eine monatliche Kindersteuervergünstigung für berufstätige Familien wieder her.",
+    "approvalIssues": [
+      "Sorgen um die Kosten",
+      "Streit um die Arbeitspflicht"
+    ]
+  },
+  "cb-debt-commission": {
+    "title": "Gesetz für eine Kommission zur Haushaltsverantwortung",
+    "summary": "Überparteiliche Kommission mit beschleunigten Abstimmungen zum Defizit.",
+    "approvalIssues": [
+      "Wird als Verschieben des Problems gesehen"
+    ]
+  },
+  "cb-wage": {
+    "title": "Gesetz für faire Löhne",
+    "summary": "Erhöht den bundesweiten Mindestlohn in Stufen.",
+    "approvalIssues": [
+      "Widerstand kleiner Unternehmen",
+      "Warnungen vor Arbeitsplatzverlusten"
+    ]
+  },
+  "cb-housing-supply": {
+    "title": "Gesetz für Wohnungsangebot und bezahlbares Wohnen",
+    "summary": "Zuschüsse für Städte, die mehr Wohnraum zulassen.",
+    "approvalIssues": [
+      "Einwände wegen der kommunalen Selbstverwaltung"
+    ]
+  },
+  "cb-anti-inflation": {
+    "title": "Gesetz für Preisstabilität und Versorgung",
+    "summary": "Geht Engpässe bei Lebensmitteln, Fracht und Medikamenten an.",
+    "approvalIssues": [
+      "Kritiker nennen es Augenwischerei"
+    ]
+  },
+  "cb-ndaa": {
+    "title": "Gesetz zur Bewilligung der nationalen Verteidigung",
+    "summary": "Jährliche Verteidigungsbewilligung mit Verbesserungen der Einsatzbereitschaft.",
+    "approvalIssues": [
+      "Sparfalken gegen Tauben"
+    ]
+  },
+  "cb-intel-reform": {
+    "title": "Gesetz zur Modernisierung der Nachrichtendienste",
+    "summary": "Neue Aufklärungsplattformen und ein Korps von Analysten.",
+    "approvalIssues": [
+      "Bürgerrechtsgruppen sind beunruhigt"
+    ]
+  },
+  "cb-border": {
+    "title": "Gesetz für Grenzsicherheit und Asylreform",
+    "summary": "Mehr Grenzbeamte, schnellere Asylverfahren.",
+    "approvalIssues": [
+      "Fürsprecher von Einwanderern sind dagegen"
+    ]
+  },
+  "cb-arctic": {
+    "title": "Gesetz zur Sicherheitsinitiative Arktis",
+    "summary": "Eisbrecher, Stützpunkte im Norden und Patrouillen in der Arktis.",
+    "approvalIssues": [
+      "Kostenüberschreitungen werden befürchtet"
+    ]
+  },
+  "cb-nato-commit": {
+    "title": "Gesetz zu den Verpflichtungen gegenüber Verbündeten",
+    "summary": "Schreibt Bündnisverpflichtungen und gemeinsame Übungen fest.",
+    "approvalIssues": [
+      "Isolationisten sind dagegen"
+    ]
+  },
+  "cb-veterans": {
+    "title": "Gesetz zur Garantie der Veteranenversorgung",
+    "summary": "Garantiert rechtzeitige Versorgung durch die Veteranenbehörde und Unterstützung bei psychischen Erkrankungen.",
+    "approvalIssues": [
+      "Hohe Kosten"
+    ]
+  },
+  "cb-war-powers": {
+    "title": "Gesetz zur Rechenschaft bei Kriegseinsätzen",
+    "summary": "Verlangt Abstimmungen des Kongresses für länger andauernde Einsätze.",
+    "approvalIssues": [
+      "Schränkt Ihren eigenen Handlungsspielraum ein"
+    ]
+  },
+  "cb-counterterror": {
+    "title": "Gesetz zur Terrorismusbekämpfung im Inland",
+    "summary": "Baut gemeinsame Einsatzgruppen gegen Terrorismus aus.",
+    "approvalIssues": [
+      "Sorgen vor Überwachung"
+    ]
+  },
+  "cb-shipbuilding": {
+    "title": "Gesetz zum Kriegsschiffbau",
+    "summary": "Baut neue Fregatten und U-Boote auf US-Werften.",
+    "approvalIssues": [
+      "Kosten und langsame Auslieferung"
+    ]
+  },
+  "cb-reciprocal-trade": {
+    "title": "Gesetz für gegenseitigen Handel",
+    "summary": "Gleicht ausländische Zölle Dollar für Dollar aus.",
+    "approvalIssues": [
+      "Preissteigerungen im Laden",
+      "Gefahr eines Handelskriegs"
+    ]
+  },
+  "cb-small-biz": {
+    "title": "Gesetz für kleine Unternehmen der Main Street",
+    "summary": "Günstigere Kredite und weniger Papierkram für kleine Firmen.",
+    "approvalIssues": [
+      "Große Unternehmen wollen auch profitieren"
+    ]
+  },
+  "cb-antitrust": {
+    "title": "Gesetz zur Wiederherstellung des Wettbewerbs",
+    "summary": "Strengere Fusionsregeln für marktbeherrschende Unternehmen.",
+    "approvalIssues": [
+      "Tech- und Pharmabranche machen massiv Lobbyarbeit"
+    ]
+  },
+  "cb-free-trade-allies": {
+    "title": "Gesetz für Freihandel mit Verbündeten",
+    "summary": "Zollfreier Handel mit engen Verbündeten.",
+    "approvalIssues": [
+      "Gewerkschaften fürchten Arbeitsplatzverluste"
+    ]
+  },
+  "cb-reshoring": {
+    "title": "Gesetz zur Rückverlagerung „Made in America“",
+    "summary": "Steuergutschriften, um Lieferketten zurückzuholen.",
+    "approvalIssues": [
+      "Vorwurf der Subventionierung von Konzernen"
+    ]
+  },
+  "cb-deregulate": {
+    "title": "Gesetz zum Abbau von Vorschriften",
+    "summary": "Lässt Hunderte bundesweite Vorschriften auslaufen.",
+    "approvalIssues": [
+      "Umwelt- und Verbrauchergruppen sind dagegen"
+    ]
+  },
+  "cb-pro": {
+    "title": "Gesetz zur gewerkschaftlichen Organisierung",
+    "summary": "Erleichtert die Gründung einer Gewerkschaft.",
+    "approvalIssues": [
+      "Die Unternehmenslobby leistet erbitterten Widerstand"
+    ]
+  },
+  "cb-export": {
+    "title": "Gesetz zur Exportförderung",
+    "summary": "Neue Exportfinanzierung und Handelsmissionen.",
+    "approvalIssues": [
+      "Geringfügig"
+    ]
+  },
+  "cb-farm": {
+    "title": "Gesetz zur Sicherung der Landwirtschaft",
+    "summary": "Ernteversicherungen und Breitband im ländlichen Raum für Agrarstaaten.",
+    "approvalIssues": [
+      "Kritiker der Subventionen"
+    ]
+  },
+  "cb-cyber-shield": {
+    "title": "Gesetz für einen nationalen Cyber-Schutzschild",
+    "summary": "Härtet Stromnetze, Krankenhäuser und Wassersysteme.",
+    "approvalIssues": [
+      "Kosten für Versorger"
+    ]
+  },
+  "cb-chips": {
+    "title": "Gesetz für heimische Chips und Wissenschaft",
+    "summary": "Baut Halbleiterfabriken im Inland.",
+    "approvalIssues": [
+      "Bedenken wegen Subventionen für Konzerne"
+    ]
+  },
+  "cb-model-safety": {
+    "title": "Gesetz zur Sicherheit von Spitzenmodellen",
+    "summary": "Prüfregeln für besonders leistungsfähige Rechenmodelle.",
+    "approvalIssues": [
+      "Die Tech-Lobby warnt vor dem Verlust des Vorsprungs"
+    ]
+  },
+  "cb-privacy": {
+    "title": "Gesetz zum Schutz persönlicher Daten",
+    "summary": "Bundesweite Datenschutzrechte.",
+    "approvalIssues": [
+      "Die Werbebranche ist dagegen"
+    ]
+  },
+  "cb-kids-online": {
+    "title": "Gesetz zur Sicherheit von Kindern im Internet",
+    "summary": "Sorgfaltspflicht für Plattformen, die von Kindern genutzt werden.",
+    "approvalIssues": [
+      "Bedenken wegen der Meinungsfreiheit"
+    ]
+  },
+  "cb-quantum": {
+    "title": "Gesetz zur Vorbereitung auf Quantencomputer und Verschlüsselung",
+    "summary": "Modernisiert die bundesweite Verschlüsselung vor Quantenangriffen.",
+    "approvalIssues": [
+      "Geringes öffentliches Interesse"
+    ]
+  },
+  "cb-broadband": {
+    "title": "Gesetz für Breitband im ländlichen Raum",
+    "summary": "Schließt bis 2032 jeden ländlichen Haushalt an.",
+    "approvalIssues": [
+      "Sorgen vor Verschwendung"
+    ]
+  },
+  "cb-cyber-workforce": {
+    "title": "Gesetz für Fachkräfte in der Cybersicherheit",
+    "summary": "Bildet 100.000 Cyber-Verteidiger aus.",
+    "approvalIssues": [
+      "Zahlt sich erst spät aus"
+    ]
+  },
+  "cb-platform-liability": {
+    "title": "Gesetz zur Rechenschaftspflicht von Plattformen",
+    "summary": "Beendet den pauschalen Haftungsschutz für Plattformen.",
+    "approvalIssues": [
+      "Tech-Giganten wehren sich"
+    ]
+  },
+  "cb-health-expand": {
+    "title": "Gesetz zur Ausweitung bezahlbarer Gesundheitsversorgung",
+    "summary": "Weitet die bezuschusste Krankenversicherung aus.",
+    "approvalIssues": [
+      "Kosten",
+      "Vorwürfe der staatlichen Übernahme"
+    ]
+  },
+  "cb-drug-cap": {
+    "title": "Gesetz zur Deckelung von Arzneimittelpreisen",
+    "summary": "Deckelt die Preise für Insulin und gängige Medikamente.",
+    "approvalIssues": [
+      "Pharmalobby"
+    ]
+  },
+  "cb-background": {
+    "title": "Gesetz zur Hintergrundüberprüfung",
+    "summary": "Allgemeine Hintergrundüberprüfungen beim Waffenverkauf.",
+    "approvalIssues": [
+      "Waffenrechtsgruppen mobilisieren"
+    ]
+  },
+  "cb-dreamers": {
+    "title": "Gesetz für einen Weg zur Staatsbürgerschaft für Dreamers",
+    "summary": "Weg zur Staatsbürgerschaft für Menschen, die als Kinder ins Land gebracht wurden.",
+    "approvalIssues": [
+      "Vorwürfe der Amnestie"
+    ]
+  },
+  "cb-policing": {
+    "title": "Gesetz für sicherere Straßen durch Polizeiarbeit",
+    "summary": "Finanziert 50.000 Polizisten und deren Ausbildung.",
+    "approvalIssues": [
+      "Reformbefürworter sind gespalten"
+    ]
+  },
+  "cb-sentencing": {
+    "title": "Gesetz zur Reform der Strafzumessung",
+    "summary": "Schafft einige verbindliche Mindeststrafen ab.",
+    "approvalIssues": [
+      "Vorwürfe, zu nachsichtig mit Kriminellen zu sein"
+    ]
+  },
+  "cb-school-choice": {
+    "title": "Gesetz für freie Schulwahl",
+    "summary": "Stipendien über bundesweite Steuergutschriften.",
+    "approvalIssues": [
+      "Lehrergewerkschaften sind dagegen"
+    ]
+  },
+  "cb-teacher-pay": {
+    "title": "Gesetz für Lehrergehälter und Klassenzimmer",
+    "summary": "Erhöht die Lehrergehälter an Schulen mit hohem Bedarf.",
+    "approvalIssues": [
+      "Vorwürfe bundesstaatlicher Einmischung"
+    ]
+  },
+  "cb-ss-solvency": {
+    "title": "Gesetz zur Sicherung der Sozialversicherung",
+    "summary": "Sichert die volle Auszahlung der Sozialversicherung für 75 Jahre.",
+    "approvalIssues": [
+      "Die Erhöhung der Lohnsteuer ist bei manchen unbeliebt"
+    ]
+  },
+  "cb-infra": {
+    "title": "Gesetz zum Wiederaufbau der Infrastruktur Amerikas",
+    "summary": "Straßen, Brücken, Häfen und Schienen.",
+    "approvalIssues": [
+      "Sorgen um das Defizit"
+    ]
+  },
+  "cb-clean-energy": {
+    "title": "Gesetz für Investitionen in saubere Energie",
+    "summary": "Steuergutschriften für Wind, Sonne und Speicher.",
+    "approvalIssues": [
+      "Staaten mit fossiler Industrie sind dagegen"
+    ]
+  },
+  "cb-energy-prod": {
+    "title": "Gesetz zur amerikanischen Energieproduktion",
+    "summary": "Öffnet Bundesland und beschleunigt Genehmigungen.",
+    "approvalIssues": [
+      "Klimagruppen sind außer sich"
+    ]
+  },
+  "cb-grid": {
+    "title": "Gesetz zur Widerstandsfähigkeit des Stromnetzes",
+    "summary": "Härtet das Stromnetz gegen Stürme und Hacker.",
+    "approvalIssues": [
+      "Kosten"
+    ]
+  },
+  "cb-nuclear": {
+    "title": "Gesetz für fortschrittliche Kernenergie",
+    "summary": "Beschleunigt kleine modulare Reaktoren.",
+    "approvalIssues": [
+      "Sicherheitsängste"
+    ]
+  },
+  "cb-permitting": {
+    "title": "Gesetz zur Reform der Genehmigungsverfahren",
+    "summary": "Begrenzt Umweltprüfungen auf zwei Jahre.",
+    "approvalIssues": [
+      "Umweltgruppen sind dagegen"
+    ]
+  },
+  "cb-water": {
+    "title": "Gesetz für sauberes Wasser und Leitungen",
+    "summary": "Ersetzt Bleileitungen im ganzen Land.",
+    "approvalIssues": [
+      "Kosten"
+    ]
+  },
+  "cb-rail": {
+    "title": "Gesetz für Hochgeschwindigkeitszüge",
+    "summary": "Finanziert drei Korridore für Hochgeschwindigkeitszüge.",
+    "approvalIssues": [
+      "Vorwürfe der Geldverschwendung"
+    ]
+  },
+  "cb-critical-minerals": {
+    "title": "Gesetz zur Sicherung kritischer Rohstoffe",
+    "summary": "Sichert heimische Lieferketten für seltene Erden.",
+    "approvalIssues": [
+      "Widerstand gegen den Bergbau"
+    ]
+  },
+  "cb-retire-save": {
+    "title": "Gesetz zur Altersvorsorge für alle",
+    "summary": "Nimmt Beschäftigte ohne betriebliche Altersvorsorge automatisch in übertragbare Vorsorgekonten mit staatlichem Zuschuss auf.",
+    "approvalIssues": [
+      "Kleine Arbeitgeber fürchten den Papierkram",
+      "Die Zuschüsse summieren sich"
+    ]
+  },
+  "cb-tip-tax": {
+    "title": "Gesetz gegen die Besteuerung von Trinkgeldern",
+    "summary": "Befreit Trinkgelder von Beschäftigten im Dienstleistungsbereich von der bundesweiten Einkommensteuer.",
+    "approvalIssues": [
+      "Ökonomen warnen vor Umdeklarierung von Einkommen",
+      "Einnahmeausfälle"
+    ]
+  },
+  "cb-carried-interest": {
+    "title": "Gesetz zur Schließung des Schlupflochs bei Gewinnbeteiligungen",
+    "summary": "Besteuert Gewinne von Private-Equity-Firmen als normales Einkommen.",
+    "approvalIssues": [
+      "Spender von der Wall Street wehren sich",
+      "Fondsmanager machen massiv Lobbyarbeit"
+    ]
+  },
+  "cb-estate-repeal": {
+    "title": "Gesetz zur Abschaffung der Erbschaftsteuer für Familienbetriebe",
+    "summary": "Schafft die bundesweite Erbschaftsteuer auf vererbte Vermögen ab.",
+    "approvalIssues": [
+      "Wird als Geschenk an die Reichen gebrandmarkt",
+      "Sorgen um das Defizit"
+    ]
+  },
+  "cb-paygo": {
+    "title": "Gesetz zur Wiederherstellung der Gegenfinanzierung",
+    "summary": "Verlangt, dass neue Ausgaben und Steuersenkungen vollständig gegenfinanziert werden.",
+    "approvalIssues": [
+      "Bindet Ihnen bei neuen Programmen selbst die Hände",
+      "Progressive fürchten Sparpolitik"
+    ]
+  },
+  "cb-irs-modern": {
+    "title": "Gesetz zur Modernisierung der Steuerbehörde und fairen Durchsetzung",
+    "summary": "Modernisiert jahrzehntealte Systeme der Steuerbehörde und nimmt Gutverdiener ins Visier, die Steuern hinterziehen.",
+    "approvalIssues": [
+      "Werbespots über eine Armee von Prüfern",
+      "Sorgen um den Datenschutz"
+    ]
+  },
+  "cb-first-home": {
+    "title": "Gesetz zur Förderung von Ersterwerbern",
+    "summary": "Eine Gutschrift von 15.000 $ für die Anzahlung von Ersterwerbern.",
+    "approvalIssues": [
+      "Könnte die Immobilienpreise weiter steigen lassen",
+      "Kosten"
+    ]
+  },
+  "cb-corp-rate": {
+    "title": "Gesetz für einen wettbewerbsfähigen Unternehmenssteuersatz",
+    "summary": "Senkt den Unternehmenssteuersatz von 21 % auf 15 %.",
+    "approvalIssues": [
+      "Wird als Geschenk an Konzerne gesehen",
+      "Erhöht das Defizit"
+    ]
+  },
+  "cb-gas-holiday": {
+    "title": "Gesetz zur Aussetzung der bundesweiten Benzinsteuer",
+    "summary": "Setzt die bundesweite Benzinsteuer von 18,4 Cent für sechs Monate aus.",
+    "approvalIssues": [
+      "Leert den Straßenbaufonds",
+      "Die Ersparnis erreicht die Autofahrer womöglich nicht"
+    ]
+  },
+  "cb-tax-haven": {
+    "title": "Gesetz gegen Steueroasen im Ausland",
+    "summary": "Beendet den Steueraufschub für Auslandsgewinne und die Geheimhaltung von Briefkastenfirmen.",
+    "approvalIssues": [
+      "Multinationale Konzerne drohen mit Verlagerung"
+    ]
+  },
+  "cb-grocery": {
+    "title": "Gesetz zur Entlastung bei Lebensmittelpreisen",
+    "summary": "Fördert unabhängige Fleischverarbeiter und geht gegen die Konzentration in der Lebensmittelkette vor.",
+    "approvalIssues": [
+      "Die Agrarlobby ist dagegen"
+    ]
+  },
+  "cb-missile-def": {
+    "title": "Gesetz zur Raketenabwehr des Heimatlandes",
+    "summary": "Baut einen mehrschichtigen Raketenschutzschild über den kontinentalen Vereinigten Staaten.",
+    "approvalIssues": [
+      "Kostenüberschreitungen",
+      "Sorgen vor einem Wettrüsten"
+    ]
+  },
+  "cb-pacific-deter": {
+    "title": "Gesetz zur Abschreckungsinitiative im Pazifik",
+    "summary": "Lagert Munition vorab ein und weitet gemeinsame Übungen mit Verbündeten im Pazifik aus.",
+    "approvalIssues": [
+      "Peking warnt vor einer Eskalation"
+    ]
+  },
+  "cb-military-pay": {
+    "title": "Gesetz für Sold und Wohnraum des Militärs",
+    "summary": "Eine Gehaltserhöhung von 5 % für Soldaten und Reparaturen an Wohnungen auf Stützpunkten.",
+    "approvalIssues": [
+      "Hohe Kosten"
+    ]
+  },
+  "cb-fentanyl": {
+    "title": "Gesetz zur Unterbindung des Fentanylhandels",
+    "summary": "Scanner an jedem Grenzübergang und härtere Strafen für Schmuggler.",
+    "approvalIssues": [
+      "Mexiko lehnt einseitige Maßnahmen ab"
+    ]
+  },
+  "cb-space": {
+    "title": "Gesetz zur Sicherheit im Weltraum",
+    "summary": "Härtet Satelliten und finanziert schnelle Startkapazitäten.",
+    "approvalIssues": [
+      "Kritiker sagen, es militarisiere den Weltraum"
+    ]
+  },
+  "cb-fisa": {
+    "title": "Gesetz zur Aufsicht und Verlängerung der Überwachung",
+    "summary": "Verlängert die Auslandsaufklärung mit einem Richtervorbehalt für Amerikaner.",
+    "approvalIssues": [
+      "Bürgerrechtler auf beiden Seiten"
+    ]
+  },
+  "cb-allied-aid": {
+    "title": "Gesetz zur Sicherheitshilfe für Verbündete",
+    "summary": "Mehrjährige Militärhilfe für bedrängte demokratische Partner.",
+    "approvalIssues": [
+      "Der „America First“-Flügel ist dagegen",
+      "Kosten"
+    ]
+  },
+  "cb-guard": {
+    "title": "Gesetz zur Einsatzbereitschaft der Nationalgarde",
+    "summary": "Modernisiert die Ausrüstung der Nationalgarde für Katastrophen und Einsätze im Kriegsfall.",
+    "approvalIssues": [
+      "Gouverneure wollen mehr Mitsprache"
+    ]
+  },
+  "cb-drones": {
+    "title": "Gesetz zur Abwehr von Drohnen",
+    "summary": "Erlaubt die Erkennung und Abwehr von Drohnen rund um Flughäfen, Stadien und Stützpunkte.",
+    "approvalIssues": [
+      "Datenschutz und Zuständigkeitsstreit mit der Luftfahrtbehörde"
+    ]
+  },
+  "cb-biodefense": {
+    "title": "Gesetz zur Biologischen Abwehr und Pandemievorsorge",
+    "summary": "Legt Impfstoffvorräte an und baut Biolabore für schnelle Reaktionen.",
+    "approvalIssues": [
+      "Pandemiemüdigkeit"
+    ]
+  },
+  "cb-procurement": {
+    "title": "Gesetz zur Reform der Rüstungsbeschaffung",
+    "summary": "Festpreisverträge und Prüfungen für große Waffenprogramme.",
+    "approvalIssues": [
+      "Auftragnehmer machen Lobbyarbeit, um es zu verwässern"
+    ]
+  },
+  "cb-north-trade": {
+    "title": "Gesetz zur Modernisierung des nordamerikanischen Handels",
+    "summary": "Aktualisiert die Handelsregeln des Kontinents für Autos, Milchprodukte und digitalen Handel.",
+    "approvalIssues": [
+      "Milchbauern und Autoarbeiter sind skeptisch"
+    ]
+  },
+  "cb-outbound": {
+    "title": "Gesetz zur Sicherheit von Auslandsinvestitionen",
+    "summary": "Prüft US-Investitionen in chinesische Militärtechnologie.",
+    "approvalIssues": [
+      "Die Wall Street warnt vor entgangenen Renditen"
+    ]
+  },
+  "cb-junk-fees": {
+    "title": "Gesetz gegen versteckte Gebühren",
+    "summary": "Verbietet versteckte Gebühren bei Tickets, Hotels und Bankgeschäften.",
+    "approvalIssues": [
+      "Die Branche sagt, die Preise würden sich nur verlagern"
+    ]
+  },
+  "cb-noncompete": {
+    "title": "Gesetz gegen Wettbewerbsverbote für Arbeitnehmer",
+    "summary": "Verbietet die meisten Wettbewerbsverbote für Stundenlöhner und mittlere Einkommen.",
+    "approvalIssues": [
+      "Arbeitgeber fürchten Abwerbung"
+    ]
+  },
+  "cb-de-minimis": {
+    "title": "Gesetz zur Schließung des Schlupflochs für Kleinstsendungen",
+    "summary": "Beendet die zollfreie Einfuhr von Online-Paketen mit geringem Wert.",
+    "approvalIssues": [
+      "Online-Käufer zahlen mehr"
+    ]
+  },
+  "cb-community-lend": {
+    "title": "Gesetz zur Ausweitung der kommunalen Kreditvergabe",
+    "summary": "Weitet Kredite für kleine Unternehmen in ländlichen und unterversorgten Gebieten aus.",
+    "approvalIssues": [
+      "Ausfallrisiko"
+    ]
+  },
+  "cb-licensing": {
+    "title": "Gesetz zur Freizügigkeit bei Berufszulassungen",
+    "summary": "Erkennt Berufszulassungen über Staatsgrenzen hinweg an.",
+    "approvalIssues": [
+      "Berufsverbände leisten Widerstand"
+    ]
+  },
+  "cb-anti-dumping": {
+    "title": "Gesetz zur Durchsetzung im Handel und gegen Dumping",
+    "summary": "Schnellere Strafen bei gedumptem Stahl, Solarmodulen und Elektroautos.",
+    "approvalIssues": [
+      "Gefahr von Vergeltung"
+    ]
+  },
+  "cb-africa-trade": {
+    "title": "Gesetz für eine Wachstumspartnerschaft mit Afrika",
+    "summary": "Verlängert den zollfreien Zugang und Investitionsabkommen mit afrikanischen Partnern.",
+    "approvalIssues": [
+      "Die Textillobby ist dagegen"
+    ]
+  },
+  "cb-shipping": {
+    "title": "Gesetz für Wettbewerb in der Seeschifffahrt",
+    "summary": "Geht gegen Preisabsprachen von Reedereien vor und beschleunigt den Ausbau der Häfen.",
+    "approvalIssues": [
+      "Hafenarbeiter fürchten Automatisierung"
+    ]
+  },
+  "cb-digital-assets": {
+    "title": "Gesetz für klare Regeln am Markt für digitale Vermögenswerte",
+    "summary": "Klare Regeln für Kryptobörsen und Stablecoins.",
+    "approvalIssues": [
+      "Verbraucherschützer warnen vor Betrug"
+    ]
+  },
+  "cb-ransomware": {
+    "title": "Gesetz zur Reaktion auf Ransomware",
+    "summary": "Meldepflicht bei Datenpannen und ein bundesweites Einsatzteam für Krankenhäuser und Schulen.",
+    "approvalIssues": [
+      "Aufwand durch Meldepflichten"
+    ]
+  },
+  "cb-adversary-apps": {
+    "title": "Gesetz zu Apps feindlicher Staaten",
+    "summary": "Erzwingt den Verkauf von Apps, die von feindlichen Regierungen kontrolliert werden.",
+    "approvalIssues": [
+      "Junge Nutzer sind außer sich",
+      "Klagen wegen Meinungsfreiheit"
+    ]
+  },
+  "cb-telehealth": {
+    "title": "Gesetz für den Zugang zur Telemedizin",
+    "summary": "Macht die Kostenübernahme für Telemedizin durch Medicare dauerhaft.",
+    "approvalIssues": [
+      "Sorgen vor Betrug"
+    ]
+  },
+  "cb-stem-visa": {
+    "title": "Gesetz für Visa für MINT-Fachkräfte",
+    "summary": "Green Cards für Absolventen mit höherem Abschluss in Naturwissenschaften und Ingenieurwesen.",
+    "approvalIssues": [
+      "Einwanderungsgegner sind dagegen"
+    ]
+  },
+  "cb-automation": {
+    "title": "Gesetz zum Übergang von Beschäftigten bei Automatisierung",
+    "summary": "Weiterbildungskonten und Lohnversicherung für Beschäftigte, die durch Automatisierung ihren Arbeitsplatz verlieren.",
+    "approvalIssues": [
+      "Kosten",
+      "Zweifel am Nutzen der Weiterbildung"
+    ]
+  },
+  "cb-election-sec": {
+    "title": "Gesetz zur Sicherheit der Wahlinfrastruktur",
+    "summary": "Papierbelege und Cyber-Prüfungen für die Wahlsysteme der Bundesstaaten.",
+    "approvalIssues": [
+      "Die Bundesstaaten verteidigen ihre Zuständigkeit"
+    ]
+  },
+  "cb-open-internet": {
+    "title": "Gesetz für ein offenes Internet",
+    "summary": "Stellt die Regeln zur Netzneutralität für Breitbandanbieter wieder her.",
+    "approvalIssues": [
+      "Die Telekomlobby ist dagegen"
+    ]
+  },
+  "cb-fed-it": {
+    "title": "Gesetz zur Modernisierung der IT des Bundes",
+    "summary": "Ersetzt veraltete Bundessysteme und bringt Dienstleistungen online.",
+    "approvalIssues": [
+      "Frühere IT-Projekte überschritten ihr Budget"
+    ]
+  },
+  "cb-export-control": {
+    "title": "Gesetz zur Exportkontrolle fortschrittlicher Technologie",
+    "summary": "Verschärft die Ausfuhr fortschrittlicher Chips und Werkzeuge an Rivalen.",
+    "approvalIssues": [
+      "Chiphersteller verlieren Umsatz"
+    ]
+  },
+  "cb-science": {
+    "title": "Gesetz für ein nationales Wissenschafts-Mondprogramm",
+    "summary": "Verdoppelt die Mittel für Grundlagenforschung bei der NSF und den nationalen Laboren.",
+    "approvalIssues": [
+      "Zahlt sich erst langfristig aus"
+    ]
+  },
+  "cb-deepfakes": {
+    "title": "Gesetz zur Kennzeichnung synthetischer Medien",
+    "summary": "Verlangt Kennzeichnungen für digital gefälschte politische Werbung und verbietet Fälschungen ohne Einwilligung.",
+    "approvalIssues": [
+      "Klagen wegen Meinungsfreiheit"
+    ]
+  },
+  "cb-paid-leave": {
+    "title": "Gesetz für bezahlte Familienzeit",
+    "summary": "Zwölf Wochen bezahlte Familien- und Pflegezeit.",
+    "approvalIssues": [
+      "Lohnnebenkosten",
+      "Sorgen kleiner Unternehmen"
+    ]
+  },
+  "cb-childcare": {
+    "title": "Gesetz für bezahlbare Kinderbetreuung",
+    "summary": "Deckelt die Kosten der Kinderbetreuung für berufstätige Familien auf 7 % des Einkommens.",
+    "approvalIssues": [
+      "Kosten",
+      "Mangel an Betreuungsplätzen"
+    ]
+  },
+  "cb-drug-negotiate": {
+    "title": "Gesetz zur Ausweitung der Medicare-Preisverhandlungen",
+    "summary": "Erlaubt Medicare, die Preise für 50 weitere Medikamente pro Jahr auszuhandeln.",
+    "approvalIssues": [
+      "Die Pharmabranche warnt vor weniger neuen Heilmitteln"
+    ]
+  },
+  "cb-mental-health": {
+    "title": "Gesetz für Gleichstellung und Zugang bei psychischer Gesundheit",
+    "summary": "Finanziert Krisentelefone und setzt die Gleichbehandlung psychischer Erkrankungen durch Versicherungen durch.",
+    "approvalIssues": [
+      "Versicherer lehnen Vorgaben ab"
+    ]
+  },
+  "cb-vote-access": {
+    "title": "Gesetz für Integrität und Zugang bei Wahlen",
+    "summary": "Bundesweite Wählerausweise, verbunden mit automatischer Registrierung und vorzeitiger Stimmabgabe.",
+    "approvalIssues": [
+      "Jede Basis misstraut der Hälfte davon"
+    ]
+  },
+  "cb-religious-liberty": {
+    "title": "Gesetz zum Schutz der Religionsfreiheit",
+    "summary": "Stärkt den Schutz von Glaubensgemeinschaften und Gotteshäusern.",
+    "approvalIssues": [
+      "Bürgerrechtsgruppen warnen vor Ausnahmen"
+    ]
+  },
+  "cb-addiction": {
+    "title": "Gesetz für den Zugang zur Suchtbehandlung",
+    "summary": "Weitet Suchtbehandlung und Wohnangebote zur Genesung aus.",
+    "approvalIssues": [
+      "Kosten"
+    ]
+  },
+  "cb-college": {
+    "title": "Gesetz für bezahlbares Studium",
+    "summary": "Gebührenfreie Community Colleges und verdoppelte Pell-Stipendien.",
+    "approvalIssues": [
+      "Kosten",
+      "Hilft nicht bei bestehenden Schulden"
+    ]
+  },
+  "cb-legal-immigration": {
+    "title": "Gesetz zur Modernisierung der legalen Einwanderung",
+    "summary": "Baut Visa-Rückstände ab und schafft zusätzliche Visa für Saisonarbeiter.",
+    "approvalIssues": [
+      "Befürworter von Beschränkungen sind dagegen"
+    ]
+  },
+  "cb-stock-ban": {
+    "title": "Gesetz zum Verbot von Aktienhandel im Kongress",
+    "summary": "Verbietet Mitgliedern des Kongresses und ihren Ehepartnern den Handel mit Einzelaktien.",
+    "approvalIssues": [
+      "Die Führung verschleppt es stillschweigend"
+    ]
+  },
+  "cb-rural-hospitals": {
+    "title": "Gesetz zur Rettung ländlicher Krankenhäuser",
+    "summary": "Nothilfen, damit ländliche Krankenhäuser und Entbindungsstationen geöffnet bleiben.",
+    "approvalIssues": [
+      "Kritik als Rettungspaket"
+    ]
+  },
+  "cb-ev-charging": {
+    "title": "Gesetz für ein nationales Ladenetz für Elektroautos",
+    "summary": "500.000 öffentliche Ladepunkte entlang der Interstate-Highways.",
+    "approvalIssues": [
+      "Autofahrer auf dem Land sehen kaum Nutzen"
+    ]
+  },
+  "cb-lng": {
+    "title": "Gesetz zur Ausweitung der LNG-Exporte",
+    "summary": "Genehmigt neue Exportterminals für Erdgas.",
+    "approvalIssues": [
+      "Klimagruppen und einige Hersteller sind dagegen"
+    ]
+  },
+  "cb-air-traffic": {
+    "title": "Gesetz zur Modernisierung der Flugsicherung",
+    "summary": "Ersetzt Radaranlagen aus den 1980er-Jahren durch satellitengestützte Flugsicherung.",
+    "approvalIssues": [
+      "Frühere Verzögerungen"
+    ]
+  },
+  "cb-wildfire": {
+    "title": "Gesetz zur Widerstandsfähigkeit gegen Waldbrände",
+    "summary": "Ausdünnung der Wälder, bessere Bezahlung der Feuerwehrleute und Zuschüsse zur Brandsicherung von Häusern.",
+    "approvalIssues": [
+      "Streit um Holzeinschlag"
+    ]
+  },
+  "cb-transmission": {
+    "title": "Gesetz für Stromleitungen zwischen den Bundesstaaten",
+    "summary": "Bundeszuständigkeit für die Standortwahl von Hochspannungsleitungen.",
+    "approvalIssues": [
+      "Grundbesitzer und Bundesstaaten wehren sich"
+    ]
+  },
+  "cb-ports": {
+    "title": "Gesetz für Häfen und Lieferketten",
+    "summary": "Ausbaggerung, Automatisierung und Schienenanbindung für große Häfen.",
+    "approvalIssues": [
+      "Arbeitskämpfe"
+    ]
+  },
+  "cb-coastal": {
+    "title": "Gesetz zum Schutz vor Küstenüberschwemmungen",
+    "summary": "Deiche, Feuchtgebiete und eine Reform der Hochwasserversicherung.",
+    "approvalIssues": [
+      "Binnenstaaten scheuen die Kosten"
+    ]
+  },
+  "cb-spr": {
+    "title": "Gesetz zur Auffüllung der strategischen Erdölreserve",
+    "summary": "Füllt die Notreserve für Öl bis zur vollen Kapazität auf.",
+    "approvalIssues": [
+      "Erhöht kurzfristig die Preise"
+    ]
+  },
+  "cb-geothermal": {
+    "title": "Gesetz für Geothermie und Wasserkraft",
+    "summary": "Schnelle Genehmigungen für Geothermiebohrungen und modernisierte Staudämme.",
+    "approvalIssues": [
+      "Kaum beachtet"
+    ]
+  },
+  "cb-highway-fund": {
+    "title": "Gesetz zur Sicherung des Straßenbaufonds",
+    "summary": "Führt eine Straßengebühr für Elektroautos ein und passt die Benzinsteuer an die Inflation an.",
+    "approvalIssues": [
+      "Wird als Steuererhöhung bezeichnet"
+    ]
+  },
+  "cb-energy-towns": {
+    "title": "Gesetz für den Wandel von Energiestandorten",
+    "summary": "Renten, Weiterbildung und neue Werke für Kohle- und Ölregionen.",
+    "approvalIssues": [
+      "Wird als Rettungspaket gesehen"
+    ]
+  },
+  "cx-taiwan-resilience": {
+    "title": "Gesetz zur Stärkung Taiwans",
+    "summary": "Beschleunigt Waffenverkäufe und Ausbildung für Taiwans Selbstverteidigung.",
+    "approvalIssues": [
+      "Peking nennt es eine rote Linie",
+      "Erhöht die Spannung in der Meerenge"
+    ]
+  },
+  "cx-nato-burden": {
+    "title": "Gesetz zur Lastenteilung in der NATO",
+    "summary": "Knüpft die Zahl der US-Truppen in Europa daran, dass Verbündete 3 % des BIP für Verteidigung ausgeben.",
+    "approvalIssues": [
+      "Verbündete nennen es Erpressung",
+      "Moskau könnte es als Schwäche deuten"
+    ]
+  },
+  "cx-ukraine-aid": {
+    "title": "Hilfspaket für die europäische Sicherheit",
+    "summary": "Ein mehrjähriges Hilfs- und Ausbildungspaket für europäische Partner an der Frontlinie.",
+    "approvalIssues": [
+      "Kostspielig",
+      "Populisten wollen das Geld im Inland ausgeben"
+    ]
+  },
+  "cx-shipbuilding": {
+    "title": "Gesetz zum beschleunigten Ausbau der Marine",
+    "summary": "Finanziert 20 neue Kriegsschiffe und eröffnet zwei Werften wieder.",
+    "approvalIssues": [
+      "Enorme langfristige Kosten",
+      "Die Werftkapazität ist begrenzt"
+    ]
+  },
+  "cx-hypersonic": {
+    "title": "Initiative zur Abwehr von Hyperschallwaffen",
+    "summary": "Baut eine weltraumgestützte Ortungsschicht für Hyperschallraketen.",
+    "approvalIssues": [
+      "Unerprobte Technik",
+      "Sorgen vor einem Wettrüsten"
+    ]
+  },
+  "cx-war-powers": {
+    "title": "Gesetz zur Reform der Kriegsbefugnisse",
+    "summary": "Verlangt die Zustimmung des Kongresses für jeden Einsatz, der länger als 30 Tage dauert.",
+    "approvalIssues": [
+      "Schränkt Ihre Optionen in einer Krise ein",
+      "Falken nennen es Kapitulation"
+    ]
+  },
+  "cx-draft-reg": {
+    "title": "Gesetz zur Modernisierung der Wehrerfassung",
+    "summary": "Nimmt Frauen in die Wehrerfassung auf und aktualisiert die Mobilisierungspläne.",
+    "approvalIssues": [
+      "Bei jungen Wählern unbeliebt",
+      "Löst kulturkämpferische Auseinandersetzungen aus"
+    ]
+  },
+  "cx-arctic-fleet": {
+    "title": "Gesetz zur Sicherheit in der Arktis",
+    "summary": "Finanziert drei schwere Eisbrecher und ein Nordkommando.",
+    "approvalIssues": [
+      "Der Bau der Schiffe dauert ein Jahrzehnt"
+    ]
+  },
+  "cx-missile-shield": {
+    "title": "Gesetz für einen Raketenschutzschild des Heimatlandes",
+    "summary": "Baut mehrschichtige Abwehrsysteme gegen Raketenangriffe auf das US-Heimatland.",
+    "approvalIssues": [
+      "Enorme Kosten",
+      "Rivalen nennen es destabilisierend"
+    ]
+  },
+  "cx-base-housing": {
+    "title": "Gesetz „Militärfamilien zuerst“",
+    "summary": "Repariert Wohnungen auf Stützpunkten und erhöht den Sold der unteren Mannschaftsdienstgrade.",
+    "approvalIssues": [
+      "Erhöht den Verteidigungshaushalt"
+    ]
+  },
+  "cx-north-korea": {
+    "title": "Gesetz für maximalen Druck auf Nordkorea",
+    "summary": "Sekundärsanktionen gegen Banken, die nordkoreanisches Geld bewegen.",
+    "approvalIssues": [
+      "Pjöngjang könnte mit Raketentests antworten",
+      "Belastet die Beziehungen zu China"
+    ]
+  },
+  "cx-gulf-defense": {
+    "title": "Verteidigungspakt für die Seefahrt im Golf",
+    "summary": "Beteiligt sich mit Partnern am Golf an einem ständigen Geleitschutz für Öltanker.",
+    "approvalIssues": [
+      "Bindet US-Schiffe für Jahre",
+      "Zieht Sie in regionale Rivalitäten hinein"
+    ]
+  },
+  "cx-reserve-readiness": {
+    "title": "Gesetz zur Einsatzbereitschaft von Nationalgarde und Reserve",
+    "summary": "Modernisiert die Ausrüstung der Nationalgarde und schützt zivile Arbeitsplätze während der Einberufung.",
+    "approvalIssues": [
+      "Gouverneure wollen mehr Kontrolle"
+    ]
+  },
+  "cx-arms-control": {
+    "title": "Gesetz für neue Gespräche über strategische Waffen",
+    "summary": "Erlaubt Gespräche über einen neuen Atomwaffenvertrag und finanziert die Überprüfung.",
+    "approvalIssues": [
+      "Falken sagen, Rivalen betrügen",
+      "Benötigt später 67 Stimmen im Senat"
+    ]
+  },
+  "cx-child-credit": {
+    "title": "Ausweitung der Kindersteuervergünstigung",
+    "summary": "Erhöht die Kindersteuervergünstigung auf 3.000 $ und macht sie voll erstattungsfähig.",
+    "approvalIssues": [
+      "90 Mrd. $ pro Jahr",
+      "Kritiker fürchten schwächere Arbeitsanreize"
+    ]
+  },
+  "cx-flat-tax": {
+    "title": "Gesetz für eine einfache Einheitssteuer",
+    "summary": "Ersetzt die Einkommensteuerstufen durch einen einheitlichen Satz von 19 %.",
+    "approvalIssues": [
+      "Großes Loch bei den Einnahmen",
+      "Wird als Geschenk an die Wohlhabenden gesehen"
+    ]
+  },
+  "cx-billionaire-tax": {
+    "title": "Mindeststeuer für Milliardäre",
+    "summary": "Eine Mindeststeuer von 25 % für Haushalte mit einem Vermögen über 100 Millionen $, einschließlich nicht realisierter Gewinne.",
+    "approvalIssues": [
+      "Klage vor Gericht wahrscheinlich",
+      "Sorgen vor Kapitalflucht"
+    ]
+  },
+  "cx-housing-credit": {
+    "title": "Steuergutschrift für das erste Eigenheim",
+    "summary": "Eine Gutschrift von 15.000 $ für Ersterwerber in teuren Gegenden.",
+    "approvalIssues": [
+      "Könnte die Preise steigen lassen",
+      "Kostspielig"
+    ]
+  },
+  "cx-irs-modern": {
+    "title": "Gesetz zur Modernisierung der Steuerbehörde",
+    "summary": "Finanziert neue Systeme und Prüfungen bei Steuerhinterziehung durch Gutverdiener.",
+    "approvalIssues": [
+      "Unbeliebte Behörde",
+      "Gegner warnen vor Übergriffen"
+    ]
+  },
+  "cx-paygo": {
+    "title": "Gesetz zur gesetzlichen Gegenfinanzierung",
+    "summary": "Verlangt, dass neue Ausgaben und Steuersenkungen finanziert werden.",
+    "approvalIssues": [
+      "Bindet Ihnen selbst die Hände",
+      "Ausnahmen werden unübersichtlich"
+    ]
+  },
+  "cx-overtime": {
+    "title": "Gesetz zur Überstundenvergütung",
+    "summary": "Erhöht die Gehaltsgrenze für Überstundenvergütung auf 60.000 $.",
+    "approvalIssues": [
+      "Kleine Unternehmen wehren sich"
+    ]
+  },
+  "cx-tariff-rebate": {
+    "title": "Gesetz zur Zoll-Dividende",
+    "summary": "Erstattet Zolleinnahmen als jährlichen Scheck an die Haushalte.",
+    "approvalIssues": [
+      "Zementiert Zölle",
+      "Ökonomen sind skeptisch"
+    ]
+  },
+  "cx-estate-tax": {
+    "title": "Abschaffung der Erbschaftsteuer",
+    "summary": "Schafft die bundesweite Erbschaftsteuer dauerhaft ab.",
+    "approvalIssues": [
+      "Wird als Geschenk an Erben gesehen",
+      "Einnahmeausfälle"
+    ]
+  },
+  "cx-sbiz-capital": {
+    "title": "Gesetz für Kredite an die Main Street",
+    "summary": "Weitet Kreditbürgschaften der SBA und kommunale Kreditgeber aus.",
+    "approvalIssues": [
+      "Ausfallrisiko für die Steuerzahler"
+    ]
+  },
+  "cx-fed-transparency": {
+    "title": "Gesetz zur Transparenz der Federal Reserve",
+    "summary": "Ordnet eine vollständige Prüfung der Geldpolitik der Federal Reserve an.",
+    "approvalIssues": [
+      "Die Märkte fürchten politische Einmischung"
+    ]
+  },
+  "cx-paid-leave": {
+    "title": "Gesetz für bundesweite bezahlte Familienzeit",
+    "summary": "12 Wochen teilweise bezahlte Freistellung, finanziert durch eine kleine Lohnabgabe.",
+    "approvalIssues": [
+      "Neue Lohnabgabe",
+      "Belastung für kleine Unternehmen"
+    ]
+  },
+  "cx-police-train": {
+    "title": "Gesetz für Ausbildung und Rechenschaft der Polizei",
+    "summary": "Finanziert Deeskalationstraining und ein nationales Register für Fehlverhalten.",
+    "approvalIssues": [
+      "Polizeigewerkschaften lehnen Teile ab"
+    ]
+  },
+  "cx-school-choice": {
+    "title": "Stipendien für Bildungsfreiheit",
+    "summary": "Stipendien über Steuergutschriften für Schulgeld an Privat- und Charterschulen.",
+    "approvalIssues": [
+      "Lehrergewerkschaften bekämpfen es",
+      "Kritiker sagen, es entziehe öffentlichen Schulen Mittel"
+    ]
+  },
+  "cx-voting-access": {
+    "title": "Gesetz für Wahlsicherheit und Zugang",
+    "summary": "Papierbelege für Stimmzettel, Mindeststandards für vorzeitige Stimmabgabe und Optionen für Wählerausweise.",
+    "approvalIssues": [
+      "Parteipolitischer Streit",
+      "Bundesstaaten wehren sich gegen Vorgaben"
+    ]
+  },
+  "cx-opioid": {
+    "title": "Gesetz zur Bewältigung der Fentanylkrise",
+    "summary": "Mittel für Behandlung sowie Grenzscanner für Fentanyl-Vorprodukte.",
+    "approvalIssues": [
+      "Druck auf Mexiko und China"
+    ]
+  },
+  "cx-gun-checks": {
+    "title": "Gesetz für allgemeine Hintergrundüberprüfungen",
+    "summary": "Hintergrundüberprüfungen bei allen Waffenverkäufen, auch bei privaten.",
+    "approvalIssues": [
+      "Waffenrechtsgruppen mobilisieren"
+    ]
+  },
+  "cx-immig-reform": {
+    "title": "Umfassende Einwanderungsreform",
+    "summary": "Mittel für die Grenze sowie ein Weg zu einem legalen Aufenthaltsstatus und mehr Arbeitsvisa.",
+    "approvalIssues": [
+      "Spaltet beide Parteien"
+    ]
+  },
+  "cx-border-wall": {
+    "title": "Gesetz zum Ausbau der Grenzsicherheit",
+    "summary": "Finanziert Sperranlagen, Grenzbeamte und Asylrichter an der Südgrenze.",
+    "approvalIssues": [
+      "Kostspielig",
+      "Belastet die Beziehungen zu Mexiko"
+    ]
+  },
+  "cx-mental-health": {
+    "title": "Ausbau der Krisenhotline 988",
+    "summary": "Finanziert die Krisenhotline 988 und mobile Krisenteams in jedem Bundesstaat.",
+    "approvalIssues": [
+      "Personalmangel"
+    ]
+  },
+  "cx-rural-hospitals": {
+    "title": "Gesetz zur Rettung ländlicher Krankenhäuser",
+    "summary": "Nothilfen, damit ländliche Krankenhäuser und Entbindungsstationen geöffnet bleiben.",
+    "approvalIssues": [
+      "Kritiker sagen, es halte scheiternde Krankenhäuser künstlich am Leben"
+    ]
+  },
+  "cx-term-limits": {
+    "title": "Verfassungszusatz zur Amtszeitbegrenzung im Kongress",
+    "summary": "Schlägt einen Verfassungszusatz vor, der die Amtszeiten in Repräsentantenhaus und Senat begrenzt.",
+    "approvalIssues": [
+      "Der Kongress hasst es",
+      "Benötigt 38 Bundesstaaten"
+    ]
+  },
+  "cx-chip-controls": {
+    "title": "Gesetz zur Exportkontrolle fortschrittlicher Chips",
+    "summary": "Verschärft die Ausfuhr modernster Chips und Chipfertigungswerkzeuge an Rivalen.",
+    "approvalIssues": [
+      "Chiphersteller verlieren Umsatz",
+      "Peking antwortet mit Vergeltung"
+    ]
+  },
+  "cx-quantum": {
+    "title": "Gesetz zur nationalen Quanteninitiative",
+    "summary": "Finanziert Labore für Quantencomputer und Post-Quanten-Verschlüsselung für Behörden.",
+    "approvalIssues": [
+      "Der Nutzen zeigt sich erst in Jahren"
+    ]
+  },
+  "cx-app-age": {
+    "title": "Gesetz zur Altersprüfung für Apps",
+    "summary": "Verlangt, dass App-Stores das Alter prüfen und für Minderjährige die Zustimmung der Eltern einholen.",
+    "approvalIssues": [
+      "Datenschutzgruppen sind dagegen",
+      "Tech-Unternehmen leisten Widerstand"
+    ]
+  },
+  "cx-telecom-ban": {
+    "title": "Gesetz zum Austausch unsicherer Netztechnik",
+    "summary": "Zahlt ländlichen Anbietern den Ausbau nicht vertrauenswürdiger Netztechnik.",
+    "approvalIssues": [
+      "Lücken in der ländlichen Versorgung während des Austauschs"
+    ]
+  },
+  "cx-satellite": {
+    "title": "Gesetz zur Widerstandsfähigkeit der Space Force",
+    "summary": "Finanziert ein weit verteiltes Satellitennetz, das schwerer auszuschalten ist.",
+    "approvalIssues": [
+      "Sorgen um Weltraumschrott"
+    ]
+  },
+  "cx-ransomware": {
+    "title": "Gesetz zur Abwehr von Ransomware",
+    "summary": "Meldepflicht bei Datenpannen und Zuschüsse für Krankenhäuser und Kommunen.",
+    "approvalIssues": [
+      "Meldeaufwand für kleine Firmen"
+    ]
+  },
+  "cx-broadband-afford": {
+    "title": "Verlängerung des Programms für bezahlbaren Internetzugang",
+    "summary": "Verlängert den Breitbandrabatt für 23 Millionen Haushalte mit geringem Einkommen.",
+    "approvalIssues": [
+      "Laufende Kosten"
+    ]
+  },
+  "cx-data-centers": {
+    "title": "Gesetz zur Energieversorgung von Rechenzentren",
+    "summary": "Beschleunigt Genehmigungen für Rechenzentren, die ihre eigene Energie mitbringen.",
+    "approvalIssues": [
+      "Stromrechnungen könnten steigen",
+      "Wasserverbrauch"
+    ]
+  },
+  "cx-deepfakes": {
+    "title": "Gesetz zum Schutz von Wahlen vor Deepfakes",
+    "summary": "Verbietet täuschende synthetische Medien über Kandidaten kurz vor Wahlen.",
+    "approvalIssues": [
+      "Klagen wegen des Ersten Verfassungszusatzes"
+    ]
+  },
+  "cx-usmca-review": {
+    "title": "Erneuerung des nordamerikanischen Handels",
+    "summary": "Verlängert und modernisiert das nordamerikanische Handelsabkommen.",
+    "approvalIssues": [
+      "Gewerkschaften wollen strengere Regeln"
+    ]
+  },
+  "cx-india-trade": {
+    "title": "Handelspartnerschaft USA–Indien",
+    "summary": "Senkt Zölle und baut Lieferketten mit Indien auf.",
+    "approvalIssues": [
+      "Die Agrarlobby ist besorgt"
+    ]
+  },
+  "cx-reshoring": {
+    "title": "Steuergutschrift für Rückverlagerung",
+    "summary": "Eine Steuergutschrift für Unternehmen, die Fabriken von Rivalen zurückholen.",
+    "approvalIssues": [
+      "Kostspielig",
+      "Schwer zu überprüfen"
+    ]
+  },
+  "cx-ports": {
+    "title": "Gesetz zur Modernisierung von Häfen und Schifffahrt",
+    "summary": "Automatisiert und erweitert große Häfen, um Engpässe im Schiffsverkehr zu beseitigen.",
+    "approvalIssues": [
+      "Hafenarbeiter fürchten Arbeitsplatzverluste"
+    ]
+  },
+  "cx-antitrust-tech": {
+    "title": "Gesetz für Wettbewerb auf digitalen Märkten",
+    "summary": "Verbietet App-Stores, eigene Angebote zu bevorzugen, und verpflichtet große Plattformen zur Öffnung.",
+    "approvalIssues": [
+      "Tech-Giganten bekämpfen es"
+    ]
+  },
+  "cx-crypto": {
+    "title": "Gesetz zur Marktstruktur digitaler Vermögenswerte",
+    "summary": "Klare Regeln für Kryptobörsen und Stablecoins.",
+    "approvalIssues": [
+      "Verbrauchergruppen sagen, es sei zu lasch"
+    ]
+  },
+  "cx-steel": {
+    "title": "Gesetz für strategischen Stahl und Aluminium",
+    "summary": "Quoten und Zölle zum Schutz der US-Stahlwerke.",
+    "approvalIssues": [
+      "Verbündete antworten mit Vergeltung",
+      "Höhere Preise"
+    ]
+  },
+  "cx-africa-trade": {
+    "title": "Verlängerung des Wachstums- und Chancengesetzes für Afrika",
+    "summary": "Verlängert den zollfreien Zugang für afrikanische Exporte und fördert Investitionen.",
+    "approvalIssues": [
+      "Die Textillobby ist dagegen"
+    ]
+  },
+  "cx-nuclear-smr": {
+    "title": "Gesetz zum Einsatz fortschrittlicher Kernenergie",
+    "summary": "Lässt kleine modulare Reaktoren schneller zu und unterstützt die ersten zehn.",
+    "approvalIssues": [
+      "Die Lagerung des Atommülls ist ungelöst"
+    ]
+  },
+  "cx-grid": {
+    "title": "Gesetz zur Zuverlässigkeit des nationalen Stromnetzes",
+    "summary": "Finanziert Übertragungsleitungen und härtet das Netz gegen Stürme und Hacker.",
+    "approvalIssues": [
+      "Grundbesitzer wehren sich gegen neue Leitungen"
+    ]
+  },
+  "cx-geothermal": {
+    "title": "Gesetz für Geothermie der nächsten Generation",
+    "summary": "Verpachtet Bundesland und fördert Bohrungen für tiefe Geothermiekraftwerke.",
+    "approvalIssues": [
+      "Bohrrisiken",
+      "Lässt sich nur langsam ausbauen"
+    ]
+  },
+  "cx-water": {
+    "title": "Gesetz für saubere Wasserleitungen",
+    "summary": "Ersetzt innerhalb von zehn Jahren jede Hausanschlussleitung aus Blei.",
+    "approvalIssues": [
+      "Kostspielig",
+      "Mangel an Fachfirmen"
+    ]
+  },
+  "cx-rail": {
+    "title": "Gesetz für Korridore für Hochgeschwindigkeitszüge",
+    "summary": "Finanziert drei Korridore für Hochgeschwindigkeitszüge.",
+    "approvalIssues": [
+      "Kostenüberschreitungen",
+      "Wähler auf dem Land sehen kaum Nutzen"
+    ]
+  },
+  "cx-hydro-dams": {
+    "title": "Gesetz zur Modernisierung der Wasserkraft",
+    "summary": "Rüstet alternde Staudämme mit neuen Turbinen und Fischaufstiegen aus.",
+    "approvalIssues": [
+      "Umweltprüfungen dauern Jahre"
+    ]
+  },
+  "cx-gas-tax-holiday": {
+    "title": "Aussetzung der Benzinsteuer",
+    "summary": "Setzt die bundesweite Benzinsteuer für ein Jahr aus.",
+    "approvalIssues": [
+      "Leert den Straßenbaufonds",
+      "Die Ersparnis erreicht die Autofahrer womöglich nicht"
+    ]
+  }
+}

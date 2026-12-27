@@ -1,1 +1,166 @@
-{}
+{
+  "first-win": {
+    "title": "Auf dem Stimmzettel, durch die Tür",
+    "desc": "Gewinnen Sie Ihre erste Wahl."
+  },
+  "oath": {
+    "title": "So wahr mir Gott helfe",
+    "desc": "Legen Sie den Amtseid als Präsident ab."
+  },
+  "hundred-days": {
+    "title": "Die ersten hundert Tage",
+    "desc": "Absolvieren Sie Ihre ersten hundert Tage als Präsident."
+  },
+  "full-term": {
+    "title": "Vier Jahre",
+    "desc": "Vollenden Sie eine volle Amtszeit als Präsident."
+  },
+  "two-terms": {
+    "title": "Vier weitere Jahre",
+    "desc": "Gewinnen Sie eine zweite Amtszeit als Präsident."
+  },
+  "approval-70": {
+    "title": "Rallye um die Flagge",
+    "desc": "Erreichen Sie als Präsident 70 % Zustimmung."
+  },
+  "citizen-to-pres": {
+    "title": "Von der Blockhütte ins Weiße Haus",
+    "desc": "Beginnen Sie als einfacher Bürger und werden Sie Präsident."
+  },
+  "landslide": {
+    "title": "Erdrutschsieg",
+    "desc": "Gewinnen Sie eine Präsidentschaftswahl mit 400 oder mehr Wahlmännerstimmen."
+  },
+  "nail-biter": {
+    "title": "Zitterpartie",
+    "desc": "Gewinnen Sie die Präsidentschaft mit 285 oder weniger Wahlmännerstimmen."
+  },
+  "flip-texas": {
+    "title": "Texas drehen",
+    "desc": "Gewinnen Sie Texas als Kandidat, der nicht Republikaner ist."
+  },
+  "flip-california": {
+    "title": "Kalifornien drehen",
+    "desc": "Gewinnen Sie Kalifornien als Kandidat, der nicht Demokrat ist."
+  },
+  "popular-mandate": {
+    "title": "Mandat",
+    "desc": "Gewinnen Sie die bundesweite Wählerstimmenmehrheit mit 5 oder mehr Punkten Vorsprung."
+  },
+  "comeback": {
+    "title": "Comeback-Kid",
+    "desc": "Gewinnen Sie eine Wahl, nachdem Sie eine verloren haben."
+  },
+  "third-way": {
+    "title": "Dritter Weg",
+    "desc": "Gewinnen Sie die Präsidentschaft außerhalb der beiden großen Parteien."
+  },
+  "senator": {
+    "title": "Das größte Beratungsgremium der Welt",
+    "desc": "Gewinnen Sie eine Senatswahl."
+  },
+  "law-1": {
+    "title": "Erste Gesetzeskunde",
+    "desc": "Unterzeichnen Sie Ihr erstes Gesetz oder bringen Sie es durch."
+  },
+  "law-10": {
+    "title": "Gesetzgeber an der Spitze",
+    "desc": "Erleben Sie, wie 10 Gesetze in Kraft treten."
+  },
+  "law-25": {
+    "title": "Große Gesellschaft",
+    "desc": "Erleben Sie, wie 25 Gesetze in Kraft treten."
+  },
+  "supermajority": {
+    "title": "Supermehrheit",
+    "desc": "Halten Sie als Präsident 60 oder mehr Senatssitze für Ihre Partei."
+  },
+  "bipartisan": {
+    "title": "Überparteilicher Kompromiss",
+    "desc": "Bringen Sie ein Gesetz mit 70 oder mehr Senatsstimmen durch."
+  },
+  "cloture": {
+    "title": "Sechzig Stimmen",
+    "desc": "Brechen Sie einen Filibuster gegen Ihr eigenes Gesetz."
+  },
+  "veto-pen": {
+    "title": "Vetostift",
+    "desc": "Legen Sie gegen 3 Gesetze ein Veto ein."
+  },
+  "overridden": {
+    "title": "Gewaltenteilung",
+    "desc": "Erleben Sie, wie der Kongress eines Ihrer Vetos überstimmt."
+  },
+  "gov-elected": {
+    "title": "Herr oder Frau Gouverneur",
+    "desc": "Gewinnen Sie eine Gouverneurswahl."
+  },
+  "gov-balanced": {
+    "title": "Ausgeglichene Bücher",
+    "desc": "Erzielen Sie 12 Monate in Folge einen Überschuss im Staatshaushalt."
+  },
+  "gov-popular": {
+    "title": "Beliebtester Gouverneur",
+    "desc": "Erreichen Sie als Gouverneur 65 % Zustimmung."
+  },
+  "crisis-1": {
+    "title": "Ruhige Hand",
+    "desc": "Lösen Sie eine nationale Krise."
+  },
+  "crisis-5": {
+    "title": "Krisenmanager",
+    "desc": "Lösen Sie 5 Krisen."
+  },
+  "crisis-10": {
+    "title": "Zivilcourage",
+    "desc": "Lösen Sie 10 Krisen."
+  },
+  "scandal-survivor": {
+    "title": "Teflon",
+    "desc": "Überstehen Sie einen großen Skandal (50+) und senken Sie ihn im Amt unter 15."
+  },
+  "acquitted": {
+    "title": "Freigesprochen",
+    "desc": "Überstehen Sie ein Amtsenthebungsverfahren."
+  },
+  "clean": {
+    "title": "Saubere Hände",
+    "desc": "Halten Sie als Präsident die Integrität bei 80 oder mehr."
+  },
+  "justice-1": {
+    "title": "Ernennung auf Lebenszeit",
+    "desc": "Erleben Sie, wie ein Kandidat für den Supreme Court bestätigt wird."
+  },
+  "justice-3": {
+    "title": "Das Gericht neu prägen",
+    "desc": "Erleben Sie, wie 3 Richter bestätigt werden."
+  },
+  "boom": {
+    "title": "Boomzeiten",
+    "desc": "Erreichen Sie als Präsident 3,5 % Wirtschaftswachstum."
+  },
+  "full-employment": {
+    "title": "Vollbeschäftigung",
+    "desc": "Senken Sie als Präsident die Arbeitslosigkeit auf 3,8 % oder weniger."
+  },
+  "surplus": {
+    "title": "Ausgeglichener Bundeshaushalt",
+    "desc": "Erzielen Sie einen Überschuss im Bundeshaushalt."
+  },
+  "peacemaker": {
+    "title": "Friedensstifter",
+    "desc": "Erhöhen Sie die globale Stabilität auf 80 oder mehr."
+  },
+  "alliances": {
+    "title": "Anführer der freien Welt",
+    "desc": "Halten Sie mit jedem Vertragsverbündeten Beziehungen von 85 oder mehr."
+  },
+  "legacy-150": {
+    "title": "Die Historiker sind zufrieden",
+    "desc": "Erreichen Sie einen Vermächtniswert von 150."
+  },
+  "legacy-250": {
+    "title": "Mount Rushmore",
+    "desc": "Erreichen Sie einen Vermächtniswert von 250."
+  }
+}

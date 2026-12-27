@@ -5,6 +5,7 @@ import { K, T, Caps, Card, Btn, Chip, Bar, Progress, Sheet, Banner, KV, Section,
 import { type Ctx, fb } from './government';
 import * as FX from '../feedback';
 import { t, formatHeadingLabel } from '../../i18n';
+import { localizedBillTitle } from '../../i18n/content';
 
 /* ================= Capital & Funds guide (Approval tab) ================= */
 export function ResourceGuide({ c }: { c: Ctx }) {
@@ -54,7 +55,7 @@ export function ElectionOffice({ c }: { c: Ctx }) {
     <Section title={t('election.bills_that_help_your_chances')} />
     <T s={13} c={K.sub} mt={6}>{t('election.your_weakest_groups', { p1: sug.weakest.map((w) => w.label + ' ' + w.value + '%').join(' \u00b7 ') })}</T>
     {sug.bills.map((b) => <Pressable key={b.id} testID={'suggest-' + b.id} accessibilityRole="button" onPress={() => { FX.tap(); c.open({ kind: 'bill', id: b.id }); }} style={({ pressed }) => ({ backgroundColor: pressed ? K.card2 : K.card, borderRadius: R, borderWidth: 1, borderColor: K.border, borderLeftWidth: 4, borderLeftColor: K.green, padding: 12, marginTop: 8 })}>
-      <View style={{ flexDirection: 'row', alignItems: 'center' }}><Text maxFontSizeMultiplier={1.35} style={{ color: K.text, fontSize: 15, fontWeight: '700', flex: 1, marginRight: 8 }} numberOfLines={3}>{b.title}</Text><Text maxFontSizeMultiplier={1.35} style={{ color: K.accent, fontWeight: '800', fontSize: 12 }}>{t('election.inspect')}</Text></View>
+      <View style={{ flexDirection: 'row', alignItems: 'center' }}><Text maxFontSizeMultiplier={1.35} style={{ color: K.text, fontSize: 15, fontWeight: '700', flex: 1, marginRight: 8 }} numberOfLines={3}>{localizedBillTitle({ title: b.title, templateId: b.id })}</Text><Text maxFontSizeMultiplier={1.35} style={{ color: K.accent, fontWeight: '800', fontSize: 12 }}>{t('election.inspect')}</Text></View>
       <Text maxFontSizeMultiplier={1.35} style={{ color: K.sub, fontSize: 13, marginTop: 3 }}>{t('election.to_pass', { p1: b.reason, p2: b.odds })}</Text></Pressable>)}
   </>;
 }

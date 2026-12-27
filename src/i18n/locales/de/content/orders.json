@@ -1,1 +1,517 @@
-{}
+{
+  "xo-hiring-freeze": {
+    "title": "Einstellungsstopp im Bundesdienst",
+    "summary": "Stoppt die Einstellung ziviler Bundesbediensteter.",
+    "approvalIssues": [
+      "Gewerkschaften sind dagegen"
+    ]
+  },
+  "xo-student-debt": {
+    "title": "Anordnung zum Erlass von Studienschulden",
+    "summary": "Erlässt einen Teil der bundesweiten Studienschulden.",
+    "approvalIssues": [
+      "Klage vor Gericht wahrscheinlich",
+      "Kosten"
+    ]
+  },
+  "xo-price-gouging": {
+    "title": "Anordnung gegen Wucherpreise",
+    "summary": "Weist die Behörden an, gegen Wucherpreise vorzugehen.",
+    "approvalIssues": [
+      "Die Wirtschaft nennt es Machtüberschreitung"
+    ]
+  },
+  "xo-procurement": {
+    "title": "Beschaffungsanordnung „Buy American“",
+    "summary": "Verschärft die Vorgaben zum US-Anteil bei Bundesaufträgen.",
+    "approvalIssues": [
+      "Verbündete beschweren sich"
+    ]
+  },
+  "xo-waste": {
+    "title": "Direktive für eine effiziente Regierung",
+    "summary": "Prüft jede Behörde auf Verschwendung.",
+    "approvalIssues": [
+      "Beschäftigte sind verunsichert"
+    ]
+  },
+  "xo-cyber-ci": {
+    "title": "Cyber-Anordnung für kritische Infrastruktur",
+    "summary": "Verbindliche Cyber-Standards für Pipelines und Versorger.",
+    "approvalIssues": [
+      "Kosten der Einhaltung für die Industrie"
+    ]
+  },
+  "xo-automation-gov": {
+    "title": "Anordnung zu automatisierten Systemen des Bundes",
+    "summary": "Sicherheitsprüfungen für automatisierte Systeme, die der Staat kauft.",
+    "approvalIssues": [
+      "Widerstand der Tech-Branche"
+    ]
+  },
+  "xo-zero-trust": {
+    "title": "Anordnung für Zero-Trust in Bundesnetzen",
+    "summary": "Stellt die IT des Bundes auf Zero-Trust-Sicherheit um.",
+    "approvalIssues": [
+      "Geringfügig"
+    ]
+  },
+  "xo-data-broker": {
+    "title": "Verbot für ausländische Datenhändler",
+    "summary": "Verbietet den Verkauf von US-Daten an Gegner.",
+    "approvalIssues": [
+      "Kosten für Unternehmen"
+    ]
+  },
+  "xo-app-ban": {
+    "title": "Anordnung zur Beschränkung von Apps feindlicher Staaten",
+    "summary": "Beschränkt Apps, die von Gegnern kontrolliert werden.",
+    "approvalIssues": [
+      "Klage wegen Meinungsfreiheit"
+    ]
+  },
+  "xo-border-emergency": {
+    "title": "Ausrufung des Grenznotstands",
+    "summary": "Ruft einen Notstand an der Grenze aus und lenkt Mittel um.",
+    "approvalIssues": [
+      "Klagen",
+      "Vorwürfe der Machtüberschreitung"
+    ]
+  },
+  "xo-intel-sharing": {
+    "title": "Direktive zum Nachrichtenaustausch mit Verbündeten",
+    "summary": "Weitet den Austausch mit den Five-Eyes-Partnern aus.",
+    "approvalIssues": [
+      "Sorgen um den Datenschutz"
+    ]
+  },
+  "xo-readiness": {
+    "title": "Anordnung zur Einsatzbereitschaft der Streitkräfte",
+    "summary": "Weitet Wartung und Ausbildung stark aus.",
+    "approvalIssues": [
+      "Kosten"
+    ]
+  },
+  "xo-sanctions-auth": {
+    "title": "Anordnung zur Durchsetzung von Sanktionen",
+    "summary": "Verschärft die Durchsetzung bestehender Sanktionen.",
+    "approvalIssues": [
+      "Reibungen mit der Wirtschaft"
+    ]
+  },
+  "xo-cbrn": {
+    "title": "Anordnung zur Vorbereitung der biologischen Abwehr",
+    "summary": "Vorräte und Frühwarnung bei Pandemien.",
+    "approvalIssues": [
+      "Geringfügig"
+    ]
+  },
+  "xo-tariff": {
+    "title": "Notstandsproklamation zu Zöllen",
+    "summary": "Erhebt Zölle auf Grundlage von Notstandsbefugnissen.",
+    "approvalIssues": [
+      "Preissteigerungen",
+      "Handelskrieg"
+    ]
+  },
+  "xo-dereg": {
+    "title": "Anordnung zur Regulierungspause",
+    "summary": "Stoppt neue bundesweite Vorschriften.",
+    "approvalIssues": [
+      "Verbrauchergruppen sind dagegen"
+    ]
+  },
+  "xo-supply": {
+    "title": "Anordnung zur Widerstandsfähigkeit der Lieferketten",
+    "summary": "Erfasst und diversifiziert kritische Lieferketten.",
+    "approvalIssues": [
+      "Geringfügig"
+    ]
+  },
+  "xo-noncompete": {
+    "title": "Anordnung zur Begrenzung von Wettbewerbsverboten",
+    "summary": "Begrenzt Wettbewerbsverbote in Bundesaufträgen.",
+    "approvalIssues": [
+      "Klagen von Unternehmen"
+    ]
+  },
+  "xo-trade-mission": {
+    "title": "Direktive für Handelsmissionen",
+    "summary": "Vom Kabinett geführte Handelsmissionen im Ausland.",
+    "approvalIssues": [
+      "Geringfügig"
+    ]
+  },
+  "xo-climate": {
+    "title": "Direktive für sauberen Strom beim Bund",
+    "summary": "Standard für sauberen Strom in Bundesgebäuden.",
+    "approvalIssues": [
+      "Staaten mit fossiler Industrie klagen"
+    ]
+  },
+  "xo-drill": {
+    "title": "Energieanordnung für Bundesland",
+    "summary": "Öffnet Bundesland für neue Pachtverträge.",
+    "approvalIssues": [
+      "Klimaklagen"
+    ]
+  },
+  "xo-spr": {
+    "title": "Freigabe aus der strategischen Erdölreserve",
+    "summary": "Gibt Öl aus der strategischen Reserve frei.",
+    "approvalIssues": [
+      "Verringert die Reserve"
+    ]
+  },
+  "xo-grid-emergency": {
+    "title": "Notstandsanordnung für das Stromnetz",
+    "summary": "Notfallmodernisierung der am stärksten gefährdeten Stromnetze.",
+    "approvalIssues": [
+      "Kosten für Versorger"
+    ]
+  },
+  "xo-infra-fast": {
+    "title": "Anordnung zur Beschleunigung von Infrastrukturprojekten",
+    "summary": "Beschleunigt die Prüfung von Bundesprojekten.",
+    "approvalIssues": [
+      "Umweltklagen"
+    ]
+  },
+  "xo-ethics": {
+    "title": "Ethikanordnung für die Exekutive",
+    "summary": "Verbietet ausscheidenden Amtsträgern Lobbyarbeit.",
+    "approvalIssues": [
+      "Mitarbeiter murren"
+    ]
+  },
+  "xo-voting": {
+    "title": "Anordnung für den Zugang zur Wahl",
+    "summary": "Weist Behörden an, bei der Wählerregistrierung zu helfen.",
+    "approvalIssues": [
+      "Parteipolitische Angriffe"
+    ]
+  },
+  "xo-religious": {
+    "title": "Anordnung zur Religionsfreiheit",
+    "summary": "Schützt Glaubensgemeinschaften bei Bundeszuschüssen.",
+    "approvalIssues": [
+      "Bürgerrechtsgruppen sind dagegen"
+    ]
+  },
+  "xo-police-standards": {
+    "title": "Anordnung zu Polizeistandards",
+    "summary": "Bundesweite Standards für den Einsatz von Gewalt.",
+    "approvalIssues": [
+      "Polizeigewerkschaften sind dagegen"
+    ]
+  },
+  "xo-opioids": {
+    "title": "Notstandsanordnung zu Opioiden",
+    "summary": "Erklärt Opioide zum Gesundheitsnotstand.",
+    "approvalIssues": [
+      "Geringfügig"
+    ]
+  },
+  "xo-housing": {
+    "title": "Anordnung zu Bundesland für Wohnungsbau",
+    "summary": "Gibt überschüssiges Bundesland für Wohnungen frei.",
+    "approvalIssues": [
+      "Örtliche Einwände"
+    ]
+  },
+  "xo-veterans-jobs": {
+    "title": "Anordnung zur Einstellung von Veteranen",
+    "summary": "Bevorzugt Veteranen bei Einstellungen im Bundesdienst.",
+    "approvalIssues": [
+      "Geringfügig"
+    ]
+  },
+  "xo-payment-pause": {
+    "title": "Verlängerung der Zahlungspause für Studienkredite",
+    "summary": "Verlängert die Pause bei Rückzahlungen bundesweiter Studienkredite um sechs Monate.",
+    "approvalIssues": [
+      "Kosten für die Steuerzahler",
+      "Gerichte bezweifeln die Befugnis"
+    ]
+  },
+  "xo-irs-service": {
+    "title": "Direktive zum Service der Steuerbehörde",
+    "summary": "Ordnet schnellere Erstattungen, kürzere Wartezeiten am Telefon und kostenlose elektronische Steuererklärungen an.",
+    "approvalIssues": [
+      "Geringfügig"
+    ]
+  },
+  "xo-improper-payments": {
+    "title": "Vorgehen gegen fehlerhafte Zahlungen",
+    "summary": "Weist Behörden an, doppelte und betrügerische Bundeszahlungen zu stoppen.",
+    "approvalIssues": [
+      "Fürsprecher fürchten, dass anspruchsberechtigte Familien abgeschnitten werden"
+    ]
+  },
+  "xo-junk-fees": {
+    "title": "Initiative gegen versteckte Gebühren",
+    "summary": "Weist die Aufsichtsbehörden an, versteckte Gebühren bei Tickets, Hotels und Bankgeschäften zu verbieten.",
+    "approvalIssues": [
+      "Die Branche nennt es Machtüberschreitung"
+    ]
+  },
+  "xo-opportunity-zones": {
+    "title": "Anordnung zur Belebung von Fördergebieten",
+    "summary": "Lenkt Bundeszuschüsse in benachteiligte Viertel.",
+    "approvalIssues": [
+      "Kritiker sagen, Investoren profitierten mehr als die Bewohner"
+    ]
+  },
+  "xo-fed-telework": {
+    "title": "Anordnung zur Rückkehr ins Büro",
+    "summary": "Beendet die meiste Vollzeit-Telearbeit für Bundesbedienstete.",
+    "approvalIssues": [
+      "Gewerkschaften wehren sich",
+      "Mangel an Büroraum"
+    ]
+  },
+  "xo-workforce-train": {
+    "title": "Direktive zur Ausweitung der Pell-Förderung für Weiterbildung",
+    "summary": "Öffnet Zuschüsse zur beruflichen Weiterbildung für kurze Zertifikatsprogramme.",
+    "approvalIssues": [
+      "Sorgen um die Qualitätssicherung"
+    ]
+  },
+  "xo-hypersonic": {
+    "title": "Anordnung zur Beschleunigung der Hyperschallabwehr",
+    "summary": "Beschleunigt die Raketenabwehr gegen Hyperschallwaffen.",
+    "approvalIssues": [
+      "Kosten",
+      "Warnungen vor einem Wettrüsten"
+    ]
+  },
+  "xo-national-guard": {
+    "title": "Einsatz der Nationalgarde an der Grenze",
+    "summary": "Schickt Einheiten der Nationalgarde zur Unterstützung der Grenzschutzbehörde.",
+    "approvalIssues": [
+      "Bundesstaaten klagen gegen die Kontrolle durch den Bund"
+    ]
+  },
+  "xo-cfius": {
+    "title": "Anordnung zur Prüfung ausländischer Investitionen",
+    "summary": "Verschärft die Prüfung ausländischer Käufe in der Nähe von Militärstützpunkten.",
+    "approvalIssues": [
+      "Investoren beklagen Verzögerungen"
+    ]
+  },
+  "xo-space-force": {
+    "title": "Direktive zur Lageerfassung im Weltraum",
+    "summary": "Weitet die Satellitenüberwachung und den Schutz von US-Weltraumsystemen aus.",
+    "approvalIssues": [
+      "Kosten"
+    ]
+  },
+  "xo-veterans-care": {
+    "title": "Anordnung zur Versorgung von Veteranen in ihrer Gemeinde",
+    "summary": "Erlaubt mehr Veteranen, auf Kosten der Veteranenbehörde private Ärzte aufzusuchen.",
+    "approvalIssues": [
+      "Gewerkschaften der Veteranenbehörde sind dagegen"
+    ]
+  },
+  "xo-arctic-patrol": {
+    "title": "Anordnung zur Sicherheitsstrategie Arktis",
+    "summary": "Erhöht Patrouillen und die Einsatzbereitschaft der Eisbrecher in der Arktis.",
+    "approvalIssues": [
+      "Kosten"
+    ]
+  },
+  "xo-cartel-terror": {
+    "title": "Anordnung zur Einstufung von Kartellen als Terrororganisationen",
+    "summary": "Stuft große Kartelle als ausländische terroristische Vereinigungen ein.",
+    "approvalIssues": [
+      "Mexiko ist dagegen",
+      "Rechtliche Fragen"
+    ]
+  },
+  "xo-merger-review": {
+    "title": "Anordnung zur Wettbewerbs- und Fusionsprüfung",
+    "summary": "Ordnet eine strengere kartellrechtliche Prüfung großer Fusionen an.",
+    "approvalIssues": [
+      "Die Wall Street warnt vor langsameren Abschlüssen"
+    ]
+  },
+  "xo-export-promotion": {
+    "title": "Initiative zur Exportförderung",
+    "summary": "Stellt das Handelsministerium und die Export-Import-Bank hinter kleine Exporteure.",
+    "approvalIssues": [
+      "Geringfügig"
+    ]
+  },
+  "xo-de-minimis": {
+    "title": "Schlupfloch für Kleinstsendungen schließen",
+    "summary": "Beendet die zollfreie Einfuhr von Paketen mit geringem Wert.",
+    "approvalIssues": [
+      "Online-Käufer zahlen mehr"
+    ]
+  },
+  "xo-red-tape": {
+    "title": "Anordnung „Zwei für eins“ bei Vorschriften",
+    "summary": "Verlangt, dass für jede neue Vorschrift zwei gestrichen werden.",
+    "approvalIssues": [
+      "Verbrauchergruppen sind dagegen",
+      "Klagen"
+    ]
+  },
+  "xo-small-biz-contracts": {
+    "title": "Vergabeziel für kleine Unternehmen",
+    "summary": "Erhöht den Anteil der Aufträge, die an kleine Firmen gehen.",
+    "approvalIssues": [
+      "Große Auftragnehmer murren"
+    ]
+  },
+  "xo-shipbuilding": {
+    "title": "Anordnung zur Wiederbelebung des Schiffbaus",
+    "summary": "Bevorzugt in den USA gebaute Schiffe und erhebt Gebühren auf im Ausland gebaute Schiffe.",
+    "approvalIssues": [
+      "Reeder warnen vor höheren Kosten"
+    ]
+  },
+  "xo-right-to-repair": {
+    "title": "Anordnung zum Recht auf Reparatur",
+    "summary": "Weist Behörden an, die unabhängige Reparatur von Landmaschinen und Elektronik zu schützen.",
+    "approvalIssues": [
+      "Hersteller sind dagegen"
+    ]
+  },
+  "xo-chip-security": {
+    "title": "Anordnung zur Sicherheit der Halbleiterversorgung",
+    "summary": "Bevorzugt vertrauenswürdige Chip-Lieferanten bei der Beschaffung des Bundes.",
+    "approvalIssues": [
+      "Höhere Kosten"
+    ]
+  },
+  "xo-ransomware": {
+    "title": "Anordnung zur Reaktion auf Ransomware",
+    "summary": "Richtet eine Einsatzgruppe ein, um Ransomware-Banden zu stören und Zahlungen einzufrieren.",
+    "approvalIssues": [
+      "Sorgen um den Datenschutz"
+    ]
+  },
+  "xo-broadband-map": {
+    "title": "Anordnung für den Zugang zu Breitband",
+    "summary": "Beschleunigt Breitbandgenehmigungen im ländlichen Raum und korrigiert Versorgungskarten.",
+    "approvalIssues": [
+      "Anbieter bestreiten die Karten"
+    ]
+  },
+  "xo-quantum": {
+    "title": "Direktive für quantensichere Verschlüsselung",
+    "summary": "Stellt Bundessysteme auf Post-Quanten-Verschlüsselung um.",
+    "approvalIssues": [
+      "Kosten für die Behörden"
+    ]
+  },
+  "xo-kids-online": {
+    "title": "Anordnung zur Sicherheit von Kindern im Internet",
+    "summary": "Weist die Aufsichtsbehörden an, schädliche, auf Minderjährige ausgerichtete Gestaltung einzudämmen.",
+    "approvalIssues": [
+      "Klage wegen Meinungsfreiheit",
+      "Lobbyarbeit der Tech-Branche"
+    ]
+  },
+  "xo-gov-tech": {
+    "title": "Anordnung zur Modernisierung digitaler Dienste",
+    "summary": "Bringt Formulare für Steuern, Reisepässe und Leistungen online und macht sie mobil nutzbar.",
+    "approvalIssues": [
+      "Geringfügig"
+    ]
+  },
+  "xo-spectrum": {
+    "title": "Anordnung zur Freigabe von Frequenzen",
+    "summary": "Gibt Frequenzen des Bundes für Mobilfunk der nächsten Generation frei.",
+    "approvalIssues": [
+      "Das Pentagon wehrt sich gegen den Verlust von Frequenzbändern"
+    ]
+  },
+  "xo-mental-health": {
+    "title": "Anordnung zur Krisenhotline für psychische Gesundheit",
+    "summary": "Finanziert die Krisenhotline 988 und mobile Einsatzteams.",
+    "approvalIssues": [
+      "Kosten"
+    ]
+  },
+  "xo-school-choice": {
+    "title": "Anordnung zur Ausweitung der freien Schulwahl",
+    "summary": "Lässt Bundeszuschüsse für Bildung den Schülern an Charter- und Privatschulen folgen.",
+    "approvalIssues": [
+      "Lehrergewerkschaften sind dagegen",
+      "Klagen"
+    ]
+  },
+  "xo-free-speech": {
+    "title": "Anordnung zur Wiederherstellung der Meinungsfreiheit",
+    "summary": "Verbietet Bundesbeamten, Druck auf Plattformen auszuüben, damit sie rechtmäßige Äußerungen entfernen.",
+    "approvalIssues": [
+      "Kritiker fürchten mehr Falschinformationen"
+    ]
+  },
+  "xo-drug-pricing": {
+    "title": "Anordnung zu Arzneimittelpreisen nach dem Prinzip der meistbegünstigten Nation",
+    "summary": "Knüpft einige Medicare-Arzneimittelpreise an die Preise anderer reicher Länder.",
+    "approvalIssues": [
+      "Arzneimittelhersteller klagen"
+    ]
+  },
+  "xo-reentry": {
+    "title": "Anordnung für eine zweite Chance bei der Wiedereingliederung",
+    "summary": "Weitet Beschäftigungsprogramme für Menschen aus, die aus Bundesgefängnissen entlassen werden.",
+    "approvalIssues": [
+      "Vorwürfe, zu nachsichtig mit Kriminellen zu sein"
+    ]
+  },
+  "xo-permit-reform": {
+    "title": "Anordnung mit Fristen für Genehmigungen",
+    "summary": "Begrenzt bundesweite Umweltprüfungen auf zwei Jahre.",
+    "approvalIssues": [
+      "Umweltklagen"
+    ]
+  },
+  "xo-lng-exports": {
+    "title": "Anordnung zur Genehmigung von LNG-Exporten",
+    "summary": "Nimmt die Genehmigungen für neue Exportterminals für Erdgas wieder auf.",
+    "approvalIssues": [
+      "Klimagruppen sind dagegen",
+      "Höhere Gaspreise für Haushalte"
+    ]
+  },
+  "xo-nuclear": {
+    "title": "Anordnung zum Einsatz fortschrittlicher Kernenergie",
+    "summary": "Beschleunigt die Zulassung kleiner modularer Reaktoren.",
+    "approvalIssues": [
+      "Sorgen um die Lagerung des Atommülls"
+    ]
+  },
+  "xo-ev-charging": {
+    "title": "Anordnung für Ladekorridore für Elektroautos",
+    "summary": "Baut Schnellladestationen entlang der Interstate-Highways.",
+    "approvalIssues": [
+      "Ländliche Bundesstaaten sind skeptisch"
+    ]
+  },
+  "xo-water-pipes": {
+    "title": "Anordnung zum Austausch von Bleileitungen",
+    "summary": "Beschleunigt den Austausch von Wasserleitungen aus Blei.",
+    "approvalIssues": [
+      "Kosten"
+    ]
+  },
+  "xo-critical-minerals": {
+    "title": "Anordnung zur Förderung kritischer Rohstoffe",
+    "summary": "Beschleunigt den heimischen Abbau und die Verarbeitung kritischer Rohstoffe.",
+    "approvalIssues": [
+      "Einwände indigener Stämme und von Umweltschützern"
+    ]
+  },
+  "xo-wildfire": {
+    "title": "Anordnung zur Widerstandsfähigkeit gegen Waldbrände",
+    "summary": "Dünnt überwucherte Bundeswälder aus und sichert Stromleitungen.",
+    "approvalIssues": [
+      "Geringfügig"
+    ]
+  }
+}

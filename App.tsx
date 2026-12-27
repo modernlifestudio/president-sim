@@ -26,6 +26,7 @@ import { asyncStorageAdapter as growthStore } from './src/ui/storage';
 import { t, isCjkLocale, formatHeadingLabel, type UiKey, loadLocalePreference } from './src/i18n';
 import { localizedPackPrice } from './src/i18n/format';
 import { useLocale } from './src/i18n/react';
+import { localizedAchievement } from './src/i18n/content';
 
 const PRIVACY_URL = 'https://modernlife.studio/president-sim-privacy-policy/'; const TERMS_URL = 'https://modernlife.studio/terms/'; const EULA_URL = 'https://www.apple.com/legal/internet-services/itunes/dev/stdeula/';
 const disclaimer = () => t('app.a_work_of_fiction_all_characters');
@@ -245,7 +246,7 @@ export default function App() {
   }, [growthReady, slotsReady, growth]);
 
   const openLink = (u: string) => { Linking.openURL(u).catch(() => toast(t('app.could_not_open_the_link_visit', { p1: u }))); };
-  const flushAchievements = () => { const s = gRef.current; if (!s?.newAchievements?.length) return; const ids = s.newAchievements.splice(0); const titles = ids.map((id) => E.ACHIEVEMENTS.find((a) => a.id === id)?.title).filter(Boolean); setBanner(t('app.achievement_unlocked', { p1: titles.join(', ') })); FX.success(); setTimeout(() => setBanner(''), 2500); E.recordLifetime(asyncStorageAdapter, ids); };
+  const flushAchievements = () => { const s = gRef.current; if (!s?.newAchievements?.length) return; const ids = s.newAchievements.splice(0); const titles = ids.map((id) => (() => { const a = E.ACHIEVEMENTS.find((a) => a.id === id); return a ? localizedAchievement(a).title : undefined; })()).filter(Boolean); setBanner(t('app.achievement_unlocked', { p1: titles.join(', ') })); FX.success(); setTimeout(() => setBanner(''), 2500); E.recordLifetime(asyncStorageAdapter, ids); };
   const doBuy = async () => { const r = await E.buyFullGame(store, asyncStorageAdapter); if (r.result === 'purchased') trackGrowth('purchase', { product: 'full_unlock' }); setEnt(r.ent); if (gRef.current) E.applyEntitlements(gRef.current, r.ent); toast(r.result === 'purchased' ? t('app.full_game_unlocked_thank_you') : r.result === 'unavailable' ? t('app.the_app_store_is_not_available_2') : r.result === 'cancelled' ? t('app.purchase_canceled') : t('app.purchase_could_not_be_completed')); if (r.ent.fullUnlock) { setOverlay(null); setUpgrade(null); syncNow(false); } };
   const doRestore = async () => { const r = await E.restorePurchases(store, asyncStorageAdapter); setEnt(r.ent); if (gRef.current) E.applyEntitlements(gRef.current, r.ent); toast(r.result === 'restored' ? t('app.purchase_restored') : r.result === 'unavailable' ? t('app.the_app_store_is_not_available') : r.result === 'nothing-to-restore' ? t('app.no_previous_purchase_found_for_this') : t('app.restore_failed')); };
   const exportSave = async () => { if (!g) return; try { const uri = (FileSystem.documentDirectory ?? '') + 'president-save-' + g.year + '.json'; await FileSystem.writeAsStringAsync(uri, E.serialize(g)); if (await Sharing.isAvailableAsync()) await Sharing.shareAsync(uri, { mimeType: 'application/json' }); else toast(t('app.saved_to', { p1: uri })); } catch { toast(t('app.export_failed')); } };
