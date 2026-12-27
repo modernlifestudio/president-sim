@@ -933,8 +933,10 @@ import jaIranMideast from '../src/i18n/locales/ja/content/scenarios/iran-mideast
 import jaRussiaEurope from '../src/i18n/locales/ja/content/scenarios/russia-europe.json';
 import jaGlobalConflicts from '../src/i18n/locales/ja/content/scenarios/global-conflicts.json';
 import jaAlliesBetrayal from '../src/i18n/locales/ja/content/scenarios/allies-betrayal.json';
+import jaDomesticPolitics from '../src/i18n/locales/ja/content/scenarios/domestic-politics.json';
+import jaEconomicCrisis from '../src/i18n/locales/ja/content/scenarios/economic-crisis.json';
 
-describe('i18n: Japanese scenario bodies, sc-001 to sc-061', () => {
+describe('i18n: Japanese scenario bodies, sc-001 to sc-100', () => {
   Engine.ensureScenariosRegistered();
   const scenarios = Engine.getAllScenarios();
   const chunks: Record<string, Record<string, AnyRec>> = {
@@ -943,8 +945,10 @@ describe('i18n: Japanese scenario bodies, sc-001 to sc-061', () => {
     'russia-europe': jaRussiaEurope as Record<string, AnyRec>,
     'global-conflicts': jaGlobalConflicts as Record<string, AnyRec>,
     'allies-betrayal': jaAlliesBetrayal as Record<string, AnyRec>,
+    'domestic-politics': jaDomesticPolitics as Record<string, AnyRec>,
+    'economic-crisis': jaEconomicCrisis as Record<string, AnyRec>,
   };
-  const coveredCategories = ['taiwan_china', 'iran_mideast', 'russia_europe', 'global_conflicts', 'allies_betrayal'];
+  const coveredCategories = ['taiwan_china', 'iran_mideast', 'russia_europe', 'global_conflicts', 'allies_betrayal', 'domestic_politics', 'economic_crisis'];
   const covered = scenarios.filter((s) => coveredCategories.includes(s.category));
   const remaining = scenarios.filter((s) => !coveredCategories.includes(s.category));
   const allChunks = Object.assign({}, ...Object.values(chunks)) as Record<string, AnyRec>;
@@ -953,21 +957,25 @@ describe('i18n: Japanese scenario bodies, sc-001 to sc-061', () => {
   const hasJapanese = (s: string) => /[\u3040-\u30ff\u4e00-\u9fff]/.test(s);
   const bodyFields = ['background', 'whyDeveloped', 'intelBriefing', 'intelUncertainty', 'intelRecommendation'];
 
-  it('chunk files hold exactly the 8 Taiwan & China, 9 Iran & Middle East, 10 Russia & Eastern Europe, 17 Global Conflicts and 17 Allies & Betrayal scenarios (sc-001 to sc-061)', () => {
+  it('chunk files hold exactly the 8 Taiwan & China, 9 Iran & Middle East, 10 Russia & Eastern Europe, 17 Global Conflicts, 17 Allies & Betrayal, 19 Domestic Politics and 20 Economic Crisis scenarios (sc-001 to sc-100)', () => {
     expect(Object.keys(chunks['taiwan-china']).sort()).toEqual(scenarios.filter((s) => s.category === 'taiwan_china').map((s) => s.id).sort());
     expect(Object.keys(chunks['iran-mideast']).sort()).toEqual(scenarios.filter((s) => s.category === 'iran_mideast').map((s) => s.id).sort());
     expect(Object.keys(chunks['russia-europe']).sort()).toEqual(scenarios.filter((s) => s.category === 'russia_europe').map((s) => s.id).sort());
     expect(Object.keys(chunks['global-conflicts']).sort()).toEqual(scenarios.filter((s) => s.category === 'global_conflicts').map((s) => s.id).sort());
     expect(Object.keys(chunks['allies-betrayal']).sort()).toEqual(scenarios.filter((s) => s.category === 'allies_betrayal').map((s) => s.id).sort());
+    expect(Object.keys(chunks['domestic-politics']).sort()).toEqual(scenarios.filter((s) => s.category === 'domestic_politics').map((s) => s.id).sort());
+    expect(Object.keys(chunks['economic-crisis']).sort()).toEqual(scenarios.filter((s) => s.category === 'economic_crisis').map((s) => s.id).sort());
     expect(Object.keys(chunks['taiwan-china']).length).toBe(8);
     expect(Object.keys(chunks['iran-mideast']).length).toBe(9);
     expect(Object.keys(chunks['russia-europe']).length).toBe(10);
     expect(Object.keys(chunks['global-conflicts']).length).toBe(17);
     expect(Object.keys(chunks['allies-betrayal']).length).toBe(17);
-    expect(covered.length).toBe(61);
+    expect(Object.keys(chunks['domestic-politics']).length).toBe(19);
+    expect(Object.keys(chunks['economic-crisis']).length).toBe(20);
+    expect(covered.length).toBe(100);
     expect(scenarios.length).toBe(170);
-    expect(covered.map((s) => s.id.slice(0, 6)).sort()).toEqual(Array.from({ length: 61 }, (_, i) => 'sc-' + String(i + 1).padStart(3, '0')));
-    expect(Object.keys(allChunks).length).toBe(61);
+    expect(covered.map((s) => s.id.slice(0, 6)).sort()).toEqual(Array.from({ length: 100 }, (_, i) => 'sc-' + String(i + 1).padStart(3, '0')));
+    expect(Object.keys(allChunks).length).toBe(100);
     expect(scenarioBodyOverlayIds('ja').sort()).toEqual(covered.map((s) => s.id).sort());
   });
 
@@ -1032,15 +1040,15 @@ describe('i18n: Japanese scenario bodies, sc-001 to sc-061', () => {
       for (const tx of texts) if (braceTokens(tx) !== '') bad.push(def.id + '.unexpected-placeholder');
     }
     expect(bad).toEqual([]);
-    const text = JSON.stringify([jaTaiwanChina, jaIranMideast, jaRussiaEurope, jaGlobalConflicts, jaAlliesBetrayal]);
+    const text = JSON.stringify([jaTaiwanChina, jaIranMideast, jaRussiaEurope, jaGlobalConflicts, jaAlliesBetrayal, jaDomesticPolitics, jaEconomicCrisis]);
     expect(text).not.toMatch(AI_WORDS);
     expect(text).not.toMatch(FAITH);
     expect(text).not.toMatch(/\bAI\b/);
     expect(text).not.toMatch(/チャットボット|人工知能|artificial intelligence|chatbot|modern life|catholic|faith|church|bible|jesus|god\b/i);
   });
 
-  it('the remaining 109 Japanese scenarios keep the English body text, and English stays unchanged', () => {
-    expect(remaining.length).toBe(109);
+  it('the remaining 70 Japanese scenarios keep the English body text, and English stays unchanged', () => {
+    expect(remaining.length).toBe(70);
     expect(remaining.filter((s) => scenarioBodyOverlayIds('ja').includes(s.id))).toEqual([]);
     expect(scenarioBodyOverlayIds('ko')).toEqual([]);
     for (const def of remaining) {
