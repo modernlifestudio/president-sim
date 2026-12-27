@@ -1075,7 +1075,8 @@ describe('i18n: Japanese scenario bodies, sc-001 to sc-170', () => {
   it('all 170 scenarios are covered with 100% Japanese bodies and zero fallback to English, and English stays unchanged', () => {
     expect(remaining.length).toBe(0);
     expect(scenarios.filter((s) => !scenarioBodyOverlayIds('ja').includes(s.id))).toEqual([]);
-    expect(scenarioBodyOverlayIds('ko')).toEqual([]);
+    // Korean scenario bodies start at Phase 3 step 35 (sc-001 to sc-027); the Korean coverage is checked in the Korean block below.
+    expect(scenarioBodyOverlayIds('ko').length).toBe(27);
     for (const def of scenarios) {
       const loc = localizeScenario(def, 'ja');
       expect(loc.background).toBe(allChunks[def.id].background);
@@ -1090,8 +1091,10 @@ describe('i18n: Japanese scenario bodies, sc-001 to sc-170', () => {
       expect(en.background).toBe(def.background);
       expect(en.options.map((o) => o.label)).toEqual(def.options.map((o) => o.label));
       const ko = localizeScenario(def, 'ko');
-      expect(ko.background).toBe(def.background);
-      expect(ko.options.map((o) => o.label)).toEqual(def.options.map((o) => o.label));
+      if (!scenarioBodyOverlayIds('ko').includes(def.id)) {
+        expect(ko.background).toBe(def.background);
+        expect(ko.options.map((o) => o.label)).toEqual(def.options.map((o) => o.label));
+      }
       expect(stage1Of(def).situation).toBe(def.initialSituation);
       expect((localizeScenarioStage(def, stage1Of(def) as never, 'initial', 'en') as unknown as StageLike).options[0].label).toBe(def.options[0].label);
     }
@@ -1106,6 +1109,150 @@ describe('i18n: Japanese scenario bodies, sc-001 to sc-170', () => {
       expect(loc.options.map((o) => o.effects)).toEqual(def.options.map((o) => o.effects));
       expect(loc.escalationStage.options.map((o) => o.escalationDelta)).toEqual(def.escalationStage.options.map((o) => o.escalationDelta));
       const s1 = localizeScenarioStage(def, stage1Of(def) as never, 'initial', 'ja') as unknown as StageLike;
+      expect(s1.options.map((o) => o.id)).toEqual(def.options.map((o) => o.id));
+      expect(JSON.stringify(def)).toBe(before);
+    }
+  });
+});
+
+
+import koTaiwanChina from '../src/i18n/locales/ko/content/scenarios/taiwan-china.json';
+import koIranMideast from '../src/i18n/locales/ko/content/scenarios/iran-mideast.json';
+import koRussiaEurope from '../src/i18n/locales/ko/content/scenarios/russia-europe.json';
+
+describe('i18n: Korean scenario bodies, sc-001 to sc-027', () => {
+  Engine.ensureScenariosRegistered();
+  const scenarios = Engine.getAllScenarios();
+  const chunks: Record<string, Record<string, AnyRec>> = {
+    'taiwan-china': koTaiwanChina as Record<string, AnyRec>,
+    'iran-mideast': koIranMideast as Record<string, AnyRec>,
+    'russia-europe': koRussiaEurope as Record<string, AnyRec>,
+  };
+  const coveredCategories = ['taiwan_china', 'iran_mideast', 'russia_europe'];
+  const covered = scenarios.filter((s) => coveredCategories.includes(s.category));
+  const remaining = scenarios.filter((s) => !coveredCategories.includes(s.category));
+  const allChunks = Object.assign({}, ...Object.values(chunks)) as Record<string, AnyRec>;
+  const meta = koScenarioMeta as Record<string, { title?: string; subtitle?: string; summary?: string }>;
+  const koTail = (koCatalog as Record<string, string>)['scenario.background.tail'];
+  const hasKorean = (s: string) => /[\uac00-\ud7a3]/.test(s);
+  const bodyFields = ['background', 'whyDeveloped', 'intelBriefing', 'intelUncertainty', 'intelRecommendation'];
+
+  it('chunk files hold exactly the 8 Taiwan & China, 9 Iran & Middle East and 10 Russia & Eastern Europe scenarios (sc-001 to sc-027)', () => {
+    expect(Object.keys(chunks['taiwan-china']).sort()).toEqual(scenarios.filter((s) => s.category === 'taiwan_china').map((s) => s.id).sort());
+    expect(Object.keys(chunks['iran-mideast']).sort()).toEqual(scenarios.filter((s) => s.category === 'iran_mideast').map((s) => s.id).sort());
+    expect(Object.keys(chunks['russia-europe']).sort()).toEqual(scenarios.filter((s) => s.category === 'russia_europe').map((s) => s.id).sort());
+    expect(Object.keys(chunks['taiwan-china']).length).toBe(8);
+    expect(Object.keys(chunks['iran-mideast']).length).toBe(9);
+    expect(Object.keys(chunks['russia-europe']).length).toBe(10);
+    expect(covered.length).toBe(27);
+    expect(remaining.length).toBe(143);
+    expect(scenarios.length).toBe(170);
+    expect(covered.map((s) => s.id.slice(0, 6)).sort()).toEqual(Array.from({ length: 27 }, (_, i) => 'sc-' + String(i + 1).padStart(3, '0')));
+    expect(Object.keys(allChunks).length).toBe(27);
+    expect(scenarioBodyOverlayIds('ko').sort()).toEqual(covered.map((s) => s.id).sort());
+  });
+
+  it('every overlay entry carries background, why, intel texts and all four stage-1 options, with the German and Japanese key set', () => {
+    const bad: string[] = [];
+    for (const def of covered) {
+      const o = allChunks[def.id] ?? {};
+      if (Object.keys(o).join(',') !== 'background,whyDeveloped,intelBriefing,intelUncertainty,intelRecommendation,options') bad.push(def.id + '.keys');
+      for (const f of bodyFields) if (typeof o[f] !== 'string' || !o[f].trim() || !hasKorean(o[f])) bad.push(def.id + '.' + f);
+      if (!Array.isArray(o.options) || o.options.length !== def.options.length || o.options.length !== 4) { bad.push(def.id + '.options'); continue; }
+      o.options.forEach((opt: AnyRec, i: number) => {
+        if (Object.keys(opt).join(',') !== 'label,benefits,risks') bad.push(def.id + '.o' + i + '.keys');
+        for (const f of ['label', 'benefits', 'risks']) if (typeof opt[f] !== 'string' || !opt[f].trim() || !hasKorean(opt[f])) bad.push(def.id + '.o' + i + '.' + f);
+      });
+      if (!o.background.startsWith(meta[def.id].summary!)) bad.push(def.id + '.background-premise');
+      if (!o.background.startsWith(meta[def.id].summary! + ' ' + o.whyDeveloped + ' ')) bad.push(def.id + '.background-why');
+      if (!o.background.endsWith(koTail)) bad.push(def.id + '.background-tail');
+    }
+    expect(bad).toEqual([]);
+  });
+
+  it('every covered scenario resolves its body in Korean, differing from English', () => {
+    const bad: string[] = [];
+    for (const def of covered) {
+      const o = allChunks[def.id];
+      const loc = localizeScenario(def, 'ko');
+      for (const f of bodyFields) {
+        const v = (loc as unknown as AnyRec)[f] as string;
+        if (v !== o[f]) bad.push(def.id + '.' + f + '.overlay');
+        if (!v || v === (def as unknown as AnyRec)[f]) bad.push(def.id + '.' + f + '.english');
+      }
+      if (loc.initialSituation !== meta[def.id].summary) bad.push(def.id + '.situation');
+      if (loc.name !== meta[def.id].title) bad.push(def.id + '.name');
+      loc.options.forEach((opt, i) => {
+        for (const f of ['label', 'benefits', 'risks'] as const) {
+          if (opt[f] !== o.options[i][f]) bad.push(def.id + '.o' + i + '.' + f + '.overlay');
+          if (!opt[f] || opt[f] === def.options[i][f]) bad.push(def.id + '.o' + i + '.' + f + '.english');
+        }
+      });
+      const s1 = localizeScenarioStage(def, stage1Of(def) as never, 'initial', 'ko') as unknown as StageLike;
+      s1.options.forEach((opt, i) => { if (opt.label !== o.options[i].label) bad.push(def.id + '.stage1.o' + i + '.label'); });
+      const en = scenarioStrings(def as unknown as AnyRec, 'en');
+      const ko = scenarioStrings(def as unknown as AnyRec, 'ko');
+      expect(Object.keys(ko)).toEqual(Object.keys(en));
+      for (const k of Object.keys(en)) {
+        if (!ko[k] || !ko[k].trim()) bad.push(def.id + '.' + k + '.empty');
+        else if (ko[k] === en[k]) bad.push(def.id + '.' + k + '.english');
+        if (ko[k] && ko[k].includes(def.name) && !meta[def.id].title!.includes(def.name)) bad.push(def.id + '.' + k + '.english-name');
+      }
+    }
+    expect(bad).toEqual([]);
+  });
+
+  it('placeholder parity, zero prohibited wording and no faith branding in the Korean bodies', () => {
+    const bad: string[] = [];
+    for (const def of covered) {
+      const en = scenarioStrings(def as unknown as AnyRec, 'en');
+      const ko = scenarioStrings(def as unknown as AnyRec, 'ko');
+      for (const k of Object.keys(en)) if (braceTokens(en[k]) !== braceTokens(ko[k])) bad.push(def.id + '.' + k);
+      const o = allChunks[def.id];
+      const texts: string[] = [...bodyFields.map((f) => o[f] as string), ...o.options.flatMap((x: AnyRec) => [x.label, x.benefits, x.risks] as string[])];
+      for (const tx of texts) if (braceTokens(tx) !== '') bad.push(def.id + '.unexpected-placeholder');
+    }
+    expect(bad).toEqual([]);
+    const text = JSON.stringify([koTaiwanChina, koIranMideast, koRussiaEurope]);
+    expect(text).not.toMatch(AI_WORDS);
+    expect(text).not.toMatch(FAITH);
+    expect(text).not.toMatch(/\bAI\b/);
+    expect(text).not.toMatch(/챗봇|채팅봇|인공지능|artificial intelligence|chatbot|modern life|catholic|faith|church|bible|jesus|god\b/i);
+  });
+
+  it('the remaining 143 Korean scenarios fall back to English bodies, and English stays unchanged', () => {
+    expect(remaining.length).toBe(143);
+    expect(scenarios.filter((s) => !scenarioBodyOverlayIds('ko').includes(s.id)).length).toBe(143);
+    for (const def of scenarios) {
+      const en = localizeScenario(def, 'en');
+      expect(en.background).toBe(def.background);
+      expect(en.options.map((o) => o.label)).toEqual(def.options.map((o) => o.label));
+      expect(stage1Of(def).situation).toBe(def.initialSituation);
+      expect((localizeScenarioStage(def, stage1Of(def) as never, 'initial', 'en') as unknown as StageLike).options[0].label).toBe(def.options[0].label);
+    }
+    for (const def of remaining) {
+      const ko = localizeScenario(def, 'ko');
+      expect(ko.background).toBe(def.background);
+      expect(ko.whyDeveloped).toBe(def.whyDeveloped);
+      expect(ko.intelBriefing).toBe(def.intelBriefing);
+      expect(ko.intelUncertainty).toBe(def.intelUncertainty);
+      expect(ko.intelRecommendation).toBe(def.intelRecommendation);
+      expect(ko.options.map((o) => o.label)).toEqual(def.options.map((o) => o.label));
+      expect(ko.options.map((o) => o.benefits)).toEqual(def.options.map((o) => o.benefits));
+      expect(ko.options.map((o) => o.risks)).toEqual(def.options.map((o) => o.risks));
+      expect(ko.name).toBe(meta[def.id].title);
+    }
+  });
+
+  it('localisation leaves ids, effects and the source objects untouched', () => {
+    for (const def of covered) {
+      const before = JSON.stringify(def);
+      const loc = localizeScenario(def, 'ko');
+      expect(loc.id).toBe(def.id);
+      expect(loc.options.map((o) => o.id)).toEqual(def.options.map((o) => o.id));
+      expect(loc.options.map((o) => o.effects)).toEqual(def.options.map((o) => o.effects));
+      expect(loc.escalationStage.options.map((o) => o.escalationDelta)).toEqual(def.escalationStage.options.map((o) => o.escalationDelta));
+      const s1 = localizeScenarioStage(def, stage1Of(def) as never, 'initial', 'ko') as unknown as StageLike;
       expect(s1.options.map((o) => o.id)).toEqual(def.options.map((o) => o.id));
       expect(JSON.stringify(def)).toBe(before);
     }
