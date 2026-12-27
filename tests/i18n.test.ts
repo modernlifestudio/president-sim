@@ -433,7 +433,7 @@ describe('i18n: German scenario metadata, packs, categories and stage templates'
       expect(de, id).toBeTypeOf('string');
       expect(de.trim().length, id).toBeGreaterThan(0);
       expect(localizeScenarioCategory(id, english, 'de')).toBe(de);
-      for (const loc of ['en', 'ja', 'ko'] as const) expect(localizeScenarioCategory(id, english, loc)).toBe(english);
+      expect(localizeScenarioCategory(id, english, 'en')).toBe(english);
     }
     const packs = Object.entries(Engine.SCENARIO_PACKS);
     expect(packs.length).toBe(3);
@@ -451,7 +451,7 @@ describe('i18n: German scenario metadata, packs, categories and stage templates'
       expect(loc.productId).toBe(pack.productId);
       expect(loc.price).toBe(pack.price);
       expect(loc).not.toBe(pack);
-      for (const L of ['en', 'ja', 'ko'] as const) {
+      for (const L of ['en'] as const) {
         const fb = localizeScenarioPack(id, pack, L);
         expect(fb.title).toBe(pack.title);
         expect(fb.subtitle).toBe(pack.subtitle);
@@ -495,7 +495,7 @@ describe('i18n: German scenario metadata, packs, categories and stage templates'
     const loc1 = localizeScenarioStage(def, stage1, 'initial', 'de');
     expect(loc1.headline).toBe(meta[def.id].subtitle);
     expect(loc1.situation).toBe(meta[def.id].summary);
-    for (const L of ['en', 'ja', 'ko'] as const) {
+    for (const L of ['en'] as const) {
       expect(localizeScenarioStage(def, def.escalationStage, 'escalation', L).headline).toBe(def.escalationStage.headline);
       expect(localizeScenarioStage(def, stage1, 'initial', L).headline).toBe(stage1.headline);
     }
@@ -520,9 +520,9 @@ describe('i18n: German scenario metadata, packs, categories and stage templates'
     expect(again).toBe(localizeScenario(scenarios[0], 'de'));
   });
 
-  it('falls back to English scenario and event text for en, ja and ko', () => {
+  it('falls back to English scenario text for en, and English event text for every locale', () => {
     const def = scenarios[4];
-    for (const L of ['en', 'ja', 'ko'] as const) {
+    for (const L of ['en'] as const) {
       const loc = localizeScenario(def, L);
       expect(loc.name).toBe(def.name);
       expect(loc.initialSituation).toBe(def.initialSituation);
@@ -541,5 +541,163 @@ describe('i18n: German scenario metadata, packs, categories and stage templates'
       expect(loc.options.map((o) => o.effects)).toEqual(ev.options.map((o) => o.effects));
     }
     expect(JSON.stringify(ev)).toBe(before);
+  });
+});
+
+import { localizedScenarioSubtitle } from '../src/i18n/content';
+import jaScenarioMeta from '../src/i18n/locales/ja/content/scenarios-meta.json';
+import koScenarioMeta from '../src/i18n/locales/ko/content/scenarios-meta.json';
+
+type MetaRec = Record<string, { title?: string; subtitle?: string; summary?: string }>;
+const braceTokens = (s: string) => [...s.matchAll(/\{\{[^{}]*\}\}|\{[^{}]*\}/g)].map((m) => m[0]).sort().join('|');
+
+describe.each([
+  ['ja', jaScenarioMeta, jaCatalog, '速報：'],
+  ['ko', koScenarioMeta, koCatalog, '속보: '],
+] as const)('i18n: %s scenario metadata, packs, categories and stage templates', (loc, metaJson, catalogJson, prefix) => {
+  Engine.ensureScenariosRegistered();
+  const scenarios = Engine.getAllScenarios();
+  const L = loc as 'ja' | 'ko';
+  const meta = metaJson as MetaRec;
+  const catalog = catalogJson as Record<string, string>;
+  const deCat = deCatalog as Record<string, string>;
+
+  it(loc + ': covers all 170 scenarios with non-empty titles, subtitles and summaries', () => {
+    expect(scenarios.length).toBe(170);
+    expect(Object.keys(meta).length).toBe(170);
+    const ids = scenarios.map((s) => s.id);
+    expect(ids.filter((id) => !(id in meta))).toEqual([]);
+    expect(Object.keys(meta).filter((id) => !ids.includes(id))).toEqual([]);
+    const bad: string[] = [];
+    for (const s of scenarios) {
+      const m = meta[s.id] ?? {};
+      for (const f of ['title', 'subtitle', 'summary'] as const) {
+        if (typeof m[f] !== 'string' || !m[f]!.trim()) bad.push(s.id + '.' + f);
+      }
+      if (Object.keys(m).sort().join(',') !== 'subtitle,summary,title') bad.push(s.id + '.keys');
+      if (m.subtitle && !m.subtitle.startsWith(prefix)) bad.push(s.id + '.subtitle-prefix');
+      if (m.title && m.subtitle && m.subtitle !== prefix + m.title) bad.push(s.id + '.subtitle-mismatch');
+      if (m.title === s.name || m.summary === s.initialSituation) bad.push(s.id + '.untranslated');
+    }
+    expect(bad).toEqual([]);
+  });
+
+  it(loc + ': scenario metadata has placeholder parity and zero prohibited or faith wording', () => {
+    const bad: string[] = [];
+    for (const s of scenarios) {
+      const m = meta[s.id] ?? {};
+      if (braceTokens(s.name) !== braceTokens(m.title ?? '')) bad.push(s.id + '.title');
+      if (braceTokens(s.initialSituation) !== braceTokens(m.summary ?? '')) bad.push(s.id + '.summary');
+    }
+    expect(bad).toEqual([]);
+    const text = JSON.stringify(meta);
+    expect(text).not.toMatch(AI_WORDS);
+    expect(text).not.toMatch(FAITH);
+    expect(text).not.toMatch(/modern life/i);
+  });
+
+  it(loc + ': translates all 12 scenario categories and all 3 scenario packs', () => {
+    const cats = Object.entries(Engine.SCENARIO_CATEGORY_LABEL);
+    expect(cats.length).toBe(12);
+    for (const [id, english] of cats) {
+      const v = catalog['scenarioCategory.' + id];
+      expect(v, id).toBeTypeOf('string');
+      expect(v.trim().length, id).toBeGreaterThan(0);
+      expect(v).not.toBe(english);
+      expect(localizeScenarioCategory(id, english, L)).toBe(v);
+    }
+    const packs = Object.entries(Engine.SCENARIO_PACKS);
+    expect(packs.length).toBe(3);
+    for (const [id, pack] of packs) {
+      for (const f of ['title', 'subtitle', 'blurb'] as const) {
+        const v = catalog['pack.' + id + '.' + f];
+        expect(v, id + '.' + f).toBeTypeOf('string');
+        expect(v.trim().length, id + '.' + f).toBeGreaterThan(0);
+        expect(v).not.toBe(pack[f]);
+      }
+      const lp = localizeScenarioPack(id, pack, L);
+      expect(lp.title).toBe(catalog['pack.' + id + '.title']);
+      expect(lp.subtitle).toBe(catalog['pack.' + id + '.subtitle']);
+      expect(lp.blurb).toBe(catalog['pack.' + id + '.blurb']);
+      expect(lp.productId).toBe(pack.productId);
+      expect(lp.price).toBe(pack.price);
+      expect(lp).not.toBe(pack);
+    }
+  });
+
+  it(loc + ': shared stage-2 templates match the German key set with placeholder parity', () => {
+    const deScenarioKeys = Object.keys(deCat).filter((k) => k.startsWith('scenario.'));
+    expect(deScenarioKeys.length).toBe(48);
+    const bad: string[] = [];
+    for (const k of deScenarioKeys) {
+      const v = catalog[k];
+      if (typeof v !== 'string' || !v.trim()) { bad.push(k + '.missing'); continue; }
+      if (braceTokens(deCat[k]) !== braceTokens(v)) bad.push(k + '.placeholders');
+      if (v === deCat[k]) bad.push(k + '.untranslated');
+    }
+    expect(bad).toEqual([]);
+    expect(Object.keys(catalog).filter((k) => !(k in deCat))).toEqual([]);
+    expect(Object.keys(deCat).filter((k) => !(k in catalog))).toEqual([]);
+    expect(catalog['scenario.stage1.headline']).toBe(prefix + '{{p1}}');
+    expect(JSON.stringify(catalog)).not.toMatch(AI_WORDS);
+    expect(JSON.stringify(catalog)).not.toMatch(FAITH);
+  });
+
+  it(loc + ': resolves stages, subtitles and shared options in the translated language', () => {
+    const optionKeys = ['label', 'benefits', 'risks', 'publicReaction', 'internationalReaction'] as const;
+    const stems: Record<string, string> = { 'esc-resolve': 'scenario.esc.resolve', 'esc-summit': 'scenario.esc.summit', 'esc-contain': 'scenario.esc.contain', 'res-accord': 'scenario.res.accord', 'res-leverage': 'scenario.res.leverage', 'res-quiet': 'scenario.res.quiet' };
+    let checkedOptions = 0;
+    for (const def of scenarios) {
+      const before = JSON.stringify(def);
+      const title = meta[def.id].title!;
+      const esc = localizeScenarioStage(def, def.escalationStage, 'escalation', L);
+      const res = localizeScenarioStage(def, def.resolutionStage, 'resolution', L);
+      expect(esc.headline).toBe(catalog['scenario.escalation.headline'].replace('{{p1}}', title));
+      expect(res.headline).toBe(catalog['scenario.resolution.headline'].replace('{{p1}}', title));
+      expect(esc.situation).toContain(title);
+      expect(res.situation).toContain(title);
+      expect(esc.headline).not.toContain('Escalation Point');
+      expect(res.headline).not.toContain('Settlement Framework');
+      for (const [stage, src] of [[esc, def.escalationStage], [res, def.resolutionStage]] as const) {
+        stage.options.forEach((o, i) => {
+          const stem = Object.keys(stems).find((st) => src.options[i].id.endsWith('-' + st));
+          if (!stem) return;
+          checkedOptions++;
+          const base = stems[stem];
+          expect(o.label).toBe(catalog[base + '.label']);
+          expect(o.benefits).toBe(catalog[base + '.benefits']);
+          expect(o.risks).toBe(catalog[base + '.risks']);
+          expect(o.publicReaction).toBe(catalog[base + '.public']);
+          expect(o.internationalReaction).not.toMatch(/\{\{/);
+          if (o.delayed && catalog[base + '.delayed']) for (const d of o.delayed) expect(d.summary).toBe(catalog[base + '.delayed'].replace('{{p1}}', title));
+          expect(o.id).toBe(src.options[i].id);
+          expect(o.effects).toEqual(src.options[i].effects);
+        });
+        void optionKeys;
+      }
+      const stage1 = Engine.getActiveStage(def, { scenarioId: def.id, startedTurn: 1, stage: 1, branch: 'initial', escalationScore: 0, intelConfidence: 70, intelMisleading: false, intelPlanted: false, turnsInStage: 0, awaitingDecision: true, decisionsMade: [] });
+      const loc1 = localizeScenarioStage(def, stage1, 'initial', L);
+      expect(loc1.headline).toBe(meta[def.id].subtitle);
+      expect(loc1.situation).toBe(meta[def.id].summary);
+      expect(localizedScenarioSubtitle(def, stage1.headline, L)).toBe(meta[def.id].subtitle);
+      expect(JSON.stringify(def)).toBe(before);
+    }
+    expect(checkedOptions).toBeGreaterThan(0);
+  });
+
+  it(loc + ': localizeScenario returns translated titles and summaries without mutating ids, effects or the source', () => {
+    for (const def of scenarios) {
+      const before = JSON.stringify(def);
+      const out = localizeScenario(def, L);
+      expect(out.id).toBe(def.id);
+      expect(out.name).toBe(meta[def.id].title);
+      expect(out.initialSituation).toBe(meta[def.id].summary);
+      expect(out.category).toBe(def.category);
+      expect(out.options.map((o) => o.id)).toEqual(def.options.map((o) => o.id));
+      expect(out.options.map((o) => o.effects)).toEqual(def.options.map((o) => o.effects));
+      expect(localizedScenarioName(def.id, def.name, L)).toBe(meta[def.id].title);
+      expect(JSON.stringify(def)).toBe(before);
+      expect(out).not.toBe(def);
+    }
   });
 });
