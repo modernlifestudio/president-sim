@@ -1,0 +1,926 @@
+{
+  "cr-quake-1": {
+    "title": "Erdbeben der Stärke 7,8",
+    "body": "Ein schweres Erdbeben hat die Westküste erschüttert. Autobahnen sind unpassierbar, und die Krankenhäuser laufen mit Notstromaggregaten.",
+    "options": [
+      {
+        "label": "Die Hilfe unter Bundesführung stellen",
+        "explain": "Tempo vor lokaler Kontrolle."
+      },
+      {
+        "label": "Den Gouverneur unterstützen",
+        "explain": "Unterstützen, nicht verdrängen."
+      }
+    ]
+  },
+  "cr-quake-2": {
+    "title": "Nachbeben und Brände",
+    "body": "Brände an Gasleitungen breiten sich durch beschädigte Wohnviertel aus.",
+    "options": [
+      {
+        "label": "Das Militär einsetzen",
+        "explain": "Alle verfügbaren Mittel."
+      },
+      {
+        "label": "Auf gegenseitige Hilfe der Bundesstaaten setzen",
+        "explain": "Bundesstaaten helfen Bundesstaaten."
+      }
+    ]
+  },
+  "cr-quake-3": {
+    "title": "Wiederaufbau der Küste",
+    "body": "Der Kongress berät über ein Gesetz zum Wiederaufbau nach dem Erdbeben.",
+    "options": [
+      {
+        "label": "Fonds für erdbebensichere Nachrüstung",
+        "explain": "Stärker wiederaufbauen."
+      },
+      {
+        "label": "Schlankes Nothilfegesetz",
+        "explain": "Haushaltsdisziplin."
+      }
+    ]
+  },
+  "cr-oil-1": {
+    "title": "Ölschock",
+    "body": "Ein Angriff auf die Schifffahrt im Golf treibt den Rohölpreis über 130 Dollar pro Barrel.",
+    "options": [
+      {
+        "label": "Strategische Reserve freigeben",
+        "explain": "Sofortige Entlastung."
+      },
+      {
+        "label": "Förderländer zu mehr Förderung drängen",
+        "explain": "Diplomatie."
+      }
+    ]
+  },
+  "cr-oil-2": {
+    "title": "Spritpreise auf Rekordhoch",
+    "body": "Spediteure und Fluggesellschaften warnen vor Entlassungen.",
+    "options": [
+      {
+        "label": "Vorübergehende Aussetzung der Kraftstoffsteuer",
+        "explain": "Kostet Steuereinnahmen."
+      },
+      {
+        "label": "Kurs halten",
+        "explain": "Haushaltskosten vermeiden."
+      }
+    ]
+  },
+  "cr-oil-3": {
+    "title": "Plan für die Energiesicherheit",
+    "body": "Die Preise geben nach. Welche dauerhafte Lehre ziehen Sie daraus?",
+    "options": [
+      {
+        "label": "Heimische Förderung ausbauen",
+        "explain": "Bohren und bauen."
+      },
+      {
+        "label": "Effizienz und erneuerbare Energien beschleunigen",
+        "explain": "Auf lange Sicht denken."
+      }
+    ]
+  },
+  "cr-grid-1": {
+    "title": "Stromnetz-Kollaps wie in Texas",
+    "body": "Ein arktischer Kälteeinbruch hat Millionen Menschen im Süden den Strom genommen.",
+    "options": [
+      {
+        "label": "Notstromaggregate und Treibstoff",
+        "explain": "Die Menschen warm halten."
+      },
+      {
+        "label": "Druck auf die Netzbetreiber ausüben",
+        "explain": "Verantwortlichkeit."
+      }
+    ]
+  },
+  "cr-grid-2": {
+    "title": "Geplatzte Leitungen, leere Regale",
+    "body": "In mehreren Städten bricht die Wasserversorgung zusammen.",
+    "options": [
+      {
+        "label": "FEMA-Wasserkonvois schicken",
+        "explain": "Sichtbare Hilfe."
+      },
+      {
+        "label": "Die Bundesstaaten koordinieren lassen",
+        "explain": "Langsamer."
+      }
+    ]
+  },
+  "cr-grid-3": {
+    "title": "Das Stromnetz winterfest machen",
+    "body": "Die Versorgungsunternehmen wehren sich gegen neue Standards.",
+    "options": [
+      {
+        "label": "Winterfestigkeit vorschreiben",
+        "explain": "Regeln mit Biss."
+      },
+      {
+        "label": "Stattdessen Zuschüsse anbieten",
+        "explain": "Anreize statt Zwang."
+      }
+    ]
+  },
+  "cr-derail-1": {
+    "title": "Giftige Zugentgleisung",
+    "body": "Ein Güterzug mit Vinylchlorid ist in einer kleinen Stadt in Ohio entgleist.",
+    "options": [
+      {
+        "label": "Sofort hinfahren",
+        "explain": "Zeigen, dass es Ihnen wichtig ist."
+      },
+      {
+        "label": "Den Verkehrsminister schicken",
+        "explain": "Delegieren."
+      }
+    ]
+  },
+  "cr-derail-2": {
+    "title": "Streit um die kontrollierte Verbrennung",
+    "body": "Anwohner berichten von kranken Haustieren und verschmutzten Bächen.",
+    "options": [
+      {
+        "label": "Unabhängige Untersuchungen anordnen",
+        "explain": "Transparenz."
+      },
+      {
+        "label": "Den Berichten des Unternehmens vertrauen",
+        "explain": "Schnell."
+      }
+    ]
+  },
+  "cr-derail-3": {
+    "title": "Vorstoß für mehr Bahnsicherheit",
+    "body": "Ein überparteiliches Gesetz zur Bahnsicherheit liegt bereit.",
+    "options": [
+      {
+        "label": "Sich dafür starkmachen",
+        "explain": "Seltene Einigkeit."
+      },
+      {
+        "label": "Ein enger gefasstes Gesetz anstreben",
+        "explain": "Die Industrie ist zufriedener."
+      }
+    ]
+  },
+  "cr-flood-1": {
+    "title": "Hochwasser am Mississippi",
+    "body": "Von Iowa bis Louisiana sind die Deiche stark belastet.",
+    "options": [
+      {
+        "label": "Das Pionierkorps der Armee vorab in Stellung bringen",
+        "explain": "Vorsorgen."
+      },
+      {
+        "label": "Auf Anfragen warten",
+        "explain": "Dienstweg."
+      }
+    ]
+  },
+  "cr-flood-2": {
+    "title": "Deichbruch",
+    "body": "Ein Deich ist gebrochen; Farmstädtchen stehen unter Wasser.",
+    "options": [
+      {
+        "label": "Groß angelegte Rettungsaktion",
+        "explain": "Jeder verfügbare Hubschrauber."
+      },
+      {
+        "label": "Standardeinsatz",
+        "explain": "Maßvoll."
+      }
+    ]
+  },
+  "cr-flood-3": {
+    "title": "Wiederaufbau in der Landwirtschaft",
+    "body": "Für Tausende Farmen ist die Aussaatsaison verloren.",
+    "options": [
+      {
+        "label": "Katastrophenhilfe für Farmer",
+        "explain": "Rettungsanker für den ländlichen Raum."
+      },
+      {
+        "label": "Nur Ernteversicherung",
+        "explain": "Sparsam."
+      }
+    ]
+  },
+  "cr-heat-1": {
+    "title": "Tödliche Hitzeglocke",
+    "body": "Eine Hitzeglocke von Rekordausmaß lässt den Südwesten glühen; die Zahl der Todesfälle steigt.",
+    "options": [
+      {
+        "label": "Kühlzentren des Bundes öffnen",
+        "explain": "Leben retten."
+      },
+      {
+        "label": "Nur Verhaltenshinweise herausgeben",
+        "explain": "Günstig."
+      }
+    ]
+  },
+  "cr-heat-2": {
+    "title": "Stromnetz am Limit",
+    "body": "Rollierende Stromausfälle drohen Phoenix und Las Vegas.",
+    "options": [
+      {
+        "label": "Notanordnung zur Stromversorgung",
+        "explain": "Die Klimaanlagen am Laufen halten."
+      },
+      {
+        "label": "Zum Stromsparen aufrufen",
+        "explain": "Freiwillig."
+      }
+    ]
+  },
+  "cr-heat-3": {
+    "title": "Vorsorge gegen Hitze",
+    "body": "Die Bürgermeister wollen einen Hitzeplan des Bundes.",
+    "options": [
+      {
+        "label": "Städtische Kühlung finanzieren",
+        "explain": "Bäume und Schatten."
+      },
+      {
+        "label": "Es den Kommunen überlassen",
+        "explain": "Föderalismus."
+      }
+    ]
+  },
+  "cr-bird-1": {
+    "title": "Vogelgrippe springt auf Rinder über",
+    "body": "Die Vogelgrippe breitet sich in Milchviehherden in sechs Bundesstaaten aus.",
+    "options": [
+      {
+        "label": "Pflichttests für Herden",
+        "explain": "Eindämmen."
+      },
+      {
+        "label": "Freiwillige Tests",
+        "explain": "Die Farmer bevorzugen das."
+      }
+    ]
+  },
+  "cr-bird-2": {
+    "title": "Preise für Eier und Milch schießen in die Höhe",
+    "body": "Käufer stehen vor leeren Regalen und doppelt so hohen Preisen.",
+    "options": [
+      {
+        "label": "Vorübergehend Eier importieren",
+        "explain": "Entlastung."
+      },
+      {
+        "label": "Farmer subventionieren",
+        "explain": "Heimische Lösung."
+      }
+    ]
+  },
+  "cr-bird-3": {
+    "title": "Erste Fälle beim Menschen",
+    "body": "Zwei Landarbeiter wurden positiv getestet.",
+    "options": [
+      {
+        "label": "Impfstoffe beschleunigt zulassen",
+        "explain": "Eine Pandemie verhindern."
+      },
+      {
+        "label": "Genau beobachten",
+        "explain": "Keine Unruhe schüren."
+      }
+    ]
+  },
+  "cr-crypto-1": {
+    "title": "Zusammenbruch einer Kryptobörse",
+    "body": "Eine große Kryptobörse hat Auszahlungen eingefroren; Millionen kommen nicht an ihr Geld.",
+    "options": [
+      {
+        "label": "Notfallanhörungen fordern",
+        "explain": "Verantwortlichkeit."
+      },
+      {
+        "label": "Sich heraushalten",
+        "explain": "Keine Rettung durch den Bund."
+      }
+    ]
+  },
+  "cr-crypto-2": {
+    "title": "Angst vor Ansteckungseffekten",
+    "body": "Ein Stablecoin hat seine Bindung an den Dollar verloren.",
+    "options": [
+      {
+        "label": "Die Aufsichtsbehörden greifen ein",
+        "explain": "Verbraucher schützen."
+      },
+      {
+        "label": "Den Markt selbst regeln lassen",
+        "explain": "Moralisches Risiko."
+      }
+    ]
+  },
+  "cr-crypto-3": {
+    "title": "Regeln für digitale Vermögenswerte",
+    "body": "Der Kongress prüft einen Rechtsrahmen für Kryptowerte.",
+    "options": [
+      {
+        "label": "Strenger Verbraucherschutz",
+        "explain": "Sicherheit zuerst."
+      },
+      {
+        "label": "Schlanker Rechtsrahmen",
+        "explain": "Innovation zuerst."
+      }
+    ]
+  },
+  "cr-cre-1": {
+    "title": "Absturz bei Büroimmobilien",
+    "body": "Leer stehende Hochhäuser in den Innenstädten können ihre Kredite nicht mehr bedienen.",
+    "options": [
+      {
+        "label": "Die Aufsichtsbehörden um Nachsicht bitten",
+        "explain": "Zeit gewinnen."
+      },
+      {
+        "label": "Die Verluste eintreten lassen",
+        "explain": "Marktdisziplin."
+      }
+    ]
+  },
+  "cr-cre-2": {
+    "title": "Kleine Banken in Gefahr",
+    "body": "Die faulen Kredite liegen bei den Regionalbanken.",
+    "options": [
+      {
+        "label": "Regionalbanken absichern",
+        "explain": "Die Main Street zuerst."
+      },
+      {
+        "label": "Fusionen fördern",
+        "explain": "Konsolidierung."
+      }
+    ]
+  },
+  "cr-cre-3": {
+    "title": "Wiederbelebung der Innenstädte",
+    "body": "Städte wollen Hilfe, um Büros in Wohnungen umzuwandeln.",
+    "options": [
+      {
+        "label": "Steuergutschrift für Umwandlungen",
+        "explain": "Zwei Probleme, eine Lösung."
+      },
+      {
+        "label": "Lokales Problem",
+        "explain": "Die Städte entscheiden."
+      }
+    ]
+  },
+  "cr-dock-1": {
+    "title": "Hafenstreik an der Ostküste",
+    "body": "Hafenarbeiter von Maine bis Texas sind wegen der Automatisierung in den Ausstand getreten.",
+    "options": [
+      {
+        "label": "Persönlich vermitteln",
+        "explain": "Arbeitnehmerfreundlich."
+      },
+      {
+        "label": "Das Taft-Hartley-Gesetz anwenden",
+        "explain": "Eine 80-tägige Abkühlungsphase erzwingen."
+      }
+    ]
+  },
+  "cr-dock-2": {
+    "title": "Weihnachtslieferungen in Gefahr",
+    "body": "Einzelhändler warnen vor leeren Regalen zu den Feiertagen.",
+    "options": [
+      {
+        "label": "Beide Seiten stärker unter Druck setzen",
+        "explain": "Druck."
+      },
+      {
+        "label": "Über die Westküste umleiten",
+        "explain": "Logistische Lösung."
+      }
+    ]
+  },
+  "cr-dock-3": {
+    "title": "Einigung zur Automatisierung",
+    "body": "Eine Einigung begrenzt die Automatisierung und erhöht die Löhne.",
+    "options": [
+      {
+        "label": "Die Einigung feiern",
+        "explain": "Erfolg für die Gewerkschaften."
+      },
+      {
+        "label": "Vor den Kosten warnen",
+        "explain": "Sicht der Wirtschaft."
+      }
+    ]
+  },
+  "cr-airline-1": {
+    "title": "Bundesweites Flugchaos",
+    "body": "Ein Softwarefehler hat sämtliche Flüge im Land am Boden gehalten.",
+    "options": [
+      {
+        "label": "Eine Untersuchung durch die FAA anordnen",
+        "explain": "Die Ursache finden."
+      },
+      {
+        "label": "Den Fluggesellschaften die Schuld geben",
+        "explain": "Ablenken."
+      }
+    ]
+  },
+  "cr-airline-2": {
+    "title": "Gestrandete Reisende",
+    "body": "Hunderttausende sitzen an den Flughäfen fest.",
+    "options": [
+      {
+        "label": "Erstattungen vorschreiben",
+        "explain": "Passagiere zuerst."
+      },
+      {
+        "label": "Freiwillige Entschädigung",
+        "explain": "Von der Branche gesteuert."
+      }
+    ]
+  },
+  "cr-airline-3": {
+    "title": "Modernisierung der Flugsicherung",
+    "body": "Die FAA will eine Modernisierung über ein ganzes Jahrzehnt.",
+    "options": [
+      {
+        "label": "Die vollständige Modernisierung finanzieren",
+        "explain": "Das Problem dauerhaft lösen."
+      },
+      {
+        "label": "Schrittweise vorgehen",
+        "explain": "Günstiger."
+      }
+    ]
+  },
+  "cr-cartel-1": {
+    "title": "Kartellangriff auf Amerikaner",
+    "body": "Bewaffnete eines Kartells haben jenseits der Grenze vier US-Touristen getötet.",
+    "options": [
+      {
+        "label": "Maßnahmen von Mexiko fordern",
+        "explain": "Diplomatischer Druck."
+      },
+      {
+        "label": "Gemeinsame Einsätze anbieten",
+        "explain": "Partnerschaft."
+      }
+    ]
+  },
+  "cr-cartel-2": {
+    "title": "Druck für Militärschläge",
+    "body": "Falken im Kongress drängen auf Militärschläge gegen die Kartelle.",
+    "options": [
+      {
+        "label": "Einseitige Gewalt ausschließen",
+        "explain": "Die Souveränität achten."
+      },
+      {
+        "label": "Alle Optionen offenhalten",
+        "explain": "Mehrdeutigkeit."
+      }
+    ]
+  },
+  "cr-cartel-3": {
+    "title": "Nachschub für Fentanyl",
+    "body": "Ein neuer Plan zielt auf die Vorläufersubstanzen.",
+    "options": [
+      {
+        "label": "Lieferanten im Ausland sanktionieren",
+        "explain": "An der Quelle ansetzen."
+      },
+      {
+        "label": "Mehr Kontrollen in den Häfen",
+        "explain": "Technik an der Grenze."
+      }
+    ]
+  },
+  "cr-korea-1": {
+    "title": "Rakete über Japan",
+    "body": "Nordkorea hat eine ballistische Rakete über Japan hinweg abgefeuert.",
+    "options": [
+      {
+        "label": "Gemeinsame Manöver mit Verbündeten",
+        "explain": "Entschlossenheit zeigen."
+      },
+      {
+        "label": "Eine Dringlichkeitssitzung der UN einberufen",
+        "explain": "Diplomatie."
+      }
+    ]
+  },
+  "cr-korea-2": {
+    "title": "Warnung vor einem Atomtest",
+    "body": "Satelliten zeigen Vorbereitungen für einen Atomtest.",
+    "options": [
+      {
+        "label": "Gespräche über Hinterkanäle",
+        "explain": "Riskante Annäherung."
+      },
+      {
+        "label": "Härtere Sanktionen",
+        "explain": "Den Druck erhöhen."
+      }
+    ]
+  },
+  "cr-korea-3": {
+    "title": "Test abgesagt",
+    "body": "Auf dem Testgelände herrscht Ruhe.",
+    "options": [
+      {
+        "label": "Die Einigkeit der Verbündeten als Grund nennen",
+        "explain": "Erfolg des Bündnisses."
+      },
+      {
+        "label": "Eine humanitäre Geste anbieten",
+        "explain": "Eine Tür öffnen."
+      }
+    ]
+  },
+  "cr-iran-1": {
+    "title": "Tankerkaperung in der Straße von Hormus",
+    "body": "Iranische Kräfte haben einen Tanker unter der Flagge eines Verbündeten gekapert.",
+    "options": [
+      {
+        "label": "Geleitschutz durch die Marine",
+        "explain": "Freiheit der Schifffahrt."
+      },
+      {
+        "label": "Über die Freilassung verhandeln",
+        "explain": "Deeskalieren."
+      }
+    ]
+  },
+  "cr-iran-2": {
+    "title": "Angriffe von Stellvertretern auf US-Truppen",
+    "body": "Drohnen haben einen US-Stützpunkt getroffen; mehrere Soldaten wurden verletzt.",
+    "options": [
+      {
+        "label": "Begrenzte Vergeltungsschläge",
+        "explain": "Abschreckung."
+      },
+      {
+        "label": "Sanktionen und Zurückhaltung",
+        "explain": "Einen Krieg vermeiden."
+      }
+    ]
+  },
+  "cr-iran-3": {
+    "title": "Regionale Deeskalation",
+    "body": "Partner am Golf bieten ihre Vermittlung an.",
+    "options": [
+      {
+        "label": "Die Vermittlung annehmen",
+        "explain": "Ruhe."
+      },
+      {
+        "label": "Beim maximalen Druck bleiben",
+        "explain": "Druck."
+      }
+    ]
+  },
+  "cr-coup-1": {
+    "title": "Putsch bei einem Verbündeten in der Sahelzone",
+    "body": "Soldaten haben in einem westafrikanischen Partnerland, in dem US-Truppen stationiert sind, die Macht ergriffen.",
+    "options": [
+      {
+        "label": "Hilfe aussetzen",
+        "explain": "Das Gesetz verlangt es."
+      },
+      {
+        "label": "Mit der Junta zusammenarbeiten",
+        "explain": "Den Zugang behalten."
+      }
+    ]
+  },
+  "cr-coup-2": {
+    "title": "Ausländische Söldner treffen ein",
+    "body": "Eine mit Russland verbundene Gruppe bietet der Junta Schutz an.",
+    "options": [
+      {
+        "label": "US-Truppen evakuieren",
+        "explain": "Eine Verstrickung vermeiden."
+      },
+      {
+        "label": "Auf regionale Diplomatie setzen",
+        "explain": "Mit den Nachbarn zusammenarbeiten."
+      }
+    ]
+  },
+  "cr-coup-3": {
+    "title": "Gespräche über den Übergang",
+    "body": "Die Junta verspricht Wahlen in zwei Jahren.",
+    "options": [
+      {
+        "label": "Unterstützung unter Bedingungen",
+        "explain": "Anreize für die Demokratie."
+      },
+      {
+        "label": "Sie isolieren",
+        "explain": "Prinzipientreue."
+      }
+    ]
+  },
+  "cr-arctic-1": {
+    "title": "Konfrontation in der Arktis",
+    "body": "Russische Bomber und Schiffe tasten sich nahe Alaska vor.",
+    "options": [
+      {
+        "label": "Kampfjets aufsteigen lassen und patrouillieren",
+        "explain": "Präsenz zeigen."
+      },
+      {
+        "label": "Anruf über die Hotline nach Moskau",
+        "explain": "Zwischenfälle vermeiden."
+      }
+    ]
+  },
+  "cr-arctic-2": {
+    "title": "Unterseekabel durchtrennt",
+    "body": "Ein Datenkabel nach Europa wurde nahe Norwegen durchtrennt.",
+    "options": [
+      {
+        "label": "Maritime Patrouille der NATO",
+        "explain": "Kollektive Verteidigung."
+      },
+      {
+        "label": "Still ermitteln",
+        "explain": "Keine Unruhe auslösen."
+      }
+    ]
+  },
+  "cr-arctic-3": {
+    "title": "Arktisstrategie",
+    "body": "Die Verbündeten wollen eine neue Aufstellung in der Arktis.",
+    "options": [
+      {
+        "label": "Eisbrecher bauen",
+        "explain": "Langfristige Präsenz."
+      },
+      {
+        "label": "Diplomatischer Vorstoß im Arktischen Rat",
+        "explain": "Geringe Kosten."
+      }
+    ]
+  },
+  "cr-impound-1": {
+    "title": "Streit um zurückgehaltene Haushaltsmittel",
+    "body": "Ihr Haushaltsbüro hat vom Kongress bewilligte Mittel eingefroren und beruft sich dabei auf Verschwendung.",
+    "options": [
+      {
+        "label": "Das Einfrieren verteidigen",
+        "explain": "Macht der Exekutive."
+      },
+      {
+        "label": "Die Mittel freigeben",
+        "explain": "Einen Streit vermeiden."
+      }
+    ]
+  },
+  "cr-impound-2": {
+    "title": "Die GAO hält es für rechtswidrig",
+    "body": "Die Rechnungsprüfer kommen zu dem Schluss, dass das Einfrieren gegen das Gesetz zur Kontrolle der Mittelzurückhaltung verstößt.",
+    "options": [
+      {
+        "label": "Folge leisten",
+        "explain": "Rechtsstaatlichkeit."
+      },
+      {
+        "label": "Vor Gericht anfechten",
+        "explain": "Das Gesetz auf die Probe stellen."
+      }
+    ]
+  },
+  "cr-impound-3": {
+    "title": "Die Gerichte entscheiden",
+    "body": "Ein Bundesrichter ordnet an, das Geld auszugeben.",
+    "options": [
+      {
+        "label": "Das Urteil akzeptieren",
+        "explain": "Gewaltenteilung."
+      },
+      {
+        "label": "Vor den Supreme Court ziehen",
+        "explain": "Bis zum Ende gehen."
+      }
+    ]
+  },
+  "cr-subpoena-1": {
+    "title": "Vorladung durch den Kongress",
+    "body": "Ein Ausschuss des Repräsentantenhauses hat Ihre leitenden Mitarbeiter wegen einer Vergabeentscheidung vorgeladen.",
+    "options": [
+      {
+        "label": "Kooperieren",
+        "explain": "Transparenz."
+      },
+      {
+        "label": "Sich auf das Exekutivprivileg berufen",
+        "explain": "Interne Beratungen schützen."
+      }
+    ]
+  },
+  "cr-subpoena-2": {
+    "title": "Abstimmung wegen Missachtung des Kongresses droht",
+    "body": "Der Ausschuss droht mit einem Verfahren wegen Missachtung des Kongresses.",
+    "options": [
+      {
+        "label": "Eine begrenzte Aussage aushandeln",
+        "explain": "Kompromiss."
+      },
+      {
+        "label": "Mauern",
+        "explain": "Kämpfen."
+      }
+    ]
+  },
+  "cr-subpoena-3": {
+    "title": "Tag der Anhörung",
+    "body": "Ihr früherer Mitarbeiter sagt unter Eid aus.",
+    "options": [
+      {
+        "label": "Zu dem Mitarbeiter stehen",
+        "explain": "Loyalität."
+      },
+      {
+        "label": "Sich distanzieren",
+        "explain": "Das Amt schützen."
+      }
+    ]
+  },
+  "cr-electors-1": {
+    "title": "Umstrittene Auszählung in einem Bundesstaat",
+    "body": "Das Parlament eines Swing States stellt seine eigenen zertifizierten Ergebnisse infrage.",
+    "options": [
+      {
+        "label": "Zur Zertifizierung aufrufen",
+        "explain": "Das Verfahren verteidigen."
+      },
+      {
+        "label": "Schweigen",
+        "explain": "Dem Streit ausweichen."
+      }
+    ]
+  },
+  "cr-electors-2": {
+    "title": "Konkurrierende Wahlmännerlisten",
+    "body": "Zwei Listen von Wahlmännern wurden an den Kongress geschickt.",
+    "options": [
+      {
+        "label": "Die Gerichte unterstützen",
+        "explain": "Rechtsstaatlichkeit."
+      },
+      {
+        "label": "Das Parlament des Bundesstaates unterstützen",
+        "explain": "Verfassungskrise."
+      }
+    ]
+  },
+  "cr-electors-3": {
+    "title": "Gemeinsame Sitzung",
+    "body": "Der Kongress tritt zusammen, um die Stimmen auszuzählen.",
+    "options": [
+      {
+        "label": "Zu einer friedlichen Auszählung aufrufen",
+        "explain": "Staatsmännisch."
+      },
+      {
+        "label": "Einsprüche vorantreiben",
+        "explain": "Parteipolitisch."
+      }
+    ]
+  },
+  "cr-secret-1": {
+    "title": "Geheime Dokumente gefunden",
+    "body": "Geheime Unterlagen sind im Haus eines früheren Mitarbeiters aufgetaucht.",
+    "options": [
+      {
+        "label": "Selbst beim Justizministerium melden",
+        "explain": "Die Initiative ergreifen."
+      },
+      {
+        "label": "Intern regeln",
+        "explain": "Still und leise."
+      }
+    ]
+  },
+  "cr-secret-2": {
+    "title": "Sonderermittler eingesetzt",
+    "body": "Der Justizminister setzt einen Sonderermittler ein.",
+    "options": [
+      {
+        "label": "Volle Zusammenarbeit zusagen",
+        "explain": "Nichts zu verbergen."
+      },
+      {
+        "label": "Die Ermittlungen angreifen",
+        "explain": "Die Basis ist zufrieden."
+      }
+    ]
+  },
+  "cr-secret-3": {
+    "title": "Bericht veröffentlicht",
+    "body": "Der Sonderermittler stellt Nachlässigkeit fest, aber keine Straftat.",
+    "options": [
+      {
+        "label": "Verantwortung übernehmen",
+        "explain": "Einen Schlussstrich ziehen."
+      },
+      {
+        "label": "Sich als entlastet darstellen",
+        "explain": "Schönreden."
+      }
+    ]
+  },
+  "cr-hack-1": {
+    "title": "Bundesbehörden gehackt",
+    "body": "Hacker waren monatelang in den E-Mail-Systemen von Bundesbehörden.",
+    "options": [
+      {
+        "label": "Öffentlich bekannt machen",
+        "explain": "Transparenz."
+      },
+      {
+        "label": "Zuerst still eindämmen",
+        "explain": "Operative Sicherheit."
+      }
+    ]
+  },
+  "cr-hack-2": {
+    "title": "Veröffentlichung gestohlener Daten",
+    "body": "Gestohlene E-Mails werden im Internet veröffentlicht.",
+    "options": [
+      {
+        "label": "Es als ausländische Einmischung bezeichnen",
+        "explain": "Den Rahmen setzen."
+      },
+      {
+        "label": "Auf die Inhalte eingehen",
+        "explain": "Dazu stehen."
+      }
+    ]
+  },
+  "cr-hack-3": {
+    "title": "Neuaufstellung der Cybersicherheit",
+    "body": "Der Direktor der nationalen Nachrichtendienste schlägt eine Zero-Trust-Pflicht für den Bund vor.",
+    "options": [
+      {
+        "label": "Die Neuaufstellung finanzieren",
+        "explain": "Systeme absichern."
+      },
+      {
+        "label": "Schrittweise einführen",
+        "explain": "Günstiger."
+      }
+    ]
+  },
+  "cr-teachers-1": {
+    "title": "Landesweiter Lehrerstreik",
+    "body": "Lehrer sind in Ihrem Bundesstaat wegen der Bezahlung in den Ausstand getreten.",
+    "options": [
+      {
+        "label": "Ihre Forderungen erfüllen",
+        "explain": "Beliebt, aber teuer."
+      },
+      {
+        "label": "Hart bleiben",
+        "explain": "Haushaltsdisziplin."
+      }
+    ]
+  },
+  "cr-teachers-2": {
+    "title": "Die Schulen bleiben geschlossen",
+    "body": "Eltern suchen händeringend nach einer Kinderbetreuung.",
+    "options": [
+      {
+        "label": "Eine schrittweise Gehaltserhöhung anbieten",
+        "explain": "Kompromiss."
+      },
+      {
+        "label": "Eine gerichtliche Anordnung anstreben",
+        "explain": "Harte Linie."
+      }
+    ]
+  },
+  "cr-teachers-3": {
+    "title": "Zurück in den Unterricht",
+    "body": "Eine Einigung öffnet die Schulen wieder.",
+    "options": [
+      {
+        "label": "Die Lehrer würdigen",
+        "explain": "Einigkeit."
+      },
+      {
+        "label": "Sich auf Reformen konzentrieren",
+        "explain": "Verantwortlichkeit."
+      }
+    ]
+  }
+}

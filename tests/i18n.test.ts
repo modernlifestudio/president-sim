@@ -929,13 +929,17 @@ describe('i18n: German scenario bodies, sc-001 to sc-170', () => {
 import { eventOverlayIds, localizedEventSource } from '../src/i18n/content';
 import deEventsLibrary from '../src/i18n/locales/de/content/events/library.json';
 import deEventsPresidencyAnd10 from '../src/i18n/locales/de/content/events/presidency-and-10.json';
+import deEventsCrises2 from '../src/i18n/locales/de/content/events/crises2.json';
+import deEventsChains2 from '../src/i18n/locales/de/content/events/chains2.json';
 import { EVENTS as LIBRARY_EVENTS } from '../src/content/library';
 import { EV10 } from '../src/content/events10.txt';
 import { PRESIDENCY_EVENTS } from '../src/content/presidency.txt';
+import { CRISES2 } from '../src/content/crises2';
+import { CHAINS2 } from '../src/content/chains2';
 
 type EventOverlayRec = { title?: string; body?: string; options?: { label?: string; explain?: string }[] };
 
-describe('i18n: German events, library and presidency/Build 10 chunks', () => {
+describe('i18n: German events, library, presidency/Build 10, crises2 and chains2 chunks', () => {
   const db = loadContent();
   const libraryIds = (LIBRARY_EVENTS as unknown as [string][]).map((e) => e[0]);
   const pipeIds = (block: string) => block.split('\n').filter((l) => l.trim()).map((l) => l.split('|')[0]);
@@ -943,11 +947,15 @@ describe('i18n: German events, library and presidency/Build 10 chunks', () => {
   const events10Ids = pipeIds(EV10);
   const lib = deEventsLibrary as Record<string, EventOverlayRec>;
   const p10 = deEventsPresidencyAnd10 as Record<string, EventOverlayRec>;
-  const chunks = { ...lib, ...p10 };
-  const coveredIds = [...libraryIds, ...presidencyIds, ...events10Ids];
+  const cr2 = deEventsCrises2 as Record<string, EventOverlayRec>;
+  const ch2 = deEventsChains2 as Record<string, EventOverlayRec>;
+  const crises2Ids = (CRISES2 as unknown as [string][]).map((e) => e[0]);
+  const chains2Ids = (CHAINS2 as unknown as [string][]).map((e) => e[0]);
+  const chunks = { ...lib, ...p10, ...cr2, ...ch2 };
+  const coveredIds = [...libraryIds, ...presidencyIds, ...events10Ids, ...crises2Ids, ...chains2Ids];
   const eventTokens = (s: string) => [...s.matchAll(/\{\{[^{}]*\}\}|\{[^{}]*\}/g)].map((m) => m[0]).sort().join('|');
 
-  it('chunk files hold exactly the 89 library events and the 25 presidency and Build 10 events (114 in total)', () => {
+  it('chunk files hold exactly the 89 library, 25 presidency and Build 10, 66 crises2 and 47 chains2 events (227 in total)', () => {
     expect(libraryIds.length).toBe(89);
     expect(presidencyIds).toEqual(['pv-day-one', 'pv-100-days', 'pv-sotu']);
     expect(events10Ids.length).toBe(22);
@@ -955,8 +963,17 @@ describe('i18n: German events, library and presidency/Build 10 chunks', () => {
     expect(Object.keys(p10).sort()).toEqual([...presidencyIds, ...events10Ids].sort());
     expect(Object.keys(lib).length).toBe(89);
     expect(Object.keys(p10).length).toBe(25);
-    expect(Object.keys(lib).filter((id) => id in p10)).toEqual([]);
-    expect(coveredIds.length).toBe(114);
+    expect(crises2Ids.length).toBe(66);
+    expect(chains2Ids.length).toBe(47);
+    expect(Object.keys(cr2).sort()).toEqual([...crises2Ids].sort());
+    expect(Object.keys(ch2).sort()).toEqual([...chains2Ids].sort());
+    expect(Object.keys(cr2).length).toBe(66);
+    expect(Object.keys(ch2).length).toBe(47);
+    const allChunkIds = [...Object.keys(lib), ...Object.keys(p10), ...Object.keys(cr2), ...Object.keys(ch2)];
+    expect(new Set(allChunkIds).size).toBe(allChunkIds.length);
+    expect(new Set(coveredIds).size).toBe(coveredIds.length);
+    expect(coveredIds.length).toBe(89 + 25 + 66 + 47);
+    expect(coveredIds.length).toBe(227);
     expect(db.list.length).toBe(1385);
     expect(eventOverlayIds('de').sort()).toEqual([...coveredIds].sort());
     for (const L of ['en', 'ja', 'ko'] as const) expect(eventOverlayIds(L)).toEqual([]);
@@ -1010,7 +1027,7 @@ describe('i18n: German events, library and presidency/Build 10 chunks', () => {
   });
 
   it('has zero prohibited or faith wording in the German events', () => {
-    const text = JSON.stringify([deEventsLibrary, deEventsPresidencyAnd10]);
+    const text = JSON.stringify([deEventsLibrary, deEventsPresidencyAnd10, deEventsCrises2, deEventsChains2]);
     expect(text).not.toMatch(AI_WORDS);
     expect(text).not.toMatch(/\bAI\b/);
     expect(text).not.toMatch(/künstliche/i);
@@ -1018,10 +1035,11 @@ describe('i18n: German events, library and presidency/Build 10 chunks', () => {
     expect(text).not.toMatch(/modern life/i);
   });
 
-  it('falls back to English for the remaining 1,271 events', () => {
+  it('falls back to English for the remaining 1,158 events', () => {
     const covered = new Set(coveredIds);
     const rest = db.list.filter((e) => !covered.has(e.id));
-    expect(rest.length).toBe(1385 - 114);
+    expect(rest.length).toBe(1385 - 227);
+    expect(rest.length).toBe(1158);
     const bad: string[] = [];
     for (const ev of rest) {
       const de = localizeEvent(ev, 'de');
@@ -1031,7 +1049,7 @@ describe('i18n: German events, library and presidency/Build 10 chunks', () => {
     expect(bad).toEqual([]);
   });
 
-  it('translates all 14 event source labels into German and leaves English unchanged', () => {
+  it('translates all 14 event source labels into German, Japanese and Korean and leaves English unchanged', () => {
     const sources = Array.from(new Set(db.list.map((e) => e.source)));
     expect(sources.length).toBe(14);
     for (const src of sources) {
@@ -1040,6 +1058,16 @@ describe('i18n: German events, library and presidency/Build 10 chunks', () => {
       expect(de).not.toBe(src);
       expect(localizedEventSource(src, 'en')).toBe(src);
     }
+    for (const L of ['ja', 'ko'] as const) {
+      for (const src of sources) {
+        const t = localizedEventSource(src, L);
+        expect(t.trim()).not.toBe('');
+        expect(t).not.toBe(src);
+        expect(t).not.toMatch(/[A-Za-z]/);
+      }
+    }
+    expect(localizedEventSource('Chief of Staff', 'ja')).toBe('首席補佐官');
+    expect(localizedEventSource('Chief of Staff', 'ko')).toBe('비서실장');
     expect(localizedEventSource('Chief of Staff', 'de')).toBe('Stabschef');
     expect(localizedEventSource('Unknown source', 'de')).toBe('Unknown source');
   });
