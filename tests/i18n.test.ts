@@ -1075,8 +1075,8 @@ describe('i18n: Japanese scenario bodies, sc-001 to sc-170', () => {
   it('all 170 scenarios are covered with 100% Japanese bodies and zero fallback to English, and English stays unchanged', () => {
     expect(remaining.length).toBe(0);
     expect(scenarios.filter((s) => !scenarioBodyOverlayIds('ja').includes(s.id))).toEqual([]);
-    // Korean scenario bodies start at Phase 3 step 35 (sc-001 to sc-130 after step 38); the Korean coverage is checked in the Korean block below.
-    expect(scenarioBodyOverlayIds('ko').length).toBe(130);
+    // Korean scenario bodies are complete (sc-001 to sc-170 after step 39); the Korean coverage is checked in the Korean block below.
+    expect(scenarioBodyOverlayIds('ko').length).toBe(170);
     for (const def of scenarios) {
       const loc = localizeScenario(def, 'ja');
       expect(loc.background).toBe(allChunks[def.id].background);
@@ -1125,8 +1125,11 @@ import koDomesticPolitics from '../src/i18n/locales/ko/content/scenarios/domesti
 import koEconomicCrisis from '../src/i18n/locales/ko/content/scenarios/economic-crisis.json';
 import koTechCyber from '../src/i18n/locales/ko/content/scenarios/tech-cyber.json';
 import koNaturalDisaster from '../src/i18n/locales/ko/content/scenarios/natural-disaster.json';
+import koDiplomaticOpportunity from '../src/i18n/locales/ko/content/scenarios/diplomatic-opportunity.json';
+import koIntelligenceSecurity from '../src/i18n/locales/ko/content/scenarios/intelligence-security.json';
+import koExtremeRare from '../src/i18n/locales/ko/content/scenarios/extreme-rare.json';
 
-describe('i18n: Korean scenario bodies, sc-001 to sc-130', () => {
+describe('i18n: Korean scenario bodies, sc-001 to sc-170', () => {
   Engine.ensureScenariosRegistered();
   const scenarios = Engine.getAllScenarios();
   const chunks: Record<string, Record<string, AnyRec>> = {
@@ -1139,8 +1142,11 @@ describe('i18n: Korean scenario bodies, sc-001 to sc-130', () => {
     'economic-crisis': koEconomicCrisis as Record<string, AnyRec>,
     'tech-cyber': koTechCyber as Record<string, AnyRec>,
     'natural-disaster': koNaturalDisaster as Record<string, AnyRec>,
+    'diplomatic-opportunity': koDiplomaticOpportunity as Record<string, AnyRec>,
+    'intelligence-security': koIntelligenceSecurity as Record<string, AnyRec>,
+    'extreme-rare': koExtremeRare as Record<string, AnyRec>,
   };
-  const coveredCategories = ['taiwan_china', 'iran_mideast', 'russia_europe', 'global_conflicts', 'allies_betrayal', 'domestic_politics', 'economic_crisis', 'tech_cyber', 'natural_disaster'];
+  const coveredCategories = ['taiwan_china', 'iran_mideast', 'russia_europe', 'global_conflicts', 'allies_betrayal', 'domestic_politics', 'economic_crisis', 'tech_cyber', 'natural_disaster', 'diplomatic_opportunity', 'intelligence_security', 'extreme_rare'];
   const covered = scenarios.filter((s) => coveredCategories.includes(s.category));
   const remaining = scenarios.filter((s) => !coveredCategories.includes(s.category));
   const allChunks = Object.assign({}, ...Object.values(chunks)) as Record<string, AnyRec>;
@@ -1149,7 +1155,7 @@ describe('i18n: Korean scenario bodies, sc-001 to sc-130', () => {
   const hasKorean = (s: string) => /[\uac00-\ud7a3]/.test(s);
   const bodyFields = ['background', 'whyDeveloped', 'intelBriefing', 'intelUncertainty', 'intelRecommendation'];
 
-  it('chunk files hold exactly the 8 Taiwan & China, 9 Iran & Middle East, 10 Russia & Eastern Europe, 17 Global Conflicts, 17 Allies & Betrayal, 19 Domestic Politics, 20 Economic Crisis, 12 Tech & Cyber and 18 Natural Disaster scenarios (sc-001 to sc-130)', () => {
+  it('chunk files hold exactly the 8 Taiwan & China, 9 Iran & Middle East, 10 Russia & Eastern Europe, 17 Global Conflicts, 17 Allies & Betrayal, 19 Domestic Politics, 20 Economic Crisis, 12 Tech & Cyber, 18 Natural Disaster, 12 Diplomatic Opportunity, 12 Intelligence & Security and 16 Extreme & Rare scenarios (sc-001 to sc-170)', () => {
     expect(Object.keys(chunks['taiwan-china']).sort()).toEqual(scenarios.filter((s) => s.category === 'taiwan_china').map((s) => s.id).sort());
     expect(Object.keys(chunks['iran-mideast']).sort()).toEqual(scenarios.filter((s) => s.category === 'iran_mideast').map((s) => s.id).sort());
     expect(Object.keys(chunks['russia-europe']).sort()).toEqual(scenarios.filter((s) => s.category === 'russia_europe').map((s) => s.id).sort());
@@ -1168,11 +1174,17 @@ describe('i18n: Korean scenario bodies, sc-001 to sc-130', () => {
     expect(Object.keys(chunks['natural-disaster']).sort()).toEqual(scenarios.filter((s) => s.category === 'natural_disaster').map((s) => s.id).sort());
     expect(Object.keys(chunks['tech-cyber']).length).toBe(12);
     expect(Object.keys(chunks['natural-disaster']).length).toBe(18);
-    expect(covered.length).toBe(130);
-    expect(remaining.length).toBe(40);
+    expect(Object.keys(chunks['diplomatic-opportunity']).sort()).toEqual(scenarios.filter((s) => s.category === 'diplomatic_opportunity').map((s) => s.id).sort());
+    expect(Object.keys(chunks['intelligence-security']).sort()).toEqual(scenarios.filter((s) => s.category === 'intelligence_security').map((s) => s.id).sort());
+    expect(Object.keys(chunks['extreme-rare']).sort()).toEqual(scenarios.filter((s) => s.category === 'extreme_rare').map((s) => s.id).sort());
+    expect(Object.keys(chunks['diplomatic-opportunity']).length).toBe(12);
+    expect(Object.keys(chunks['intelligence-security']).length).toBe(12);
+    expect(Object.keys(chunks['extreme-rare']).length).toBe(16);
+    expect(covered.length).toBe(170);
+    expect(remaining.length).toBe(0);
     expect(scenarios.length).toBe(170);
-    expect(covered.map((s) => s.id.slice(0, 6)).sort()).toEqual(Array.from({ length: 130 }, (_, i) => 'sc-' + String(i + 1).padStart(3, '0')));
-    expect(Object.keys(allChunks).length).toBe(130);
+    expect(covered.map((s) => s.id.slice(0, 6)).sort()).toEqual(Array.from({ length: 170 }, (_, i) => 'sc-' + String(i + 1).padStart(3, '0')));
+    expect(Object.keys(allChunks).length).toBe(170);
     expect(scenarioBodyOverlayIds('ko').sort()).toEqual(covered.map((s) => s.id).sort());
   });
 
@@ -1237,34 +1249,38 @@ describe('i18n: Korean scenario bodies, sc-001 to sc-130', () => {
       for (const tx of texts) if (braceTokens(tx) !== '') bad.push(def.id + '.unexpected-placeholder');
     }
     expect(bad).toEqual([]);
-    const text = JSON.stringify([koTaiwanChina, koIranMideast, koRussiaEurope, koGlobalConflicts, koAlliesBetrayal, koDomesticPolitics, koEconomicCrisis, koTechCyber, koNaturalDisaster]);
+    const text = JSON.stringify([koTaiwanChina, koIranMideast, koRussiaEurope, koGlobalConflicts, koAlliesBetrayal, koDomesticPolitics, koEconomicCrisis, koTechCyber, koNaturalDisaster, koDiplomaticOpportunity, koIntelligenceSecurity, koExtremeRare]);
     expect(text).not.toMatch(AI_WORDS);
     expect(text).not.toMatch(FAITH);
     expect(text).not.toMatch(/\bAI\b/);
     expect(text).not.toMatch(/챗봇|채팅봇|인공지능|artificial intelligence|chatbot|modern life|catholic|faith|church|bible|jesus|god\b/i);
   });
 
-  it('the remaining 40 Korean scenarios fall back to English bodies, and English stays unchanged', () => {
-    expect(remaining.length).toBe(40);
-    expect(scenarios.filter((s) => !scenarioBodyOverlayIds('ko').includes(s.id)).length).toBe(40);
+  it('all 170 scenarios are covered with 100% Korean bodies and zero fallback to English, and English stays unchanged', () => {
+    expect(remaining.length).toBe(0);
+    expect(scenarios.filter((s) => !scenarioBodyOverlayIds('ko').includes(s.id))).toEqual([]);
+    expect(scenarioBodyOverlayIds('ko').length).toBe(170);
     for (const def of scenarios) {
+      const loc = localizeScenario(def, 'ko');
+      expect(loc.background).toBe(allChunks[def.id].background);
+      expect(loc.background).not.toBe(def.background);
+      expect(loc.whyDeveloped).toBe(allChunks[def.id].whyDeveloped);
+      expect(loc.whyDeveloped).not.toBe(def.whyDeveloped);
+      expect(loc.intelBriefing).toBe(allChunks[def.id].intelBriefing);
+      expect(loc.intelBriefing).not.toBe(def.intelBriefing);
+      expect(loc.intelUncertainty).toBe(allChunks[def.id].intelUncertainty);
+      expect(loc.intelUncertainty).not.toBe(def.intelUncertainty);
+      expect(loc.intelRecommendation).toBe(allChunks[def.id].intelRecommendation);
+      expect(loc.intelRecommendation).not.toBe(def.intelRecommendation);
+      expect(loc.options.map((o) => o.label)).toEqual(allChunks[def.id].options.map((o: AnyRec) => o.label));
+      expect(loc.options.map((o) => o.benefits)).toEqual(allChunks[def.id].options.map((o: AnyRec) => o.benefits));
+      expect(loc.options.map((o) => o.risks)).toEqual(allChunks[def.id].options.map((o: AnyRec) => o.risks));
+      expect(loc.name).toBe(meta[def.id].title);
       const en = localizeScenario(def, 'en');
       expect(en.background).toBe(def.background);
       expect(en.options.map((o) => o.label)).toEqual(def.options.map((o) => o.label));
       expect(stage1Of(def).situation).toBe(def.initialSituation);
       expect((localizeScenarioStage(def, stage1Of(def) as never, 'initial', 'en') as unknown as StageLike).options[0].label).toBe(def.options[0].label);
-    }
-    for (const def of remaining) {
-      const ko = localizeScenario(def, 'ko');
-      expect(ko.background).toBe(def.background);
-      expect(ko.whyDeveloped).toBe(def.whyDeveloped);
-      expect(ko.intelBriefing).toBe(def.intelBriefing);
-      expect(ko.intelUncertainty).toBe(def.intelUncertainty);
-      expect(ko.intelRecommendation).toBe(def.intelRecommendation);
-      expect(ko.options.map((o) => o.label)).toEqual(def.options.map((o) => o.label));
-      expect(ko.options.map((o) => o.benefits)).toEqual(def.options.map((o) => o.benefits));
-      expect(ko.options.map((o) => o.risks)).toEqual(def.options.map((o) => o.risks));
-      expect(ko.name).toBe(meta[def.id].title);
     }
   });
 

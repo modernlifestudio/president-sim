@@ -78,6 +78,9 @@ import koScenDomesticPolitics from './locales/ko/content/scenarios/domestic-poli
 import koScenEconomicCrisis from './locales/ko/content/scenarios/economic-crisis.json';
 import koScenTechCyber from './locales/ko/content/scenarios/tech-cyber.json';
 import koScenNaturalDisaster from './locales/ko/content/scenarios/natural-disaster.json';
+import koScenDiplomaticOpportunity from './locales/ko/content/scenarios/diplomatic-opportunity.json';
+import koScenIntelligenceSecurity from './locales/ko/content/scenarios/intelligence-security.json';
+import koScenExtremeRare from './locales/ko/content/scenarios/extreme-rare.json';
 // Event text overlays, chunked by source library so each file stays reviewable.
 // locales/<locale>/content/events/<chunk>.json  { "<eventId>": { "title", "body", "options": [{ "label", "explain" }] } }
 import deEventsLibrary from './locales/de/content/events/library.json';
@@ -444,7 +447,7 @@ const SCENARIO_BODIES: Record<Locale, Record<string, ScenarioBodyOverlay>> = {
   en: mergeChunks(enScenarios),
   de: mergeChunks(deScenarios, deScenTaiwanChina, deScenIranMideast, deScenRussiaEurope, deScenGlobalConflicts, deScenAlliesBetrayal, deScenDomesticPolitics, deScenEconomicCrisis, deScenTechCyber, deScenNaturalDisaster, deScenDiplomaticOpportunity, deScenIntelligenceSecurity, deScenExtremeRare),
   ja: mergeChunks(jaScenarios, jaScenTaiwanChina, jaScenIranMideast, jaScenRussiaEurope, jaScenGlobalConflicts, jaScenAlliesBetrayal, jaScenDomesticPolitics, jaScenEconomicCrisis, jaScenTechCyber, jaScenNaturalDisaster, jaScenDiplomaticOpportunity, jaScenIntelligenceSecurity, jaScenExtremeRare),
-  ko: mergeChunks(koScenarios, koScenTaiwanChina, koScenIranMideast, koScenRussiaEurope, koScenGlobalConflicts, koScenAlliesBetrayal, koScenDomesticPolitics, koScenEconomicCrisis, koScenTechCyber, koScenNaturalDisaster),
+  ko: mergeChunks(koScenarios, koScenTaiwanChina, koScenIranMideast, koScenRussiaEurope, koScenGlobalConflicts, koScenAlliesBetrayal, koScenDomesticPolitics, koScenEconomicCrisis, koScenTechCyber, koScenNaturalDisaster, koScenDiplomaticOpportunity, koScenIntelligenceSecurity, koScenExtremeRare),
 };
 
 /** Scenario ids that have a body overlay in the given locale (used by coverage tests). */
