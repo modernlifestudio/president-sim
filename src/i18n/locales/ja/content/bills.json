@@ -1,1 +1,1318 @@
-{}
+{
+  "cb-middle-tax": {
+    "title": "中間層減税法",
+    "summary": "所得15万ドル未満の世帯の所得税を引き下げます。",
+    "approvalIssues": [
+      "財政赤字のタカ派が歳入減に反対",
+      "選挙前の利益誘導と見られる"
+    ]
+  },
+  "cb-fair-share": {
+    "title": "億万長者公平負担法",
+    "summary": "10億ドルを超える資産に最低税率を課します。",
+    "approvalIssues": [
+      "献金者とウォール街が猛反発",
+      "資本流出への警告"
+    ]
+  },
+  "cb-balanced": {
+    "title": "均衡予算枠組み法",
+    "summary": "裁量的経費の伸びを抑え、10年で均衡に至る道筋を定めます。",
+    "approvalIssues": [
+      "削減が人気の高い事業を直撃",
+      "進歩派が反発"
+    ]
+  },
+  "cb-tax-simplify": {
+    "title": "税制簡素化法",
+    "summary": "税率区分を統合し、数十の抜け穴を廃止します。",
+    "approvalIssues": [
+      "ロビイストが自らの優遇措置を擁護"
+    ]
+  },
+  "cb-child-credit": {
+    "title": "児童税額控除復活法",
+    "summary": "働く家庭向けの毎月の児童税額控除を復活させます。",
+    "approvalIssues": [
+      "費用への懸念",
+      "就労要件をめぐる対立"
+    ]
+  },
+  "cb-debt-commission": {
+    "title": "財政責任委員会法",
+    "summary": "赤字対策の採決を迅速化する超党派の委員会を設けます。",
+    "approvalIssues": [
+      "問題の先送りと見られる"
+    ]
+  },
+  "cb-wage": {
+    "title": "公正賃金法",
+    "summary": "連邦最低賃金を段階的に引き上げます。",
+    "approvalIssues": [
+      "中小企業の反発",
+      "雇用喪失への警告"
+    ]
+  },
+  "cb-housing-supply": {
+    "title": "住宅供給・手頃な住宅法",
+    "summary": "より多くの住宅を認める用途規制を行う都市に助成します。",
+    "approvalIssues": [
+      "地方の権限を守れとの反対"
+    ]
+  },
+  "cb-anti-inflation": {
+    "title": "物価安定・供給法",
+    "summary": "食品、貨物、医薬品の供給の詰まりを解消します。",
+    "approvalIssues": [
+      "批判派は見せかけだと指摘"
+    ]
+  },
+  "cb-ndaa": {
+    "title": "国防権限法",
+    "summary": "即応態勢の強化を含む年次の国防予算の授権です。",
+    "approvalIssues": [
+      "歳出のタカ派とハト派の対立"
+    ]
+  },
+  "cb-intel-reform": {
+    "title": "情報機関近代化法",
+    "summary": "新たな情報収集基盤と分析官組織を整備します。",
+    "approvalIssues": [
+      "市民的自由の団体が懸念"
+    ]
+  },
+  "cb-border": {
+    "title": "国境警備・亡命制度改革法",
+    "summary": "警備要員を増やし、亡命審査を迅速化します。",
+    "approvalIssues": [
+      "移民支援団体が反対"
+    ]
+  },
+  "cb-arctic": {
+    "title": "北極圏安全保障構想法",
+    "summary": "砕氷船、北部の基地、北極圏の哨戒を整備します。",
+    "approvalIssues": [
+      "費用超過への懸念"
+    ]
+  },
+  "cb-nato-commit": {
+    "title": "同盟国への公約法",
+    "summary": "条約上の義務と共同演習を確かなものにします。",
+    "approvalIssues": [
+      "孤立主義者が反対"
+    ]
+  },
+  "cb-veterans": {
+    "title": "退役軍人医療保証法",
+    "summary": "退役軍人省による迅速な医療と心の健康支援を保証します。",
+    "approvalIssues": [
+      "高額な費用"
+    ]
+  },
+  "cb-war-powers": {
+    "title": "戦争権限説明責任法",
+    "summary": "長期の派兵に連邦議会の採決を義務づけます。",
+    "approvalIssues": [
+      "大統領自身の行動の自由を制限"
+    ]
+  },
+  "cb-counterterror": {
+    "title": "国土テロ対策法",
+    "summary": "合同テロ対策部隊を拡充します。",
+    "approvalIssues": [
+      "監視への懸念"
+    ]
+  },
+  "cb-shipbuilding": {
+    "title": "海軍艦艇建造法",
+    "summary": "米国の造船所で新型フリゲート艦と潜水艦を建造します。",
+    "approvalIssues": [
+      "費用と納入の遅れ"
+    ]
+  },
+  "cb-reciprocal-trade": {
+    "title": "相互貿易法",
+    "summary": "外国の関税に同額で対抗します。",
+    "approvalIssues": [
+      "店頭価格の上昇",
+      "貿易戦争のリスク"
+    ]
+  },
+  "cb-small-biz": {
+    "title": "メインストリート中小企業法",
+    "summary": "中小企業向けに融資を安くし、手続きを減らします。",
+    "approvalIssues": [
+      "大企業も恩恵を要求"
+    ]
+  },
+  "cb-antitrust": {
+    "title": "競争回復法",
+    "summary": "支配的企業への合併規制を強化します。",
+    "approvalIssues": [
+      "ハイテク業界と製薬業界が激しく働きかけ"
+    ]
+  },
+  "cb-free-trade-allies": {
+    "title": "同盟国自由貿易法",
+    "summary": "緊密な同盟国との関税のない貿易を実現します。",
+    "approvalIssues": [
+      "労働組合が雇用喪失を懸念"
+    ]
+  },
+  "cb-reshoring": {
+    "title": "メイド・イン・アメリカ回帰法",
+    "summary": "供給網を国内に戻すための税額控除を設けます。",
+    "approvalIssues": [
+      "企業への利益供与との批判"
+    ]
+  },
+  "cb-deregulate": {
+    "title": "規制緩和法",
+    "summary": "数百の連邦規制を期限付きで廃止します。",
+    "approvalIssues": [
+      "環境団体と消費者団体が反対"
+    ]
+  },
+  "cb-pro": {
+    "title": "労働者組織化法",
+    "summary": "労働組合の結成を容易にします。",
+    "approvalIssues": [
+      "経済界のロビーが全面的に反対"
+    ]
+  },
+  "cb-export": {
+    "title": "輸出促進法",
+    "summary": "新たな輸出金融と貿易使節団を設けます。",
+    "approvalIssues": [
+      "影響は軽微"
+    ]
+  },
+  "cb-farm": {
+    "title": "農業安全保障法",
+    "summary": "農業州向けに作物保険と地方のブロードバンドを整備します。",
+    "approvalIssues": [
+      "補助金への批判"
+    ]
+  },
+  "cb-cyber-shield": {
+    "title": "国家サイバー防御法",
+    "summary": "電力網、病院、水道システムを強化します。",
+    "approvalIssues": [
+      "公益事業者のコスト増"
+    ]
+  },
+  "cb-chips": {
+    "title": "国内半導体・科学法",
+    "summary": "国内に半導体工場を建設します。",
+    "approvalIssues": [
+      "企業への補助金への懸念"
+    ]
+  },
+  "cb-model-safety": {
+    "title": "最先端モデル安全法",
+    "summary": "最先端の計算モデルに試験規則を設けます。",
+    "approvalIssues": [
+      "ハイテク業界のロビーが優位性の喪失を警告"
+    ]
+  },
+  "cb-privacy": {
+    "title": "米国データプライバシー法",
+    "summary": "全国共通のデータプライバシー権を定めます。",
+    "approvalIssues": [
+      "広告業界が反対"
+    ]
+  },
+  "cb-kids-online": {
+    "title": "子どものオンライン安全法",
+    "summary": "子どもが使うプラットフォームに保護義務を課します。",
+    "approvalIssues": [
+      "表現の自由への懸念"
+    ]
+  },
+  "cb-quantum": {
+    "title": "量子・暗号対策法",
+    "summary": "量子攻撃に備え、連邦政府の暗号を更新します。",
+    "approvalIssues": [
+      "国民の関心は低い"
+    ]
+  },
+  "cb-broadband": {
+    "title": "地方ブロードバンド法",
+    "summary": "2032年までにすべての地方の家庭を接続します。",
+    "approvalIssues": [
+      "浪費への懸念"
+    ]
+  },
+  "cb-cyber-workforce": {
+    "title": "サイバー人材法",
+    "summary": "サイバー防御の人材を10万人育成します。",
+    "approvalIssues": [
+      "効果が出るまで時間がかかる"
+    ]
+  },
+  "cb-platform-liability": {
+    "title": "プラットフォーム説明責任法",
+    "summary": "プラットフォームの包括的な免責を廃止します。",
+    "approvalIssues": [
+      "巨大ハイテク企業が反撃"
+    ]
+  },
+  "cb-health-expand": {
+    "title": "手頃な医療拡大法",
+    "summary": "補助付きの医療保険を拡大します。",
+    "approvalIssues": [
+      "費用",
+      "政府による乗っ取りとの攻撃"
+    ]
+  },
+  "cb-drug-cap": {
+    "title": "処方薬価格上限法",
+    "summary": "インスリンと一般的な医薬品の価格に上限を設けます。",
+    "approvalIssues": [
+      "製薬業界のロビー"
+    ]
+  },
+  "cb-background": {
+    "title": "身元確認法",
+    "summary": "銃の販売すべてに身元確認を義務づけます。",
+    "approvalIssues": [
+      "銃所有権の団体が動員"
+    ]
+  },
+  "cb-dreamers": {
+    "title": "ドリーマーの道筋法",
+    "summary": "子どもの頃に連れてこられた人々に市民権への道を開きます。",
+    "approvalIssues": [
+      "恩赦だとの攻撃"
+    ]
+  },
+  "cb-policing": {
+    "title": "安全な街のための警察法",
+    "summary": "警察官5万人の採用と訓練に資金を充てます。",
+    "approvalIssues": [
+      "改革派の意見が分かれる"
+    ]
+  },
+  "cb-sentencing": {
+    "title": "量刑改革法",
+    "summary": "一部の法定最低刑を廃止します。",
+    "approvalIssues": [
+      "犯罪に甘いとの攻撃"
+    ]
+  },
+  "cb-school-choice": {
+    "title": "学校選択機会法",
+    "summary": "連邦税額控除による奨学金を設けます。",
+    "approvalIssues": [
+      "教員組合が反対"
+    ]
+  },
+  "cb-teacher-pay": {
+    "title": "教員給与・教室法",
+    "summary": "支援の必要性が高い学校の教員給与を引き上げます。",
+    "approvalIssues": [
+      "連邦の越権との主張"
+    ]
+  },
+  "cb-ss-solvency": {
+    "title": "社会保障持続法",
+    "summary": "75年間、社会保障を全額支給できる状態を維持します。",
+    "approvalIssues": [
+      "給与税の引き上げに一部が反発"
+    ]
+  },
+  "cb-infra": {
+    "title": "米国インフラ再建法",
+    "summary": "道路、橋、港湾、鉄道を整備します。",
+    "approvalIssues": [
+      "赤字への懸念"
+    ]
+  },
+  "cb-clean-energy": {
+    "title": "クリーンエネルギー投資法",
+    "summary": "風力、太陽光、蓄電への税額控除を設けます。",
+    "approvalIssues": [
+      "化石燃料の州が反対"
+    ]
+  },
+  "cb-energy-prod": {
+    "title": "米国エネルギー生産法",
+    "summary": "連邦所有地を開放し、許認可を迅速化します。",
+    "approvalIssues": [
+      "気候団体が猛反発"
+    ]
+  },
+  "cb-grid": {
+    "title": "電力網強靱化法",
+    "summary": "嵐やハッカーから電力網を守ります。",
+    "approvalIssues": [
+      "費用"
+    ]
+  },
+  "cb-nuclear": {
+    "title": "先進原子力法",
+    "summary": "小型モジュール炉の導入を迅速化します。",
+    "approvalIssues": [
+      "安全性への不安"
+    ]
+  },
+  "cb-permitting": {
+    "title": "許認可改革法",
+    "summary": "環境審査を2年以内に制限します。",
+    "approvalIssues": [
+      "環境団体が反対"
+    ]
+  },
+  "cb-water": {
+    "title": "きれいな水と水道管法",
+    "summary": "全国の鉛管を交換します。",
+    "approvalIssues": [
+      "費用"
+    ]
+  },
+  "cb-rail": {
+    "title": "高速鉄道法",
+    "summary": "3つの高速鉄道回廊に資金を充てます。",
+    "approvalIssues": [
+      "無駄遣いとの攻撃"
+    ]
+  },
+  "cb-critical-minerals": {
+    "title": "重要鉱物安全保障法",
+    "summary": "国内のレアアース供給網を確保します。",
+    "approvalIssues": [
+      "採掘への反対"
+    ]
+  },
+  "cb-retire-save": {
+    "title": "すべての人に退職貯蓄法",
+    "summary": "職場の年金制度がない労働者を、連邦の上乗せがある持ち運び可能な退職口座に自動加入させます。",
+    "approvalIssues": [
+      "小規模事業主が手続きを懸念",
+      "上乗せ費用がかさむ"
+    ]
+  },
+  "cb-tip-tax": {
+    "title": "チップ非課税法",
+    "summary": "サービス業従事者のチップを連邦所得税から免除します。",
+    "approvalIssues": [
+      "経済学者が所得の付け替えを警告",
+      "歳入減"
+    ]
+  },
+  "cb-carried-interest": {
+    "title": "成功報酬課税の抜け穴封鎖法",
+    "summary": "プライベートエクイティの利益を通常所得として課税します。",
+    "approvalIssues": [
+      "ウォール街の献金者が反発",
+      "ファンド運用者が激しく働きかけ"
+    ]
+  },
+  "cb-estate-repeal": {
+    "title": "家族農場・遺産税廃止法",
+    "summary": "相続財産にかかる連邦遺産税を廃止します。",
+    "approvalIssues": [
+      "富裕層への利益供与と批判される",
+      "赤字への懸念"
+    ]
+  },
+  "cb-paygo": {
+    "title": "財源確保原則復活法",
+    "summary": "新たな歳出と減税に全額の財源を求めます。",
+    "approvalIssues": [
+      "新しい政策で自らの手を縛る",
+      "進歩派が緊縮を懸念"
+    ]
+  },
+  "cb-irs-modern": {
+    "title": "内国歳入庁近代化・公正執行法",
+    "summary": "数十年前の内国歳入庁のシステムを更新し、高所得の脱税者を対象にします。",
+    "approvalIssues": [
+      "「監査官の大軍」を描く攻撃広告",
+      "プライバシーへの懸念"
+    ]
+  },
+  "cb-first-home": {
+    "title": "初めての住宅購入者控除法",
+    "summary": "初めて住宅を購入する人に1万5000ドルの頭金控除を設けます。",
+    "approvalIssues": [
+      "住宅価格をさらに押し上げる恐れ",
+      "費用"
+    ]
+  },
+  "cb-corp-rate": {
+    "title": "競争力ある法人税率法",
+    "summary": "法人税率を21%から15%に引き下げます。",
+    "approvalIssues": [
+      "企業への利益供与と見られる",
+      "赤字を増やす"
+    ]
+  },
+  "cb-gas-holiday": {
+    "title": "連邦ガソリン税休止法",
+    "summary": "1ガロン18.4セントの連邦ガソリン税を6か月間停止します。",
+    "approvalIssues": [
+      "高速道路信託基金を枯渇させる",
+      "節約分が運転者に届かない恐れ"
+    ]
+  },
+  "cb-tax-haven": {
+    "title": "海外タックスヘイブン対策法",
+    "summary": "海外利益の課税繰り延べとペーパーカンパニーの秘密をなくします。",
+    "approvalIssues": [
+      "多国籍企業が移転を示唆"
+    ]
+  },
+  "cb-grocery": {
+    "title": "食料品価格軽減法",
+    "summary": "独立系の食肉加工業者を支援し、食品流通の寡占に対処します。",
+    "approvalIssues": [
+      "農業ビジネスのロビーが反対"
+    ]
+  },
+  "cb-missile-def": {
+    "title": "本土ミサイル防衛法",
+    "summary": "米国本土の上空に多層のミサイル防衛網を構築します。",
+    "approvalIssues": [
+      "費用超過",
+      "軍拡競争への懸念"
+    ]
+  },
+  "cb-pacific-deter": {
+    "title": "太平洋抑止構想法",
+    "summary": "弾薬を事前配備し、太平洋の同盟国との共同訓練を拡大します。",
+    "approvalIssues": [
+      "北京がエスカレーションを警告"
+    ]
+  },
+  "cb-military-pay": {
+    "title": "軍人給与・住宅法",
+    "summary": "軍人の給与を5%引き上げ、基地内住宅を修繕します。",
+    "approvalIssues": [
+      "高額な費用"
+    ]
+  },
+  "cb-fentanyl": {
+    "title": "フェンタニル密輸阻止法",
+    "summary": "すべての入国地点にスキャナーを設置し、密輸業者への罰則を強化します。",
+    "approvalIssues": [
+      "メキシコが一方的な手法に反発"
+    ]
+  },
+  "cb-space": {
+    "title": "宇宙領域安全保障法",
+    "summary": "衛星を防護し、迅速な打ち上げ能力に資金を充てます。",
+    "approvalIssues": [
+      "宇宙の軍事化だとの批判"
+    ]
+  },
+  "cb-fisa": {
+    "title": "監視監督・再授権法",
+    "summary": "米国人には令状を要件として、外国情報の収集を更新します。",
+    "approvalIssues": [
+      "左右両派の市民的自由の擁護者"
+    ]
+  },
+  "cb-allied-aid": {
+    "title": "同盟国安全保障支援法",
+    "summary": "苦境にある民主主義のパートナーに複数年の軍事援助を行います。",
+    "approvalIssues": [
+      "「米国第一」派が反対",
+      "費用"
+    ]
+  },
+  "cb-guard": {
+    "title": "州兵即応態勢法",
+    "summary": "災害や戦時の動員に備え、州兵の装備を近代化します。",
+    "approvalIssues": [
+      "知事がより大きな発言権を要求"
+    ]
+  },
+  "cb-drones": {
+    "title": "ドローン対処防衛法",
+    "summary": "空港、スタジアム、基地の周辺でのドローンの検知と無力化を認めます。",
+    "approvalIssues": [
+      "プライバシーと連邦航空局との管轄争い"
+    ]
+  },
+  "cb-biodefense": {
+    "title": "生物防衛・パンデミック備え法",
+    "summary": "ワクチンを備蓄し、迅速対応のバイオ研究所を整備します。",
+    "approvalIssues": [
+      "パンデミック疲れ"
+    ]
+  },
+  "cb-procurement": {
+    "title": "国防調達改革法",
+    "summary": "主要な兵器計画に固定価格契約と監査を導入します。",
+    "approvalIssues": [
+      "請負業者が骨抜きにしようと働きかけ"
+    ]
+  },
+  "cb-north-trade": {
+    "title": "北米貿易近代化法",
+    "summary": "自動車、乳製品、デジタル貿易に関する大陸の貿易規則を更新します。",
+    "approvalIssues": [
+      "酪農家と自動車労働者が警戒"
+    ]
+  },
+  "cb-outbound": {
+    "title": "対外投資安全保障法",
+    "summary": "中国の軍事技術への米国の投資を審査します。",
+    "approvalIssues": [
+      "ウォール街が収益の喪失を警告"
+    ]
+  },
+  "cb-junk-fees": {
+    "title": "不当手数料防止法",
+    "summary": "チケット、ホテル、銀行取引の隠れた手数料を禁止します。",
+    "approvalIssues": [
+      "業界は価格が付け替わるだけだと主張"
+    ]
+  },
+  "cb-noncompete": {
+    "title": "労働者の自由・競業避止法",
+    "summary": "時給労働者と中所得層の競業避止条項の大半を禁止します。",
+    "approvalIssues": [
+      "雇用主が人材の引き抜きを懸念"
+    ]
+  },
+  "cb-de-minimis": {
+    "title": "少額免税の抜け穴封鎖法",
+    "summary": "低価格の電子商取引の小包の無関税での輸入を廃止します。",
+    "approvalIssues": [
+      "オンライン購入者の負担増"
+    ]
+  },
+  "cb-community-lend": {
+    "title": "地域融資拡充法",
+    "summary": "地方や支援の届きにくい地域での中小企業向け融資を拡大します。",
+    "approvalIssues": [
+      "貸し倒れリスク"
+    ]
+  },
+  "cb-licensing": {
+    "title": "職業免許の自由法",
+    "summary": "州をまたいで職業免許を相互に認めます。",
+    "approvalIssues": [
+      "職業委員会が抵抗"
+    ]
+  },
+  "cb-anti-dumping": {
+    "title": "貿易執行・反ダンピング法",
+    "summary": "不当廉売された鉄鋼、太陽光パネル、電気自動車への制裁を迅速化します。",
+    "approvalIssues": [
+      "報復のリスク"
+    ]
+  },
+  "cb-africa-trade": {
+    "title": "アフリカ成長パートナーシップ法",
+    "summary": "アフリカのパートナーとの無関税アクセスと投資協定を更新します。",
+    "approvalIssues": [
+      "繊維業界のロビーが反対"
+    ]
+  },
+  "cb-shipping": {
+    "title": "海上輸送競争法",
+    "summary": "海運会社の価格カルテルを取り締まり、港湾の整備を加速します。",
+    "approvalIssues": [
+      "港湾労働者が自動化を懸念"
+    ]
+  },
+  "cb-digital-assets": {
+    "title": "デジタル資産市場明確化法",
+    "summary": "暗号資産取引所とステーブルコインに明確な規則を設けます。",
+    "approvalIssues": [
+      "消費者擁護派が詐欺を警告"
+    ]
+  },
+  "cb-ransomware": {
+    "title": "ランサムウェア対応法",
+    "summary": "侵害の報告を義務づけ、病院と学校向けの連邦対応チームを設けます。",
+    "approvalIssues": [
+      "報告の負担"
+    ]
+  },
+  "cb-adversary-apps": {
+    "title": "敵対国アプリ法",
+    "summary": "敵対的な政府が支配するアプリの売却を義務づけます。",
+    "approvalIssues": [
+      "若い利用者が猛反発",
+      "表現の自由をめぐる訴訟"
+    ]
+  },
+  "cb-telehealth": {
+    "title": "遠隔医療アクセス法",
+    "summary": "メディケアの遠隔医療の保険適用を恒久化します。",
+    "approvalIssues": [
+      "不正請求への懸念"
+    ]
+  },
+  "cb-stem-visa": {
+    "title": "理工系人材ビザ法",
+    "summary": "科学・工学分野の上級学位取得者にグリーンカードを付与します。",
+    "approvalIssues": [
+      "移民強硬派が反対"
+    ]
+  },
+  "cb-automation": {
+    "title": "自動化による労働者移行法",
+    "summary": "自動化で職を失った労働者に再訓練口座と賃金保険を設けます。",
+    "approvalIssues": [
+      "費用",
+      "再訓練の効果への疑問"
+    ]
+  },
+  "cb-election-sec": {
+    "title": "選挙インフラ安全保障法",
+    "summary": "州の投票システムに紙の控えとサイバー監査を導入します。",
+    "approvalIssues": [
+      "州が権限を守ろうとする"
+    ]
+  },
+  "cb-open-internet": {
+    "title": "開かれたインターネット法",
+    "summary": "ブロードバンド事業者に対するネット中立性の規則を復活させます。",
+    "approvalIssues": [
+      "通信業界のロビーが反対"
+    ]
+  },
+  "cb-fed-it": {
+    "title": "連邦IT近代化法",
+    "summary": "旧式の連邦システムを置き換え、サービスをオンライン化します。",
+    "approvalIssues": [
+      "過去のIT計画は予算を超過"
+    ]
+  },
+  "cb-export-control": {
+    "title": "先端技術輸出規制法",
+    "summary": "ライバル国への先端半導体と製造装置の輸出を厳しくします。",
+    "approvalIssues": [
+      "半導体メーカーの売上減"
+    ]
+  },
+  "cb-science": {
+    "title": "国家科学ムーンショット法",
+    "summary": "全米科学財団と国立研究所の基礎研究費を倍増します。",
+    "approvalIssues": [
+      "成果が出るまで長い時間がかかる"
+    ]
+  },
+  "cb-deepfakes": {
+    "title": "合成メディア表示法",
+    "summary": "デジタルで偽造された政治広告への表示を義務づけ、同意のない偽造を禁止します。",
+    "approvalIssues": [
+      "表現の自由をめぐる訴訟"
+    ]
+  },
+  "cb-paid-leave": {
+    "title": "有給家族休暇法",
+    "summary": "12週間の有給の家族・医療休暇を設けます。",
+    "approvalIssues": [
+      "人件費の増加",
+      "中小企業の懸念"
+    ]
+  },
+  "cb-childcare": {
+    "title": "手頃な保育法",
+    "summary": "働く家庭の保育費用を所得の7%までに抑えます。",
+    "approvalIssues": [
+      "費用",
+      "保育の担い手不足"
+    ]
+  },
+  "cb-drug-negotiate": {
+    "title": "メディケア薬価交渉拡大法",
+    "summary": "メディケアが毎年さらに50種類の薬の価格を交渉できるようにします。",
+    "approvalIssues": [
+      "製薬業界が新薬の減少を警告"
+    ]
+  },
+  "cb-mental-health": {
+    "title": "メンタルヘルス同等・アクセス法",
+    "summary": "相談窓口に資金を充て、メンタルヘルスケアの保険上の同等扱いを徹底します。",
+    "approvalIssues": [
+      "保険会社が義務化に反対"
+    ]
+  },
+  "cb-vote-access": {
+    "title": "選挙の公正とアクセス法",
+    "summary": "全国共通の有権者IDと、自動登録・期日前投票を組み合わせます。",
+    "approvalIssues": [
+      "双方の支持層がそれぞれ半分を不信視"
+    ]
+  },
+  "cb-religious-liberty": {
+    "title": "信教の自由保護法",
+    "summary": "信仰団体と礼拝所の保護を強化します。",
+    "approvalIssues": [
+      "公民権団体が例外規定を警告"
+    ]
+  },
+  "cb-addiction": {
+    "title": "依存症治療アクセス法",
+    "summary": "依存症治療と回復のための住居を拡充します。",
+    "approvalIssues": [
+      "費用"
+    ]
+  },
+  "cb-college": {
+    "title": "大学費用負担軽減法",
+    "summary": "コミュニティカレッジの授業料を無料にし、ペル奨学金を倍増します。",
+    "approvalIssues": [
+      "費用",
+      "既存の借金には効果なし"
+    ]
+  },
+  "cb-legal-immigration": {
+    "title": "合法移民近代化法",
+    "summary": "ビザの滞貨を解消し、季節労働者ビザを追加します。",
+    "approvalIssues": [
+      "移民制限派が反対"
+    ]
+  },
+  "cb-stock-ban": {
+    "title": "連邦議会議員の株式取引禁止法",
+    "summary": "連邦議会議員とその配偶者による個別株の取引を禁止します。",
+    "approvalIssues": [
+      "指導部が水面下で先送り"
+    ]
+  },
+  "cb-rural-hospitals": {
+    "title": "地方病院救済法",
+    "summary": "地方の病院と産科病棟を維持するための緊急資金を投じます。",
+    "approvalIssues": [
+      "救済策だとの批判"
+    ]
+  },
+  "cb-ev-charging": {
+    "title": "全国EV充電網法",
+    "summary": "州間高速道路沿いに50万基の公共充電器を設置します。",
+    "approvalIssues": [
+      "地方の運転者には恩恵が少ない"
+    ]
+  },
+  "cb-lng": {
+    "title": "LNG輸出拡大法",
+    "summary": "新たな天然ガス輸出基地を承認します。",
+    "approvalIssues": [
+      "気候団体と一部の製造業者が反対"
+    ]
+  },
+  "cb-air-traffic": {
+    "title": "航空交通管制近代化法",
+    "summary": "1980年代のレーダーを衛星ベースの航空交通管制に置き換えます。",
+    "approvalIssues": [
+      "過去の遅延"
+    ]
+  },
+  "cb-wildfire": {
+    "title": "山火事対策強化法",
+    "summary": "森林の間伐、消防士の待遇改善、住宅の防火改修への助成を行います。",
+    "approvalIssues": [
+      "伐採をめぐる対立"
+    ]
+  },
+  "cb-transmission": {
+    "title": "州際送電法",
+    "summary": "高圧送電線の設置場所について連邦の権限を認めます。",
+    "approvalIssues": [
+      "土地所有者と州が反発"
+    ]
+  },
+  "cb-ports": {
+    "title": "港湾・供給網法",
+    "summary": "主要港湾の浚渫、自動化、鉄道接続を進めます。",
+    "approvalIssues": [
+      "労使紛争"
+    ]
+  },
+  "cb-coastal": {
+    "title": "沿岸洪水防御法",
+    "summary": "防潮堤、湿地、洪水保険の改革を進めます。",
+    "approvalIssues": [
+      "内陸州が費用負担に難色"
+    ]
+  },
+  "cb-spr": {
+    "title": "戦略石油備蓄補充法",
+    "summary": "緊急用の石油備蓄を満杯まで補充します。",
+    "approvalIssues": [
+      "短期的に価格を押し上げる"
+    ]
+  },
+  "cb-geothermal": {
+    "title": "地熱・水力発電法",
+    "summary": "地熱井の許認可を迅速化し、ダムを改修します。",
+    "approvalIssues": [
+      "注目度は低い"
+    ]
+  },
+  "cb-highway-fund": {
+    "title": "高速道路信託基金健全化法",
+    "summary": "EVの道路利用料を導入し、ガソリン税を物価に連動させます。",
+    "approvalIssues": [
+      "増税と呼ばれる"
+    ]
+  },
+  "cb-energy-towns": {
+    "title": "エネルギー地域移行法",
+    "summary": "石炭と石油の町に年金、再訓練、新しい工場を用意します。",
+    "approvalIssues": [
+      "救済策と見られる"
+    ]
+  },
+  "cx-taiwan-resilience": {
+    "title": "台湾強靱化法",
+    "summary": "台湾の自衛のための武器売却と訓練を迅速化します。",
+    "approvalIssues": [
+      "北京がレッドラインだと主張",
+      "海峡の緊張を高める"
+    ]
+  },
+  "cx-nato-burden": {
+    "title": "NATO負担分担法",
+    "summary": "同盟国がGDPの3%を国防に充てることを、欧州の米軍規模の条件にします。",
+    "approvalIssues": [
+      "同盟国はゆすりだと批判",
+      "モスクワが弱さと受け取る恐れ"
+    ]
+  },
+  "cx-ukraine-aid": {
+    "title": "欧州安全保障支援パッケージ",
+    "summary": "最前線の欧州のパートナー向けの複数年の援助・訓練パッケージです。",
+    "approvalIssues": [
+      "費用が大きい",
+      "ポピュリストは国内での支出を要求"
+    ]
+  },
+  "cx-shipbuilding": {
+    "title": "海軍建造加速法",
+    "summary": "新型軍艦20隻に資金を充て、造船所2か所を再開します。",
+    "approvalIssues": [
+      "長期的な費用が巨額",
+      "造船所の能力に限り"
+    ]
+  },
+  "cx-hypersonic": {
+    "title": "極超音速防衛構想",
+    "summary": "極超音速ミサイルを追跡する宇宙配備の監視網を構築します。",
+    "approvalIssues": [
+      "実証されていない技術",
+      "軍拡競争への懸念"
+    ]
+  },
+  "cx-war-powers": {
+    "title": "戦争権限改革法",
+    "summary": "30日を超える派兵に連邦議会の承認を義務づけます。",
+    "approvalIssues": [
+      "危機時の選択肢を制限",
+      "タカ派は降伏だと批判"
+    ]
+  },
+  "cx-draft-reg": {
+    "title": "選抜徴兵登録近代化法",
+    "summary": "徴兵登録に女性を加え、動員計画を更新します。",
+    "approvalIssues": [
+      "若い有権者に不人気",
+      "文化戦争的な対立を招く"
+    ]
+  },
+  "cx-arctic-fleet": {
+    "title": "北極圏安全保障法",
+    "summary": "大型砕氷船3隻と北方司令部に資金を充てます。",
+    "approvalIssues": [
+      "船の建造に10年かかる"
+    ]
+  },
+  "cx-missile-shield": {
+    "title": "本土ミサイル防衛網法",
+    "summary": "米国本土へのミサイル攻撃に対する多層防御を構築します。",
+    "approvalIssues": [
+      "莫大な費用",
+      "ライバル国は不安定化させると批判"
+    ]
+  },
+  "cx-base-housing": {
+    "title": "軍人家族優先法",
+    "summary": "基地内住宅を修繕し、下級兵士の給与を引き上げます。",
+    "approvalIssues": [
+      "国防予算を増やす"
+    ]
+  },
+  "cx-north-korea": {
+    "title": "北朝鮮への最大圧力法",
+    "summary": "北朝鮮の資金を動かす銀行に二次制裁を科します。",
+    "approvalIssues": [
+      "平壌が報復としてミサイルを発射する恐れ",
+      "中国との関係を悪化させる"
+    ]
+  },
+  "cx-gulf-defense": {
+    "title": "湾岸海上防衛協定",
+    "summary": "湾岸のパートナーと常設の石油タンカー護衛に参加します。",
+    "approvalIssues": [
+      "米艦を何年も拘束",
+      "地域の対立に巻き込まれる"
+    ]
+  },
+  "cx-reserve-readiness": {
+    "title": "州兵・予備役即応態勢法",
+    "summary": "州兵の装備を近代化し、動員中の民間の雇用を守ります。",
+    "approvalIssues": [
+      "知事がより大きな権限を要求"
+    ]
+  },
+  "cx-arms-control": {
+    "title": "新たな戦略兵器協議法",
+    "summary": "新たな核軍縮条約に向けた協議を認め、検証に資金を充てます。",
+    "approvalIssues": [
+      "タカ派はライバル国が欺くと主張",
+      "後に上院で67票が必要"
+    ]
+  },
+  "cx-child-credit": {
+    "title": "児童税額控除拡大",
+    "summary": "児童税額控除を3000ドルに引き上げ、全額還付可能にします。",
+    "approvalIssues": [
+      "年900億ドル",
+      "批判派は就労意欲の低下を懸念"
+    ]
+  },
+  "cx-flat-tax": {
+    "title": "単純一律課税法",
+    "summary": "所得税の税率区分を一律19%の単一税率に置き換えます。",
+    "approvalIssues": [
+      "歳入に大きな穴",
+      "富裕層への贈り物と見られる"
+    ]
+  },
+  "cx-billionaire-tax": {
+    "title": "億万長者最低税率",
+    "summary": "資産1億ドル超の世帯に、含み益を含めて25%の最低税率を課します。",
+    "approvalIssues": [
+      "訴訟の可能性",
+      "資本流出への懸念"
+    ]
+  },
+  "cx-housing-credit": {
+    "title": "初めての住宅税額控除",
+    "summary": "物価の高い地域で初めて住宅を購入する人に1万5000ドルの控除を設けます。",
+    "approvalIssues": [
+      "価格を押し上げる恐れ",
+      "費用が大きい"
+    ]
+  },
+  "cx-irs-modern": {
+    "title": "内国歳入庁近代化法",
+    "summary": "新しいシステムと、高所得者の脱税の監査に資金を充てます。",
+    "approvalIssues": [
+      "不人気な機関",
+      "反対派が行き過ぎを警告"
+    ]
+  },
+  "cx-paygo": {
+    "title": "法定財源確保法",
+    "summary": "新たな歳出と減税に財源を求めます。",
+    "approvalIssues": [
+      "自らの手を縛る",
+      "例外規定が複雑になる"
+    ]
+  },
+  "cx-overtime": {
+    "title": "残業代法",
+    "summary": "残業代の対象となる給与の上限を6万ドルに引き上げます。",
+    "approvalIssues": [
+      "中小企業が反発"
+    ]
+  },
+  "cx-tariff-rebate": {
+    "title": "関税配当法",
+    "summary": "関税収入を毎年の小切手として家計に還元します。",
+    "approvalIssues": [
+      "関税を固定化する",
+      "経済学者は懐疑的"
+    ]
+  },
+  "cx-estate-tax": {
+    "title": "遺産税廃止",
+    "summary": "連邦遺産税を恒久的に廃止します。",
+    "approvalIssues": [
+      "相続人への利益供与と見られる",
+      "歳入減"
+    ]
+  },
+  "cx-sbiz-capital": {
+    "title": "メインストリート融資法",
+    "summary": "中小企業庁の融資保証と地域の貸し手を拡充します。",
+    "approvalIssues": [
+      "納税者が負う貸し倒れリスク"
+    ]
+  },
+  "cx-fed-transparency": {
+    "title": "連邦準備制度透明化法",
+    "summary": "連邦準備制度の金融政策の全面監査を命じます。",
+    "approvalIssues": [
+      "市場が政治介入を懸念"
+    ]
+  },
+  "cx-paid-leave": {
+    "title": "全国有給家族休暇法",
+    "summary": "少額の給与税で賄う、12週間の一部有給休暇を設けます。",
+    "approvalIssues": [
+      "新たな給与税",
+      "中小企業の負担"
+    ]
+  },
+  "cx-police-train": {
+    "title": "警察訓練・説明責任法",
+    "summary": "緊張緩和の訓練と全国の不祥事登録制度に資金を充てます。",
+    "approvalIssues": [
+      "警察組合が一部に反対"
+    ]
+  },
+  "cx-school-choice": {
+    "title": "教育の自由奨学金",
+    "summary": "私立学校とチャータースクールの授業料向けに税額控除による奨学金を設けます。",
+    "approvalIssues": [
+      "教員組合が反対",
+      "公立学校の財源を奪うとの批判"
+    ]
+  },
+  "cx-voting-access": {
+    "title": "選挙の安全とアクセス法",
+    "summary": "紙の投票控え、期日前投票の最低基準、有権者IDの選択肢を設けます。",
+    "approvalIssues": [
+      "党派対立",
+      "州が義務化に抵抗"
+    ]
+  },
+  "cx-opioid": {
+    "title": "フェンタニル危機対応法",
+    "summary": "治療への資金と、フェンタニル原料の国境での検査を組み合わせます。",
+    "approvalIssues": [
+      "メキシコと中国への圧力"
+    ]
+  },
+  "cx-gun-checks": {
+    "title": "全件身元確認法",
+    "summary": "個人間を含むすべての銃の販売に身元確認を義務づけます。",
+    "approvalIssues": [
+      "銃所有権の団体が動員"
+    ]
+  },
+  "cx-immig-reform": {
+    "title": "包括的移民制度改革",
+    "summary": "国境への資金と、合法的地位への道筋、就労ビザの拡大を組み合わせます。",
+    "approvalIssues": [
+      "両党を分裂させる"
+    ]
+  },
+  "cx-border-wall": {
+    "title": "国境警備強化法",
+    "summary": "南部国境の障壁、警備要員、亡命審査の判事に資金を充てます。",
+    "approvalIssues": [
+      "費用が大きい",
+      "メキシコとの関係を悪化させる"
+    ]
+  },
+  "cx-mental-health": {
+    "title": "988メンタルヘルス拡充",
+    "summary": "988相談窓口と各州の移動式危機対応チームに資金を充てます。",
+    "approvalIssues": [
+      "人材不足"
+    ]
+  },
+  "cx-rural-hospitals": {
+    "title": "地方病院救済法",
+    "summary": "地方の病院と産科病棟を維持するための緊急資金を投じます。",
+    "approvalIssues": [
+      "経営難の病院を延命させるだけとの批判"
+    ]
+  },
+  "cx-term-limits": {
+    "title": "連邦議会議員の任期制限修正条項",
+    "summary": "下院と上院の任期を制限する憲法修正を提案します。",
+    "approvalIssues": [
+      "連邦議会が強く反発",
+      "38州の承認が必要"
+    ]
+  },
+  "cx-chip-controls": {
+    "title": "先端半導体輸出規制法",
+    "summary": "ライバル国への最先端半導体と製造装置の輸出を厳しくします。",
+    "approvalIssues": [
+      "半導体メーカーの売上減",
+      "北京が報復"
+    ]
+  },
+  "cx-quantum": {
+    "title": "国家量子構想法",
+    "summary": "量子コンピューター研究所と、政府機関向けの耐量子暗号に資金を充てます。",
+    "approvalIssues": [
+      "成果が出るのは何年も先"
+    ]
+  },
+  "cx-app-age": {
+    "title": "アプリ年齢確認法",
+    "summary": "アプリストアに年齢確認と、未成年者について保護者の同意の取得を義務づけます。",
+    "approvalIssues": [
+      "プライバシー団体が反対",
+      "ハイテク企業が抵抗"
+    ]
+  },
+  "cx-telecom-ban": {
+    "title": "安全な通信網・機器撤去法",
+    "summary": "地方の通信事業者に、信頼できない通信機器の撤去費用を支払います。",
+    "approvalIssues": [
+      "交換中に地方で通信の空白が生じる"
+    ]
+  },
+  "cx-satellite": {
+    "title": "宇宙軍強靱化法",
+    "summary": "破壊されにくい分散型の衛星網に資金を充てます。",
+    "approvalIssues": [
+      "宇宙ごみへの懸念"
+    ]
+  },
+  "cx-ransomware": {
+    "title": "ランサムウェア防衛法",
+    "summary": "侵害の報告を義務づけ、病院や自治体に助成します。",
+    "approvalIssues": [
+      "小規模事業者の報告負担"
+    ]
+  },
+  "cx-broadband-afford": {
+    "title": "手頃な通信支援の更新",
+    "summary": "低所得の2300万世帯向けのブロードバンド割引を更新します。",
+    "approvalIssues": [
+      "継続的な費用"
+    ]
+  },
+  "cx-data-centers": {
+    "title": "データセンター電力法",
+    "summary": "自前の電源を用意するデータセンターの許認可を迅速化します。",
+    "approvalIssues": [
+      "電気料金が上がる恐れ",
+      "水の使用"
+    ]
+  },
+  "cx-deepfakes": {
+    "title": "ディープフェイク選挙保護法",
+    "summary": "選挙直前の候補者に関する欺瞞的な合成メディアを禁止します。",
+    "approvalIssues": [
+      "合衆国憲法修正第1条をめぐる訴訟"
+    ]
+  },
+  "cx-usmca-review": {
+    "title": "北米貿易協定の更新",
+    "summary": "北米の貿易協定を更新し、近代化します。",
+    "approvalIssues": [
+      "労働組合がより厳しい規則を要求"
+    ]
+  },
+  "cx-india-trade": {
+    "title": "米印貿易パートナーシップ",
+    "summary": "関税を引き下げ、インドとの供給網を構築します。",
+    "approvalIssues": [
+      "農業ロビーが懸念"
+    ]
+  },
+  "cx-reshoring": {
+    "title": "国内回帰税額控除",
+    "summary": "ライバル国から工場を国内に戻す企業への税額控除です。",
+    "approvalIssues": [
+      "費用が大きい",
+      "検証が難しい"
+    ]
+  },
+  "cx-ports": {
+    "title": "港湾近代化・海運法",
+    "summary": "主要港湾を自動化・拡張し、輸送の滞りを解消します。",
+    "approvalIssues": [
+      "港湾労働者が雇用喪失を懸念"
+    ]
+  },
+  "cx-antitrust-tech": {
+    "title": "デジタル市場競争法",
+    "summary": "アプリストアが自社サービスを優遇することを禁止し、巨大プラットフォームに開放を求めます。",
+    "approvalIssues": [
+      "巨大ハイテク企業が反対"
+    ]
+  },
+  "cx-crypto": {
+    "title": "デジタル資産市場構造法",
+    "summary": "暗号資産取引所とステーブルコインに明確な規則を設けます。",
+    "approvalIssues": [
+      "消費者団体は甘すぎると批判"
+    ]
+  },
+  "cx-steel": {
+    "title": "戦略的鉄鋼・アルミニウム法",
+    "summary": "米国の製鉄所を守るため、輸入割当と関税を設けます。",
+    "approvalIssues": [
+      "同盟国が報復",
+      "価格上昇"
+    ]
+  },
+  "cx-africa-trade": {
+    "title": "アフリカ成長機会法の更新",
+    "summary": "アフリカからの輸出の無関税アクセスを延長し、投資を支援します。",
+    "approvalIssues": [
+      "繊維業界のロビーが反対"
+    ]
+  },
+  "cx-nuclear-smr": {
+    "title": "先進原子力導入法",
+    "summary": "小型モジュール炉の認可を迅速化し、最初の10基を支援します。",
+    "approvalIssues": [
+      "廃棄物の保管問題が未解決"
+    ]
+  },
+  "cx-grid": {
+    "title": "国家電力網信頼性法",
+    "summary": "送電線に資金を充て、嵐やハッカーから電力網を守ります。",
+    "approvalIssues": [
+      "土地所有者が新しい送電線に反対"
+    ]
+  },
+  "cx-geothermal": {
+    "title": "次世代地熱法",
+    "summary": "連邦所有地を賃貸し、深部地熱発電所のための掘削を支援します。",
+    "approvalIssues": [
+      "掘削のリスク",
+      "拡大に時間がかかる"
+    ]
+  },
+  "cx-water": {
+    "title": "きれいな水道管法",
+    "summary": "10年以内にすべての鉛製の給水管を交換します。",
+    "approvalIssues": [
+      "費用が大きい",
+      "施工業者の不足"
+    ]
+  },
+  "cx-rail": {
+    "title": "高速鉄道回廊法",
+    "summary": "3つの高速鉄道回廊に資金を充てます。",
+    "approvalIssues": [
+      "費用超過",
+      "地方の有権者には恩恵が少ない"
+    ]
+  },
+  "cx-hydro-dams": {
+    "title": "水力発電近代化法",
+    "summary": "老朽化したダムを新しいタービンと魚道で改修します。",
+    "approvalIssues": [
+      "環境審査に何年もかかる"
+    ]
+  },
+  "cx-gas-tax-holiday": {
+    "title": "ガソリン税休止",
+    "summary": "連邦ガソリン税を1年間停止します。",
+    "approvalIssues": [
+      "高速道路基金を枯渇させる",
+      "節約分が運転者に届かない恐れ"
+    ]
+  }
+}

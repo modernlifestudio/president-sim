@@ -1,1 +1,8 @@
-{}
+{
+  "category.economy": "経済・税制",
+  "category.security": "安全保障・国防",
+  "category.business": "ビジネス・貿易",
+  "category.technology": "技術・サイバー",
+  "category.society": "社会・権利",
+  "category.energy": "エネルギー・インフラ"
+}

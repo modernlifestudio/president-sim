@@ -1,1 +1,1318 @@
-{}
+{
+  "cb-middle-tax": {
+    "title": "중산층 세금 감면법",
+    "summary": "소득 15만 달러 미만 가구의 소득세를 인하합니다.",
+    "approvalIssues": [
+      "재정적자 매파가 세수 감소에 반대",
+      "선거 전 선심성 정책으로 비침"
+    ]
+  },
+  "cb-fair-share": {
+    "title": "억만장자 공정 부담법",
+    "summary": "10억 달러가 넘는 재산에 최저 세율을 부과합니다.",
+    "approvalIssues": [
+      "후원자와 월가가 격분",
+      "자본 유출 경고"
+    ]
+  },
+  "cb-balanced": {
+    "title": "균형 예산 기본법",
+    "summary": "재량 지출 증가를 제한하고 10년에 걸친 균형 달성 경로를 정합니다.",
+    "approvalIssues": [
+      "삭감이 인기 있는 사업을 직격",
+      "진보 진영 반발"
+    ]
+  },
+  "cb-tax-simplify": {
+    "title": "세법 간소화법",
+    "summary": "세율 구간을 통합하고 수십 개의 허점을 없앱니다.",
+    "approvalIssues": [
+      "로비스트들이 자신들의 특혜 조항을 방어"
+    ]
+  },
+  "cb-child-credit": {
+    "title": "자녀 세액공제 복원법",
+    "summary": "일하는 가정을 위한 월별 자녀 세액공제를 되살립니다.",
+    "approvalIssues": [
+      "비용 우려",
+      "근로 요건을 둘러싼 갈등"
+    ]
+  },
+  "cb-debt-commission": {
+    "title": "재정 책임 위원회법",
+    "summary": "적자 대책 표결을 신속히 처리하는 초당적 위원회를 둡니다.",
+    "approvalIssues": [
+      "문제 미루기로 비침"
+    ]
+  },
+  "cb-wage": {
+    "title": "공정 임금법",
+    "summary": "연방 최저임금을 단계적으로 인상합니다.",
+    "approvalIssues": [
+      "중소기업 반발",
+      "일자리 감소 경고"
+    ]
+  },
+  "cb-housing-supply": {
+    "title": "주택 공급 및 주거비 안정법",
+    "summary": "더 많은 주택을 허용하도록 용도 규제를 바꾸는 도시에 지원금을 줍니다.",
+    "approvalIssues": [
+      "지방 자치권 침해 반발"
+    ]
+  },
+  "cb-anti-inflation": {
+    "title": "물가 안정 및 공급법",
+    "summary": "식품, 화물, 의약품의 공급 병목을 해소합니다.",
+    "approvalIssues": [
+      "비판 측은 보여주기식이라고 지적"
+    ]
+  },
+  "cb-ndaa": {
+    "title": "국방수권법",
+    "summary": "대비 태세 개선을 포함한 연례 국방 예산 수권입니다.",
+    "approvalIssues": [
+      "지출 매파와 비둘기파의 대립"
+    ]
+  },
+  "cb-intel-reform": {
+    "title": "정보기관 현대화법",
+    "summary": "새로운 정보 수집 체계와 분석관 조직을 마련합니다.",
+    "approvalIssues": [
+      "시민 자유 단체 우려"
+    ]
+  },
+  "cb-border": {
+    "title": "국경 안보 및 망명 개혁법",
+    "summary": "단속 인력을 늘리고 망명 심사를 앞당깁니다.",
+    "approvalIssues": [
+      "이민자 옹호 단체 반대"
+    ]
+  },
+  "cb-arctic": {
+    "title": "북극 안보 구상법",
+    "summary": "쇄빙선, 북부 기지, 북극 순찰을 확충합니다.",
+    "approvalIssues": [
+      "비용 초과 우려"
+    ]
+  },
+  "cb-nato-commit": {
+    "title": "동맹국 공약법",
+    "summary": "조약상 의무와 합동 훈련을 확고히 합니다.",
+    "approvalIssues": [
+      "고립주의자 반대"
+    ]
+  },
+  "cb-veterans": {
+    "title": "재향군인 의료 보장법",
+    "summary": "재향군인부의 신속한 진료와 정신 건강 지원을 보장합니다.",
+    "approvalIssues": [
+      "막대한 비용"
+    ]
+  },
+  "cb-war-powers": {
+    "title": "전쟁 권한 책임법",
+    "summary": "장기 파병에 연방의회의 표결을 의무화합니다.",
+    "approvalIssues": [
+      "대통령 자신의 행동 자유를 제한"
+    ]
+  },
+  "cb-counterterror": {
+    "title": "국토 대테러법",
+    "summary": "합동 테러 대응 전담반을 확대합니다.",
+    "approvalIssues": [
+      "감시 우려"
+    ]
+  },
+  "cb-shipbuilding": {
+    "title": "해군 함정 건조법",
+    "summary": "미국 조선소에서 신형 호위함과 잠수함을 건조합니다.",
+    "approvalIssues": [
+      "비용과 인도 지연"
+    ]
+  },
+  "cb-reciprocal-trade": {
+    "title": "상호 무역법",
+    "summary": "외국 관세에 같은 금액으로 맞대응합니다.",
+    "approvalIssues": [
+      "매장 물가 상승",
+      "무역 전쟁 위험"
+    ]
+  },
+  "cb-small-biz": {
+    "title": "메인 스트리트 중소기업법",
+    "summary": "중소기업에 더 싼 대출과 적은 서류 절차를 제공합니다.",
+    "approvalIssues": [
+      "대기업도 혜택 요구"
+    ]
+  },
+  "cb-antitrust": {
+    "title": "경쟁 회복법",
+    "summary": "지배적 기업에 대한 합병 규제를 강화합니다.",
+    "approvalIssues": [
+      "기술 업계와 제약 업계의 강한 로비"
+    ]
+  },
+  "cb-free-trade-allies": {
+    "title": "동맹국 자유무역법",
+    "summary": "긴밀한 동맹국과 무관세 무역을 합니다.",
+    "approvalIssues": [
+      "노동조합이 일자리 감소 우려"
+    ]
+  },
+  "cb-reshoring": {
+    "title": "메이드 인 아메리카 리쇼어링법",
+    "summary": "공급망을 국내로 되돌리기 위한 세액공제를 제공합니다.",
+    "approvalIssues": [
+      "기업 특혜라는 비판"
+    ]
+  },
+  "cb-deregulate": {
+    "title": "규제 완화법",
+    "summary": "수백 개의 연방 규정을 일몰 방식으로 폐지합니다.",
+    "approvalIssues": [
+      "환경 단체와 소비자 단체 반대"
+    ]
+  },
+  "cb-pro": {
+    "title": "노동자 노조 결성법",
+    "summary": "노동조합 결성을 쉽게 합니다.",
+    "approvalIssues": [
+      "재계 로비의 전면 반대"
+    ]
+  },
+  "cb-export": {
+    "title": "수출 촉진법",
+    "summary": "새로운 수출 금융과 통상 사절단을 마련합니다.",
+    "approvalIssues": [
+      "영향 미미"
+    ]
+  },
+  "cb-farm": {
+    "title": "농업 안보법",
+    "summary": "농업 주를 위해 작물 보험과 농촌 초고속 인터넷을 지원합니다.",
+    "approvalIssues": [
+      "보조금 비판"
+    ]
+  },
+  "cb-cyber-shield": {
+    "title": "국가 사이버 방패법",
+    "summary": "전력망, 병원, 상수도 시스템을 강화합니다.",
+    "approvalIssues": [
+      "공공 서비스 사업자 비용 증가"
+    ]
+  },
+  "cb-chips": {
+    "title": "국내 반도체 및 과학법",
+    "summary": "국내에 반도체 공장을 짓습니다.",
+    "approvalIssues": [
+      "기업 보조금 우려"
+    ]
+  },
+  "cb-model-safety": {
+    "title": "최첨단 모델 안전법",
+    "summary": "최첨단 컴퓨팅 모델에 시험 규정을 둡니다.",
+    "approvalIssues": [
+      "기술 업계 로비가 우위 상실 경고"
+    ]
+  },
+  "cb-privacy": {
+    "title": "미국 데이터 프라이버시법",
+    "summary": "전국 공통의 데이터 프라이버시 권리를 보장합니다.",
+    "approvalIssues": [
+      "광고 업계 반대"
+    ]
+  },
+  "cb-kids-online": {
+    "title": "아동 온라인 안전법",
+    "summary": "아동이 이용하는 플랫폼에 보호 의무를 부과합니다.",
+    "approvalIssues": [
+      "표현의 자유 우려"
+    ]
+  },
+  "cb-quantum": {
+    "title": "양자 및 암호화 대비법",
+    "summary": "양자 공격에 대비해 연방 암호화를 개선합니다.",
+    "approvalIssues": [
+      "국민적 관심 낮음"
+    ]
+  },
+  "cb-broadband": {
+    "title": "농촌 초고속 인터넷법",
+    "summary": "2032년까지 모든 농촌 가정을 연결합니다.",
+    "approvalIssues": [
+      "낭비 우려"
+    ]
+  },
+  "cb-cyber-workforce": {
+    "title": "사이버 인력법",
+    "summary": "사이버 방어 인력 10만 명을 양성합니다.",
+    "approvalIssues": [
+      "효과가 늦게 나타남"
+    ]
+  },
+  "cb-platform-liability": {
+    "title": "플랫폼 책임법",
+    "summary": "플랫폼의 포괄적 면책 보호를 폐지합니다.",
+    "approvalIssues": [
+      "거대 기술 기업의 반격"
+    ]
+  },
+  "cb-health-expand": {
+    "title": "부담 없는 의료 확대법",
+    "summary": "보조금이 지원되는 의료 보장을 확대합니다.",
+    "approvalIssues": [
+      "비용",
+      "정부 장악이라는 공격"
+    ]
+  },
+  "cb-drug-cap": {
+    "title": "처방약 가격 상한법",
+    "summary": "인슐린과 일반 의약품 가격에 상한을 둡니다.",
+    "approvalIssues": [
+      "제약 업계 로비"
+    ]
+  },
+  "cb-background": {
+    "title": "신원 조회법",
+    "summary": "모든 총기 판매에 신원 조회를 의무화합니다.",
+    "approvalIssues": [
+      "총기 권리 단체 결집"
+    ]
+  },
+  "cb-dreamers": {
+    "title": "드리머 시민권 경로법",
+    "summary": "어릴 때 미국에 데려와진 사람들에게 시민권 취득 경로를 제공합니다.",
+    "approvalIssues": [
+      "사면이라는 공격"
+    ]
+  },
+  "cb-policing": {
+    "title": "안전한 거리 치안법",
+    "summary": "경찰관 5만 명과 훈련에 예산을 투입합니다.",
+    "approvalIssues": [
+      "개혁 옹호 진영 분열"
+    ]
+  },
+  "cb-sentencing": {
+    "title": "양형 개혁법",
+    "summary": "일부 의무 최저 형량을 폐지합니다.",
+    "approvalIssues": [
+      "범죄에 관대하다는 공격"
+    ]
+  },
+  "cb-school-choice": {
+    "title": "학교 선택 기회법",
+    "summary": "연방 세액공제 장학금을 제공합니다.",
+    "approvalIssues": [
+      "교사 노조 반대"
+    ]
+  },
+  "cb-teacher-pay": {
+    "title": "교사 급여 및 교실법",
+    "summary": "지원이 절실한 학교의 교사 급여를 올립니다.",
+    "approvalIssues": [
+      "연방 월권이라는 주장"
+    ]
+  },
+  "cb-ss-solvency": {
+    "title": "사회보장 지속 가능성법",
+    "summary": "75년 동안 사회보장 급여를 전액 지급할 수 있게 합니다.",
+    "approvalIssues": [
+      "급여세 인상에 일부 반발"
+    ]
+  },
+  "cb-infra": {
+    "title": "미국 인프라 재건법",
+    "summary": "도로, 교량, 항만, 철도를 개선합니다.",
+    "approvalIssues": [
+      "적자 우려"
+    ]
+  },
+  "cb-clean-energy": {
+    "title": "청정 에너지 투자법",
+    "summary": "풍력, 태양광, 에너지 저장에 세액공제를 제공합니다.",
+    "approvalIssues": [
+      "화석 연료 주 반대"
+    ]
+  },
+  "cb-energy-prod": {
+    "title": "미국 에너지 생산법",
+    "summary": "연방 토지를 개방하고 인허가를 앞당깁니다.",
+    "approvalIssues": [
+      "기후 단체 격분"
+    ]
+  },
+  "cb-grid": {
+    "title": "전력망 회복력법",
+    "summary": "폭풍과 해커로부터 전력망을 보호합니다.",
+    "approvalIssues": [
+      "비용"
+    ]
+  },
+  "cb-nuclear": {
+    "title": "첨단 원자력법",
+    "summary": "소형 모듈 원자로의 도입을 앞당깁니다.",
+    "approvalIssues": [
+      "안전 우려"
+    ]
+  },
+  "cb-permitting": {
+    "title": "인허가 개혁법",
+    "summary": "환경 검토 기간을 2년으로 제한합니다.",
+    "approvalIssues": [
+      "환경 단체 반대"
+    ]
+  },
+  "cb-water": {
+    "title": "깨끗한 물과 수도관법",
+    "summary": "전국의 납 수도관을 교체합니다.",
+    "approvalIssues": [
+      "비용"
+    ]
+  },
+  "cb-rail": {
+    "title": "고속철도법",
+    "summary": "고속철도 노선 3곳에 예산을 투입합니다.",
+    "approvalIssues": [
+      "예산 낭비라는 공격"
+    ]
+  },
+  "cb-critical-minerals": {
+    "title": "핵심 광물 안보법",
+    "summary": "국내 희토류 공급망을 확보합니다.",
+    "approvalIssues": [
+      "채굴 반대"
+    ]
+  },
+  "cb-retire-save": {
+    "title": "모두를 위한 은퇴 저축법",
+    "summary": "직장 연금이 없는 근로자를 연방 매칭 지원이 있는 이동 가능한 은퇴 계좌에 자동 가입시킵니다.",
+    "approvalIssues": [
+      "소규모 고용주가 서류 부담 우려",
+      "매칭 비용 누적"
+    ]
+  },
+  "cb-tip-tax": {
+    "title": "팁 비과세법",
+    "summary": "서비스업 종사자의 팁을 연방 소득세에서 면제합니다.",
+    "approvalIssues": [
+      "경제학자들이 소득 이름 바꾸기 경고",
+      "세수 감소"
+    ]
+  },
+  "cb-carried-interest": {
+    "title": "성과 보수 과세 허점 차단법",
+    "summary": "사모펀드 수익에 일반 소득으로 과세합니다.",
+    "approvalIssues": [
+      "월가 후원자 반발",
+      "펀드 운용사의 강한 로비"
+    ]
+  },
+  "cb-estate-repeal": {
+    "title": "가족 농장 및 상속세 폐지법",
+    "summary": "상속 재산에 부과되는 연방 상속세를 폐지합니다.",
+    "approvalIssues": [
+      "부자 특혜로 낙인",
+      "적자 우려"
+    ]
+  },
+  "cb-paygo": {
+    "title": "재원 마련 원칙 복원법",
+    "summary": "새로운 지출과 감세에 전액 재원 마련을 요구합니다.",
+    "approvalIssues": [
+      "새 정책에서 스스로 손을 묶음",
+      "진보 진영이 긴축 우려"
+    ]
+  },
+  "cb-irs-modern": {
+    "title": "국세청 현대화 및 공정 집행법",
+    "summary": "수십 년 된 국세청 시스템을 개선하고 고소득 탈세자를 겨냥합니다.",
+    "approvalIssues": [
+      "‘세무 조사관 군단’ 공격 광고",
+      "프라이버시 우려"
+    ]
+  },
+  "cb-first-home": {
+    "title": "생애 최초 주택 구입자 공제법",
+    "summary": "생애 최초 주택 구입자에게 1만 5,000달러의 계약금 세액공제를 제공합니다.",
+    "approvalIssues": [
+      "주택 가격을 더 끌어올릴 수 있음",
+      "비용"
+    ]
+  },
+  "cb-corp-rate": {
+    "title": "경쟁력 있는 법인세율법",
+    "summary": "법인세율을 21%에서 15%로 인하합니다.",
+    "approvalIssues": [
+      "기업 특혜로 비침",
+      "적자 증가"
+    ]
+  },
+  "cb-gas-holiday": {
+    "title": "연방 휘발유세 유예법",
+    "summary": "갤런당 18.4센트의 연방 휘발유세를 6개월간 중단합니다.",
+    "approvalIssues": [
+      "고속도로 신탁 기금 고갈",
+      "절감액이 운전자에게 돌아가지 않을 수 있음"
+    ]
+  },
+  "cb-tax-haven": {
+    "title": "해외 조세 피난처 단속법",
+    "summary": "해외 이익의 과세 이연과 유령 회사의 비밀주의를 끝냅니다.",
+    "approvalIssues": [
+      "다국적 기업이 이전 위협"
+    ]
+  },
+  "cb-grocery": {
+    "title": "식료품 가격 안정법",
+    "summary": "독립 육류 가공업체를 지원하고 식품 유통의 독과점을 단속합니다.",
+    "approvalIssues": [
+      "농업 기업 로비 반대"
+    ]
+  },
+  "cb-missile-def": {
+    "title": "본토 미사일 방어법",
+    "summary": "미국 본토 상공에 다층 미사일 방어망을 구축합니다.",
+    "approvalIssues": [
+      "비용 초과",
+      "군비 경쟁 우려"
+    ]
+  },
+  "cb-pacific-deter": {
+    "title": "태평양 억지 구상법",
+    "summary": "탄약을 사전 배치하고 태평양 동맹국과의 합동 훈련을 확대합니다.",
+    "approvalIssues": [
+      "베이징이 확전 경고"
+    ]
+  },
+  "cb-military-pay": {
+    "title": "군인 급여 및 주거법",
+    "summary": "군인의 급여를 5% 올리고 기지 내 숙소를 보수합니다.",
+    "approvalIssues": [
+      "막대한 비용"
+    ]
+  },
+  "cb-fentanyl": {
+    "title": "펜타닐 밀매 차단법",
+    "summary": "모든 입국 지점에 검색 장비를 설치하고 밀매자에 대한 처벌을 강화합니다.",
+    "approvalIssues": [
+      "멕시코가 일방적 방식에 반발"
+    ]
+  },
+  "cb-space": {
+    "title": "우주 영역 안보법",
+    "summary": "위성을 보호하고 신속 발사 능력에 예산을 투입합니다.",
+    "approvalIssues": [
+      "우주 군사화라는 비판"
+    ]
+  },
+  "cb-fisa": {
+    "title": "감시 감독 및 재승인법",
+    "summary": "미국인에 대해서는 영장을 요건으로 해외 정보 수집을 연장합니다.",
+    "approvalIssues": [
+      "좌우 양측의 시민 자유 옹호론자"
+    ]
+  },
+  "cb-allied-aid": {
+    "title": "동맹국 안보 지원법",
+    "summary": "어려움에 처한 민주주의 파트너에 다년간의 군사 지원을 제공합니다.",
+    "approvalIssues": [
+      "‘미국 우선’ 진영 반대",
+      "비용"
+    ]
+  },
+  "cb-guard": {
+    "title": "주방위군 대비 태세법",
+    "summary": "재난과 전시 동원에 대비해 주방위군 장비를 현대화합니다.",
+    "approvalIssues": [
+      "주지사들이 더 큰 발언권 요구"
+    ]
+  },
+  "cb-drones": {
+    "title": "드론 대응 방어법",
+    "summary": "공항, 경기장, 기지 주변에서 드론 탐지와 무력화를 허용합니다.",
+    "approvalIssues": [
+      "프라이버시와 연방항공청과의 관할권 다툼"
+    ]
+  },
+  "cb-biodefense": {
+    "title": "생물 방어 및 팬데믹 대비법",
+    "summary": "백신을 비축하고 신속 대응 생물학 연구소를 구축합니다.",
+    "approvalIssues": [
+      "팬데믹 피로감"
+    ]
+  },
+  "cb-procurement": {
+    "title": "국방 조달 개혁법",
+    "summary": "주요 무기 사업에 고정 가격 계약과 감사를 도입합니다.",
+    "approvalIssues": [
+      "방산업체가 약화시키려 로비"
+    ]
+  },
+  "cb-north-trade": {
+    "title": "북미 무역 현대화법",
+    "summary": "자동차, 유제품, 디지털 무역에 관한 북미 무역 규칙을 개정합니다.",
+    "approvalIssues": [
+      "낙농업자와 자동차 노동자 경계"
+    ]
+  },
+  "cb-outbound": {
+    "title": "해외 투자 안보법",
+    "summary": "중국 군사 기술에 대한 미국 투자를 심사합니다.",
+    "approvalIssues": [
+      "월가가 수익 감소 경고"
+    ]
+  },
+  "cb-junk-fees": {
+    "title": "부당 수수료 방지법",
+    "summary": "티켓, 호텔, 은행 거래의 숨은 수수료를 금지합니다.",
+    "approvalIssues": [
+      "업계는 가격이 옮겨갈 뿐이라고 주장"
+    ]
+  },
+  "cb-noncompete": {
+    "title": "노동자 자유 경업 금지 제한법",
+    "summary": "시급 노동자와 중간 소득 노동자의 경업 금지 조항 대부분을 금지합니다.",
+    "approvalIssues": [
+      "고용주가 인재 빼가기 우려"
+    ]
+  },
+  "cb-de-minimis": {
+    "title": "소액 면세 허점 차단법",
+    "summary": "저가 전자상거래 소포의 무관세 반입을 끝냅니다.",
+    "approvalIssues": [
+      "온라인 쇼핑객 부담 증가"
+    ]
+  },
+  "cb-community-lend": {
+    "title": "지역 대출 확대법",
+    "summary": "농촌과 지원이 부족한 지역의 중소기업 대출을 확대합니다.",
+    "approvalIssues": [
+      "부실 위험"
+    ]
+  },
+  "cb-licensing": {
+    "title": "직업 면허 자유법",
+    "summary": "주 경계를 넘어 직업 면허를 상호 인정합니다.",
+    "approvalIssues": [
+      "직업 면허 위원회 저항"
+    ]
+  },
+  "cb-anti-dumping": {
+    "title": "무역 집행 및 반덤핑법",
+    "summary": "덤핑된 철강, 태양광 패널, 전기차에 대한 제재를 앞당깁니다.",
+    "approvalIssues": [
+      "보복 위험"
+    ]
+  },
+  "cb-africa-trade": {
+    "title": "아프리카 성장 동반자 관계법",
+    "summary": "아프리카 파트너와의 무관세 접근과 투자 협정을 갱신합니다.",
+    "approvalIssues": [
+      "섬유 업계 로비 반대"
+    ]
+  },
+  "cb-shipping": {
+    "title": "해운 경쟁법",
+    "summary": "해운사의 가격 담합을 단속하고 항만 개선을 앞당깁니다.",
+    "approvalIssues": [
+      "항만 노동자가 자동화 우려"
+    ]
+  },
+  "cb-digital-assets": {
+    "title": "디지털 자산 시장 명확화법",
+    "summary": "암호화폐 거래소와 스테이블코인에 명확한 규칙을 마련합니다.",
+    "approvalIssues": [
+      "소비자 옹호 단체가 사기 경고"
+    ]
+  },
+  "cb-ransomware": {
+    "title": "랜섬웨어 대응법",
+    "summary": "침해 신고를 의무화하고 병원과 학교를 위한 연방 대응팀을 둡니다.",
+    "approvalIssues": [
+      "신고 부담"
+    ]
+  },
+  "cb-adversary-apps": {
+    "title": "적대국 앱 규제법",
+    "summary": "적대적 정부가 통제하는 앱의 매각을 강제합니다.",
+    "approvalIssues": [
+      "젊은 이용자 격분",
+      "표현의 자유 관련 소송"
+    ]
+  },
+  "cb-telehealth": {
+    "title": "원격 의료 접근법",
+    "summary": "메디케어의 원격 의료 보장을 영구화합니다.",
+    "approvalIssues": [
+      "부정 청구 우려"
+    ]
+  },
+  "cb-stem-visa": {
+    "title": "이공계 인재 비자법",
+    "summary": "과학 및 공학 분야 고급 학위 취득자에게 영주권을 줍니다.",
+    "approvalIssues": [
+      "이민 강경파 반대"
+    ]
+  },
+  "cb-automation": {
+    "title": "자동화 노동자 전환법",
+    "summary": "자동화로 일자리를 잃은 노동자에게 재교육 계좌와 임금 보험을 제공합니다.",
+    "approvalIssues": [
+      "비용",
+      "재교육 효과에 대한 의문"
+    ]
+  },
+  "cb-election-sec": {
+    "title": "선거 인프라 안보법",
+    "summary": "주 투표 시스템에 종이 기록과 사이버 감사를 도입합니다.",
+    "approvalIssues": [
+      "주들이 권한 고수"
+    ]
+  },
+  "cb-open-internet": {
+    "title": "열린 인터넷법",
+    "summary": "초고속 인터넷 사업자에 대한 망 중립성 규칙을 되살립니다.",
+    "approvalIssues": [
+      "통신 업계 로비 반대"
+    ]
+  },
+  "cb-fed-it": {
+    "title": "연방 IT 현대화법",
+    "summary": "낡은 연방 시스템을 교체하고 서비스를 온라인으로 옮깁니다.",
+    "approvalIssues": [
+      "과거 IT 사업의 예산 초과"
+    ]
+  },
+  "cb-export-control": {
+    "title": "첨단 기술 수출 통제법",
+    "summary": "경쟁국으로의 첨단 반도체와 장비 수출을 강화합니다.",
+    "approvalIssues": [
+      "반도체 기업 매출 감소"
+    ]
+  },
+  "cb-science": {
+    "title": "국가 과학 문샷법",
+    "summary": "국립과학재단과 국립 연구소의 기초 연구 예산을 두 배로 늘립니다.",
+    "approvalIssues": [
+      "성과까지 오랜 시간 소요"
+    ]
+  },
+  "cb-deepfakes": {
+    "title": "합성 미디어 표시법",
+    "summary": "디지털로 조작된 정치 광고에 표시를 의무화하고 동의 없는 조작물을 금지합니다.",
+    "approvalIssues": [
+      "표현의 자유 관련 소송"
+    ]
+  },
+  "cb-paid-leave": {
+    "title": "유급 가족 휴가법",
+    "summary": "12주의 유급 가족 및 의료 휴가를 제공합니다.",
+    "approvalIssues": [
+      "인건비 부담",
+      "중소기업 우려"
+    ]
+  },
+  "cb-childcare": {
+    "title": "부담 없는 보육법",
+    "summary": "일하는 가정의 보육비를 소득의 7%로 제한합니다.",
+    "approvalIssues": [
+      "비용",
+      "보육 시설 부족"
+    ]
+  },
+  "cb-drug-negotiate": {
+    "title": "메디케어 약가 협상 확대법",
+    "summary": "메디케어가 매년 50개 의약품의 가격을 추가로 협상할 수 있게 합니다.",
+    "approvalIssues": [
+      "제약 업계가 신약 감소 경고"
+    ]
+  },
+  "cb-mental-health": {
+    "title": "정신 건강 동등 보장 및 접근법",
+    "summary": "위기 상담 전화에 예산을 투입하고 정신 건강 진료의 보험 동등 보장을 집행합니다.",
+    "approvalIssues": [
+      "보험사가 의무화에 반대"
+    ]
+  },
+  "cb-vote-access": {
+    "title": "선거 공정성 및 접근법",
+    "summary": "전국 유권자 신분증과 자동 등록, 사전 투표를 함께 도입합니다.",
+    "approvalIssues": [
+      "양쪽 지지층이 각각 절반을 불신"
+    ]
+  },
+  "cb-religious-liberty": {
+    "title": "종교의 자유 보호법",
+    "summary": "신앙 단체와 예배 장소에 대한 보호를 강화합니다.",
+    "approvalIssues": [
+      "시민권 단체가 예외 조항 경고"
+    ]
+  },
+  "cb-addiction": {
+    "title": "중독 치료 접근법",
+    "summary": "중독 치료와 회복을 위한 주거를 확대합니다.",
+    "approvalIssues": [
+      "비용"
+    ]
+  },
+  "cb-college": {
+    "title": "대학 학비 부담 완화법",
+    "summary": "커뮤니티 칼리지 등록금을 없애고 펠 장학금을 두 배로 늘립니다.",
+    "approvalIssues": [
+      "비용",
+      "기존 학자금 대출에는 효과 없음"
+    ]
+  },
+  "cb-legal-immigration": {
+    "title": "합법 이민 현대화법",
+    "summary": "비자 적체를 해소하고 계절 노동자 비자를 추가합니다.",
+    "approvalIssues": [
+      "이민 제한론자 반대"
+    ]
+  },
+  "cb-stock-ban": {
+    "title": "연방의회 주식 거래 금지법",
+    "summary": "연방의회 의원과 그 배우자의 개별 주식 거래를 금지합니다.",
+    "approvalIssues": [
+      "지도부가 조용히 지연"
+    ]
+  },
+  "cb-rural-hospitals": {
+    "title": "농촌 병원 지원법",
+    "summary": "농촌 병원과 분만실을 유지하기 위한 긴급 예산을 투입합니다.",
+    "approvalIssues": [
+      "구제 금융이라는 비판"
+    ]
+  },
+  "cb-ev-charging": {
+    "title": "전국 전기차 충전망법",
+    "summary": "주간 고속도로를 따라 공공 충전기 50만 기를 설치합니다.",
+    "approvalIssues": [
+      "농촌 운전자에게는 혜택이 적음"
+    ]
+  },
+  "cb-lng": {
+    "title": "LNG 수출 확대법",
+    "summary": "새로운 천연가스 수출 터미널을 승인합니다.",
+    "approvalIssues": [
+      "기후 단체와 일부 제조업체 반대"
+    ]
+  },
+  "cb-air-traffic": {
+    "title": "항공 교통 관제 현대화법",
+    "summary": "1980년대 레이더를 위성 기반 항공 교통 관제로 교체합니다.",
+    "approvalIssues": [
+      "과거의 지연"
+    ]
+  },
+  "cb-wildfire": {
+    "title": "산불 대응력 강화법",
+    "summary": "숲 솎아베기, 소방관 처우 개선, 주택 방화 지원금을 추진합니다.",
+    "approvalIssues": [
+      "벌목을 둘러싼 갈등"
+    ]
+  },
+  "cb-transmission": {
+    "title": "주간 송전법",
+    "summary": "고압 송전선 부지 선정에 연방 권한을 부여합니다.",
+    "approvalIssues": [
+      "토지 소유자와 주 반발"
+    ]
+  },
+  "cb-ports": {
+    "title": "항만 및 공급망법",
+    "summary": "주요 항만의 준설, 자동화, 철도 연결을 추진합니다.",
+    "approvalIssues": [
+      "노사 분쟁"
+    ]
+  },
+  "cb-coastal": {
+    "title": "해안 홍수 방어법",
+    "summary": "방조제, 습지, 홍수 보험 개혁을 추진합니다.",
+    "approvalIssues": [
+      "내륙 주들이 비용 부담에 난색"
+    ]
+  },
+  "cb-spr": {
+    "title": "전략 비축유 재충전법",
+    "summary": "비상용 석유 비축분을 최대 용량까지 채웁니다.",
+    "approvalIssues": [
+      "단기적으로 가격 상승"
+    ]
+  },
+  "cb-geothermal": {
+    "title": "지열 및 수력 발전법",
+    "summary": "지열정 인허가를 앞당기고 댐을 개선합니다.",
+    "approvalIssues": [
+      "관심도 낮음"
+    ]
+  },
+  "cb-highway-fund": {
+    "title": "고속도로 신탁 기금 안정법",
+    "summary": "전기차 도로 이용료를 도입하고 휘발유세를 물가에 연동합니다.",
+    "approvalIssues": [
+      "증세로 불림"
+    ]
+  },
+  "cb-energy-towns": {
+    "title": "에너지 지역 전환법",
+    "summary": "석탄과 석유 지역에 연금, 재교육, 새 공장을 제공합니다.",
+    "approvalIssues": [
+      "구제 금융으로 비침"
+    ]
+  },
+  "cx-taiwan-resilience": {
+    "title": "대만 회복력법",
+    "summary": "대만의 자위력을 위한 무기 판매와 훈련을 앞당깁니다.",
+    "approvalIssues": [
+      "베이징이 레드라인이라고 주장",
+      "해협 긴장 고조"
+    ]
+  },
+  "cx-nato-burden": {
+    "title": "NATO 부담 분담법",
+    "summary": "동맹국이 GDP의 3%를 국방에 쓰는 것을 유럽 주둔 미군 규모의 조건으로 삼습니다.",
+    "approvalIssues": [
+      "동맹국은 갈취라고 비판",
+      "모스크바가 약점으로 볼 수 있음"
+    ]
+  },
+  "cx-ukraine-aid": {
+    "title": "유럽 안보 지원 패키지",
+    "summary": "최전선 유럽 파트너를 위한 다년간의 지원 및 훈련 패키지입니다.",
+    "approvalIssues": [
+      "비용이 큼",
+      "포퓰리스트는 국내 지출 요구"
+    ]
+  },
+  "cx-shipbuilding": {
+    "title": "해군 함정 건조 확대법",
+    "summary": "신형 군함 20척에 예산을 투입하고 조선소 두 곳을 재가동합니다.",
+    "approvalIssues": [
+      "장기 비용이 막대함",
+      "조선소 능력 한계"
+    ]
+  },
+  "cx-hypersonic": {
+    "title": "극초음속 방어 구상",
+    "summary": "극초음속 미사일을 추적하는 우주 기반 감시망을 구축합니다.",
+    "approvalIssues": [
+      "검증되지 않은 기술",
+      "군비 경쟁 우려"
+    ]
+  },
+  "cx-war-powers": {
+    "title": "전쟁 권한 개혁법",
+    "summary": "30일을 넘는 모든 파병에 연방의회의 승인을 요구합니다.",
+    "approvalIssues": [
+      "위기 시 선택지를 제한",
+      "매파는 항복이라고 비판"
+    ]
+  },
+  "cx-draft-reg": {
+    "title": "징병 등록 현대화법",
+    "summary": "징병 등록에 여성을 포함하고 동원 계획을 개정합니다.",
+    "approvalIssues": [
+      "젊은 유권자에게 인기 없음",
+      "문화 전쟁 갈등 유발"
+    ]
+  },
+  "cx-arctic-fleet": {
+    "title": "북극 안보법",
+    "summary": "대형 쇄빙선 3척과 북부 사령부에 예산을 투입합니다.",
+    "approvalIssues": [
+      "선박 건조에 10년 소요"
+    ]
+  },
+  "cx-missile-shield": {
+    "title": "본토 미사일 방어망법",
+    "summary": "미국 본토에 대한 미사일 공격에 대비한 다층 방어를 구축합니다.",
+    "approvalIssues": [
+      "막대한 비용",
+      "경쟁국은 불안정을 초래한다고 비판"
+    ]
+  },
+  "cx-base-housing": {
+    "title": "군인 가족 우선법",
+    "summary": "기지 내 숙소를 보수하고 초급 사병의 급여를 올립니다.",
+    "approvalIssues": [
+      "국방 예산 증가"
+    ]
+  },
+  "cx-north-korea": {
+    "title": "북한 최대 압박법",
+    "summary": "북한 자금을 옮기는 은행에 2차 제재를 부과합니다.",
+    "approvalIssues": [
+      "평양이 미사일 시험으로 대응할 수 있음",
+      "중국과의 관계 악화"
+    ]
+  },
+  "cx-gulf-defense": {
+    "title": "걸프 해상 방위 협정",
+    "summary": "걸프 파트너와 함께 유조선 상시 호위에 참여합니다.",
+    "approvalIssues": [
+      "미 함정을 수년간 묶어 둠",
+      "지역 경쟁 관계에 휘말림"
+    ]
+  },
+  "cx-reserve-readiness": {
+    "title": "주방위군 및 예비군 대비 태세법",
+    "summary": "주방위군 장비를 현대화하고 동원 기간 민간 일자리를 보호합니다.",
+    "approvalIssues": [
+      "주지사들이 더 큰 통제권 요구"
+    ]
+  },
+  "cx-arms-control": {
+    "title": "새로운 전략 무기 회담법",
+    "summary": "새로운 핵무기 조약 협상을 승인하고 검증에 예산을 투입합니다.",
+    "approvalIssues": [
+      "매파는 경쟁국이 속인다고 주장",
+      "이후 상원 67표 필요"
+    ]
+  },
+  "cx-child-credit": {
+    "title": "자녀 세액공제 확대",
+    "summary": "자녀 세액공제를 3,000달러로 올리고 전액 환급 가능하게 합니다.",
+    "approvalIssues": [
+      "연 900억 달러",
+      "비판 측은 근로 의욕 저하 우려"
+    ]
+  },
+  "cx-flat-tax": {
+    "title": "단순 단일세율법",
+    "summary": "소득세 구간을 19% 단일 세율로 대체합니다.",
+    "approvalIssues": [
+      "세수에 큰 구멍",
+      "부유층에 대한 선물로 비침"
+    ]
+  },
+  "cx-billionaire-tax": {
+    "title": "억만장자 최저세",
+    "summary": "자산 1억 달러가 넘는 가구에 미실현 이익을 포함해 25%의 최저세를 부과합니다.",
+    "approvalIssues": [
+      "소송 가능성",
+      "자본 유출 우려"
+    ]
+  },
+  "cx-housing-credit": {
+    "title": "첫 주택 세액공제",
+    "summary": "물가가 비싼 지역의 생애 최초 주택 구입자에게 1만 5,000달러의 세액공제를 제공합니다.",
+    "approvalIssues": [
+      "가격을 끌어올릴 수 있음",
+      "비용이 큼"
+    ]
+  },
+  "cx-irs-modern": {
+    "title": "국세청 현대화법",
+    "summary": "새 시스템과 고소득 탈세 조사에 예산을 투입합니다.",
+    "approvalIssues": [
+      "인기 없는 기관",
+      "반대 측이 월권 경고"
+    ]
+  },
+  "cx-paygo": {
+    "title": "법정 재원 마련법",
+    "summary": "새로운 지출과 감세에 재원 마련을 요구합니다.",
+    "approvalIssues": [
+      "스스로 손을 묶음",
+      "예외 조항이 복잡해짐"
+    ]
+  },
+  "cx-overtime": {
+    "title": "초과 근무 수당법",
+    "summary": "초과 근무 수당 대상 급여 기준을 6만 달러로 올립니다.",
+    "approvalIssues": [
+      "중소기업 반발"
+    ]
+  },
+  "cx-tariff-rebate": {
+    "title": "관세 배당법",
+    "summary": "관세 수입을 매년 수표로 가구에 돌려줍니다.",
+    "approvalIssues": [
+      "관세를 고착화",
+      "경제학자 회의적"
+    ]
+  },
+  "cx-estate-tax": {
+    "title": "상속세 폐지",
+    "summary": "연방 상속세를 영구적으로 폐지합니다.",
+    "approvalIssues": [
+      "상속인 특혜로 비침",
+      "세수 감소"
+    ]
+  },
+  "cx-sbiz-capital": {
+    "title": "메인 스트리트 대출법",
+    "summary": "중소기업청 대출 보증과 지역 대출 기관을 확대합니다.",
+    "approvalIssues": [
+      "납세자가 지는 부실 위험"
+    ]
+  },
+  "cx-fed-transparency": {
+    "title": "연방준비제도 투명성법",
+    "summary": "연방준비제도의 통화 정책에 대한 전면 감사를 명령합니다.",
+    "approvalIssues": [
+      "시장이 정치적 개입 우려"
+    ]
+  },
+  "cx-paid-leave": {
+    "title": "전국 유급 가족 휴가법",
+    "summary": "소액의 급여세로 재원을 마련하는 12주간의 부분 유급 휴가를 제공합니다.",
+    "approvalIssues": [
+      "새로운 급여세",
+      "중소기업 부담"
+    ]
+  },
+  "cx-police-train": {
+    "title": "경찰 훈련 및 책임법",
+    "summary": "갈등 완화 훈련과 전국 비위 등록부에 예산을 투입합니다.",
+    "approvalIssues": [
+      "경찰 노조가 일부에 반대"
+    ]
+  },
+  "cx-school-choice": {
+    "title": "교육 자유 장학금",
+    "summary": "사립학교와 차터 스쿨 등록금에 쓸 수 있는 세액공제 장학금을 제공합니다.",
+    "approvalIssues": [
+      "교사 노조 반대",
+      "공립학교 재원을 빼앗는다는 비판"
+    ]
+  },
+  "cx-voting-access": {
+    "title": "선거 보안 및 접근법",
+    "summary": "종이 투표 기록, 사전 투표 최소 기준, 유권자 신분증 선택지를 마련합니다.",
+    "approvalIssues": [
+      "당파 싸움",
+      "주들이 의무화에 저항"
+    ]
+  },
+  "cx-opioid": {
+    "title": "펜타닐 위기 대응법",
+    "summary": "치료 예산과 펜타닐 원료 물질에 대한 국경 검색을 함께 추진합니다.",
+    "approvalIssues": [
+      "멕시코와 중국에 대한 압박"
+    ]
+  },
+  "cx-gun-checks": {
+    "title": "전면 신원 조회법",
+    "summary": "개인 간 거래를 포함한 모든 총기 판매에 신원 조회를 의무화합니다.",
+    "approvalIssues": [
+      "총기 권리 단체 결집"
+    ]
+  },
+  "cx-immig-reform": {
+    "title": "포괄적 이민 개혁",
+    "summary": "국경 예산과 합법적 지위 취득 경로, 취업 비자 확대를 함께 추진합니다.",
+    "approvalIssues": [
+      "양당 모두 분열"
+    ]
+  },
+  "cx-border-wall": {
+    "title": "국경 안보 강화법",
+    "summary": "남부 국경의 장벽, 단속 인력, 망명 판사에 예산을 투입합니다.",
+    "approvalIssues": [
+      "비용이 큼",
+      "멕시코와의 관계 악화"
+    ]
+  },
+  "cx-mental-health": {
+    "title": "988 정신 건강 확대",
+    "summary": "988 위기 상담 전화와 모든 주의 이동식 위기 대응팀에 예산을 투입합니다.",
+    "approvalIssues": [
+      "인력 부족"
+    ]
+  },
+  "cx-rural-hospitals": {
+    "title": "농촌 병원 지원법",
+    "summary": "농촌 병원과 분만실을 유지하기 위한 긴급 예산을 투입합니다.",
+    "approvalIssues": [
+      "부실 병원을 연명시킨다는 비판"
+    ]
+  },
+  "cx-term-limits": {
+    "title": "연방의회 임기 제한 수정 조항",
+    "summary": "하원과 상원 임기를 제한하는 헌법 수정안을 제안합니다.",
+    "approvalIssues": [
+      "연방의회가 강하게 반발",
+      "38개 주 승인 필요"
+    ]
+  },
+  "cx-chip-controls": {
+    "title": "첨단 반도체 수출 통제법",
+    "summary": "경쟁국으로의 최첨단 반도체와 반도체 제조 장비 수출을 강화합니다.",
+    "approvalIssues": [
+      "반도체 기업 매출 감소",
+      "베이징 보복"
+    ]
+  },
+  "cx-quantum": {
+    "title": "국가 양자 구상법",
+    "summary": "양자 컴퓨팅 연구소와 정부 기관용 양자 내성 암호화에 예산을 투입합니다.",
+    "approvalIssues": [
+      "성과는 몇 년 뒤"
+    ]
+  },
+  "cx-app-age": {
+    "title": "앱 연령 확인법",
+    "summary": "앱 스토어에 연령 확인과 미성년자에 대한 부모 동의 취득을 의무화합니다.",
+    "approvalIssues": [
+      "프라이버시 단체 반대",
+      "기술 기업 저항"
+    ]
+  },
+  "cx-telecom-ban": {
+    "title": "안전한 통신망 장비 교체법",
+    "summary": "농촌 통신사에 신뢰할 수 없는 통신 장비 제거 비용을 지원합니다.",
+    "approvalIssues": [
+      "교체 기간 중 농촌 통신 공백"
+    ]
+  },
+  "cx-satellite": {
+    "title": "우주군 회복력법",
+    "summary": "무력화하기 어려운 분산형 위성망에 예산을 투입합니다.",
+    "approvalIssues": [
+      "우주 쓰레기 우려"
+    ]
+  },
+  "cx-ransomware": {
+    "title": "랜섬웨어 방어법",
+    "summary": "침해 신고를 의무화하고 병원과 지방 정부에 지원금을 줍니다.",
+    "approvalIssues": [
+      "소규모 업체의 신고 부담"
+    ]
+  },
+  "cx-broadband-afford": {
+    "title": "부담 없는 인터넷 지원 연장",
+    "summary": "저소득 2,300만 가구를 위한 초고속 인터넷 할인을 연장합니다.",
+    "approvalIssues": [
+      "반복되는 비용"
+    ]
+  },
+  "cx-data-centers": {
+    "title": "데이터 센터 전력법",
+    "summary": "자체 전력을 확보하는 데이터 센터의 인허가를 앞당깁니다.",
+    "approvalIssues": [
+      "전기 요금 상승 가능성",
+      "물 사용"
+    ]
+  },
+  "cx-deepfakes": {
+    "title": "딥페이크 선거 보호법",
+    "summary": "선거를 앞두고 후보에 관한 기만적인 합성 미디어를 금지합니다.",
+    "approvalIssues": [
+      "수정헌법 제1조 관련 소송"
+    ]
+  },
+  "cx-usmca-review": {
+    "title": "북미 무역 협정 갱신",
+    "summary": "북미 무역 협정을 갱신하고 현대화합니다.",
+    "approvalIssues": [
+      "노동조합이 더 강한 규칙 요구"
+    ]
+  },
+  "cx-india-trade": {
+    "title": "미국-인도 무역 동반자 관계",
+    "summary": "관세를 낮추고 인도와 공급망을 구축합니다.",
+    "approvalIssues": [
+      "농업 로비 우려"
+    ]
+  },
+  "cx-reshoring": {
+    "title": "리쇼어링 세액공제",
+    "summary": "경쟁국에서 공장을 국내로 옮기는 기업에 세액공제를 제공합니다.",
+    "approvalIssues": [
+      "비용이 큼",
+      "검증이 어려움"
+    ]
+  },
+  "cx-ports": {
+    "title": "항만 현대화 및 해운법",
+    "summary": "주요 항만을 자동화하고 확장해 운송 병목을 해소합니다.",
+    "approvalIssues": [
+      "항만 노동자가 일자리 감소 우려"
+    ]
+  },
+  "cx-antitrust-tech": {
+    "title": "디지털 시장 경쟁법",
+    "summary": "앱 스토어의 자사 서비스 우대를 금지하고 대형 플랫폼에 개방을 요구합니다.",
+    "approvalIssues": [
+      "거대 기술 기업 반대"
+    ]
+  },
+  "cx-crypto": {
+    "title": "디지털 자산 시장 구조법",
+    "summary": "암호화폐 거래소와 스테이블코인에 명확한 규칙을 마련합니다.",
+    "approvalIssues": [
+      "소비자 단체는 너무 느슨하다고 비판"
+    ]
+  },
+  "cx-steel": {
+    "title": "전략 철강 및 알루미늄법",
+    "summary": "미국 제철소를 보호하기 위해 수입 할당과 관세를 부과합니다.",
+    "approvalIssues": [
+      "동맹국 보복",
+      "가격 상승"
+    ]
+  },
+  "cx-africa-trade": {
+    "title": "아프리카 성장 및 기회법 연장",
+    "summary": "아프리카 수출품에 대한 무관세 접근을 연장하고 투자를 지원합니다.",
+    "approvalIssues": [
+      "섬유 업계 로비 반대"
+    ]
+  },
+  "cx-nuclear-smr": {
+    "title": "첨단 원자력 배치법",
+    "summary": "소형 모듈 원자로 인허가를 앞당기고 첫 10기를 지원합니다.",
+    "approvalIssues": [
+      "폐기물 저장 문제 미해결"
+    ]
+  },
+  "cx-grid": {
+    "title": "국가 전력망 신뢰성법",
+    "summary": "송전선에 예산을 투입하고 폭풍과 해커로부터 전력망을 보호합니다.",
+    "approvalIssues": [
+      "토지 소유자가 새 송전선에 반대"
+    ]
+  },
+  "cx-geothermal": {
+    "title": "차세대 지열법",
+    "summary": "연방 토지를 임대하고 심부 지열 발전소 시추를 지원합니다.",
+    "approvalIssues": [
+      "시추 위험",
+      "확대 속도 느림"
+    ]
+  },
+  "cx-water": {
+    "title": "깨끗한 수도관법",
+    "summary": "10년 안에 모든 납 급수관을 교체합니다.",
+    "approvalIssues": [
+      "비용이 큼",
+      "시공 업체 부족"
+    ]
+  },
+  "cx-rail": {
+    "title": "고속철도 노선법",
+    "summary": "고속철도 노선 3곳에 예산을 투입합니다.",
+    "approvalIssues": [
+      "비용 초과",
+      "농촌 유권자에게는 혜택이 적음"
+    ]
+  },
+  "cx-hydro-dams": {
+    "title": "수력 발전 현대화법",
+    "summary": "노후 댐을 새 터빈과 어도로 개선합니다.",
+    "approvalIssues": [
+      "환경 검토에 수년 소요"
+    ]
+  },
+  "cx-gas-tax-holiday": {
+    "title": "휘발유세 유예",
+    "summary": "연방 휘발유세를 1년간 중단합니다.",
+    "approvalIssues": [
+      "고속도로 기금 고갈",
+      "절감액이 운전자에게 돌아가지 않을 수 있음"
+    ]
+  }
+}

@@ -1,1 +1,8 @@
-{}
+{
+  "category.economy": "경제 및 세금",
+  "category.security": "안보 및 국방",
+  "category.business": "기업 및 무역",
+  "category.technology": "기술 및 사이버",
+  "category.society": "사회 및 권리",
+  "category.energy": "에너지 및 인프라"
+}

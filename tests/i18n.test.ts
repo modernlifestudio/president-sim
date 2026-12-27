@@ -211,7 +211,7 @@ import deCatalog from '../src/i18n/locales/de/content/catalog.json';
 
 type AnyRec = Record<string, any>;
 const ENG = Engine as unknown as { BILLS3: AnyRec[]; ORDERS3: AnyRec[]; ACHIEVEMENTS: AnyRec[]; CATEGORY_LABEL: Record<string, string> };
-const AI_WORDS = /\bAI\b|\bKI\b|artificial intelligence|künstliche intelligenz|chatbot/i;
+const AI_WORDS = /\bAI\b|\bKI\b|artificial intelligence|künstliche intelligenz|chatbot|人工知能|인공지능/i;
 const FAITH = /catholic|prayer life|pontifex|gospel|housekeeping/i;
 const tokensOf = (s: string) => [...s.matchAll(/\{\{\s*([A-Za-z0-9_]+)\s*\}\}/g)].map((m) => m[0]).sort().join('|');
 
@@ -294,9 +294,9 @@ describe('i18n: German core content overlays', () => {
   it('English and untranslated locales fall back to the English source objects', () => {
     const b = ENG.BILLS3[0];
     expect(localizedBill(b as any, 'en')).toBe(b);
-    expect(localizedBill(b as any, 'ja')).toBe(b);
-    expect(localizedOrder(ENG.ORDERS3[0] as any, 'ko')).toBe(ENG.ORDERS3[0]);
-    expect(localizedAchievement(ENG.ACHIEVEMENTS[0] as any, 'ja')).toBe(ENG.ACHIEVEMENTS[0]);
+    expect(localizedBill({ ...b, id: 'not-in-any-overlay' } as any, 'ja')).toMatchObject({ id: 'not-in-any-overlay' });
+    expect(localizedOrder({ ...ENG.ORDERS3[0], id: 'not-in-any-overlay' } as any, 'ko')).toMatchObject({ id: 'not-in-any-overlay', title: ENG.ORDERS3[0].title });
+    expect(localizedAchievement({ ...ENG.ACHIEVEMENTS[0], id: 'not-in-any-overlay' } as any, 'ja')).toMatchObject({ title: ENG.ACHIEVEMENTS[0].title });
   });
 
   it('saved bills and orders resolve display titles by catalog id, others keep their stored title', () => {
@@ -315,5 +315,71 @@ describe('i18n: German core content overlays', () => {
     expect(localizedBill(b as any, 'de')).toBe(localizedBill(b as any, 'de'));
     localizedBill(b as any, 'en');
     expect((localizedBill(b as any, 'de') as AnyRec).title).toBe((deBills as AnyRec)[b.id].title);
+  });
+});
+
+import jaBills from '../src/i18n/locales/ja/content/bills.json';
+import jaOrders from '../src/i18n/locales/ja/content/orders.json';
+import jaAchievements from '../src/i18n/locales/ja/content/achievements.json';
+import jaCatalog from '../src/i18n/locales/ja/content/catalog.json';
+import koBills from '../src/i18n/locales/ko/content/bills.json';
+import koOrders from '../src/i18n/locales/ko/content/orders.json';
+import koAchievements from '../src/i18n/locales/ko/content/achievements.json';
+import koCatalog from '../src/i18n/locales/ko/content/catalog.json';
+
+describe.each([
+  ['ja', jaBills, jaOrders, jaAchievements, jaCatalog],
+  ['ko', koBills, koOrders, koAchievements, koCatalog],
+] as const)('i18n: %s core content overlays', (loc, bills, orders, achievements, catalog) => {
+  const L = loc as 'ja' | 'ko';
+  const B = bills as AnyRec, O = orders as AnyRec, A = achievements as AnyRec, C = catalog as Record<string, string>;
+  checkOverlay(loc + ' bills', ENG.BILLS3, B, ['title', 'summary', 'approvalIssues']);
+  checkOverlay(loc + ' orders', ENG.ORDERS3, O, ['title', 'summary', 'approvalIssues']);
+  checkOverlay(loc + ' achievements', ENG.ACHIEVEMENTS, A, ['title', 'desc']);
+
+  it(loc + ': all 6 policy category labels are translated and non-empty', () => {
+    const cats = Object.entries(ENG.CATEGORY_LABEL);
+    expect(cats.length).toBe(6);
+    for (const [c, label] of cats) {
+      const v = C['category.' + c];
+      expect(typeof v === 'string' && v.trim().length > 0, c).toBe(true);
+      expect(v).not.toBe(label);
+      expect(localizedCategoryLabel(c, label, L)).toBe(v);
+    }
+    expect(JSON.stringify(C)).not.toMatch(AI_WORDS);
+    expect(JSON.stringify(C)).not.toMatch(FAITH);
+  });
+
+  it(loc + ': lookups return translated text and leave ids and logic fields unchanged', () => {
+    for (const b of ENG.BILLS3) {
+      const l = localizedBill(b as any, L) as AnyRec;
+      expect(l.id).toBe(b.id);
+      expect(l.title).toBe(B[b.id].title);
+      expect(l.summary).toBe(B[b.id].summary);
+      expect(l.approvalIssues).toEqual(B[b.id].approvalIssues);
+      expect(l.effects).toEqual(b.effects);
+      expect(l.category).toBe(b.category);
+      expect(l.title).not.toBe(b.title);
+    }
+    for (const o of ENG.ORDERS3) {
+      const l = localizedOrder(o as any, L) as AnyRec;
+      expect(l.title).toBe(O[o.id].title);
+      expect(l.summary).toBe(O[o.id].summary);
+      expect(l.approvalIssues).toEqual(O[o.id].approvalIssues);
+      expect(l.title).not.toBe(o.title);
+    }
+    for (const a of ENG.ACHIEVEMENTS) {
+      const l = localizedAchievement(a as any, L) as AnyRec;
+      expect(l.title).toBe(A[a.id].title);
+      expect(l.desc).toBe(A[a.id].desc);
+    }
+  });
+
+  it(loc + ': saved bills and orders resolve display titles by catalog id', () => {
+    const b = ENG.BILLS3[3];
+    expect(localizedBillTitle({ title: b.title, templateId: b.id }, L)).toBe(B[b.id].title);
+    expect(localizedBillTitle({ title: 'Custom bill' }, L)).toBe('Custom bill');
+    const o = ENG.ORDERS3[2];
+    expect(localizedOrderTitle({ id: o.id, title: o.title }, L)).toBe(O[o.id].title);
   });
 });
