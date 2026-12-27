@@ -1075,8 +1075,8 @@ describe('i18n: Japanese scenario bodies, sc-001 to sc-170', () => {
   it('all 170 scenarios are covered with 100% Japanese bodies and zero fallback to English, and English stays unchanged', () => {
     expect(remaining.length).toBe(0);
     expect(scenarios.filter((s) => !scenarioBodyOverlayIds('ja').includes(s.id))).toEqual([]);
-    // Korean scenario bodies start at Phase 3 step 35 (sc-001 to sc-100 after step 37); the Korean coverage is checked in the Korean block below.
-    expect(scenarioBodyOverlayIds('ko').length).toBe(100);
+    // Korean scenario bodies start at Phase 3 step 35 (sc-001 to sc-130 after step 38); the Korean coverage is checked in the Korean block below.
+    expect(scenarioBodyOverlayIds('ko').length).toBe(130);
     for (const def of scenarios) {
       const loc = localizeScenario(def, 'ja');
       expect(loc.background).toBe(allChunks[def.id].background);
@@ -1123,8 +1123,10 @@ import koGlobalConflicts from '../src/i18n/locales/ko/content/scenarios/global-c
 import koAlliesBetrayal from '../src/i18n/locales/ko/content/scenarios/allies-betrayal.json';
 import koDomesticPolitics from '../src/i18n/locales/ko/content/scenarios/domestic-politics.json';
 import koEconomicCrisis from '../src/i18n/locales/ko/content/scenarios/economic-crisis.json';
+import koTechCyber from '../src/i18n/locales/ko/content/scenarios/tech-cyber.json';
+import koNaturalDisaster from '../src/i18n/locales/ko/content/scenarios/natural-disaster.json';
 
-describe('i18n: Korean scenario bodies, sc-001 to sc-100', () => {
+describe('i18n: Korean scenario bodies, sc-001 to sc-130', () => {
   Engine.ensureScenariosRegistered();
   const scenarios = Engine.getAllScenarios();
   const chunks: Record<string, Record<string, AnyRec>> = {
@@ -1135,8 +1137,10 @@ describe('i18n: Korean scenario bodies, sc-001 to sc-100', () => {
     'allies-betrayal': koAlliesBetrayal as Record<string, AnyRec>,
     'domestic-politics': koDomesticPolitics as Record<string, AnyRec>,
     'economic-crisis': koEconomicCrisis as Record<string, AnyRec>,
+    'tech-cyber': koTechCyber as Record<string, AnyRec>,
+    'natural-disaster': koNaturalDisaster as Record<string, AnyRec>,
   };
-  const coveredCategories = ['taiwan_china', 'iran_mideast', 'russia_europe', 'global_conflicts', 'allies_betrayal', 'domestic_politics', 'economic_crisis'];
+  const coveredCategories = ['taiwan_china', 'iran_mideast', 'russia_europe', 'global_conflicts', 'allies_betrayal', 'domestic_politics', 'economic_crisis', 'tech_cyber', 'natural_disaster'];
   const covered = scenarios.filter((s) => coveredCategories.includes(s.category));
   const remaining = scenarios.filter((s) => !coveredCategories.includes(s.category));
   const allChunks = Object.assign({}, ...Object.values(chunks)) as Record<string, AnyRec>;
@@ -1145,7 +1149,7 @@ describe('i18n: Korean scenario bodies, sc-001 to sc-100', () => {
   const hasKorean = (s: string) => /[\uac00-\ud7a3]/.test(s);
   const bodyFields = ['background', 'whyDeveloped', 'intelBriefing', 'intelUncertainty', 'intelRecommendation'];
 
-  it('chunk files hold exactly the 8 Taiwan & China, 9 Iran & Middle East, 10 Russia & Eastern Europe, 17 Global Conflicts, 17 Allies & Betrayal, 19 Domestic Politics and 20 Economic Crisis scenarios (sc-001 to sc-100)', () => {
+  it('chunk files hold exactly the 8 Taiwan & China, 9 Iran & Middle East, 10 Russia & Eastern Europe, 17 Global Conflicts, 17 Allies & Betrayal, 19 Domestic Politics, 20 Economic Crisis, 12 Tech & Cyber and 18 Natural Disaster scenarios (sc-001 to sc-130)', () => {
     expect(Object.keys(chunks['taiwan-china']).sort()).toEqual(scenarios.filter((s) => s.category === 'taiwan_china').map((s) => s.id).sort());
     expect(Object.keys(chunks['iran-mideast']).sort()).toEqual(scenarios.filter((s) => s.category === 'iran_mideast').map((s) => s.id).sort());
     expect(Object.keys(chunks['russia-europe']).sort()).toEqual(scenarios.filter((s) => s.category === 'russia_europe').map((s) => s.id).sort());
@@ -1160,11 +1164,15 @@ describe('i18n: Korean scenario bodies, sc-001 to sc-100', () => {
     expect(Object.keys(chunks['economic-crisis']).sort()).toEqual(scenarios.filter((s) => s.category === 'economic_crisis').map((s) => s.id).sort());
     expect(Object.keys(chunks['domestic-politics']).length).toBe(19);
     expect(Object.keys(chunks['economic-crisis']).length).toBe(20);
-    expect(covered.length).toBe(100);
-    expect(remaining.length).toBe(70);
+    expect(Object.keys(chunks['tech-cyber']).sort()).toEqual(scenarios.filter((s) => s.category === 'tech_cyber').map((s) => s.id).sort());
+    expect(Object.keys(chunks['natural-disaster']).sort()).toEqual(scenarios.filter((s) => s.category === 'natural_disaster').map((s) => s.id).sort());
+    expect(Object.keys(chunks['tech-cyber']).length).toBe(12);
+    expect(Object.keys(chunks['natural-disaster']).length).toBe(18);
+    expect(covered.length).toBe(130);
+    expect(remaining.length).toBe(40);
     expect(scenarios.length).toBe(170);
-    expect(covered.map((s) => s.id.slice(0, 6)).sort()).toEqual(Array.from({ length: 100 }, (_, i) => 'sc-' + String(i + 1).padStart(3, '0')));
-    expect(Object.keys(allChunks).length).toBe(100);
+    expect(covered.map((s) => s.id.slice(0, 6)).sort()).toEqual(Array.from({ length: 130 }, (_, i) => 'sc-' + String(i + 1).padStart(3, '0')));
+    expect(Object.keys(allChunks).length).toBe(130);
     expect(scenarioBodyOverlayIds('ko').sort()).toEqual(covered.map((s) => s.id).sort());
   });
 
@@ -1229,16 +1237,16 @@ describe('i18n: Korean scenario bodies, sc-001 to sc-100', () => {
       for (const tx of texts) if (braceTokens(tx) !== '') bad.push(def.id + '.unexpected-placeholder');
     }
     expect(bad).toEqual([]);
-    const text = JSON.stringify([koTaiwanChina, koIranMideast, koRussiaEurope, koGlobalConflicts, koAlliesBetrayal, koDomesticPolitics, koEconomicCrisis]);
+    const text = JSON.stringify([koTaiwanChina, koIranMideast, koRussiaEurope, koGlobalConflicts, koAlliesBetrayal, koDomesticPolitics, koEconomicCrisis, koTechCyber, koNaturalDisaster]);
     expect(text).not.toMatch(AI_WORDS);
     expect(text).not.toMatch(FAITH);
     expect(text).not.toMatch(/\bAI\b/);
     expect(text).not.toMatch(/챗봇|채팅봇|인공지능|artificial intelligence|chatbot|modern life|catholic|faith|church|bible|jesus|god\b/i);
   });
 
-  it('the remaining 70 Korean scenarios fall back to English bodies, and English stays unchanged', () => {
-    expect(remaining.length).toBe(70);
-    expect(scenarios.filter((s) => !scenarioBodyOverlayIds('ko').includes(s.id)).length).toBe(70);
+  it('the remaining 40 Korean scenarios fall back to English bodies, and English stays unchanged', () => {
+    expect(remaining.length).toBe(40);
+    expect(scenarios.filter((s) => !scenarioBodyOverlayIds('ko').includes(s.id)).length).toBe(40);
     for (const def of scenarios) {
       const en = localizeScenario(def, 'en');
       expect(en.background).toBe(def.background);
