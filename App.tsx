@@ -26,7 +26,7 @@ import { asyncStorageAdapter as growthStore } from './src/ui/storage';
 import { t, isCjkLocale, formatHeadingLabel, type UiKey, loadLocalePreference } from './src/i18n';
 import { localizedPackPrice } from './src/i18n/format';
 import { useLocale } from './src/i18n/react';
-import { localizedAchievement, localizeEvent, localizeScenarioPack, localizedEventTitleByEnglish, localizedEventChoiceByEnglish, localizedScenarioHeadlineText } from './src/i18n/content';
+import { localizedAchievement, localizedEventSource, localizeEvent, localizeScenarioPack, localizedEventTitleByEnglish, localizedEventChoiceByEnglish, localizedScenarioHeadlineText } from './src/i18n/content';
 
 const PRIVACY_URL = 'https://modernlife.studio/president-sim-privacy-policy/'; const TERMS_URL = 'https://modernlife.studio/terms/'; const EULA_URL = 'https://www.apple.com/legal/internet-services/itunes/dev/stdeula/';
 const disclaimer = () => t('app.a_work_of_fiction_all_characters');
@@ -332,7 +332,7 @@ export default function App() {
 
   const sender = (src: string) => E.senderOf(g, src);
   const eventCard = (id: string) => { const rawEv = db.events[id]; if (!rawEv) return null; const ev = localizeEvent(rawEv); const s = sender(ev.source); return (<Pressable key={id} testID={'ev-' + id} accessibilityRole="button" onPress={() => { FX.tap(); setOverlay({ kind: 'event', id }); }} style={({ pressed }) => ({ opacity: pressed ? 0.85 : 1 })}><View style={{ backgroundColor: K.card, borderRadius: 14, borderWidth: 1, borderColor: ev.category === 'crisis' ? K.red : K.border, padding: 14, marginTop: 10 }}>
-    <View style={{ flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center' }}><Chip label={formatHeadingLabel(ev.source)} tone="grey" />{ev.category === 'crisis' ? <Chip label={t('app.crisis')} tone="red" /> : urgent(id) ? <Chip label={t('app.decision_needed')} tone="gold" /> : <Chip label={t('app.memo')} tone="grey" />}</View>
+    <View style={{ flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center' }}><Chip label={formatHeadingLabel(localizedEventSource(ev.source))} tone="grey" />{ev.category === 'crisis' ? <Chip label={t('app.crisis')} tone="red" /> : urgent(id) ? <Chip label={t('app.decision_needed')} tone="gold" /> : <Chip label={t('app.memo')} tone="grey" />}</View>
     <T s={17} b mt={8}>{P(ev.title)}</T><T s={13} c={K.sub} mt={3} lines={2}>{s.name + ' \u00b7 ' + s.role + ' \u2014 ' + P(ev.body)}</T></View></Pressable>); };
 
   const deskView = () => { if (g.gameOver) { const rc = E.reportCard(g); return (<><Card tint={K.gold}><Caps c={K.gold}>{t('app.presidential_legacy')}</Caps><View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 8 }}><Text maxFontSizeMultiplier={1.35} style={{ color: K.gold, fontSize: 64, fontFamily: SERIF, fontWeight: '700' }}>{rc.grade}</Text><View style={{ marginLeft: 16, flex: 1 }}><T s={20} serif b>{rc.archetype}</T><T s={14} c={K.sub} mt={4}>{t('app.history_remembers_president_as', { p1: pr.lastName, p2: rc.nickname })}</T></View></View><T s={14} c={K.sub} mt={8}>{t('app.legacy_achievements', { p1: rc.legacy, p2: rc.achievements })}</T>{rc.highlights.map((x, i) => <T key={i} s={14} mt={4}>{'\u2022 ' + x}</T>)}<T s={14} c={K.red} mt={8}>{g.endReason}</T></Card><Btn label={t('app.start_a_new_presidency')} onPress={() => { setG(null); setScreen('setup'); }} /><Btn kind="ghost" label={t('app.main_menu')} onPress={() => { setG(null); setScreen('title'); }} /></>); }
@@ -385,7 +385,7 @@ export default function App() {
     if (overlay.kind === 'paywall') return Paywall();
     if (overlay.kind === 'event') { const rawEv = db.events[overlay.id]; if (!rawEv || !g.inbox.some((p) => p.eventId === overlay.id)) return null; const ev = localizeEvent(rawEv); const s = sender(ev.source); return (<View style={{ padding: 16 }}>
       <Pressable accessibilityRole="button" onPress={() => setOverlay(null)} style={{ flexDirection: 'row', alignItems: 'center', minHeight: 40 }}><Icon name="back" size={18} color={K.gold} /><Text maxFontSizeMultiplier={1.35} style={{ color: K.gold, fontSize: 15, marginLeft: 4 }}>{t('app.desk')}</Text></Pressable>
-      <View style={{ flexDirection: 'row', flexWrap: 'wrap' }}><Chip label={formatHeadingLabel(ev.source)} tone="grey" />{ev.category === 'crisis' ? <Chip label={t('app.crisis')} tone="red" /> : <Chip label={t('app.decision_needed')} tone="gold" />}</View>
+      <View style={{ flexDirection: 'row', flexWrap: 'wrap' }}><Chip label={formatHeadingLabel(localizedEventSource(ev.source))} tone="grey" />{ev.category === 'crisis' ? <Chip label={t('app.crisis')} tone="red" /> : <Chip label={t('app.decision_needed')} tone="gold" />}</View>
       <T s={26} serif b mt={10}>{P(ev.title)}</T>
       <View style={{ backgroundColor: K.card, borderLeftWidth: 3, borderLeftColor: K.gold, borderRadius: 12, padding: 14, marginTop: 12 }}><T s={12} c={K.sub}>{t('app.to_president', { p1: pr.lastName })}</T><T s={12} c={K.sub}>{t('app.from', { p1: s.name, p2: s.role })}</T><T s={16} serif mt={8}>{P(ev.body)}</T></View>
       <Caps mt={18}>{t('app.your_response')}</Caps>

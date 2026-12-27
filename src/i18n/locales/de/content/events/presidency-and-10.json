@@ -1,0 +1,456 @@
+{
+  "pv-day-one": {
+    "title": "Tag eins im Oval Office",
+    "body": "{ADDRESS}, willkommen im Oval Office. Der Stift liegt auf dem Resolute Desk, und das Land schaut zu. Wie wollen Sie die Regierung {LAST} eröffnen?",
+    "options": [
+      {
+        "label": "Eine Reihe von Dekreten unterzeichnen",
+        "explain": "Schnell handeln und den Ton setzen."
+      },
+      {
+        "label": "Beide Fraktionsführer im Kongress einbestellen",
+        "explain": "Überparteilicher Auftakt, langsamerer Start."
+      },
+      {
+        "label": "{STATE} besuchen, um den Wählern zu danken",
+        "explain": "Nähe zum Heimatstaat, wenig Politik."
+      }
+    ]
+  },
+  "pv-100-days": {
+    "title": "Ihre ersten 100 Tage",
+    "body": "Die Sender wollen ein Interview zur Hauptsendezeit, um die ersten 100 Tage von Präsident {LAST} zu würdigen. Ihr Team ist sich über die Botschaft uneins.",
+    "options": [
+      {
+        "label": "Die Erfolge herausstellen",
+        "explain": "Selbstbewusst, einige Faktenchecks."
+      },
+      {
+        "label": "Eingestehen, was noch unerledigt ist",
+        "explain": "Offen und glaubwürdig."
+      },
+      {
+        "label": "Das Interview auslassen und weiterarbeiten",
+        "explain": "Kein Risiko, kein Gewinn."
+      }
+    ]
+  },
+  "pv-sotu": {
+    "title": "Rede zur Lage der Nation",
+    "body": "{ADDRESS}, heute Abend ist die Rede zur Lage der Nation. Der Kongress, das Kabinett und vierzig Millionen Zuschauer warten. Welches Thema soll die Rede haben?",
+    "options": [
+      {
+        "label": "Wirtschaft am Küchentisch",
+        "explain": "Arbeitsplätze, Preise und Löhne."
+      },
+      {
+        "label": "Ein Aufruf zur Einigkeit",
+        "explain": "Über die Parteigrenzen hinweg die Hand reichen."
+      },
+      {
+        "label": "Eine mutige neue Agenda",
+        "explain": "Die Basis begeistern, den Kongress herausfordern."
+      },
+      {
+        "label": "Stärke im Ausland",
+        "explain": "Die Verbündeten hören genau zu."
+      }
+    ]
+  },
+  "fp-jets-buzz": {
+    "title": "Chinesische Kampfjets bedrängen ein US-Patrouillenflugzeug",
+    "body": "Zwei Kampfjets flogen über dem Südchinesischen Meer bis auf 20 Fuß an ein Aufklärungsflugzeug der Navy heran.",
+    "options": [
+      {
+        "label": "Kampfjets als Begleitschutz entsenden",
+        "explain": "Zeigt Entschlossenheit, doch das nächste Abfangmanöver könnte schiefgehen."
+      },
+      {
+        "label": "Formellen Protest einlegen",
+        "explain": "Abgewogen, doch Falken nennen es schwach."
+      },
+      {
+        "label": "Die Flüge zurückziehen",
+        "explain": "Beruhigt die Lage; Verbündete zweifeln an Ihrem Mut."
+      }
+    ]
+  },
+  "fp-balloon": {
+    "title": "Spionageballon treibt über Raketensilos",
+    "body": "Ein Höhenballon aus China treibt über Raketensilos.",
+    "options": [
+      {
+        "label": "Ihn abschießen",
+        "explain": "Beliebt im Inland; Peking ist außer sich."
+      },
+      {
+        "label": "Ihn verfolgen und Erkenntnisse sammeln",
+        "explain": "Kluger geheimdienstlicher Schachzug, wirkt aber passiv."
+      },
+      {
+        "label": "Peking auffordern, ihn zurückzuholen",
+        "explain": "Der diplomatische Weg."
+      }
+    ]
+  },
+  "fp-strait-collision": {
+    "title": "Zusammenstoß in der Taiwanstraße",
+    "body": "Ein Schiff der chinesischen Küstenwache hat ein taiwanisches Versorgungsboot gerammt. Taipeh bittet um Hilfe.",
+    "options": [
+      {
+        "label": "Eine Trägerkampfgruppe durch die Meerenge schicken",
+        "explain": "Starke Abschreckung; echtes Eskalationsrisiko."
+      },
+      {
+        "label": "Eine Dringlichkeitssitzung der UN fordern",
+        "explain": "Baut langsam Unterstützung bei Verbündeten auf."
+      },
+      {
+        "label": "Stilles Telefonat mit Peking",
+        "explain": "Senkt die Temperatur; Taiwan fühlt sich im Stich gelassen."
+      }
+    ]
+  },
+  "fp-baltic-buildup": {
+    "title": "Russische Truppen massieren sich nahe dem Baltikum",
+    "body": "Satellitenbilder zeigen 40.000 russische Soldaten nahe der estnischen Grenze.",
+    "options": [
+      {
+        "label": "Eine US-Brigade nach Estland verlegen",
+        "explain": "Beruhigt die NATO; Moskau nennt es eine Provokation."
+      },
+      {
+        "label": "Neue Sanktionen ankündigen",
+        "explain": "Druck ohne Truppen."
+      },
+      {
+        "label": "Gespräche mit dem Kreml aufnehmen",
+        "explain": "Gewinnt Zeit; Europa ist nervös."
+      }
+    ]
+  },
+  "fp-pipeline-hack": {
+    "title": "Pipeline durch einen Hack mit Russland-Bezug lahmgelegt",
+    "body": "Eine Ransomware-Bande mit Verbindungen zum russischen Geheimdienst hat eine große Treibstoffpipeline lahmgelegt.",
+    "options": [
+      {
+        "label": "Mit einer Cyberoperation zurückschlagen",
+        "explain": "Befriedigend, lädt aber zu einem Cyberkrieg ein."
+      },
+      {
+        "label": "Öffentlich anprangern und sanktionieren",
+        "explain": "Abgewogene Antwort."
+      },
+      {
+        "label": "Das Lösegeld still zahlen",
+        "explain": "Der Treibstoff fließt schnell; ein furchtbarer Präzedenzfall."
+      }
+    ]
+  },
+  "fp-nk-missile": {
+    "title": "Nordkoreanische Rakete fliegt über Japan",
+    "body": "Eine ballistische Rakete überquerte den japanischen Luftraum und ging im Pazifik nieder.",
+    "options": [
+      {
+        "label": "Gemeinsame Übungen zur Raketenabwehr",
+        "explain": "Beruhigt Tokio und Seoul; Pjöngjang reagiert."
+      },
+      {
+        "label": "UN-Sanktionen vorantreiben",
+        "explain": "Langsam, hält aber China an Bord."
+      },
+      {
+        "label": "Gespräche anbieten",
+        "explain": "Könnte die Lage abkühlen; wirkt, als würde schlechtes Verhalten belohnt."
+      }
+    ]
+  },
+  "fp-gulf-drone": {
+    "title": "US-Drohne über dem Golf abgeschossen",
+    "body": "Eine Drohne der Navy wurde über internationalen Gewässern nahe der Straße von Hormus abgeschossen.",
+    "options": [
+      {
+        "label": "Vergeltungsschlag auf den Startplatz",
+        "explain": "Stellt die Abschreckung wieder her; birgt das Risiko eines größeren Krieges."
+      },
+      {
+        "label": "Als Antwort ein Schmuggelschiff aufbringen",
+        "explain": "Verhältnismäßig, abstreitbar."
+      },
+      {
+        "label": "Es hinnehmen",
+        "explain": "Keine Eskalation; Sie wirken schwach."
+      }
+    ]
+  },
+  "fp-embassy-protest": {
+    "title": "Mob stürmt eine US-Botschaft",
+    "body": "Demonstranten haben die äußere Mauer einer US-Botschaft im Nahen Osten durchbrochen.",
+    "options": [
+      {
+        "label": "Marines zur Sicherung entsenden",
+        "explain": "Schützt das Personal; heizt die Region auf."
+      },
+      {
+        "label": "Das Personal evakuieren",
+        "explain": "Sicher, aber ein Symbol des Rückzugs."
+      },
+      {
+        "label": "Druck auf die Gastregierung ausüben",
+        "explain": "Diplomatischer Hebel."
+      }
+    ]
+  },
+  "fp-journalist": {
+    "title": "US-Journalist in China festgehalten",
+    "body": "Ein Reporter wurde nach einem Bericht über die Zustände in Fabriken wegen Spionage festgenommen.",
+    "options": [
+      {
+        "label": "Chinesische Diplomaten ausweisen",
+        "explain": "Hart; Peking wird Vergeltung üben."
+      },
+      {
+        "label": "Einen stillen Austausch aushandeln",
+        "explain": "Bringt sie nach Hause; Kritiker sehen einen Geiselhandel."
+      },
+      {
+        "label": "Daraus eine öffentliche Kampagne machen",
+        "explain": "Gewinnt Sympathie, verzögert jede Einigung."
+      }
+    ]
+  },
+  "fp-border-clash": {
+    "title": "Indien und China stoßen an der Grenze zusammen",
+    "body": "Bei einem Scharmützel im Gebirge starben Soldaten. Neu-Delhi bittet um geheimdienstliche Unterstützung.",
+    "options": [
+      {
+        "label": "Satellitenaufklärung mit Indien teilen",
+        "explain": "Gewinnt einen Partner; verärgert Peking."
+      },
+      {
+        "label": "Beide Seiten zur Mäßigung mahnen",
+        "explain": "Neutraler Vermittler."
+      },
+      {
+        "label": "Indien moderne Drohnen verkaufen",
+        "explain": "Dauerhafte Partnerschaft, großer Auftrag."
+      }
+    ]
+  },
+  "fp-ally-troops": {
+    "title": "Seoul bittet um mehr US-Truppen",
+    "body": "Südkorea möchte nach neuen nordkoreanischen Tests ein dauerhaftes US-Luftgeschwader.",
+    "options": [
+      {
+        "label": "Das Luftgeschwader entsenden",
+        "explain": "Starke Abschreckung; kostspielig."
+      },
+      {
+        "label": "Seoul zuerst bitten, mehr zu zahlen",
+        "explain": "Spart Geld; belastet das Bündnis."
+      },
+      {
+        "label": "Stattdessen gemeinsame Übungen anbieten",
+        "explain": "Mittelweg."
+      }
+    ]
+  },
+  "fp-sanctions-bite": {
+    "title": "Sanktionen treffen US-Farmer",
+    "body": "Peking hat auf den Druck der USA reagiert, indem es den Kauf von Sojabohnen eingestellt hat.",
+    "options": [
+      {
+        "label": "Die Farmer mit Hilfen stützen",
+        "explain": "Schützt eine wichtige Wählergruppe; erhöht das Defizit."
+      },
+      {
+        "label": "Hart bleiben",
+        "explain": "Prinzipientreu; die Agrarstaaten sind verärgert."
+      },
+      {
+        "label": "Den Druck lockern",
+        "explain": "Der Handel läuft wieder; die Falken sind außer sich."
+      }
+    ]
+  },
+  "fp-arms-race": {
+    "title": "Rivale testet eine neue Atomrakete",
+    "body": "Geheimdienstliche Erkenntnisse bestätigen einen erfolgreichen Test einer neuen nuklearen Langstreckenrakete.",
+    "options": [
+      {
+        "label": "Ein gleichwertiges Programm finanzieren",
+        "explain": "Stellt das Gleichgewicht wieder her; das Wettrüsten beschleunigt sich."
+      },
+      {
+        "label": "Gespräche zur Rüstungskontrolle vorschlagen",
+        "explain": "Geringeres Risiko; Falken nennen es naiv."
+      },
+      {
+        "label": "Öffentlich nichts sagen",
+        "explain": "Keine Eskalation, keine Beruhigung."
+      }
+    ]
+  },
+  "fp-cartel-strike": {
+    "title": "Angriff eines Kartells nahe der Grenze",
+    "body": "Bewaffnete eines Kartells haben in einer Grenzstadt zwei US-Bürger getötet.",
+    "options": [
+      {
+        "label": "Angriffe auf Lager der Kartelle in Mexiko anordnen",
+        "explain": "Beliebt; Mexiko-Stadt nennt es eine Invasion."
+      },
+      {
+        "label": "Gemeinsame Operation mit Mexiko",
+        "explain": "Langsamer, erhält die Partnerschaft."
+      },
+      {
+        "label": "Grenzbeamte massiv aufstocken",
+        "explain": "Defensiv, kostspielig."
+      }
+    ]
+  },
+  "fp-sub-sighting": {
+    "title": "Russisches U-Boot vor der Ostküste",
+    "body": "Ein russisches Angriffs-U-Boot wurde 30 Meilen vor Virginia geortet.",
+    "options": [
+      {
+        "label": "Es mit Zerstörern beschatten",
+        "explain": "Übliche Reaktion; die Spannung steigt leicht."
+      },
+      {
+        "label": "Die Sichtung öffentlich machen",
+        "explain": "Mobilisiert die Öffentlichkeit; Moskau bestreitet es."
+      },
+      {
+        "label": "Es ignorieren",
+        "explain": "Still; die Falken erfahren es trotzdem."
+      }
+    ]
+  },
+  "fp-hostage-video": {
+    "title": "Geiselvideo einer militanten Gruppe",
+    "body": "Militante haben ein Video von zwei entführten amerikanischen Entwicklungshelfern veröffentlicht.",
+    "options": [
+      {
+        "label": "Eine Rettungsaktion genehmigen",
+        "explain": "Heldenhaft, wenn sie gelingt; tödlich, wenn sie scheitert."
+      },
+      {
+        "label": "Über Katar verhandeln",
+        "explain": "Bringt sie wahrscheinlich nach Hause; wirkt wie ein Zugeständnis."
+      },
+      {
+        "label": "Verhandlungen ablehnen",
+        "explain": "Feste Linie; die Familien sind außer sich."
+      }
+    ]
+  },
+  "fp-grain-blockade": {
+    "title": "Getreideblockade im Schwarzen Meer",
+    "body": "Russland blockiert Getreideschiffe, und die Lebensmittelpreise schnellen in Afrika und im Nahen Osten in die Höhe.",
+    "options": [
+      {
+        "label": "Getreideschiffe gemeinsam mit Verbündeten eskortieren",
+        "explain": "Ernährt Millionen; eine Konfrontation zur See mit Russland."
+      },
+      {
+        "label": "Landwege durch Europa finanzieren",
+        "explain": "Langsamer und kostspielig."
+      },
+      {
+        "label": "Sich heraushalten",
+        "explain": "Kein Risiko; die Welt nimmt es zur Kenntnis."
+      }
+    ]
+  },
+  "fp-spy-ring": {
+    "title": "Spionagering bei einem Rüstungskonzern aufgedeckt",
+    "body": "Das FBI hat einen Ring zerschlagen, der Geheimnisse über Kampfjets an einen Rivalen weitergab.",
+    "options": [
+      {
+        "label": "20 Diplomaten ausweisen",
+        "explain": "Ein starkes Signal; es folgt ein Schlagabtausch."
+      },
+      {
+        "label": "Die Spione zu Doppelagenten umdrehen",
+        "explain": "Riesiger geheimdienstlicher Gewinn, wenn es hält."
+      },
+      {
+        "label": "Still strafrechtlich verfolgen",
+        "explain": "Hält die Beziehungen stabil."
+      }
+    ]
+  },
+  "pv-brink-china": {
+    "title": "Am Abgrund mit China",
+    "body": "Die Vereinigten Stabschefs warnen, dass chinesische Streitkräfte rund um Taiwan in Kriegsbereitschaft sind. Ein falscher Schritt könnte einen Krieg auslösen.",
+    "options": [
+      {
+        "label": "Standhaft bleiben und verstärken",
+        "explain": "Schreckt einen Angriff ab oder provoziert ihn."
+      },
+      {
+        "label": "Eine Notfall-Hotline einrichten",
+        "explain": "Senkt das Kriegsrisiko; Falken nennen es Beschwichtigung."
+      },
+      {
+        "label": "Ein Ultimatum stellen",
+        "explain": "Maximaler Druck; ein Krieg wird wahrscheinlich."
+      }
+    ]
+  },
+  "pv-brink-russia": {
+    "title": "Am Abgrund mit Russland",
+    "body": "Russische Streitkräfte sind entlang der Ostflanke der NATO in höchster Alarmbereitschaft. Die Verbündeten wollen wissen, was Sie tun werden.",
+    "options": [
+      {
+        "label": "Die Ostflanke der NATO verstärken",
+        "explain": "Beruhigt die Verbündeten; Moskau eskaliert."
+      },
+      {
+        "label": "Gespräche mit dem Kreml über Hinterkanäle",
+        "explain": "Kühlt die Lage ab; die Verbündeten sind beunruhigt."
+      },
+      {
+        "label": "Ein Ultimatum stellen",
+        "explain": "Maximaler Druck; ein Krieg wird wahrscheinlich."
+      }
+    ]
+  },
+  "pv-brink-nkorea": {
+    "title": "Am Abgrund mit Nordkorea",
+    "body": "Pjöngjang hat Artillerie an die entmilitarisierte Zone verlegt und seine Raketen betankt.",
+    "options": [
+      {
+        "label": "Südkorea verstärken",
+        "explain": "Schreckt einen Angriff ab oder provoziert ihn."
+      },
+      {
+        "label": "China bitten, Pjöngjang zu zügeln",
+        "explain": "Senkt die Temperatur; kostet einen Gefallen bei Peking."
+      },
+      {
+        "label": "Ein Ultimatum stellen",
+        "explain": "Maximaler Druck; ein Krieg wird wahrscheinlich."
+      }
+    ]
+  },
+  "pv-brink-mideast": {
+    "title": "Am Abgrund im Golf",
+    "body": "Milizen sammeln sich nahe US-Stützpunkten und verminen Schifffahrtswege.",
+    "options": [
+      {
+        "label": "Seestreitkräfte massiv verstärken",
+        "explain": "Schützt die Schifffahrt; birgt das Risiko eines Zusammenstoßes."
+      },
+      {
+        "label": "Stille Gespräche über Oman",
+        "explain": "Kühlt die Lage ab; Falken erheben Einspruch."
+      },
+      {
+        "label": "Ein Ultimatum stellen",
+        "explain": "Maximaler Druck; ein Krieg wird wahrscheinlich."
+      }
+    ]
+  }
+}

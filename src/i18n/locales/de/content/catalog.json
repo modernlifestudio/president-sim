@@ -91,5 +91,19 @@
   "scenario.stage1.bold.delayed": "Das kühne Wagnis bei „{{p1}}“ hat die Erwartungen in Washington und im Ausland verändert und dauerhafte strategische Verschiebungen bewirkt.",
   "scenario.stage1.cautious.public": "Vorsichtige Wähler schätzen es, eine überstürzte Verwicklung wegen „{{p1}}“ vermieden zu haben, während Kritiker der Regierung vorwerfen, sie lasse die Dinge treiben.",
   "scenario.stage1.cautious.intl": "Partner nehmen Washingtons zurückhaltende Haltung zur Kenntnis und beginnen im Stillen, eigene Notfallpläne vorzubereiten.",
-  "scenario.stage1.cautious.delayed": "Die Zurückhaltung während „{{p1}}“ hat kurzfristig Bundesmittel geschont, auch wenn Gegner meinen, das Zögern habe Herausforderer ermutigt."
+  "scenario.stage1.cautious.delayed": "Die Zurückhaltung während „{{p1}}“ hat kurzfristig Bundesmittel geschont, auch wenn Gegner meinen, das Zögern habe Herausforderer ermutigt.",
+  "eventSource.chiefOfStaff": "Stabschef",
+  "eventSource.cabinet": "Kabinett",
+  "eventSource.intelligence": "Geheimdienst",
+  "eventSource.congress": "Kongress",
+  "eventSource.governors": "Gouverneure",
+  "eventSource.diplomacy": "Diplomatie",
+  "eventSource.scandals": "Skandale",
+  "eventSource.media": "Medien",
+  "eventSource.economy": "Wirtschaft",
+  "eventSource.lobbyists": "Lobbyisten",
+  "eventSource.emergencies": "Notfälle",
+  "eventSource.campaign": "Wahlkampf",
+  "eventSource.district": "Wahlkreis",
+  "eventSource.partyWhips": "Einpeitscher der Partei"
 }

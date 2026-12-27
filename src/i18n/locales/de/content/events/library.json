@@ -1,0 +1,1296 @@
+{
+  "ev-cos-agenda": {
+    "title": "Die ersten 100 Tage",
+    "body": "Ihr Stabschef möchte eine einzige Leitpriorität für die ersten hundert Tage festlegen.",
+    "options": [
+      {
+        "label": "Wirtschaft zuerst",
+        "explain": "Mit Arbeitsplätzen und Lebenshaltungskosten beginnen."
+      },
+      {
+        "label": "Gesundheit zuerst",
+        "explain": "Politisches Kapital für die Gesundheitskosten einsetzen."
+      },
+      {
+        "label": "Überparteiliche Reform zuerst",
+        "explain": "Um die Gegenseite werben."
+      }
+    ]
+  },
+  "ev-intel-brief": {
+    "title": "Morgendliches Geheimdienstbriefing",
+    "body": "Analysten melden einen starken Anstieg der Versuche eines ausländischen staatlichen Akteurs, in Stromnetze einzudringen.",
+    "options": [
+      {
+        "label": "Abwehr still verstärken",
+        "explain": "Die bundesweite Netzsicherheit finanzieren."
+      },
+      {
+        "label": "Öffentlich anprangern",
+        "explain": "Die Angriffe einem Urheber zuordnen."
+      },
+      {
+        "label": "Vorerst beobachten",
+        "explain": "Weiter beobachten."
+      }
+    ]
+  },
+  "ev-gov-medicaid": {
+    "title": "Gouverneure fordern mehr Spielraum bei Medicaid",
+    "body": "Eine überparteiliche Gruppe von Gouverneuren bittet um Ausnahmegenehmigungen, um Medicaid nach eigenen Vorstellungen zu gestalten.",
+    "options": [
+      {
+        "label": "Ausnahmen genehmigen",
+        "explain": "Erfolg für den Föderalismus; Aktivisten sind beunruhigt."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Nationale Standards schützen."
+      },
+      {
+        "label": "Mit Auflagen genehmigen",
+        "explain": "Ein Mittelweg."
+      }
+    ]
+  },
+  "ev-media-interview": {
+    "title": "Angebot für ein Interview zur Hauptsendezeit",
+    "body": "Ein Nachrichtensprecher eines großen Senders bietet ein ausführliches Interview an.",
+    "options": [
+      {
+        "label": "Annehmen",
+        "explain": "Hohes Risiko, hoher Gewinn."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Bei der eigenen Botschaft bleiben."
+      }
+    ]
+  },
+  "ev-lobby-pharma": {
+    "title": "Treffen mit der Pharmalobby",
+    "body": "Arzneimittelhersteller bieten Unterstützung für Ihre Agenda an, wenn die Preiskontrollen gelockert werden.",
+    "options": [
+      {
+        "label": "Das Treffen wahrnehmen",
+        "explain": "Spender zufrieden, Integrität in Frage gestellt."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Unabhängigkeit signalisieren."
+      }
+    ]
+  },
+  "ev-econ-jobs": {
+    "title": "Tag des Arbeitsmarktberichts",
+    "body": "Der monatliche Arbeitsmarktbericht ist erschienen. Wie wollen Sie ihn kommunizieren?",
+    "options": [
+      {
+        "label": "Die Zuwächse feiern",
+        "explain": "Die Zahlen als eigenen Erfolg verbuchen."
+      },
+      {
+        "label": "Vorsichtig bleiben",
+        "explain": "Die Erwartungen niedrig halten."
+      }
+    ]
+  },
+  "ev-dip-call": {
+    "title": "Telefonat mit dem kanadischen Premierminister",
+    "body": "Ottawa möchte Zusicherungen beim Handel mit Holz und Milchprodukten.",
+    "options": [
+      {
+        "label": "Eine gemeinsame Überprüfung anbieten",
+        "explain": "Die Wogen glätten."
+      },
+      {
+        "label": "Hart bleiben",
+        "explain": "Die heimischen Erzeuger bedienen."
+      }
+    ]
+  },
+  "ev-cong-whip": {
+    "title": "Die Stimmenzählung wackelt",
+    "body": "Ihr Einpeitscher im Kongress sagt, fünf Mitglieder Ihrer eigenen Partei schwanken bei den Ausgaben.",
+    "options": [
+      {
+        "label": "Persönliche Anrufe",
+        "explain": "Politisches Kapital einsetzen."
+      },
+      {
+        "label": "Mit Vorwahlen drohen",
+        "explain": "Angst wirkt, bis sie es nicht mehr tut."
+      }
+    ]
+  },
+  "ev-scandal-donor": {
+    "title": "Fotos vom Spendendinner",
+    "body": "Fotos einer Spendenveranstaltung mit einem Spender, gegen den ermittelt wird, tauchen auf.",
+    "options": [
+      {
+        "label": "Das Geld zurückgeben",
+        "explain": "Ein klarer Schnitt."
+      },
+      {
+        "label": "Die Geschichte abtun",
+        "explain": "Aussitzen."
+      }
+    ]
+  },
+  "ev-emerg-tornado": {
+    "title": "Tornado-Serie",
+    "body": "Eine Serie von Tornados hat Orte in drei Bundesstaaten dem Erdboden gleichgemacht.",
+    "options": [
+      {
+        "label": "Vor Ort gehen und den Katastrophenfall ausrufen",
+        "explain": "Präsenz zeigen."
+      },
+      {
+        "label": "FEMA schicken, in Washington bleiben",
+        "explain": "Effizient, aber distanziert."
+      }
+    ]
+  },
+  "ev-cabinet-row": {
+    "title": "Finanz- und Handelsministerium uneins",
+    "body": "Ihre Minister für Finanzen und Handel sind bei den Zöllen öffentlich uneins.",
+    "options": [
+      {
+        "label": "Das Finanzministerium unterstützen",
+        "explain": "Die Märkte entspannen sich."
+      },
+      {
+        "label": "Das Handelsministerium unterstützen",
+        "explain": "Die Fabriken jubeln."
+      },
+      {
+        "label": "Ihnen auftragen, es intern zu klären",
+        "explain": "Den Frieden wahren."
+      }
+    ]
+  },
+  "ev-fed-pressure": {
+    "title": "Druck auf die Fed?",
+    "body": "Die Zinsen sind hoch, und Ihre Berater wollen, dass Sie den Vorsitzenden der Federal Reserve unter Druck setzen.",
+    "options": [
+      {
+        "label": "Öffentlich Zinssenkungen fordern",
+        "explain": "Die Märkte fürchten um die Unabhängigkeit der Fed."
+      },
+      {
+        "label": "Die Unabhängigkeit respektieren",
+        "explain": "Die Zinsen bleiben dort, wo die Fed sie haben will."
+      }
+    ]
+  },
+  "ev-debt-ceiling": {
+    "title": "Patt um die Schuldenobergrenze",
+    "body": "Das Finanzministerium warnt, dass die Schuldengrenze in wenigen Wochen erreicht wird.",
+    "options": [
+      {
+        "label": "Einen Kompromiss aushandeln",
+        "explain": "Zugeständnisse bei den Ausgaben."
+      },
+      {
+        "label": "Eine bedingungslose Anhebung fordern",
+        "explain": "Riskante Politik am Abgrund."
+      },
+      {
+        "label": "Notfalloptionen nutzen",
+        "explain": "Rechtlich zweifelhaft."
+      }
+    ]
+  },
+  "ev-scotus-leak": {
+    "title": "Entwurf des Supreme Court durchgesickert",
+    "body": "Ein Urteilsentwurf in einem bedeutenden Fall ist an die Presse gelangt.",
+    "options": [
+      {
+        "label": "Zur Ruhe aufrufen",
+        "explain": "Präsidial bleiben."
+      },
+      {
+        "label": "Die eigene Basis mobilisieren",
+        "explain": "Daraus einen Kampf machen."
+      }
+    ]
+  },
+  "ev-strike-rail": {
+    "title": "Streik im Güterverkehr droht",
+    "body": "Die Gewerkschaften der Güterbahnen haben ein Streikdatum festgelegt; die Lieferketten würden zum Erliegen kommen.",
+    "options": [
+      {
+        "label": "Eine Einigung vermitteln",
+        "explain": "Gewerkschaften und Unternehmen an einen Tisch bringen."
+      },
+      {
+        "label": "Den Kongress bitten, Bedingungen festzulegen",
+        "explain": "Störungen vermeiden."
+      },
+      {
+        "label": "Es geschehen lassen",
+        "explain": "Die Tarifautonomie respektieren."
+      }
+    ]
+  },
+  "ev-ukraine-aid": {
+    "title": "Hilfspaket der Verbündeten",
+    "body": "Verbündete drängen auf ein weiteres Militärhilfepaket für einen angegriffenen europäischen Partner.",
+    "options": [
+      {
+        "label": "Volle Hilfe bewilligen",
+        "explain": "An der Seite der Verbündeten stehen."
+      },
+      {
+        "label": "Kleineres Paket",
+        "explain": "Die Kosten abwägen."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Amerika zuerst."
+      }
+    ]
+  },
+  "ev-tiktok": {
+    "title": "Verbot für eine App in ausländischem Besitz?",
+    "body": "Eine Social-Media-App in ausländischem Besitz steht wegen der Datensicherheit unter Druck, verboten zu werden.",
+    "options": [
+      {
+        "label": "Einen Verkauf erzwingen",
+        "explain": "Ein Mittelweg."
+      },
+      {
+        "label": "Vollständig verbieten",
+        "explain": "Junge Wähler sind außer sich."
+      },
+      {
+        "label": "Es dabei belassen",
+        "explain": "Bedenken wegen der Meinungsfreiheit."
+      }
+    ]
+  },
+  "ev-pardon": {
+    "title": "Umstrittenes Gnadengesuch",
+    "body": "Ein alter Verbündeter bittet vor der Strafzumessung um Begnadigung.",
+    "options": [
+      {
+        "label": "Gewähren",
+        "explain": "Loyalität vor Außenwirkung."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Rechtsstaatlichkeit."
+      }
+    ]
+  },
+  "ev-opioid": {
+    "title": "Fentanyl-Welle",
+    "body": "Die Zahl der Todesfälle durch Überdosen steigt in ländlichen Bezirken sprunghaft an.",
+    "options": [
+      {
+        "label": "Mittel für die Behandlung",
+        "explain": "Ansatz der öffentlichen Gesundheit."
+      },
+      {
+        "label": "Hartes Vorgehen gegen den Schmuggel",
+        "explain": "Strafverfolgung zuerst."
+      },
+      {
+        "label": "Beides",
+        "explain": "Teuer, aber beliebt."
+      }
+    ]
+  },
+  "ev-gas-prices": {
+    "title": "Benzinpreise schnellen hoch",
+    "body": "Der Benzinpreis erreicht vor der sommerlichen Reisesaison einen Zweijahreshöchststand.",
+    "options": [
+      {
+        "label": "Strategische Reserve freigeben",
+        "explain": "Kurzfristige Entlastung."
+      },
+      {
+        "label": "Bundessteuer auf Benzin aussetzen",
+        "explain": "Kostet Einnahmen."
+      },
+      {
+        "label": "Nichts tun",
+        "explain": "Die Märkte passen sich an."
+      }
+    ]
+  },
+  "ev-filibuster": {
+    "title": "Das Filibuster abschaffen?",
+    "body": "Die Führung Ihrer Partei fragt, ob das Filibuster bei Gesetzgebungsverfahren abgeschafft werden soll.",
+    "options": [
+      {
+        "label": "Die Abschaffung unterstützen",
+        "explain": "Einfache Mehrheiten entscheiden, in beide Richtungen."
+      },
+      {
+        "label": "Beibehalten",
+        "explain": "Minderheitenrechte schützen."
+      }
+    ]
+  },
+  "ev-district-plant": {
+    "title": "Werksschließung in Ihrem Wahlkreis",
+    "body": "Ein großer Arbeitgeber kündigt an, ein Werk in Ihrem Wahlkreis zu schließen.",
+    "options": [
+      {
+        "label": "Für eine Rettungsvereinbarung kämpfen",
+        "explain": "Sichtbares Engagement."
+      },
+      {
+        "label": "Mittel für Umschulungen durchsetzen",
+        "explain": "Eine politische Antwort."
+      }
+    ]
+  },
+  "ev-district-town": {
+    "title": "Aufgebrachte Bürgerversammlung",
+    "body": "Bei Ihrer Bürgerversammlung überschreien sich die Bürger wegen der Gesundheitskosten.",
+    "options": [
+      {
+        "label": "Zuhören und Handeln versprechen",
+        "explain": "Einfühlungsvermögen."
+      },
+      {
+        "label": "Ihre Bilanz verteidigen",
+        "explain": "Standhaft bleiben."
+      }
+    ]
+  },
+  "ev-leg-vote": {
+    "title": "Die Führung will Ihre Stimme",
+    "body": "Die Parteiführung braucht Sie bei einer schwierigen Haushaltsabstimmung, die Ihrem Wahlkreis missfällt.",
+    "options": [
+      {
+        "label": "Mit der Führung stimmen",
+        "explain": "Gefälligkeiten verdienen."
+      },
+      {
+        "label": "Im Sinne Ihres Wahlkreises stimmen",
+        "explain": "Ein Hang zur Unabhängigkeit."
+      }
+    ]
+  },
+  "ev-leg-committee": {
+    "title": "Ausschusszuweisung",
+    "body": "Sie können einen Sitz im Haushaltsausschuss oder im Ausschuss für auswärtige Angelegenheiten beantragen.",
+    "options": [
+      {
+        "label": "Haushaltsausschuss",
+        "explain": "Geld in den Wahlkreis holen."
+      },
+      {
+        "label": "Auswärtige Angelegenheiten",
+        "explain": "Bundesweites Profil."
+      }
+    ]
+  },
+  "ev-gov-budget": {
+    "title": "Haushaltslücke im Bundesstaat",
+    "body": "Ihrem Bundesstaat droht zur Jahresmitte eine Haushaltslücke.",
+    "options": [
+      {
+        "label": "Ausgaben kürzen",
+        "explain": "Ausgeglichene Bücher."
+      },
+      {
+        "label": "Gebühren erhöhen",
+        "explain": "Unbeliebt."
+      },
+      {
+        "label": "Rücklagen anzapfen",
+        "explain": "Das Problem vor sich herschieben."
+      }
+    ]
+  },
+  "ev-gov-guard": {
+    "title": "Anforderung der Nationalgarde",
+    "body": "Überschwemmungen treffen die Hauptstadt des Bundesstaates; Bürgermeister wollen den Einsatz der Nationalgarde.",
+    "options": [
+      {
+        "label": "Sofort einsetzen",
+        "explain": "Entschlossen."
+      },
+      {
+        "label": "Die Lagebeurteilung abwarten",
+        "explain": "Vorsichtig."
+      }
+    ]
+  },
+  "ev-camp-announce": {
+    "title": "Rede zur Kandidatur",
+    "body": "Wo wollen Sie Ihren Wahlkampf eröffnen?",
+    "options": [
+      {
+        "label": "Kundgebung in der Heimatstadt",
+        "explain": "Authentische Wurzeln."
+      },
+      {
+        "label": "Medienereignis in der Großstadt",
+        "explain": "Aufmerksamkeit."
+      }
+    ]
+  },
+  "ev-camp-debate": {
+    "title": "Vorbereitung auf die Debatte",
+    "body": "Ihr Debattentrainer möchte eine Strategie festlegen.",
+    "options": [
+      {
+        "label": "In die Offensive gehen",
+        "explain": "Einprägsame Momente."
+      },
+      {
+        "label": "Bei der Sachpolitik bleiben",
+        "explain": "Kompetent wirken."
+      }
+    ]
+  },
+  "ev-camp-super": {
+    "title": "Angebot eines Super-PAC",
+    "body": "Ein Super-PAC bietet eine große Werbekampagne an, wenn Sie eine Position abschwächen.",
+    "options": [
+      {
+        "label": "Still annehmen",
+        "explain": "Geld regiert."
+      },
+      {
+        "label": "Öffentlich ablehnen",
+        "explain": "Die Basis freut sich."
+      }
+    ]
+  },
+  "ev-camp-endorse": {
+    "title": "Unterstützung eines beliebten Senators",
+    "body": "Ein beliebter Senator will Sie unterstützen, wenn Sie ein politisches Versprechen geben.",
+    "options": [
+      {
+        "label": "Das Versprechen geben",
+        "explain": "Rückenwind."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Handlungsfreiheit bewahren."
+      }
+    ]
+  },
+  "ev-camp-gaffe": {
+    "title": "Offenes Mikrofon",
+    "body": "Ein offenes Mikrofon hat Sie dabei erwischt, wie Sie sich über eine rivalisierende Region lustig machen.",
+    "options": [
+      {
+        "label": "Sich rasch entschuldigen",
+        "explain": "Den Schaden begrenzen."
+      },
+      {
+        "label": "Nachlegen",
+        "explain": "Der Basis gefällt es."
+      }
+    ]
+  },
+  "ev-camp-fund": {
+    "title": "Spendentour",
+    "body": "Ihr Finanzchef möchte eine Woche voller Spendenveranstaltungen.",
+    "options": [
+      {
+        "label": "Die Tour absolvieren",
+        "explain": "Mehr Geld, weniger Sichtbarkeit."
+      },
+      {
+        "label": "Kampagne für Kleinspenden",
+        "explain": "Langsamer."
+      }
+    ]
+  },
+  "ev-china-trade": {
+    "title": "Handelsgespräche mit China",
+    "body": "Peking bietet an, mehr Agrarprodukte zu kaufen, wenn die Exportregeln für Chips gelockert werden.",
+    "options": [
+      {
+        "label": "Annehmen",
+        "explain": "Die Farmer gewinnen; die Falken sind verärgert."
+      },
+      {
+        "label": "Gegenangebot",
+        "explain": "Den Druck aufrechterhalten."
+      },
+      {
+        "label": "Den Tisch verlassen",
+        "explain": "Harte Linie."
+      }
+    ]
+  },
+  "ev-nato": {
+    "title": "Streit um NATO-Ausgaben",
+    "body": "Verbündete liegen bei ihren Zusagen für Verteidigungsausgaben zurück.",
+    "options": [
+      {
+        "label": "Hinter den Kulissen Druck machen",
+        "explain": "Diplomatisch."
+      },
+      {
+        "label": "Mit dem Entzug der Unterstützung drohen",
+        "explain": "Schocktaktik."
+      }
+    ]
+  },
+  "ev-mexico-cartels": {
+    "title": "Kartellgewalt an der Grenze",
+    "body": "Die Gewalt der Kartelle schwappt über die Grenze.",
+    "options": [
+      {
+        "label": "Gemeinsame Einsatzgruppe mit Mexiko",
+        "explain": "Zusammenarbeit."
+      },
+      {
+        "label": "Einseitige Angriffe",
+        "explain": "Gefährliche Eskalation."
+      }
+    ]
+  },
+  "ev-mideast-ceasefire": {
+    "title": "Diplomatie für einen Waffenstillstand",
+    "body": "Ein brüchiger Waffenstillstand im Nahen Osten braucht die Vermittlung der USA.",
+    "options": [
+      {
+        "label": "Den Außenminister entsenden",
+        "explain": "Prestige investieren."
+      },
+      {
+        "label": "Sich heraushalten",
+        "explain": "Schuldzuweisungen vermeiden."
+      }
+    ]
+  },
+  "ev-cyber-ransom": {
+    "title": "Ransomware in Krankenhäusern",
+    "body": "Eine Ransomware-Bande hat ein Krankenhausnetzwerk in vier Bundesstaaten lahmgelegt.",
+    "options": [
+      {
+        "label": "Lösegeld verweigern, Teams entsenden",
+        "explain": "Prinzipientreu."
+      },
+      {
+        "label": "Eine stille Zahlung zulassen",
+        "explain": "Die Versorgung rasch wiederherstellen."
+      }
+    ]
+  },
+  "ev-leak-memo": {
+    "title": "Internes Memo durchgesickert",
+    "body": "Ein Memo, das Ihre Strategie kritisiert, ist an Reporter gelangt.",
+    "options": [
+      {
+        "label": "Den Informanten jagen",
+        "explain": "Abschreckende Wirkung."
+      },
+      {
+        "label": "Es ignorieren",
+        "explain": "Zur Tagesordnung übergehen."
+      }
+    ]
+  },
+  "ev-wh-staff": {
+    "title": "Erschöpfung im Westflügel",
+    "body": "Führende Mitarbeiter sind nach Monaten voller Krisen ausgelaugt.",
+    "options": [
+      {
+        "label": "Eine Woche zur Erholung anordnen",
+        "explain": "Ein gesünderes Team."
+      },
+      {
+        "label": "Durchhalten",
+        "explain": "Die Arbeit geht weiter."
+      }
+    ]
+  },
+  "ev-farm": {
+    "title": "Antrag auf Agrarhilfe",
+    "body": "Der Landwirtschaftsminister möchte Nothilfe für Farmer, die von der Dürre betroffen sind.",
+    "options": [
+      {
+        "label": "Hilfe bewilligen",
+        "explain": "Wähler auf dem Land sind dankbar."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Haushaltsdisziplin."
+      }
+    ]
+  },
+  "ev-vets": {
+    "title": "Rückstau bei der Veteranenbehörde",
+    "body": "Ein Bericht stellt lange Wartezeiten in Krankenhäusern für Veteranen fest.",
+    "options": [
+      {
+        "label": "Personal im Eilverfahren aufstocken",
+        "explain": "Das Problem beheben."
+      },
+      {
+        "label": "Eine Überprüfung in Auftrag geben",
+        "explain": "Langsam."
+      }
+    ]
+  },
+  "ev-press-corr": {
+    "title": "Dinner der Korrespondenten im Weißen Haus",
+    "body": "Von Ihnen werden humorvolle Bemerkungen erwartet.",
+    "options": [
+      {
+        "label": "Selbstironischer Auftritt",
+        "explain": "Herzlich."
+      },
+      {
+        "label": "Die Presse aufs Korn nehmen",
+        "explain": "Gewagt."
+      }
+    ]
+  },
+  "ev-stock-dive": {
+    "title": "Ausverkauf an den Märkten",
+    "body": "Die Aktienkurse fallen an einem Tag um 4 %, weil Sorgen um das weltweite Wachstum umgehen.",
+    "options": [
+      {
+        "label": "Die Märkte beruhigen",
+        "explain": "Gelassenheit."
+      },
+      {
+        "label": "Der Fed die Schuld geben",
+        "explain": "Ablenken."
+      }
+    ]
+  },
+  "ev-governors-climate": {
+    "title": "Bundesstaaten klagen gegen eine Vorschrift",
+    "body": "Ein Bündnis von Bundesstaaten klagt gegen eine Vorschrift der Bundesregierung.",
+    "options": [
+      {
+        "label": "Vor Gericht kämpfen",
+        "explain": "Standhaft bleiben."
+      },
+      {
+        "label": "Einen Kompromiss aushandeln",
+        "explain": "Föderalismus."
+      }
+    ]
+  },
+  "cr-bank-1": {
+    "title": "Zusammenbruch einer Regionalbank",
+    "body": "Eine große Regionalbank ist über Nacht zusammengebrochen; die Einleger stehen Schlange.",
+    "options": [
+      {
+        "label": "Alle Einlagen garantieren",
+        "explain": "Den Ansturm stoppen."
+      },
+      {
+        "label": "Nur versicherte Einlagen garantieren",
+        "explain": "Bedenken wegen Fehlanreizen."
+      }
+    ]
+  },
+  "cr-bank-2a": {
+    "title": "Ansteckung eingedämmt?",
+    "body": "Die Märkte beruhigen sich, doch Kritiker sprechen von einer Rettungsaktion.",
+    "options": [
+      {
+        "label": "Ein Gesetz zur Bankenreform vorantreiben",
+        "explain": "Strengere Regeln."
+      },
+      {
+        "label": "Zur Tagesordnung übergehen",
+        "explain": "Still."
+      }
+    ]
+  },
+  "cr-bank-2b": {
+    "title": "Eine zweite Bank gerät ins Wanken",
+    "body": "Ein weiteres Institut verzeichnet Abflüsse.",
+    "options": [
+      {
+        "label": "Umkehren und garantieren",
+        "explain": "Spät, aber entschlossen."
+      },
+      {
+        "label": "Hart bleiben",
+        "explain": "Riskant."
+      }
+    ]
+  },
+  "cr-bank-3": {
+    "title": "Nachspiel der Bankenkrise",
+    "body": "Anhörungen dazu, was schiefgelaufen ist, beginnen.",
+    "options": [
+      {
+        "label": "Bericht für die Anhörung vorbereiten",
+        "explain": "Verantwortung übernehmen."
+      },
+      {
+        "label": "Den Aufsehern die Schuld geben",
+        "explain": "Ablenken."
+      }
+    ]
+  },
+  "cr-hurr-1": {
+    "title": "Hurrikan der Kategorie 5",
+    "body": "Ein Hurrikan der Kategorie 5 erreicht die Golfküste in drei Tagen.",
+    "options": [
+      {
+        "label": "Frühzeitig Massenevakuierungen anordnen",
+        "explain": "Störend, aber sicher."
+      },
+      {
+        "label": "Es den Gouverneuren überlassen",
+        "explain": "Föderalismus."
+      }
+    ]
+  },
+  "cr-hurr-2": {
+    "title": "Landgang und Überschwemmungen",
+    "body": "Überschwemmungen haben zwei Millionen Haushalten den Strom abgeschnitten.",
+    "options": [
+      {
+        "label": "FEMA und Militär massiv einsetzen",
+        "explain": "Mit voller Kraft."
+      },
+      {
+        "label": "Übliche Reaktion",
+        "explain": "Bürokratisch."
+      }
+    ]
+  },
+  "cr-hurr-3": {
+    "title": "Wiederaufbau",
+    "body": "Der Kongress debattiert über Katastrophenhilfe.",
+    "options": [
+      {
+        "label": "Den vollen Nachtragshaushalt beantragen",
+        "explain": "Teuer."
+      },
+      {
+        "label": "Durch Kürzungen gegenfinanzieren",
+        "explain": "Haushaltspolitische Falken sind zufrieden."
+      }
+    ]
+  },
+  "cr-pand-1": {
+    "title": "Neuartiges Virus entdeckt",
+    "body": "Gesundheitsbehörden melden ein sich rasch ausbreitendes Atemwegsvirus.",
+    "options": [
+      {
+        "label": "Frühe Kontrollen im Reiseverkehr",
+        "explain": "Schnell handeln."
+      },
+      {
+        "label": "Auf Daten warten",
+        "explain": "Panik vermeiden."
+      }
+    ]
+  },
+  "cr-pand-2": {
+    "title": "Krankenhäuser am Limit",
+    "body": "Die Fallzahlen schnellen in Großstädten in die Höhe.",
+    "options": [
+      {
+        "label": "Nothilfepaket",
+        "explain": "Hohe Ausgaben."
+      },
+      {
+        "label": "Gezielte Unterstützung",
+        "explain": "Schlanker."
+      }
+    ]
+  },
+  "cr-pand-3": {
+    "title": "Impfkampagne",
+    "body": "Ein Impfstoff ist zugelassen.",
+    "options": [
+      {
+        "label": "Verteilung durch den Bund vorantreiben",
+        "explain": "Tempo."
+      },
+      {
+        "label": "Die Bundesstaaten machen lassen",
+        "explain": "Lückenhaft."
+      }
+    ]
+  },
+  "cr-cyber-1": {
+    "title": "Cyberangriff auf das Stromnetz",
+    "body": "Ein Cyberangriff hat Teile des Stromnetzes im Osten lahmgelegt.",
+    "options": [
+      {
+        "label": "Cyber-Kommando für den Notfall",
+        "explain": "Zentralisieren."
+      },
+      {
+        "label": "Führung durch die Privatwirtschaft",
+        "explain": "Langsamer."
+      }
+    ]
+  },
+  "cr-cyber-2": {
+    "title": "Zuordnung des Angriffs",
+    "body": "Der Geheimdienst ordnet den Angriff einem staatlichen Akteur zu.",
+    "options": [
+      {
+        "label": "Verhältnismäßige Cyber-Antwort",
+        "explain": "Stärke signalisieren."
+      },
+      {
+        "label": "Sanktionen",
+        "explain": "Abgewogen."
+      }
+    ]
+  },
+  "cr-cyber-3": {
+    "title": "Das Stromnetz härten",
+    "body": "Versorger bitten um Unterstützung durch den Bund.",
+    "options": [
+      {
+        "label": "Netzsicherheit finanzieren",
+        "explain": "Langfristig."
+      },
+      {
+        "label": "Standards vorschreiben",
+        "explain": "Ohne Finanzierung."
+      }
+    ]
+  },
+  "cr-taiwan-1": {
+    "title": "Blockadeübungen in der Meerenge",
+    "body": "Große Marinemanöver kreisen Taiwan ein.",
+    "options": [
+      {
+        "label": "Eine Trägerkampfgruppe entsenden",
+        "explain": "Abschreckung."
+      },
+      {
+        "label": "Stille Diplomatie",
+        "explain": "Deeskalieren."
+      }
+    ]
+  },
+  "cr-taiwan-2": {
+    "title": "Schifffahrt gestört",
+    "body": "Chip-Lieferungen verzögern sich; die Märkte sind nervös.",
+    "options": [
+      {
+        "label": "Mit Verbündeten abstimmen",
+        "explain": "Geschlossene Front."
+      },
+      {
+        "label": "Hotline-Gespräch mit Peking",
+        "explain": "Die Lage entschärfen."
+      }
+    ]
+  },
+  "cr-taiwan-3": {
+    "title": "Ende der Manöver",
+    "body": "Die Übungen enden. Wie stellen Sie das dar?",
+    "options": [
+      {
+        "label": "Die Abschreckung als Erfolg darstellen",
+        "explain": "Die Basis ist zufrieden."
+      },
+      {
+        "label": "Zu Gesprächen aufrufen",
+        "explain": "Staatsmännisch."
+      }
+    ]
+  },
+  "cr-shutdown-1": {
+    "title": "Ein Regierungsstillstand droht",
+    "body": "In zehn Tagen läuft die Finanzierung aus.",
+    "options": [
+      {
+        "label": "Eine Übergangslösung anbieten",
+        "explain": "Zeit gewinnen."
+      },
+      {
+        "label": "Auf Ihren Prioritäten bestehen",
+        "explain": "Politik am Abgrund."
+      }
+    ]
+  },
+  "cr-shutdown-2": {
+    "title": "Bundesbedienstete ohne Lohn",
+    "body": "Parks schließen, und die Verspätungen im Flugverkehr nehmen zu.",
+    "options": [
+      {
+        "label": "Nachgeben und unterzeichnen",
+        "explain": "Es beenden."
+      },
+      {
+        "label": "Durchhalten",
+        "explain": "Schuldzuweisungen."
+      }
+    ]
+  },
+  "cr-shutdown-3": {
+    "title": "Der Stillstand endet",
+    "body": "Eine Einigung öffnet die Regierung wieder.",
+    "options": [
+      {
+        "label": "Überparteiliche Unterzeichnung",
+        "explain": "Einigkeit."
+      },
+      {
+        "label": "Triumphzug",
+        "explain": "Parteipolitisch."
+      }
+    ]
+  },
+  "cr-wild-1": {
+    "title": "Waldbrände im Westen",
+    "body": "Waldbrände bedrohen mehrere Orte und eine Großstadt.",
+    "options": [
+      {
+        "label": "Massiver Einsatz bundesweiter Löschkräfte",
+        "explain": "Schnell."
+      },
+      {
+        "label": "Einsatz unter Führung der Bundesstaaten",
+        "explain": "Langsamer."
+      }
+    ]
+  },
+  "cr-wild-2": {
+    "title": "Rauch und Evakuierungen",
+    "body": "Warnungen zur Luftqualität betreffen 40 Millionen Menschen.",
+    "options": [
+      {
+        "label": "Eine schwere Katastrophe ausrufen",
+        "explain": "Hilfe fließt."
+      },
+      {
+        "label": "Gezielte Hilfe",
+        "explain": "Schlank."
+      }
+    ]
+  },
+  "cr-wild-3": {
+    "title": "Rückblick auf die Brandsaison",
+    "body": "Fachleute drängen auf eine Reform der Waldbewirtschaftung.",
+    "options": [
+      {
+        "label": "Überparteiliches Forstgesetz",
+        "explain": "Pragmatisch."
+      },
+      {
+        "label": "Klimapolitische Einordnung",
+        "explain": "Die Basis ist zufrieden."
+      }
+    ]
+  },
+  "cr-supply-1": {
+    "title": "Stillstand im Hafen",
+    "body": "Ein Streik der Hafenarbeiter und eine Blockade eines Kanals legen die Schifffahrt lahm.",
+    "options": [
+      {
+        "label": "Im Streik vermitteln",
+        "explain": "Arbeitnehmerfreundlich."
+      },
+      {
+        "label": "Notstandsbefugnisse nutzen",
+        "explain": "Die Wiederöffnung erzwingen."
+      }
+    ]
+  },
+  "cr-supply-2": {
+    "title": "Leere Regale",
+    "body": "Die Preise für Importwaren steigen sprunghaft.",
+    "options": [
+      {
+        "label": "Zölle vorübergehend aussetzen",
+        "explain": "Entlastung."
+      },
+      {
+        "label": "Den Kurs halten",
+        "explain": "Schmerzen."
+      }
+    ]
+  },
+  "cr-supply-3": {
+    "title": "Lieferketten erholen sich",
+    "body": "Die Frachtraten normalisieren sich.",
+    "options": [
+      {
+        "label": "Anreize für die Rückverlagerung",
+        "explain": "Langfristig."
+      },
+      {
+        "label": "Den Sieg erklären",
+        "explain": "Billig."
+      }
+    ]
+  },
+  "cr-scotus-1": {
+    "title": "Vakanz am Supreme Court",
+    "body": "Ein Richter des Supreme Court ist unerwartet gestorben.",
+    "options": [
+      {
+        "label": "Einen konsensfähigen Richter nominieren",
+        "explain": "Leichtere Bestätigung."
+      },
+      {
+        "label": "Einen klaren Ideologen nominieren",
+        "explain": "Die Basis ist begeistert."
+      }
+    ]
+  },
+  "cr-scotus-2": {
+    "title": "Anhörungen zur Bestätigung",
+    "body": "Senatoren nehmen Ihren Kandidaten in die Mangel.",
+    "options": [
+      {
+        "label": "Mit allen Mitteln werben",
+        "explain": "Politisches Kapital einsetzen."
+      },
+      {
+        "label": "Den Kandidaten sprechen lassen",
+        "explain": "Ihm vertrauen."
+      }
+    ]
+  },
+  "cr-scotus-3": {
+    "title": "Der Senat stimmt ab",
+    "body": "Der Senat bereitet sich auf die Schlussabstimmung vor.",
+    "options": [
+      {
+        "label": "Dem Senat danken",
+        "explain": "Großzügig."
+      },
+      {
+        "label": "Gegner angreifen",
+        "explain": "Parteipolitisch."
+      }
+    ]
+  },
+  "cr-strike-1": {
+    "title": "Autoarbeiter treten in den Ausstand",
+    "body": "Ein landesweiter Streik in der Autoindustrie legt die Produktion lahm.",
+    "options": [
+      {
+        "label": "Sich der Streikpostenkette anschließen",
+        "explain": "Historische Geste."
+      },
+      {
+        "label": "Neutral bleiben",
+        "explain": "Dem Verfahren seinen Lauf lassen."
+      }
+    ]
+  },
+  "cr-strike-2": {
+    "title": "Der Streik zieht sich hin",
+    "body": "Zulieferer entlassen Beschäftigte.",
+    "options": [
+      {
+        "label": "Vermittler entsenden",
+        "explain": "Auf eine Einigung drängen."
+      },
+      {
+        "label": "Sich heraushalten",
+        "explain": "Die Tarifverhandlungen wirken lassen."
+      }
+    ]
+  },
+  "cr-strike-3": {
+    "title": "Vorläufige Einigung",
+    "body": "Eine Einigung erhöht die Löhne in vier Jahren um 20 %.",
+    "options": [
+      {
+        "label": "Die Einigung loben",
+        "explain": "Verbündeter der Arbeitnehmer."
+      },
+      {
+        "label": "Vor Inflation warnen",
+        "explain": "Falkenhaft."
+      }
+    ]
+  },
+  "ch-promise-1": {
+    "title": "Ein Versprechen an eine Fabrikstadt",
+    "body": "Beschäftigte eines angeschlagenen Werks bitten Sie zu versprechen, dass Sie für ihre Arbeitsplätze kämpfen.",
+    "options": [
+      {
+        "label": "Es ihnen versprechen",
+        "explain": "Man wird sich daran erinnern."
+      },
+      {
+        "label": "Nur versprechen, es zu versuchen",
+        "explain": "Ehrlich."
+      }
+    ]
+  },
+  "ch-promise-2": {
+    "title": "Die Fabrikstadt erinnert sich",
+    "body": "Reporter kehren zu dem Werk zurück, das Sie zu retten versprochen haben.",
+    "options": [
+      {
+        "label": "Einen Rettungszuschuss gewähren",
+        "explain": "Versprechen gehalten."
+      },
+      {
+        "label": "Die wirtschaftlichen Gründe erklären",
+        "explain": "Versprechen gebrochen."
+      }
+    ]
+  },
+  "ch-promise-3": {
+    "title": "Das Werk öffnet wieder",
+    "body": "Das Werk öffnet wieder und schafft neue Arbeitsplätze.",
+    "options": [
+      {
+        "label": "Feierliche Eröffnung",
+        "explain": "Feiern."
+      },
+      {
+        "label": "Den Beschäftigten das Verdienst geben",
+        "explain": "Bescheiden."
+      }
+    ]
+  },
+  "ch-mentor-1": {
+    "title": "Ein alter Mentor bittet um einen Gefallen",
+    "body": "Ihr politischer Mentor möchte einen Posten für einen Verwandten.",
+    "options": [
+      {
+        "label": "Ihn einstellen",
+        "explain": "Loyalität."
+      },
+      {
+        "label": "Freundlich ablehnen",
+        "explain": "Sauber."
+      }
+    ]
+  },
+  "ch-mentor-2": {
+    "title": "Die Einstellung unter der Lupe",
+    "body": "Reporter fragen nach dem Verwandten, den Sie eingestellt haben.",
+    "options": [
+      {
+        "label": "Die Einstellung verteidigen",
+        "explain": "Stur."
+      },
+      {
+        "label": "Den Rücktritt verlangen",
+        "explain": "Schadensbegrenzung."
+      }
+    ]
+  },
+  "ch-journo-1": {
+    "title": "Ein Journalist möchte Zugang",
+    "body": "Ein investigativer Journalist bittet um ein Exklusivinterview.",
+    "options": [
+      {
+        "label": "Zugang gewähren",
+        "explain": "Vertrauen."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Misstrauen."
+      }
+    ]
+  },
+  "ch-journo-2": {
+    "title": "Das Porträt erscheint",
+    "body": "Der Beitrag ist hart, aber fair.",
+    "options": [
+      {
+        "label": "Ihn teilen",
+        "explain": "Selbstbewusst."
+      },
+      {
+        "label": "Sich beschweren",
+        "explain": "Dünnhäutig."
+      }
+    ]
+  },
+  "ch-journo-2b": {
+    "title": "Das wenig schmeichelhafte Porträt",
+    "body": "Ohne Zugang stützte sich der Journalist auf Kritiker.",
+    "options": [
+      {
+        "label": "Mit Fakten antworten",
+        "explain": "Die Darstellung richtigstellen."
+      },
+      {
+        "label": "Das Medium angreifen",
+        "explain": "Die Basis ist zufrieden."
+      }
+    ]
+  },
+  "ch-donor-1": {
+    "title": "Ein Großspender umwirbt Sie",
+    "body": "Ein Milliardär bietet unbegrenzte Unterstützung an, wenn Sie ihm später einen regulatorischen Gefallen tun.",
+    "options": [
+      {
+        "label": "Die Unterstützung annehmen",
+        "explain": "Geld jetzt, die Rechnung später."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Unabhängigkeit."
+      }
+    ]
+  },
+  "ch-donor-2": {
+    "title": "Der Gefallen wird fällig",
+    "body": "Der Spender bittet Sie, eine Vorschrift zu blockieren, die seinem Unternehmen schadet.",
+    "options": [
+      {
+        "label": "Den Gefallen tun",
+        "explain": "Korruptionsrisiko."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Er wird Ihren Rivalen finanzieren."
+      }
+    ]
+  },
+  "ch-rival-1": {
+    "title": "Ein aufstrebender Rivale",
+    "body": "Ein charismatischer Rivale in Ihrer Partei gewinnt an Aufmerksamkeit.",
+    "options": [
+      {
+        "label": "Ihn einbinden",
+        "explain": "Vereinnahmen."
+      },
+      {
+        "label": "Ihn ausbremsen",
+        "explain": "Rivalität."
+      }
+    ]
+  },
+  "ch-rival-2": {
+    "title": "Der Rivale als Verbündeter",
+    "body": "Ihr früherer Rivale bringt einen entscheidenden Stimmenblock.",
+    "options": [
+      {
+        "label": "Ihn belohnen",
+        "explain": "Vertrauen."
+      },
+      {
+        "label": "Ihn auf Abstand halten",
+        "explain": "Vorsicht."
+      }
+    ]
+  },
+  "ch-rival-2b": {
+    "title": "Der Rivale schlägt zurück",
+    "body": "Ihr Rivale kritisiert Ihre Führung öffentlich.",
+    "options": [
+      {
+        "label": "Frieden schließen",
+        "explain": "Einigkeit."
+      },
+      {
+        "label": "Eskalieren",
+        "explain": "Fehde."
+      }
+    ]
+  }
+}

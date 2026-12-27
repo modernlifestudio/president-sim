@@ -91,5 +91,19 @@
   "scenario.stage1.bold.delayed": "{{p1}}での大胆な賭けはワシントンと海外の予想を塗り替え、長期的な戦略の変化をもたらした。",
   "scenario.stage1.cautious.public": "慎重な有権者は{{p1}}をめぐる拙速な関与を避けたことを評価する一方、批評家は政権が漂流していると非難している。",
   "scenario.stage1.cautious.intl": "パートナー国はワシントンの抑制的な姿勢に注目し、静かに独自の緊急時計画の準備を始めている。",
-  "scenario.stage1.cautious.delayed": "{{p1}}での自制は当面の連邦資金を温存したが、反対派はためらいが挑戦者を勢いづかせたと主張している。"
+  "scenario.stage1.cautious.delayed": "{{p1}}での自制は当面の連邦資金を温存したが、反対派はためらいが挑戦者を勢いづかせたと主張している。",
+  "eventSource.chiefOfStaff": "Chief of Staff",
+  "eventSource.cabinet": "Cabinet",
+  "eventSource.intelligence": "Intelligence",
+  "eventSource.congress": "Congress",
+  "eventSource.governors": "Governors",
+  "eventSource.diplomacy": "Diplomacy",
+  "eventSource.scandals": "Scandals",
+  "eventSource.media": "Media",
+  "eventSource.economy": "Economy",
+  "eventSource.lobbyists": "Lobbyists",
+  "eventSource.emergencies": "Emergencies",
+  "eventSource.campaign": "Campaign",
+  "eventSource.district": "District",
+  "eventSource.partyWhips": "Party Whips"
 }

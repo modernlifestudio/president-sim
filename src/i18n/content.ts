@@ -3,7 +3,8 @@
  *
  * Game logic (ids, effects, triggers) stays in TypeScript and the English content stays the master.
  * Phase 3 drops translated text into per-locale JSON overlays keyed by content id:
- *   locales/<locale>/content/events.json        { "<eventId>": { "title": "...", "body": "...", "options": [{ "label": "...", "explanation": "..." }] } }
+ *   locales/<locale>/content/events.json        { "<eventId>": { "title": "...", "body": "...", "options": [{ "label": "...", "explain": "..." }] } }
+ *   locales/<locale>/content/events/<chunk>.json  same shape, split into reviewable chunks and merged over events.json
  *   locales/<locale>/content/scenarios.json     { "<scenarioId>": { ... translated text fields ... } }
  *   locales/<locale>/content/bills.json         { "<billId>": { "title": "...", "summary": "..." } }
  *   locales/<locale>/content/orders.json        { "<orderId>": { "title": "...", "summary": "..." } }
@@ -54,6 +55,10 @@ import deScenNaturalDisaster from './locales/de/content/scenarios/natural-disast
 import deScenDiplomaticOpportunity from './locales/de/content/scenarios/diplomatic-opportunity.json';
 import deScenIntelligenceSecurity from './locales/de/content/scenarios/intelligence-security.json';
 import deScenExtremeRare from './locales/de/content/scenarios/extreme-rare.json';
+// Event text overlays, chunked by source library so each file stays reviewable.
+// locales/<locale>/content/events/<chunk>.json  { "<eventId>": { "title", "body", "options": [{ "label", "explain" }] } }
+import deEventsLibrary from './locales/de/content/events/library.json';
+import deEventsPresidencyAnd10 from './locales/de/content/events/presidency-and-10.json';
 
 export type ContentBucket = 'events' | 'scenarios' | 'bills' | 'orders' | 'achievements' | 'catalog';
 export type ContentOverlay = Record<string, unknown>;
@@ -64,6 +69,23 @@ const OVERLAYS: Record<Locale, Record<ContentBucket, ContentOverlay>> = {
   ja: { events: jaEvents, scenarios: jaScenarios, bills: jaBills, orders: jaOrders, achievements: jaAchievements, catalog: jaCatalog },
   ko: { events: koEvents, scenarios: koScenarios, bills: koBills, orders: koOrders, achievements: koAchievements, catalog: koCatalog },
 };
+
+/** Event text overlay: translated title, body and per-option label/explain, matched by option index. */
+export type EventOverlay = { title?: string; body?: string; options?: { label?: string; explain?: string }[] };
+
+function mergeEventChunks(...chunks: unknown[]): Record<string, EventOverlay> {
+  const out: Record<string, EventOverlay> = {};
+  for (const chunk of chunks) if (chunk && typeof chunk === 'object' && !Array.isArray(chunk)) Object.assign(out, chunk);
+  return out;
+}
+
+// Chunked event overlays merged over the base events.json of each locale. Missing ids fall back to English.
+OVERLAYS.de.events = mergeEventChunks(deEvents, deEventsLibrary, deEventsPresidencyAnd10);
+
+/** Event ids that have a text overlay in the given locale (used by coverage tests). */
+export function eventOverlayIds(locale: Locale): string[] {
+  return Object.keys(OVERLAYS[locale]?.events ?? {});
+}
 
 export function contentOverlay(bucket: ContentBucket, locale: Locale = getLocale()): ContentOverlay {
   return OVERLAYS[locale][bucket] ?? {};
@@ -166,6 +188,19 @@ export function localizedBillTitle(bill: { title: string; templateId?: string },
 export function localizedOrderTitle(order: { id: string; title: string }, locale: Locale = getLocale()): string {
   const o = OVERLAYS[locale].orders?.[order.id] as { title?: unknown } | undefined;
   return o && typeof o.title === 'string' && o.title.trim() ? o.title : order.title;
+}
+
+/** Event source labels (the chip on an inbox card), keyed by the English source name. */
+const EVENT_SOURCE_KEYS: Record<string, string> = {
+  'Chief of Staff': 'chiefOfStaff', Cabinet: 'cabinet', Intelligence: 'intelligence', Congress: 'congress', Governors: 'governors',
+  Diplomacy: 'diplomacy', Scandals: 'scandals', Media: 'media', Economy: 'economy', Lobbyists: 'lobbyists', Emergencies: 'emergencies',
+  Campaign: 'campaign', District: 'district', 'Party Whips': 'partyWhips',
+};
+
+/** Localized event source label, falling back to the English source name. */
+export function localizedEventSource(source: string, locale: Locale = getLocale()): string {
+  const slug = EVENT_SOURCE_KEYS[source];
+  return slug ? catalogLabel('eventSource.' + slug, source, locale) : source;
 }
 
 /** Localized policy category label (economy, security, business, technology, society, energy). */
