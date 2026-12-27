@@ -74,6 +74,8 @@ import koScenIranMideast from './locales/ko/content/scenarios/iran-mideast.json'
 import koScenRussiaEurope from './locales/ko/content/scenarios/russia-europe.json';
 import koScenGlobalConflicts from './locales/ko/content/scenarios/global-conflicts.json';
 import koScenAlliesBetrayal from './locales/ko/content/scenarios/allies-betrayal.json';
+import koScenDomesticPolitics from './locales/ko/content/scenarios/domestic-politics.json';
+import koScenEconomicCrisis from './locales/ko/content/scenarios/economic-crisis.json';
 // Event text overlays, chunked by source library so each file stays reviewable.
 // locales/<locale>/content/events/<chunk>.json  { "<eventId>": { "title", "body", "options": [{ "label", "explain" }] } }
 import deEventsLibrary from './locales/de/content/events/library.json';
@@ -440,7 +442,7 @@ const SCENARIO_BODIES: Record<Locale, Record<string, ScenarioBodyOverlay>> = {
   en: mergeChunks(enScenarios),
   de: mergeChunks(deScenarios, deScenTaiwanChina, deScenIranMideast, deScenRussiaEurope, deScenGlobalConflicts, deScenAlliesBetrayal, deScenDomesticPolitics, deScenEconomicCrisis, deScenTechCyber, deScenNaturalDisaster, deScenDiplomaticOpportunity, deScenIntelligenceSecurity, deScenExtremeRare),
   ja: mergeChunks(jaScenarios, jaScenTaiwanChina, jaScenIranMideast, jaScenRussiaEurope, jaScenGlobalConflicts, jaScenAlliesBetrayal, jaScenDomesticPolitics, jaScenEconomicCrisis, jaScenTechCyber, jaScenNaturalDisaster, jaScenDiplomaticOpportunity, jaScenIntelligenceSecurity, jaScenExtremeRare),
-  ko: mergeChunks(koScenarios, koScenTaiwanChina, koScenIranMideast, koScenRussiaEurope, koScenGlobalConflicts, koScenAlliesBetrayal),
+  ko: mergeChunks(koScenarios, koScenTaiwanChina, koScenIranMideast, koScenRussiaEurope, koScenGlobalConflicts, koScenAlliesBetrayal, koScenDomesticPolitics, koScenEconomicCrisis),
 };
 
 /** Scenario ids that have a body overlay in the given locale (used by coverage tests). */
