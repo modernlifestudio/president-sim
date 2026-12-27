@@ -713,6 +713,8 @@ import deEconomicCrisis from '../src/i18n/locales/de/content/scenarios/economic-
 import deTechCyber from '../src/i18n/locales/de/content/scenarios/tech-cyber.json';
 import deNaturalDisaster from '../src/i18n/locales/de/content/scenarios/natural-disaster.json';
 import deDiplomaticOpportunity from '../src/i18n/locales/de/content/scenarios/diplomatic-opportunity.json';
+import deIntelligenceSecurity from '../src/i18n/locales/de/content/scenarios/intelligence-security.json';
+import deExtremeRare from '../src/i18n/locales/de/content/scenarios/extreme-rare.json';
 
 type StageLike = { headline: string; situation: string; intelBriefing: string; intelUncertainty: string; intelRecommendation: string; options: { id: string; label: string; benefits: string; risks: string; publicReaction: string; internationalReaction: string; delayed?: { summary: string; headline?: string }[] }[] };
 
@@ -787,7 +789,7 @@ describe('i18n: empty actor-tag brackets in shared stage-2 reactions', () => {
   });
 });
 
-describe('i18n: German scenario bodies, sc-001 to sc-142', () => {
+describe('i18n: German scenario bodies, sc-001 to sc-170', () => {
   Engine.ensureScenariosRegistered();
   const scenarios = Engine.getAllScenarios();
   const chunks: Record<string, Record<string, AnyRec>> = {
@@ -801,13 +803,15 @@ describe('i18n: German scenario bodies, sc-001 to sc-142', () => {
     'tech-cyber': deTechCyber as Record<string, AnyRec>,
     'natural-disaster': deNaturalDisaster as Record<string, AnyRec>,
     'diplomatic-opportunity': deDiplomaticOpportunity as Record<string, AnyRec>,
+    'intelligence-security': deIntelligenceSecurity as Record<string, AnyRec>,
+    'extreme-rare': deExtremeRare as Record<string, AnyRec>,
   };
-  const coveredCategories = ['taiwan_china', 'iran_mideast', 'russia_europe', 'global_conflicts', 'allies_betrayal', 'domestic_politics', 'economic_crisis', 'tech_cyber', 'natural_disaster', 'diplomatic_opportunity'];
+  const coveredCategories = ['taiwan_china', 'iran_mideast', 'russia_europe', 'global_conflicts', 'allies_betrayal', 'domestic_politics', 'economic_crisis', 'tech_cyber', 'natural_disaster', 'diplomatic_opportunity', 'intelligence_security', 'extreme_rare'];
   const covered = scenarios.filter((s) => coveredCategories.includes(s.category));
   const allChunks = Object.assign({}, ...Object.values(chunks)) as Record<string, AnyRec>;
   const meta = deScenarioMeta as Record<string, { title?: string; subtitle?: string; summary?: string }>;
 
-  it('chunk files hold exactly the 8 Taiwan & China, 9 Iran & Middle East, 10 Russia & Eastern Europe, 17 Global Conflicts, 17 Allies & Betrayal, 19 Domestic Politics, 20 Economic Crisis, 12 Tech & Cyber, 18 Natural Disaster and 12 Diplomatic Opportunity scenarios', () => {
+  it('chunk files hold exactly the 8 Taiwan & China, 9 Iran & Middle East, 10 Russia & Eastern Europe, 17 Global Conflicts, 17 Allies & Betrayal, 19 Domestic Politics, 20 Economic Crisis, 12 Tech & Cyber, 18 Natural Disaster, 12 Diplomatic Opportunity, 12 Intelligence & Security and 16 Extreme & Rare scenarios', () => {
     expect(Object.keys(chunks['taiwan-china']).sort()).toEqual(scenarios.filter((s) => s.category === 'taiwan_china').map((s) => s.id).sort());
     expect(Object.keys(chunks['iran-mideast']).sort()).toEqual(scenarios.filter((s) => s.category === 'iran_mideast').map((s) => s.id).sort());
     expect(Object.keys(chunks['russia-europe']).sort()).toEqual(scenarios.filter((s) => s.category === 'russia_europe').map((s) => s.id).sort());
@@ -818,6 +822,8 @@ describe('i18n: German scenario bodies, sc-001 to sc-142', () => {
     expect(Object.keys(chunks['tech-cyber']).sort()).toEqual(scenarios.filter((s) => s.category === 'tech_cyber').map((s) => s.id).sort());
     expect(Object.keys(chunks['natural-disaster']).sort()).toEqual(scenarios.filter((s) => s.category === 'natural_disaster').map((s) => s.id).sort());
     expect(Object.keys(chunks['diplomatic-opportunity']).sort()).toEqual(scenarios.filter((s) => s.category === 'diplomatic_opportunity').map((s) => s.id).sort());
+    expect(Object.keys(chunks['intelligence-security']).sort()).toEqual(scenarios.filter((s) => s.category === 'intelligence_security').map((s) => s.id).sort());
+    expect(Object.keys(chunks['extreme-rare']).sort()).toEqual(scenarios.filter((s) => s.category === 'extreme_rare').map((s) => s.id).sort());
     expect(Object.keys(chunks['taiwan-china']).length).toBe(8);
     expect(Object.keys(chunks['iran-mideast']).length).toBe(9);
     expect(Object.keys(chunks['russia-europe']).length).toBe(10);
@@ -828,8 +834,12 @@ describe('i18n: German scenario bodies, sc-001 to sc-142', () => {
     expect(Object.keys(chunks['tech-cyber']).length).toBe(12);
     expect(Object.keys(chunks['natural-disaster']).length).toBe(18);
     expect(Object.keys(chunks['diplomatic-opportunity']).length).toBe(12);
-    expect(covered.length).toBe(142);
-    expect(covered.map((s) => s.id.slice(0, 6)).sort()).toEqual(Array.from({ length: 142 }, (_, i) => 'sc-' + String(i + 1).padStart(3, '0')));
+    expect(Object.keys(chunks['intelligence-security']).length).toBe(12);
+    expect(Object.keys(chunks['extreme-rare']).length).toBe(16);
+    expect(covered.length).toBe(170);
+    expect(scenarios.length).toBe(170);
+    expect(covered.map((s) => s.id.slice(0, 6)).sort()).toEqual(Array.from({ length: 170 }, (_, i) => 'sc-' + String(i + 1).padStart(3, '0')));
+    expect(Object.keys(allChunks).length).toBe(170);
     expect(scenarioBodyOverlayIds('de').sort()).toEqual(covered.map((s) => s.id).sort());
   });
 
@@ -874,19 +884,22 @@ describe('i18n: German scenario bodies, sc-001 to sc-142', () => {
       for (const k of Object.keys(en)) if (braceTokens(en[k]) !== braceTokens(de[k])) bad.push(def.id + '.' + k);
     }
     expect(bad).toEqual([]);
-    const text = JSON.stringify([deTaiwanChina, deIranMideast, deRussiaEurope, deGlobalConflicts, deAlliesBetrayal, deDomesticPolitics, deEconomicCrisis, deTechCyber, deNaturalDisaster, deDiplomaticOpportunity]);
+    const text = JSON.stringify([deTaiwanChina, deIranMideast, deRussiaEurope, deGlobalConflicts, deAlliesBetrayal, deDomesticPolitics, deEconomicCrisis, deTechCyber, deNaturalDisaster, deDiplomaticOpportunity, deIntelligenceSecurity, deExtremeRare]);
     expect(text).not.toMatch(AI_WORDS);
     expect(text).not.toMatch(FAITH);
     expect(text).not.toMatch(/\bAI\b/);
   });
 
-  it('scenarios outside the batch keep their English bodies, and English stays unchanged', () => {
-    const later = scenarios.find((s) => !coveredCategories.includes(s.category) && !scenarioBodyOverlayIds('de').includes(s.id))!;
-    const loc = localizeScenario(later, 'de');
-    expect(loc.background).toBe(later.background);
-    expect(loc.options[0].label).toBe(later.options[0].label);
-    expect(loc.name).toBe(meta[later.id].title);
-    for (const def of covered) {
+  it('all 170 scenarios are covered with 100% German bodies and zero fallback to English, and English stays unchanged', () => {
+    expect(scenarios.filter((s) => !coveredCategories.includes(s.category))).toEqual([]);
+    expect(scenarios.filter((s) => !scenarioBodyOverlayIds('de').includes(s.id))).toEqual([]);
+    for (const def of scenarios) {
+      const loc = localizeScenario(def, 'de');
+      expect(loc.background).toBe(allChunks[def.id].background);
+      expect(loc.background).not.toBe(def.background);
+      expect(loc.whyDeveloped).toBe(allChunks[def.id].whyDeveloped);
+      expect(loc.options.map((o) => o.label)).toEqual(allChunks[def.id].options.map((o: AnyRec) => o.label));
+      expect(loc.name).toBe(meta[def.id].title);
       const en = localizeScenario(def, 'en');
       expect(en.background).toBe(def.background);
       expect(en.options.map((o) => o.label)).toEqual(def.options.map((o) => o.label));

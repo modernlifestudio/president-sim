@@ -1,0 +1,350 @@
+{
+  "sc-143-intelligence-agency-scandal": {
+    "background": "Ein interner Bericht des Generalinspekteurs, der dem Kongress zugespielt wurde, zeigt, dass ein verdecktes Nachrichtendirektorat unerlaubte Inlandsspionage und Auslandsaufklärung weit über die Festlegungen des Präsidenten hinaus betrieben hat. Schwache Aufsicht in einer rasch wachsenden verdeckten Abteilung erlaubte es leitenden Einsatzmanagern, gesetzliche Grenzen ohne Zustimmung des Weißen Hauses zu überschreiten. Das öffentliche Vertrauen in die verfassungsmäßigen Freiheiten und das Vertrauen der Verbündeten in die Disziplin der amerikanischen Nachrichtendienste stehen gleichzeitig unter Beschuss. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Schwache Aufsicht in einer rasch wachsenden verdeckten Abteilung erlaubte es leitenden Einsatzmanagern, gesetzliche Grenzen ohne Zustimmung des Weißen Hauses zu überschreiten.",
+    "intelBriefing": "Das Büro des Direktors der nationalen Nachrichtendienste bestätigt, dass die eigenmächtig handelnde Aufklärungseinheit sofort eingefroren wurde, und die Geheimdienstausschüsse des Kongresses fordern öffentliche Anhörungen.",
+    "intelUncertainty": "Die Ermittler prüfen noch, ob auch Diplomaten verbündeter Staaten in die unerlaubte Aufklärung geraten sind.",
+    "intelRecommendation": "Das Büro des Direktors der nationalen Nachrichtendienste und das Justizministerium raten, die Führung des verantwortlichen Direktorats sofort auszutauschen, die Aufsichtsgremien des Kongresses umfassend zu unterrichten und strenge neue gesetzliche Leitplanken zu erlassen.",
+    "options": [
+      {
+        "label": "Die belasteten Behördenmanager entlassen, den Kongress transparent unterrichten und strenge neue Aufsichtsleitplanken unterstützen",
+        "benefits": "Stellt die verfassungsmäßige Rechenschaftspflicht wieder her und schützt das langfristige öffentliche Vertrauen.",
+        "risks": "Stört vorübergehend die laufende nachrichtendienstliche Aufklärung, während sich die Führung neu ordnet."
+      },
+      {
+        "label": "Die Absicht der Behörde im Sinne der nationalen Sicherheit verteidigen und disziplinarische Versetzungen still hinter verschlossenen Türen abwickeln",
+        "benefits": "Schützt verdeckte Quellen und vermeidet Einbrüche der Moral in den Reihen der Nachrichtendienste.",
+        "risks": "Entfacht heftige parteiübergreifende Empörung und Enthüllungen von Whistleblowern, falls die Sache vertuscht wird."
+      },
+      {
+        "label": "Einen unabhängigen präsidentiellen Aufsichtsrat für die Nachrichtendienste mit Echtzeitprüfung von Überwachungsanordnungen einrichten",
+        "benefits": "Modernisiert die Aufsicht dauerhaft, ohne die legitime Auslandsaufklärung zu lähmen.",
+        "risks": "Erfordert die Mitarbeit des Kongresses und braucht Monate, bis er arbeitsfähig ist."
+      },
+      {
+        "label": "Einen unter Ausschluss der Öffentlichkeit erstellten Bericht des Geheimdienstausschusses des Senats abwarten, bevor Änderungen in der Exekutive angekündigt werden",
+        "benefits": "Folgt den förmlichen Wegen der parlamentarischen Aufsicht.",
+        "risks": "Lässt tägliche Presseenthüllungen das Weiße Haus als untätig erscheinen."
+      }
+    ]
+  },
+  "sc-144-foreign-spy-network": {
+    "background": "Spionageabwehrbeamte haben einen weitreichenden ausländischen Spionagering aufgedeckt, der bei amerikanischen Rüstungszulieferern, Forschungsuniversitäten und Konsulaten operiert und Antriebspläne sowie politische Vermerke abschöpft. Jahrelange geduldige Anwerbung durch das Ausland nutzte kommerzielle Joint Ventures und diplomatische Tarnung, um ein tief verwurzeltes Netzwerk im Inland aufzubauen. Den Ring öffentlich auszuheben, schafft Abschreckung und Gerechtigkeit, während es unbezahlbare Erkenntnisse für die Spionageabwehr liefern könnte, wichtige Knotenpunkte diskret umzudrehen und als Doppelagenten zu nutzen. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Jahrelange geduldige Anwerbung durch das Ausland nutzte kommerzielle Joint Ventures und diplomatische Tarnung, um ein tief verwurzeltes Netzwerk im Inland aufzubauen.",
+    "intelBriefing": "FBI und CIA haben 24 Agenten identifiziert – die Hälfte genießt diplomatische Immunität, die andere Hälfte agiert als illegale Agenten unter kommerzieller Tarnung.",
+    "intelUncertainty": "Analysten der Spionageabwehr prüfen noch, ob das Netzwerk bereits sensible Pläne zur Raketenlenkung ins Ausland weitergegeben hat.",
+    "intelRecommendation": "FBI und Außenministerium empfehlen koordinierte Festnahmen der nicht diplomatischen Agenten, umfassende Ausweisungen unerwünschter Personen und eine verschärfte Überprüfung von Auftragnehmern.",
+    "options": [
+      {
+        "label": "Die nicht diplomatischen Agenten festnehmen, Diplomaten mit nachrichtendienstlichem Auftrag ausweisen und die Sicherheit bei Rüstungsauftragnehmern verschärfen",
+        "benefits": "Zerschlägt den Spionagering entschlossen und sendet eine unmissverständliche Warnung der Spionageabwehr.",
+        "risks": "Provoziert Gegenzüge in Form von Ausweisungen amerikanischer Diplomaten im Ausland."
+      },
+      {
+        "label": "Gleichzeitige Aushebungen mit europäischen und indopazifischen Partnern koordinieren, die demselben Netzwerk ausgesetzt sind",
+        "benefits": "Vervielfacht den diplomatischen Einfluss und zerschlägt die weltweite Präsenz des ausländischen Dienstes.",
+        "risks": "Erfordert, die Festnahmen leicht zu verzögern, während die verbündeten Behörden ihre Haftbefehle abstimmen."
+      },
+      {
+        "label": "Über kompromittierte Knotenpunkte still kontrollierte Desinformation einspeisen, bevor der Ring Monate später zerschlagen wird",
+        "benefits": "Verwandelt feindliche Spionage in einen strategischen nachrichtendienstlichen Coup.",
+        "risks": "Hohe politische Gegenreaktion, falls durchsickert, dass Spione weiterhin auf amerikanischem Boden aktiv waren."
+      },
+      {
+        "label": "Eine vertrauliche diplomatische Warnung aussprechen und verlangen, dass der ausländische Botschafter die Agenten still abzieht",
+        "benefits": "Vermeidet einen öffentlichen diplomatischen Bruch vor heiklen bilateralen Gesprächen.",
+        "risks": "Ermutigt gegnerische Nachrichtendienste, amerikanische Ziele weiter auszuspähen."
+      }
+    ]
+  },
+  "sc-145-government-insider": {
+    "background": "Ermittler der Spionageabwehr haben überzeugende Beweise vorgelegt, dass ein hochrangiger Beamter für nationale Sicherheit unterhalb der Kabinettsebene mit Zugang zu streng geheimen Unterlagen heimlich geheime Strategiepapiere an einen ausländischen Nachrichtendienst weitergegeben hat. Finanzielle Not und ideologische Anfälligkeit ermöglichten es einem ausländischen Führungsoffizier, einen vertrauten Politikbeamten innerhalb des behördenübergreifenden Prozesses anzuwerben. Ein Maulwurf auf hoher Ebene gefährdet diplomatische Verhandlungspositionen, bringt menschliche Quellen im Ausland in Gefahr und droht einen explosiven politischen Skandal auszulösen. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Finanzielle Not und ideologische Anfälligkeit ermöglichten es einem ausländischen Führungsoffizier, einen vertrauten Politikbeamten innerhalb des behördenübergreifenden Prozesses anzuwerben.",
+    "intelBriefing": "Die Überwachung durch das FBI hat geheime tote Briefkästen und verschlüsselte Übertragungen dokumentiert; Haftbefehle liegen bereit und warten auf die Zustimmung des Präsidenten.",
+    "intelUncertainty": "Teams der CIA zur Schadensbewertung können noch nicht bestätigen, ob verbündete menschliche Quellen im Ausland enttarnt wurden.",
+    "intelRecommendation": "Justizministerium und das Büro des Direktors der nationalen Nachrichtendienste empfehlen eine sofortige Festnahme, die Notevakuierung möglicherweise enttarnter verbündeter Quellen und eine stille parteiübergreifende Unterrichtung.",
+    "options": [
+      {
+        "label": "Die sofortige Festnahme genehmigen, gefährdete menschliche Quellen im Ausland schützen und die parteiübergreifenden Führungen des Kongresses transparent unterrichten",
+        "benefits": "Stoppt das Abfließen von Informationen sofort und zeigt kompromisslose Integrität.",
+        "risks": "Löst intensive Presseprüfung darüber aus, wie der Maulwurf die Sicherheitsüberprüfung der Regierung passieren konnte."
+      },
+      {
+        "label": "Zunächst mit den Chefs verbündeter Nachrichtendienste abstimmen, um gefährdete Agenten sicher herauszuholen, bevor die Anklage veröffentlicht wird",
+        "benefits": "Rettet verbündete menschliche Quellen und vertieft das nachrichtendienstliche Vertrauen in den Partnerhauptstädten.",
+        "risks": "Schafft ein kurzes Zeitfenster mit operativem Risiko vor der Festnahme."
+      },
+      {
+        "label": "Die Überprüfung von Sicherheitsfreigaben für streng geheime Unterlagen regierungsweit mit laufender finanzieller und digitaler Kontrolle neu ordnen",
+        "benefits": "Schließt strukturelle Lücken bei Innentätern in jedem Bundesministerium.",
+        "risks": "Erfordert Finanzierung und verlangsamt die Freigabeverfahren für neue Mitarbeiter."
+      },
+      {
+        "label": "Den Beamten zu einem stillen Rücktritt ohne strafrechtliche Verfolgung zwingen, um öffentliche Peinlichkeit zu vermeiden",
+        "benefits": "Hält den Skandal vorerst von den Titelseiten fern.",
+        "risks": "Verheerender Skandal und Zusammenbruch des Vertrauens der Verbündeten, falls die Vertuschung durchsickert."
+      }
+    ]
+  },
+  "sc-146-secret-foreign-intervention": {
+    "background": "Nachrichtendienste haben Dutzende Millionen Dollar an verschleierter Finanzierung über Briefkastenfirmen eines ausländischen Staates zurückverfolgt, die in innenpolitische Kampagnen, lokale Medien und politische Einflussnahme flossen. Eine ausländische Macht wollte die amerikanischen Debatten über Handel, Sanktionen und regionale Sicherheit von innen heraus aus der Innenpolitik beeinflussen. Unkontrolliertes verdecktes ausländisches Geld untergräbt die demokratische Souveränität, während seine Aufdeckung die bilateralen Beziehungen zu einem wichtigen Handelspartner erschüttern könnte. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Eine ausländische Macht wollte die amerikanischen Debatten über Handel, Sanktionen und regionale Sicherheit von innen heraus aus der Innenpolitik beeinflussen.",
+    "intelBriefing": "Die FinCEN des Finanzministeriums und das FBI haben die Spur der Briefkastenfirmen sauber genug nachgezeichnet, um Anklagen nach dem Gesetz über die Registrierung ausländischer Agenten (FARA) und Vermögenssperren zu tragen.",
+    "intelUncertainty": "Einige inländische Empfänger scheinen die letztlich ausländische staatliche Herkunft ihrer Finanzierung nicht zu kennen.",
+    "intelRecommendation": "Justizministerium und Finanzministerium raten, die Gesetze zur Registrierung ausländischer Agenten transparent durchzusetzen, illegale Netzwerke von Briefkastenfirmen einzufrieren und eine entschiedene diplomatische Demarche zu übermitteln.",
+    "options": [
+      {
+        "label": "Die Erkenntnisse der FinCEN veröffentlichen, vorsätzliche Verstöße gegen das FARA verfolgen und die ausländische Regierung diplomatisch zur Rede stellen",
+        "benefits": "Schützt die demokratische Souveränität sauber und schreckt künftige verdeckte politische Einmischung ab.",
+        "risks": "Schafft scharfe bilaterale diplomatische Spannungen mit der belasteten Hauptstadt."
+      },
+      {
+        "label": "Mit europäischen und pazifischen Verbündeten eine gemeinsame Transparenzinitiative demokratischer Staaten gegen ausländische Einflussnahme koordinieren",
+        "benefits": "Schließt weltweit Schlupflöcher für Briefkastenfirmen in den verbündeten Demokratien gemeinsam.",
+        "risks": "Braucht länger, um die multilaterale Durchsetzung abzustimmen."
+      },
+      {
+        "label": "Ein parteiübergreifendes Gesetz vorantreiben, das die vollständige Offenlegung der wirtschaftlich Berechtigten für jede Finanzierung politischer Kampagnen und Interessenvertretung vorschreibt",
+        "benefits": "Behebt die Anfälligkeit für verdecktes ausländisches Geld strukturell für künftige Wahlen.",
+        "risks": "Stößt auf Lobbywiderstand inländischer Gruppen, die mit intransparentem Geld arbeiten."
+      },
+      {
+        "label": "Den ausländischen Botschafter vertraulich warnen, die Finanzierungskanäle zu schließen, ohne öffentliche Anklagen zu erheben",
+        "benefits": "Bewahrt kurzfristig reibungslose bilaterale Handelsbeziehungen.",
+        "risks": "Lädt zu scharfer innenpolitischer Kritik ein, falls Journalisten das verdeckte Netzwerk aufdecken."
+      }
+    ]
+  },
+  "sc-147-missing-strategic-weapons": {
+    "background": "Ein ausländisches Verteidigungsministerium hat Washington eine dringende, streng geheime Warnung übermittelt, wonach Komponenten taktischer Atomsprengköpfe und moderne Lenkbaugruppen nach chaotischen Zuständen in einem abgelegenen Lagerdepot nicht mehr auffindbar sind. Innenpolitische Wirren und korrumpierte Sicherheit im Depot schufen während einer hastigen Verlegung von Munition eine kurze Lücke. Unkontrollierte strategische Waffen stellen die größte Gefahr der Weiterverbreitung auf der Erde dar; eine stille und rasche Zusammenarbeit bei der Rückholung ist unerlässlich. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Innenpolitische Wirren und korrumpierte Sicherheit im Depot schufen während einer hastigen Verlegung von Munition eine kurze Lücke.",
+    "intelBriefing": "Die NEST-Teams des Energieministeriums und Beamte der CIA zur Verhinderung der Weiterverbreitung verfolgen verdächtige Transportkorridore über drei Grenzübergänge.",
+    "intelUncertainty": "Die Analysten der Nachrichtendienste wissen noch nicht, ob die Gegenstände von abtrünnigen Offizieren zum Verkauf gestohlen oder während des chaotischen Transports falsch verbucht wurden.",
+    "intelRecommendation": "Verteidigungsministerium, Energieministerium und CIA raten dringend zu einer stillen gemeinsamen Rückholung mit höchster Priorität zusammen mit dem Gaststaat und vertrauenswürdigen Verbündeten, ohne öffentliche Panik auszulösen.",
+    "options": [
+      {
+        "label": "Verdeckte amerikanische NEST-Teams zur Nuklearortung entsenden und die Grenzaufklärung der Verbündeten bündeln, um die Waffen still zurückzuholen",
+        "benefits": "Maximiert die Chance auf eine rasche, unblutige Rückholung, bevor Schmuggler das Material weiterbringen.",
+        "risks": "Erfordert Vertrauen in eine sensible operative Abstimmung mit einer erschütterten ausländischen Regierung."
+      },
+      {
+        "label": "Amerikanische Spezialkräfte und die weltweite Strahlenkontrolle in Häfen gemeinsam mit verbündeten Marinen sofort in höchste Alarmbereitschaft versetzen",
+        "benefits": "Sichert internationale Transportengpässe ab und bereitet ein entschlossenes Abfangen vor, falls das Material geortet wird.",
+        "risks": "Sichtbare Hafenalarme könnten öffentliche Unruhe auslösen und Schmuggler warnen."
+      },
+      {
+        "label": "Großzügige finanzielle und sicherheitspolitische Anreize für eine kooperative Überprüfung und dauerhafte Zusammenlegung ausländischer Depots anbieten",
+        "benefits": "Löst sowohl den unmittelbaren Schrecken als auch die langfristigen Gefahren ungesicherter Waffen.",
+        "risks": "Verlangt diskrete Diplomatie und Mittel für Auslandshilfe."
+      },
+      {
+        "label": "Die nachrichtendienstlichen Lagebilder passiv beobachten und darauf bestehen, dass die ausländische Regierung ihren eigenen Bestand zurückholt",
+        "benefits": "Vermeidet eine direkte operative Verwicklung der USA.",
+        "risks": "Undenkbare Katastrophe, falls die unkontrollierte Weiterverbreitung durch Abtrünnige gelingt."
+      }
+    ]
+  },
+  "sc-148-classified-treaty-discovered": {
+    "background": "Archivlecks und ausländische Signalaufklärung haben ein bislang unbekanntes geheimes Sicherheitsprotokoll offengelegt, das vor Jahren zwischen zwei strategischen Partnern unterzeichnet wurde – mit Klauseln zu gegenseitiger Verteidigung und Stationierung, die öffentlichen Vertragszusagen widersprechen. Frühere Staatschefs handelten vertrauliche Nebenabsprachen aus, um innenpolitische Empfindlichkeiten zu überbrücken, und ließen Nachfolgeregierungen unvorbereitet, als die Dokumente auftauchten. Die öffentliche Enthüllung erschüttert das Vertrauen in Bündnisse, löst dringende Untersuchungen des Kongresses aus und zwingt Washington, diplomatische Grenzen neu zu bestimmen. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Frühere Staatschefs handelten vertrauliche Nebenabsprachen aus, um innenpolitische Empfindlichkeiten zu überbrücken, und ließen Nachfolgeregierungen unvorbereitet, als die Dokumente auftauchten.",
+    "intelBriefing": "Die Rechtsberater des Außenministeriums bestätigen, dass die geheimen Klauseln dem US-Senat nie vorgelegt wurden und daher keine verbindliche verfassungsrechtliche Vertragskraft für die USA besitzen.",
+    "intelUncertainty": "Die betroffenen Hauptstädte der Region versuchen hastig einzuschätzen, ob Washington den Geist der Nebenabsprachen achten oder sie zurückweisen wird.",
+    "intelRecommendation": "Das Außenministerium rät, die Verpflichtungen der USA gegenüber Verbündeten und Kongress transparent zu klären und den Moment zu nutzen, um offene, dauerhafte öffentliche Abkommen auszuhandeln.",
+    "options": [
+      {
+        "label": "Eine klare Erklärung veröffentlichen, die offene verfassungsmäßige Verpflichtungen bekräftigt, und die Partner einladen, geheime Pakte durch transparente Abkommen zu ersetzen",
+        "benefits": "Stellt das Vertrauen von Senat und Verbündeten wieder her und schafft klare diplomatische Verhältnisse.",
+        "risks": "Bringt ausländische Staatschefs, die sich auf vertrauliche Nebenabsprachen verlassen haben, kurzzeitig in Verlegenheit."
+      },
+      {
+        "label": "Die beteiligten ausländischen Hauptstädte entschieden dafür zur Rede stellen, dass sie Washington wesentliche Vertragsverpflichtungen vorenthalten haben",
+        "benefits": "Macht die diplomatischen Erwartungen Amerikas klar geltend.",
+        "risks": "Könnte empfindliche regionale Partner näher an rivalisierende Mächte heranrücken."
+      },
+      {
+        "label": "Die Enthüllung nutzen, um eine breitere öffentliche regionale Sicherheitskonferenz zu vermitteln, die alle Beteiligten an einen Tisch bringt",
+        "benefits": "Verwandelt diplomatische Peinlichkeit in eine konstruktive Architektur für regionale Stabilität.",
+        "risks": "Komplexe Diplomatie, die die Aufmerksamkeit des Präsidenten erfordert."
+      },
+      {
+        "label": "Eine Stellungnahme zu den durchgesickerten historischen Archiven ablehnen und zur Tagesordnung übergehen",
+        "benefits": "Vermeidet, sofortige diplomatische Streitigkeiten anzufachen.",
+        "risks": "Lässt Unklarheit über Bündnisverpflichtungen bis zur nächsten Krise weiterschwelen."
+      }
+    ]
+  },
+  "sc-149-intelligence-failure": {
+    "background": "Ein plötzlicher ausländischer Putsch und eine militärische Mobilmachung brachen über Nacht aus, ohne jede Vorwarnung im täglichen Lagebericht des Präsidenten, und legten eklatante blinde Flecken in der menschlichen Aufklärung und der Satellitenanalyse offen. Gruppendenken in den nachrichtendienstlichen Bewertungen tat abweichende Warnungen aus dem Feld als Rauschen ab, während sich die Analysten zu stark auf die routinemäßige Signalaufklärung verließen. Die globale Abschreckung Amerikas und seine Krisenvorsorge hängen davon ab, analytische blinde Flecken rasch zu beheben, ohne engagierte Nachrichtendienstoffiziere zu demoralisieren. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Gruppendenken in den nachrichtendienstlichen Bewertungen tat abweichende Warnungen aus dem Feld als Rauschen ab, während sich die Analysten zu stark auf die routinemäßige Signalaufklärung verließen.",
+    "intelBriefing": "Das Büro des Direktors der nationalen Nachrichtendienste räumt ein, dass Frühwarnzeichen vor drei Wochen in nicht weitergegebenen Behördenmeldungen untergingen.",
+    "intelUncertainty": "Gegner könnten versuchen, eine wahrgenommene Blindheit der amerikanischen Nachrichtendienste im kommenden Quartal auszunutzen.",
+    "intelRecommendation": "Das Büro des Direktors der nationalen Nachrichtendienste empfiehlt, eine verpflichtende abweichende Analyse durch Red Teams einzuführen, die Investitionen in die menschliche Aufklärung zu erhöhen und eine ehrliche Auswertung der Lehren unter Ausschluss der Öffentlichkeit abzuhalten.",
+    "options": [
+      {
+        "label": "Unabhängige Red-Team-Analysen vorschreiben, die Mittel für die menschliche Aufklärung erhöhen und die Zusammenführung nachrichtendienstlicher Erkenntnisse mit Verbündeten stärken",
+        "benefits": "Behebt strukturelle blinde Flecken dauerhaft und stellt die analytische Schärfe wieder her.",
+        "risks": "Erfordert zusätzliche Mittel für die Nachrichtendienste und ein offenes Eingeständnis früherer Fehler."
+      },
+      {
+        "label": "Eine parteiübergreifende Kommission ehemaliger Nachrichtendienstdirektoren einsetzen, um die Warnfehler zu prüfen und Reformen zu empfehlen",
+        "benefits": "Schafft breite Glaubwürdigkeit im Kongress und schützt Reformen vor parteipolitischer Schuldzuweisung.",
+        "risks": "Braucht mehrere Monate, bis umsetzbare Lösungen vorliegen."
+      },
+      {
+        "label": "Die leitenden Direktoren der Nachrichtendienste sofort austauschen, um null Toleranz gegenüber strategischen Überraschungen zu signalisieren",
+        "benefits": "Zeigt entschlossene präsidentielle Verantwortlichkeit.",
+        "risks": "Könnte offene Berichterstattung abkühlen, wenn Analysten bei unsicheren Warnungen berufliche Strafen fürchten."
+      },
+      {
+        "label": "Die Nachrichtendienste öffentlich verteidigen und die interne Überprüfung still halten",
+        "benefits": "Bewahrt kurzfristig die Moral der Behörden.",
+        "risks": "Lässt gefährliche analytische blinde Flecken unkorrigiert."
+      }
+    ]
+  },
+  "sc-150-false-intelligence-crisis": {
+    "background": "Nur wenige Tage nachdem Washington sich auf dramatische, aus dem Ausland gelieferte Geheimdienstinformationen über eine unmittelbar bevorstehende Waffenstationierung eines Gegners berufen hatte, zeigt eine unabhängige forensische Prüfung durch Verbündete, dass das Dossier absichtlich gefälschte Desinformation war. Ein ausländischer Vermittler schleuste manipulierte Satellitenbilder und gefälschte Vermerke ein, um Washington zu einer militärischen Eskalation zu verleiten. Ein rasches Eingeständnis verhindert einen katastrophalen Krieg, der auf einer Lüge beruht, auch wenn das Eingeständnis eines nachrichtendienstlichen Fehlers kurzfristig peinlich ist. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Ein ausländischer Vermittler schleuste manipulierte Satellitenbilder und gefälschte Vermerke ein, um Washington zu einer militärischen Eskalation zu verleiten.",
+    "intelBriefing": "Die CIA und technische Teams der Verbündeten haben schlüssig nachgewiesen, dass die Metadaten im ursprünglichen Dossier gefälscht waren.",
+    "intelUncertainty": "Die Analysten verfolgen noch, ob die Täuschung von einer abtrünnigen regionalen Fraktion oder einem rivalisierenden Nachrichtendienst ausging.",
+    "intelRecommendation": "Außenministerium und das Büro des Direktors der nationalen Nachrichtendienste raten nachdrücklich, jede geplante militärische Eskalation sofort zu stoppen, gegenüber den Verbündeten eine offene Korrektur abzugeben und den täuschenden Vermittler mit Sanktionen zu belegen.",
+    "options": [
+      {
+        "label": "Die geplante Eskalation sofort stoppen, die forensische Korrektur offen mit den Verbündeten und der Öffentlichkeit teilen und die Überprüfung von Quellen neu ordnen",
+        "benefits": "Verhindert einen ungerechten Krieg und bringt tiefen Respekt für die Ehrlichkeit und Zurückhaltung des Präsidenten.",
+        "risks": "Kurzfristige politische Peinlichkeit durch Kritiker, die das anfängliche Urteilsvermögen infrage stellen."
+      },
+      {
+        "label": "Den ausländischen Vermittler, der die gefälschten Geheimdienstinformationen eingeschleust hat, entlarven und mit Sanktionen belegen",
+        "benefits": "Schreckt Dritte davon ab, Entscheidungen der amerikanischen nationalen Sicherheit zu manipulieren.",
+        "risks": "Belastet die Beziehungen zur Heimat des Vermittlers."
+      },
+      {
+        "label": "Ein verpflichtendes behördenübergreifendes unabhängiges Prüfgremium einrichten, bevor Geheimdienstinformationen militärisches Handeln auslösen",
+        "benefits": "Schafft eine dauerhafte institutionelle Sicherung gegen inszenierte Krisen.",
+        "risks": "Fügt bei künftigen, sich rasch entwickelnden Notlagen Verfahrensschritte hinzu."
+      },
+      {
+        "label": "An der breiteren Bedrohungserzählung festhalten und das konkrete diskreditierte Dossier still fallen lassen",
+        "benefits": "Vermeidet einen ausdrücklichen öffentlichen Widerruf.",
+        "risks": "Zerstört die diplomatische Glaubwürdigkeit Amerikas für eine Generation, sobald sich die Wahrheit verbreitet."
+      }
+    ]
+  },
+  "sc-151-friendly-nation-spying": {
+    "background": "Die Spionageabwehr des FBI hat Nachrichtendienstoffiziere eines engen demokratischen Verbündeten dabei ertappt, unerlaubte Wirtschafts- und Diplomatiespionage gegen amerikanische Luft- und Raumfahrtfirmen und Handelsunterhändler zu betreiben. Wirtschaftlicher Wettbewerb und Sorge über eine sich wandelnde Politik der USA verleiteten einen verbündeten Dienst dazu, unausgesprochene Grenzen der Freundschaft zu überschreiten. Spionage durch Verbündete zu dulden, lädt zu wiederholtem Missbrauch ein, doch die Beziehung öffentlich zu sprengen, könnte eine lebenswichtige strategische Zusammenarbeit zerbrechen lassen. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Wirtschaftlicher Wettbewerb und Sorge über eine sich wandelnde Politik der USA verleiteten einen verbündeten Dienst dazu, unausgesprochene Grenzen der Freundschaft zu überschreiten.",
+    "intelBriefing": "Die Beweise sind hieb- und stichfest, und das Büro des verbündeten Premierministers ist hinter den Kulissen verzweifelt bemüht, die Angelegenheit ohne Demütigung auf den Titelseiten zu lösen.",
+    "intelUncertainty": "Es bleibt unklar, ob der verbündete Regierungschef die industrielle Ausspähung persönlich genehmigt hat oder ob sein Dienst über das Ziel hinausgeschossen ist.",
+    "intelRecommendation": "Außenministerium und CIA raten zu einer strengen Aussprache zwischen den Regierungschefs, die stille Ausweisungen, verbindliche Zusagen zum gegenseitigen Spionageverzicht und wirtschaftlichen Ausgleich sichert, ohne das Bündnis zu sprengen.",
+    "options": [
+      {
+        "label": "Den verbündeten Regierungschef vertraulich zur Rede stellen, die sofortige Rückberufung der Offiziere und verbindliche Regeln zum Spionageverzicht verlangen und die strategischen Beziehungen bewahren",
+        "benefits": "Stoppt die Spionage sauber und schützt zugleich die zentrale Zusammenarbeit in Verteidigung und Diplomatie.",
+        "risks": "Kritiker könnten sich beschweren, falls die Geschichte durchsickert und zu nachsichtig behandelt erscheint."
+      },
+      {
+        "label": "Die belasteten verbündeten Offiziere öffentlich ausweisen und den Austausch sensibler Erkenntnisse zur Luft- und Raumfahrt einfrieren, bis überprüfte Reformen erfolgen",
+        "benefits": "Zieht eine unmissverständliche rote Linie, dass Freunde die amerikanische Industrie nicht ausspionieren.",
+        "risks": "Fügt einem wichtigen strategischen Bündnis scharfe diplomatische Belastungen zu."
+      },
+      {
+        "label": "Einen förmlichen gegenseitigen Vertrag über Spionageverzicht und den Schutz gewerblichen geistigen Eigentums aushandeln, der alle engen Verbündeten umfasst",
+        "benefits": "Aktualisiert die Bündnisregeln konstruktiv für das moderne Hochtechnologiezeitalter.",
+        "risks": "Die Chefs verbündeter Nachrichtendienste zögern seit jeher, starre schriftliche Grenzen zu unterzeichnen."
+      },
+      {
+        "label": "Die ausgespähten Netzwerke still absichern und den Vorfall übersehen, damit die Bündnisbeziehungen mühelos bleiben",
+        "benefits": "Keine unmittelbaren diplomatischen Spannungen.",
+        "risks": "Signalisiert Schwäche und ermutigt zu wiederholtem Industriediebstahl."
+      }
+    ]
+  },
+  "sc-152-foreign-election-manipulation": {
+    "background": "US-Nachrichtendienste haben eine massive verdeckte Cyber- und Bestechungsoperation eines autoritären Rivalen aufgedeckt, die darauf abzielt, eine entscheidende demokratische Wahl in einem befreundeten Partnerstaat zu manipulieren. Die rivalisierende Macht hofft, eine gefügige Regierung einzusetzen, die regionale Sicherheitsabkommen abbaut und die Kontrolle über strategische Häfen gewährt. Dem Partner zu helfen, seine eigene demokratische Integrität zu verteidigen, schützt die regionale Stabilität – vorausgesetzt, Washington vermeidet den Anschein, sich selbst einzumischen. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Die rivalisierende Macht hofft, eine gefügige Regierung einzusetzen, die regionale Sicherheitsabkommen abbaut und die Kontrolle über strategische Häfen gewährt.",
+    "intelBriefing": "NSA und CIA verfügen über verwertbare Erkenntnisse zu gehackten Servern der Wählerverzeichnisse und verdeckten Geldtransfers, die direkt mit der Wahlkommission des Partners geteilt werden könnten.",
+    "intelUncertainty": "Lokale Nationalisten könnten die Vereinigten Staaten der Einmischung bezichtigen, falls Washington die Erkenntnisse ungeschickt veröffentlicht.",
+    "intelRecommendation": "Außenministerium und CIA raten, der Partnerregierung und europäischen Wahlbeobachtern still überprüfte Erkenntnisse zur Cyberabwehr weiterzugeben, damit die örtlichen Institutionen die Verschwörung selbst aufdecken.",
+    "options": [
+      {
+        "label": "Überprüfte forensische Erkenntnisse vertraulich mit der Wahlkommission des Partners und verbündeten Beobachtern teilen, damit diese die Verschwörung aufdecken",
+        "benefits": "Schützt die demokratische Integrität wirksam, ohne antiamerikanische Gegenreaktionen auszulösen.",
+        "risks": "Hängt davon ab, dass die örtlichen Institutionen rasch handeln, bevor die Wahllokale öffnen."
+      },
+      {
+        "label": "Die ausländische Verschwörung gemeinsam mit europäischen Verbündeten öffentlich freigeben und die eingreifenden Agenten sofort mit Sanktionen belegen",
+        "benefits": "Rückt autoritäre Wahlmanipulation in grelles internationales Licht.",
+        "risks": "Verschärft die bilateralen Spannungen mit der rivalisierenden Macht."
+      },
+      {
+        "label": "Auf Einladung des Partners rasch Beratungsteams der CISA und verbündeter Stellen für Cyberabwehr entsenden, um die Wahlinfrastruktur zu härten",
+        "benefits": "Stoppt technische Wahlmanipulation direkt und achtet zugleich die örtliche Souveränität.",
+        "risks": "Bescheidene operative Kosten und mögliche Cyber-Gegenschläge des Rivalen."
+      },
+      {
+        "label": "Sich strikt aus der ausländischen Wahl heraushalten, um jeden Vorwurf amerikanischer Einmischung zu vermeiden",
+        "benefits": "Schließt diplomatische Verwicklungen aus.",
+        "risks": "Riskiert, einen demokratischen Verbündeten an eine verdeckte autoritäre Übernahme zu verlieren."
+      }
+    ]
+  },
+  "sc-153-national-security-leak": {
+    "background": "Hunderte sensible diplomatische Depeschen und Einschätzungen zu Kriegsplänen aus dem Pentagon und dem Außenministerium sind in öffentlichen Internetforen veröffentlicht worden, haben verbündete Staatschefs in Verlegenheit gebracht und offene interne US-Kritik offenbart. Zu weit gefasste Zugriffsrechte auf Verschlusssachen in den Netzwerken von Rüstungsauftragnehmern erlaubten es einem jungen Analysten, eingeschränkte Briefingfolien zu kopieren und hochzuladen. Die verbündeten Hauptstädte sind wütend über offene interne Einschätzungen, und Gegner durchkämmen die Sammlung nach operativen Erkenntnissen. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Zu weit gefasste Zugriffsrechte auf Verschlusssachen in den Netzwerken von Rüstungsauftragnehmern erlaubten es einem jungen Analysten, eingeschränkte Briefingfolien zu kopieren und hochzuladen.",
+    "intelBriefing": "Pentagon und FBI haben die wahrscheinliche Quelle des Lecks identifiziert und bestätigt, dass keine nuklearen Befehlscodes offengelegt wurden, auch wenn die diplomatischen Beziehungen angekratzt sind.",
+    "intelUncertainty": "Nachrichtenmedien könnten weitere unveröffentlichte Teile zurückhalten, deren Veröffentlichung für die kommenden zwei Wochen geplant ist.",
+    "intelRecommendation": "Außenministerium und Verteidigungsministerium empfehlen sofortige persönliche Entschuldigungsanrufe bei den gekränkten Verbündeten, eine rasche Strafverfolgung des Urhebers des Lecks und eine strengere Abschottung der Netzwerke nach dem Grundsatz der Kenntnis nur bei Bedarf.",
+    "options": [
+      {
+        "label": "Verbündete Staatschefs persönlich anrufen, um die Beziehungen zu kitten, den Datenbruch sauber strafrechtlich verfolgen und den Netzzugang nach dem Grundsatz der Kenntnis nur bei Bedarf verschärfen",
+        "benefits": "Dämpft den Ärger der Verbündeten rasch und behebt den zugrunde liegenden Fehler beim Datenzugriff.",
+        "risks": "Kurzfristige diplomatische Peinlichkeit, während die Presseberichte ihren Lauf nehmen."
+      },
+      {
+        "label": "Ein aggressives bundesweites Vorgehen gegen Lecks in den Behörden der Exekutive starten und Redaktionen herausfordern, die geheime Depeschen veröffentlichen",
+        "benefits": "Sendet eine deutliche Abschreckungsbotschaft gegen unerlaubte Enthüllungen.",
+        "risks": "Löst heftigen Widerstand wegen der Pressefreiheit aus und entfremdet Journalisten und Bürgerrechtler."
+      },
+      {
+        "label": "Die digitale Abschottung von Pentagon und Außenministerium mit modernen Zero-Trust-Zugriffskontrollen neu ordnen",
+        "benefits": "Verhindert künftige Lecks durch massenhaftes Herunterladen strukturell.",
+        "risks": "Verlangsamt vorübergehend den behördenübergreifenden Informationsaustausch und erfordert Finanzierung."
+      },
+      {
+        "label": "Die Echtheit der durchgesickerten Dokumente weder bestätigen noch dementieren und den Nachrichtenzyklus weiterziehen lassen",
+        "benefits": "Vermeidet, peinliche Zitate zu verstärken.",
+        "risks": "Lässt verbündete Partner sich abgefertigt fühlen und Sicherheitslücken unbehoben."
+      }
+    ]
+  },
+  "sc-154-secret-diplomatic-negotiations": {
+    "background": "Abgefangene Nachrichten haben ergeben, dass hochrangige Gesandte der Regierung unerlaubte Hinterkanalgespräche mit einer gegnerischen Regierung geführt und Sanktionszugeständnisse in Aussicht gestellt haben, die der Präsident nie gebilligt hat. Frustrierte Berufsdiplomaten und ein eigenmächtig handelnder politischer Berater glaubten, zuerst einen Durchbruch aushandeln und ihn dem Oval Office als vollendete Tatsache vorlegen zu können. Eigenmächtige Alleingänge erschüttern die außenpolitische Autorität des Präsidenten und verwirren Gegner darüber, wo Amerikas wirkliche rote Linien verlaufen. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Frustrierte Berufsdiplomaten und ein eigenmächtig handelnder politischer Berater glaubten, zuerst einen Durchbruch aushandeln und ihn dem Oval Office als vollendete Tatsache vorlegen zu können.",
+    "intelBriefing": "Die ausländische Hauptstadt glaubt nun, Washington sei gespalten und bereit, bei zentralen Sicherheitsbedingungen nachzugeben.",
+    "intelUncertainty": "Überraschenderweise hat der unerlaubte Kanal eine echte Möglichkeit zum Kompromiss zutage gefördert, über die der Gegner zuvor nicht sprechen wollte.",
+    "intelRecommendation": "Der Nationale Sicherheitsrat rät, den unerlaubten Kanal sofort zu beenden, die eigenmächtig handelnden Beamten zu maßregeln und klar zu entscheiden, ob die echte diplomatische Öffnung mit ordnungsgemäßer präsidentieller Autorität verfolgt werden soll.",
+    "options": [
+      {
+        "label": "Die eigenmächtig handelnden Beamten sofort entfernen, die alleinige Autorität des Präsidenten bekräftigen und der ausländischen Hauptstadt die offiziellen roten Linien klarmachen",
+        "benefits": "Stellt unmissverständliche Disziplin im Weißen Haus wieder her und verhindert Fehlkalkulationen des Gegners.",
+        "risks": "Sorgt kurz für Unruhe beim Personal und unterbricht jeden aufkeimenden Fortschritt über Hinterkanäle."
+      },
+      {
+        "label": "Die unerlaubt handelnden Mitarbeiter intern maßregeln und zugleich die vielversprechende diplomatische Öffnung unter direkte Kontrolle des Präsidenten bringen",
+        "benefits": "Bewahrt die Autorität der Exekutive und nutzt zugleich eine echte diplomatische Gelegenheit.",
+        "risks": "Gegner könnten dem Weißen Haus vorwerfen, widersprüchliche Signale zu dulden, falls die Sache durchsickert."
+      },
+      {
+        "label": "Die Führungen der außenpolitischen Ausschüsse des Kongresses offen unterrichten und strenge Zustimmungsregeln des Nationalen Sicherheitsrats für alle Auslandskontakte festlegen",
+        "benefits": "Stärkt das institutionelle Vertrauen und verhindert wiederholte eigenmächtige Diplomatie.",
+        "risks": "Bringt interne Disziplinarfragen der Regierung auf dem Capitol Hill zur Sprache."
+      },
+      {
+        "label": "Den Hinterkanal still ohne förmliche Billigung weiterlaufen lassen, um zu sehen, was er bringt",
+        "benefits": "Bietet glaubhafte Abstreitbarkeit, falls die Gespräche scheitern.",
+        "risks": "Lädt zu katastrophaler diplomatischer Verwirrung und einem innenpolitischen Skandal ein, falls er auffliegt."
+      }
+    ]
+  }
+}
