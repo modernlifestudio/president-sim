@@ -19,6 +19,24 @@ public class BriefNativeModule: Module {
       return true
     }
 
+    /// Current permission without asking. Never shows the iOS dialog.
+    AsyncFunction("notificationPermission") { (promise: Promise) in
+      UNUserNotificationCenter.current().getNotificationSettings { settings in
+        switch settings.authorizationStatus {
+        case .authorized, .provisional, .ephemeral: promise.resolve("granted")
+        case .denied: promise.resolve("denied")
+        default: promise.resolve("undetermined")
+        }
+      }
+    }
+
+    AsyncFunction("openSystemSettings") { () -> Bool in
+      DispatchQueue.main.async {
+        if let url = URL(string: UIApplication.openSettingsURLString) { UIApplication.shared.open(url, options: [:], completionHandler: nil) }
+      }
+      return true
+    }
+
     AsyncFunction("requestNotificationPermission") { (promise: Promise) in
       UNUserNotificationCenter.current().requestAuthorization(options: [.alert, .sound, .badge]) { granted, _ in
         promise.resolve(granted)

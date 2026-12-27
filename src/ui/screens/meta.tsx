@@ -85,7 +85,7 @@ export function ScenarioSheet({ c }: { c: Ctx }) {
 }
 
 /* ================= Settings & legal ================= */
-export interface SettingsProps { s: E.AppSettings; set: (p: Partial<E.AppSettings>) => void; diff?: string; onRestore: () => void; onReset: () => void; onRate: () => void; onShare?: () => void; onLegal: (d: 'privacy' | 'terms') => void; onContact: () => void; onCopyEmail: () => void; onGameCenter?: () => void; notifNote: string; preview: boolean }
+export interface SettingsProps { s: E.AppSettings; set: (p: Partial<E.AppSettings>) => void; diff?: string; onRestore: () => void; onReset: () => void; onRate: () => void; onShare?: () => void; onLegal: (d: 'privacy' | 'terms') => void; onContact: () => void; onCopyEmail: () => void; onGameCenter?: () => void; notifNote: string; preview: boolean; notifDeniedNote?: string | null; onOpenSystemSettings?: () => void }
 const Toggle = (p: { label: string; sub?: string; v: boolean; set: (v: boolean) => void; testID?: string }) => <View style={{ flexDirection: 'row', alignItems: 'center', paddingVertical: 10, borderBottomWidth: 1, borderColor: K.border, minHeight: 52 }}><View style={{ flex: 1, marginRight: 8 }}><T s={15} b>{p.label}</T>{p.sub ? <T s={12} c={K.sub} mt={1}>{p.sub}</T> : null}</View><Switch testID={p.testID} value={p.v} onValueChange={(v) => { FX.tap(); p.set(v); }} trackColor={{ true: K.accent, false: K.border }} thumbColor="#FFFFFF" /></View>;
 export function SettingsPanel(p: SettingsProps) {
   const s = p.s; const hours = [7, 9, 12, 18, 19, 21];
@@ -94,6 +94,7 @@ export function SettingsPanel(p: SettingsProps) {
     <Toggle label="Reduce motion" sub="Calmer animations" v={s.reduceMotion} set={(v) => p.set({ reduceMotion: v })} />
     <Section title="Feedback" /><Toggle label="Haptics" sub="Taps and success buzzes" v={s.haptics} set={(v) => p.set({ haptics: v })} />
     <Section title="Daily briefing reminder" /><Toggle testID="toggle-notif" label="Daily Oval Office Briefing" sub={p.notifNote} v={s.notificationsEnabled} set={(v) => p.set({ notificationsEnabled: v })} />
+    {p.notifDeniedNote ? <View testID="notif-denied-note" style={{ marginTop: 6 }}><T s={13} c={K.sub}>{p.notifDeniedNote}</T>{p.onOpenSystemSettings ? <Btn small kind="ghost" testID="open-ios-settings" label="Open iOS Settings" onPress={p.onOpenSystemSettings} /> : null}</View> : null}
     {s.notificationsEnabled ? <View style={{ flexDirection: 'row', flexWrap: 'wrap', marginTop: 6 }}>{hours.map((h) => <Pressable key={h} accessibilityRole="button" onPress={() => p.set({ reminderHour: h })} style={{ paddingVertical: 9, paddingHorizontal: 12, margin: 3, borderRadius: 3, borderWidth: 1, borderColor: s.reminderHour === h ? K.ink : K.border, backgroundColor: s.reminderHour === h ? K.ink : K.card, minHeight: 40 }}><Text maxFontSizeMultiplier={1.35} style={{ color: s.reminderHour === h ? K.onInk : K.text, fontWeight: '700' }}>{(h % 12 || 12) + (h < 12 ? ' a.m.' : ' p.m.')}</Text></Pressable>)}</View> : null}
     <Section title="Game" />{p.diff ? <KV k="Difficulty (this presidency)" v={p.diff} /> : null}<KV k="Scenario packs" v={p.preview ? 'TestFlight preview' : 'Store'} />
     {p.onGameCenter ? <Row><Btn flex small kind="ghost" testID="game-center" label="Game Center" onPress={p.onGameCenter} /></Row> : null}
@@ -142,5 +143,5 @@ export function ReminderOffer(p: { hour: number; onAccept: () => void; onDismiss
   const h = (p.hour % 12 || 12) + (p.hour < 12 ? ' a.m.' : ' p.m.');
   return <Card bar={K.gold}><View style={{ flexDirection: 'row', alignItems: 'center' }}><Icon name="inbox" size={18} color={K.gold} /><Caps c={K.gold}>{'  Daily Oval Office Briefing'}</Caps></View>
     <T s={15} mt={6}>{'Want a short reminder at ' + h + ' with what is waiting on your desk?'}</T><T s={12} c={K.sub} mt={4}>One local notification a day. Change the time or turn it off anytime in Settings.</T>
-    <Row><Btn flex small testID="reminder-accept" label="Turn on reminder" onPress={p.onAccept} /><Btn flex small kind="quiet" testID="reminder-dismiss" label="No thanks" onPress={p.onDismiss} /></Row></Card>;
+    <Row><Btn flex small testID="reminder-accept" label="Turn on reminder" onPress={p.onAccept} /><Btn flex small kind="quiet" testID="reminder-dismiss" label="Not now" onPress={p.onDismiss} /></Row></Card>;
 }

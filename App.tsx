@@ -20,7 +20,9 @@ import { TransitionSheet } from './src/ui/screens/election';
 import { ActiveScenariosDesk, ScenarioOverlay, ScenarioReportOverlay, WorldIntelPanel } from './src/ui/screens/scenarios';
 import { authenticateGameCenter, openGameCenterDashboard, setGameCenterAccessPoint, syncGameCenter } from './src/ui/gameCenter';
 import { ApprovalPanel, OpsSheet, MetricSheet, ScenarioStore, ScenarioBanner, ScenarioSheet, SettingsPanel, LegalSheet, UpgradePrompt, ScenarioPeek, ReminderOffer } from './src/ui/screens/meta';
-import { requestReview, enableDailyReminder, disableDailyReminder, nativeAvailable } from './src/ui/native';
+import { requestReview, enableDailyReminder, disableDailyReminder, nativeAvailable, notificationPermission, rescheduleDailyReminder, scheduleDailyReminder, openSystemSettings } from './src/ui/native';
+import * as GR from './src/ui/growth';
+import { asyncStorageAdapter as growthStore } from './src/ui/storage';
 
 const PRIVACY_URL = 'https://modernlife.studio/president-sim-privacy-policy/'; const TERMS_URL = 'https://modernlife.studio/terms/'; const EULA_URL = 'https://www.apple.com/legal/internet-services/itunes/dev/stdeula/';
 const DISCLAIMER = 'A work of fiction. All characters, politicians and events in this game are fictional or simplified for gameplay. Not affiliated with or endorsed by the United States Government, any political party, candidate or official. Not political, legal or financial advice.';
@@ -87,21 +89,46 @@ export default function App() {
   const [sheet, setSheet] = useState<SheetSpec | null>(null); const [morePage, setMorePage] = useState<null | 'scenarios' | 'settings' | 'world'>(null); const [scenarioPick, setScenarioPick] = useState<E.ScenarioPackId | null>(null);
   const [settings, setSettings] = useState<E.AppSettings>(E.DEFAULT_SETTINGS); const [prices, setPrices] = useState<Record<string, string | null>>({});
   const [promptState, setPromptState] = useState<E.UpgradePromptState>(E.EMPTY_PROMPT_STATE); const [upgrade, setUpgrade] = useState<E.UpgradeMilestone | null>(null); const [pwReason, setPwReason] = useState<string | null>(null); const [peek, setPeek] = useState<E.ScenarioPackId | null>(null);
+  const [growth, setGrowth] = useState<GR.GrowthState | null>(null); const growthRef = useRef<GR.GrowthState | null>(null);
+  const [growthReady, setGrowthReady] = useState(false); const [slotsReady, setSlotsReady] = useState(false); const [offerOpen, setOfferOpen] = useState(false); const [notifDenied, setNotifDenied] = useState(false);
+  const pendingLink = useRef<string | null>(null); const linkArrived = useRef(false); const offerCounted = useRef(false);
+  const updateGrowth = (fn: (x: GR.GrowthState) => GR.GrowthState) => { const cur = growthRef.current; if (!cur) return; const n = fn(cur); if (n === cur) return; growthRef.current = n; setGrowth(n); GR.saveGrowth(growthStore, n); };
+  const trackGrowth = (name: GR.AnalyticsEventName, props?: GR.AnalyticsProps) => updateGrowth((x) => GR.track(x, name, Date.now(), props));
   const promptRef = useRef<E.UpgradePromptState>(E.EMPTY_PROMPT_STATE); promptRef.current = promptState; const session = useRef({ shown: false, paywall: false, loaded: false });
   const setPS = (n: E.UpgradePromptState) => { promptRef.current = n; setPromptState(n); E.savePromptState(asyncStorageAdapter, n); };
   /** Every paywall entry point: a locked tap always shows what it unlocks (and counts toward the gentle 3-tap prompt). */
-  const openPaywall = (locked = false, reason: string | null = null) => { setPwReason(reason); session.current.paywall = true; if (locked) setPS(E.recordLockedTap(promptRef.current, ent.fullUnlock)); setUpgrade(null); setOverlay({ kind: 'paywall' }); };
+  const openPaywall = (locked = false, reason: string | null = null) => { trackGrowth('paywall_view', { placement: locked ? 'locked_tap' : 'paywall' }); setPwReason(reason); session.current.paywall = true; if (locked) setPS(E.recordLockedTap(promptRef.current, ent.fullUnlock)); setUpgrade(null); setOverlay({ kind: 'paywall' }); };
   applyTheme(settings.themeMode === 'oval'); FX.setEnabled(settings.haptics);
   const updateSettings = async (p: Partial<E.AppSettings>) => { const n = E.sanitizeSettings({ ...settings, ...p }); setSettings(n); E.saveSettings(asyncStorageAdapter, n);
-    if (p.notificationsEnabled !== undefined || p.reminderHour !== undefined) { if (n.notificationsEnabled) { const rt = E.reminderText(gRef.current); const r = await enableDailyReminder(n.reminderHour, rt.title, rt.body); if (r === 'denied') { toast('Notifications are off for President Sim in iOS Settings.'); const m = { ...n, notificationsEnabled: false }; setSettings(m); E.saveSettings(asyncStorageAdapter, m); } else toast(r === 'scheduled' ? 'Daily briefing reminder set for ' + ((n.reminderHour % 12) || 12) + (n.reminderHour < 12 ? ' a.m.' : ' p.m.') + '.' : 'Reminders work in the iOS app.'); } else disableDailyReminder(); } };
-  const doBuyPack = async (id: E.ScenarioPackId | 'bundle') => { const r = await E.buyScenarioPack(store, asyncStorageAdapter, id); setEnt(r.ent); if (r.result === 'purchased') setPeek(null); toast(r.result === 'purchased' ? 'Scenario unlocked. Enjoy!' : r.result === 'unavailable' ? 'The App Store is not available right now.' : r.result === 'cancelled' ? 'Purchase canceled.' : 'Purchase could not be completed.'); if (r.result === 'purchased') FX.success(); };
-  const doShare = async () => { const s = gRef.current; if (!s) return; const card = E.legacyShareCard(s); try { await Share.share({ message: card.text + '\n' + APP_STORE_LINK, title: card.title }); } catch { toast('Sharing is not available here.'); } };
+    if (p.notificationsEnabled !== undefined || p.reminderHour !== undefined) { if (n.notificationsEnabled) { const rt = E.reminderText(gRef.current); const perm = await notificationPermission(); const action = GR.settingsEnableAction(perm);
+        if (action === 'open_settings') { setNotifDenied(true); toast('Notifications are off for President Sim in iOS Settings.'); const m = { ...n, notificationsEnabled: false }; setSettings(m); E.saveSettings(asyncStorageAdapter, m); return; }
+        const onlyHour = p.notificationsEnabled === undefined && settings.notificationsEnabled;
+        const r = onlyHour || action === 'schedule' ? ((await scheduleDailyReminder(n.reminderHour, rt.title, rt.body)) ? 'scheduled' : 'unavailable') : await enableDailyReminder(n.reminderHour, rt.title, rt.body);
+        if (!onlyHour && action === 'ask_system' && (r === 'scheduled' || r === 'denied')) updateGrowth((x) => GR.recordNotificationPermission(x, r === 'scheduled', Date.now(), 'settings'));
+        if (r === 'scheduled') { setNotifDenied(false); updateGrowth((x) => GR.setRemindersEnabled(x, true)); }
+        if (r === 'denied') { toast('Notifications are off for President Sim in iOS Settings.'); const m = { ...n, notificationsEnabled: false }; setSettings(m); E.saveSettings(asyncStorageAdapter, m); } else toast(r === 'scheduled' ? 'Daily briefing reminder set for ' + ((n.reminderHour % 12) || 12) + (n.reminderHour < 12 ? ' a.m.' : ' p.m.') + '.' : 'Reminders work in the iOS app.'); } else { disableDailyReminder(); updateGrowth((x) => GR.setRemindersEnabled(x, false)); } } };
+  const doBuyPack = async (id: E.ScenarioPackId | 'bundle') => { const r = await E.buyScenarioPack(store, asyncStorageAdapter, id); if (r.result === 'purchased') trackGrowth('purchase', { product: id === 'bundle' ? 'scenario_bundle' : 'scenario_' + id }); setEnt(r.ent); if (r.result === 'purchased') setPeek(null); toast(r.result === 'purchased' ? 'Scenario unlocked. Enjoy!' : r.result === 'unavailable' ? 'The App Store is not available right now.' : r.result === 'cancelled' ? 'Purchase canceled.' : 'Purchase could not be completed.'); if (r.result === 'purchased') FX.success(); };
+  const shareElection = async (n: E.ElectionNight) => { const s = gRef.current; if (!s) return; trackGrowth('share_tap', { placement: 'election' }); try { await Share.share({ message: GR.withShareLink(GR.electionShareText(n, E.profileOf(s).lastName), 'election') }); } catch { toast('Sharing is not available here.'); } };
+  const doShare = async () => { const s = gRef.current; if (!s) return; const card = E.legacyShareCard(s); trackGrowth('share_tap', { placement: 'legacy' }); try { await Share.share({ message: GR.withShareLink(card.text + '\n' + APP_STORE_LINK, 'legacy'), title: card.title }); } catch { toast('Sharing is not available here.'); } };
   const doRate = () => openLink('https://apps.apple.com/app/id' + (E.SUPPORT.appStoreId || '6846552727') + '?action=write-review');
-  const maybeRate = async () => { const s = gRef.current; if (!s) return; try { const raw = await asyncStorageAdapter.getItem(RATE_KEY); const st: E.RateStore = raw ? JSON.parse(raw) : { promptedVersions: [] }; if (E.shouldPromptRating(s, st, APP_VERSION)) { const n = E.markRatingPrompted(s, st, APP_VERSION); await asyncStorageAdapter.setItem(RATE_KEY, JSON.stringify(n)); setTimeout(() => { requestReview(); }, 1200); } } catch { /* never block play */ } };
+  /** Positive peaks only queue the milestone; the guarded effect below decides whether Apple's native prompt may be requested. */
+  const maybeRate = async () => { const s = gRef.current; if (s && GR.reviewMilestoneReached(s)) updateGrowth((x) => GR.markReviewMilestone(x)); };
   const doContact = () => { Linking.openURL('mailto:' + E.SUPPORT.email + '?subject=' + encodeURIComponent('President Sim support (1.0.0)')).catch(() => toast('Email us at ' + E.SUPPORT.email)); };
   const doCopy = async () => { try { const nav = (globalThis as { navigator?: { clipboard?: { writeText(t: string): Promise<void> } } }).navigator; if (nav?.clipboard) { await nav.clipboard.writeText(E.SUPPORT.email); toast('Copied ' + E.SUPPORT.email); } else { await Share.share({ message: E.SUPPORT.email }); } } catch { toast(E.SUPPORT.email); } };
-  const settingsPanel = (inGame: boolean) => <><Section title="Settings" mt={4} /><SettingsPanel s={settings} set={updateSettings} diff={inGame && gRef.current ? E.DIFFICULTY_LABEL[gRef.current.settings.difficulty] : undefined} preview={SCENARIO_PREVIEW} notifNote={nativeAvailable() ? 'One local reminder a day at your chosen time. iOS asks permission only when you turn this on.' : 'Available in the iOS app'} onRestore={doRestore} onReset={() => { E.deleteSlot(asyncStorageAdapter, 'autosave'); setG(null); setScreen('title'); toast('Autosave cleared.'); }} onRate={doRate} onShare={inGame ? doShare : undefined} onLegal={(d) => setSheet({ kind: 'legal', doc: d })} onContact={doContact} onCopyEmail={doCopy} onGameCenter={async () => { const ok = await openGameCenterDashboard('default'); if (!ok) toast('Sign in to Game Center in iOS Settings to view achievements and leaderboards.'); }} /></>;
+  const settingsPanel = (inGame: boolean) => <><Section title="Settings" mt={4} /><SettingsPanel s={settings} set={updateSettings} diff={inGame && gRef.current ? E.DIFFICULTY_LABEL[gRef.current.settings.difficulty] : undefined} preview={SCENARIO_PREVIEW} notifDeniedNote={notifDenied ? 'Notifications are off for President Sim. To allow them, open iOS Settings, tap Notifications, and turn on Allow Notifications.' : null} onOpenSystemSettings={() => { openSystemSettings(); }} notifNote={nativeAvailable() ? 'One local reminder a day at your chosen time. iOS asks permission only when you turn this on.' : 'Available in the iOS app'} onRestore={doRestore} onReset={() => { E.deleteSlot(asyncStorageAdapter, 'autosave'); setG(null); setScreen('title'); toast('Autosave cleared.'); }} onRate={doRate} onShare={inGame ? doShare : undefined} onLegal={(d) => setSheet({ kind: 'legal', doc: d })} onContact={doContact} onCopyEmail={doCopy} onGameCenter={async () => { const ok = await openGameCenterDashboard('default'); if (!ok) toast('Sign in to Game Center in iOS Settings to view achievements and leaderboards.'); }} /></>;
 
+  useEffect(() => { (async () => {
+    try {
+      const [gs, rateRaw, promptRaw, settingsRaw, slotMetas] = await Promise.all([GR.loadGrowth(growthStore), asyncStorageAdapter.getItem(RATE_KEY), asyncStorageAdapter.getItem('potus-upgrade-prompt').catch(() => null), asyncStorageAdapter.getItem('potus-app-settings').catch(() => null), E.listSlots(asyncStorageAdapter)]);
+      let asked = false; try { asked = !!rateRaw && ((JSON.parse(rateRaw) as E.RateStore).promptedVersions ?? []).length > 0; } catch { asked = false; }
+      let dismissed = false; try { dismissed = !!promptRaw && (JSON.parse(promptRaw) as { reminderOffer?: string }).reminderOffer === 'dismissed'; } catch { dismissed = false; }
+      const existing = slotMetas.some((m) => !!m) || !!settingsRaw || !!promptRaw || !!rateRaw;
+      const g0 = GR.startSession(gs, Date.now(), { existingUser: existing, previouslyAskedForReview: asked, previousReminderDismissed: dismissed });
+      growthRef.current = g0; setGrowth(g0); GR.saveGrowth(growthStore, g0);
+      const perm = await notificationPermission(); if (perm !== 'undetermined') updateGrowth((x) => GR.setPermission(x, perm));
+    } catch { if (!growthRef.current) { const g0 = GR.startSession(null, Date.now(), { existingUser: false }); growthRef.current = g0; setGrowth(g0); } }
+    setGrowthReady(true);
+  })(); }, []);
   const store = useMemo(() => getPurchaseAdapter(), []); const cloud = useMemo(() => getCloud(), []);
   useEffect(() => { E.loadPromptState(asyncStorageAdapter).then((s) => { session.current.loaded = true; promptRef.current = s; setPromptState(s); });
     E.loadSettings(asyncStorageAdapter).then(setSettings); store.prices?.(E.ALL_PRODUCT_IDS).then(setPrices).catch(() => {}); authenticateGameCenter().then((ok) => { if (ok) setGameCenterAccessPoint(true); }).catch(() => undefined); }, [store]);
@@ -111,17 +138,115 @@ export default function App() {
   const toast = (m: string) => { setMsg(m); setTimeout(() => setMsg(''), 3000); };
   const syncNow = useCallback(async (manual = false) => { setCloudMsg('Syncing\u2026'); const r = await E.syncAll(asyncStorageAdapter, cloud); const t = new Date(r.at).toLocaleTimeString(); const m = r.status === 'synced' ? 'Synced at ' + t + (r.pulled.length ? ' \u00b7 ' + r.pulled.length + ' save(s) downloaded' : '') + (r.skipped.length ? ' \u00b7 ' + r.skipped.length + ' kept on this device only' : '') : r.status === 'unavailable' ? 'iCloud is not available. Sign in to iCloud in Settings; your saves stay safe on this device.' : 'Sync paused. Your saves stay safe on this device.'; setCloudMsg(m); if (r.status === 'synced') { E.loadEntitlements(asyncStorageAdapter).then(setEnt); E.listSlots(asyncStorageAdapter).then(setSlots); } if (manual) toast(m); }, [cloud]);
   useEffect(() => { syncNow(false); E.loadEntitlements(asyncStorageAdapter).then(setEnt); store.priceLabel().then(setPrice).catch(() => setPrice(null)); }, [store, syncNow]);
-  useEffect(() => { E.listSlots(asyncStorageAdapter).then(setSlots); }, [g, tab]);
+  useEffect(() => { E.listSlots(asyncStorageAdapter).then((x) => { setSlots(x); setSlotsReady(true); }).catch(() => setSlotsReady(true)); }, [g, tab]);
   useEffect(() => { scrollRef.current?.scrollTo({ y: 0, animated: false }); }, [tab, seg, overlay]);
-  useEffect(() => { const sub = AppState.addEventListener('change', (st) => { if (st !== 'active' && gRef.current) { E.saveSlot(asyncStorageAdapter, 'autosave', gRef.current); if (settingsRef.current.notificationsEnabled) { const rt = E.reminderText(gRef.current); enableDailyReminder(settingsRef.current.reminderHour, rt.title, rt.body); } } syncNow(false); }); return () => sub.remove(); }, [syncNow]);
+  useEffect(() => { const sub = AppState.addEventListener('change', (st) => { if (st !== 'active' && gRef.current) { E.saveSlot(asyncStorageAdapter, 'autosave', gRef.current); if (settingsRef.current.notificationsEnabled) { const rt = E.reminderText(gRef.current); rescheduleDailyReminder(settingsRef.current.reminderHour, rt.title, rt.body); } }
+    if (st === 'active') updateGrowth((x) => GR.resumeSession(x, Date.now())); else updateGrowth((x) => GR.touch(x, Date.now()));
+    syncNow(false); }); return () => sub.remove(); }, [syncNow]);
+
+  // ---------- Growth standard: timed reminder offer, guarded review prompt, deep links ----------
+  const growthCtx = () => {
+    const cur = growthRef.current; const s = gRef.current;
+    const purchasingNow = overlayRef.current?.kind === 'paywall' || !!peekRef.current;
+    const onboarding = !s;
+    const offerDue = !!cur && GR.shouldOfferNotifications(cur, { now: Date.now(), onboarding, busy: !!overlayRef.current || !!sheetRef.current || !!banner, purchasing: purchasingNow, onDesk: tabRef.current === 'desk' });
+    return { cur, s, purchasingNow, onboarding, offerDue };
+  };
+  const overlayRef = useRef(overlay); overlayRef.current = overlay;
+  const sheetRef = useRef(sheet); sheetRef.current = sheet;
+  const peekRef = useRef(peek); peekRef.current = peek;
+  const tabRef = useRef(tab); tabRef.current = tab;
+
+  // Milestones: reminders after the first completed month; reviews after a first term, an election win or a positive peak.
+  useEffect(() => {
+    if (!growthReady || !g) return;
+    if (GR.notificationMilestoneReached(g)) updateGrowth((x) => GR.markNotificationMilestone(x));
+    if (GR.reviewMilestoneReached(g)) updateGrowth((x) => GR.markReviewMilestone(x));
+  }, [growthReady, g, g?.turn, g?.monthsAsPresident, g?.gameOver, overlay]);
+
+  // Offer card: shown on the desk, from the 2nd session, after the first completed month. Never at launch or during setup.
+  useEffect(() => {
+    if (!growthReady || offerOpen || settings.notificationsEnabled) return;
+    const t = setTimeout(() => {
+      const { cur, offerDue } = growthCtx();
+      if (!cur || !offerDue || offerCounted.current) return;
+      offerCounted.current = true; setOfferOpen(true);
+      updateGrowth((x) => GR.recordNotificationOffer(x, Date.now()));
+    }, 1200);
+    return () => clearTimeout(t);
+  }, [growthReady, growth, g, tab, overlay, sheet, offerOpen, settings.notificationsEnabled]);
+  useEffect(() => { offerCounted.current = false; }, [growth?.sessions]);
+
+  const acceptReminderOffer = async () => {
+    setOfferOpen(false);
+    const rt = E.reminderText(gRef.current);
+    const r = await enableDailyReminder(settings.reminderHour, rt.title, rt.body);
+    if (r === 'scheduled' || r === 'denied') updateGrowth((x) => GR.recordNotificationPermission(x, r === 'scheduled', Date.now(), 'card'));
+    if (r === 'scheduled') { const m = { ...settingsRef.current, notificationsEnabled: true }; setSettings(m); E.saveSettings(asyncStorageAdapter, m); setNotifDenied(false); toast('Daily briefing reminder set for ' + ((m.reminderHour % 12) || 12) + (m.reminderHour < 12 ? ' a.m.' : ' p.m.') + '.'); }
+    else if (r === 'denied') { setNotifDenied(true); toast('Notifications are off for President Sim in iOS Settings.'); }
+    else toast('Reminders work in the iOS app.');
+  };
+  const dismissReminderOffer = () => { setOfferOpen(false); updateGrowth((x) => GR.declineNotificationOffer(x, Date.now())); toast('No problem. You can turn it on anytime in Settings.'); };
+
+  // Native review prompt (Apple decides whether it appears). Never before the 3rd session, during setup, a purchase, a crisis or an open modal.
+  useEffect(() => {
+    if (!growthReady || !g) return;
+    const t = setTimeout(() => {
+      const { cur, s, purchasingNow, onboarding, offerDue } = growthCtx();
+      if (!cur || !s || offerOpen) return;
+      if (!GR.canRequestReview(cur, { now: Date.now(), onboarding, purchasing: purchasingNow || !!upgrade, busy: !!overlayRef.current || !!sheetRef.current || !!upgrade, crisis: GR.reviewCrisisBlock(s), notificationOfferDue: offerDue })) return;
+      updateGrowth((x) => GR.recordReviewRequest(x, Date.now()));
+      setTimeout(() => { requestReview().catch(() => undefined); }, 600);
+    }, 1800);
+    return () => clearTimeout(t);
+  }, [growthReady, growth, g, g?.turn, tab, overlay, sheet, upgrade, peek, offerOpen]);
+
+  // Incoming links, cold start and warm, applied only after saved slots are known. A link never starts, replaces or overwrites a game.
+  const applyLink = async (url: string) => {
+    const r = GR.parseDeepLink(url);
+    updateGrowth((x) => GR.track(x, 'deep_link_open', Date.now(), { route: GR.routeName(r) }));
+    if (r.route === 'home') return;
+    const closeAll = () => { setOverlay(null); setSheet(null); setPeek(null); setUpgrade(null); setMorePage(null); };
+    if (r.route === 'setup') { closeAll(); if (!gRef.current) setScreen('setup'); else { setTab('desk'); } return; }
+    let s = gRef.current;
+    if (!s) {
+      try { s = await E.loadSlot(asyncStorageAdapter, 'autosave'); } catch { s = null; }
+      if (s) { setG(s); gRef.current = s; }
+    }
+    if (r.route === 'unlock') { closeAll(); if (!s) setScreen('title'); openPaywall(); return; }
+    if (!s) { closeAll(); setScreen('setup'); return; } // no saved game: open setup, never start a game automatically
+    closeAll();
+    switch (r.route) {
+      case 'play': case 'desk': setTab('desk'); break;
+      case 'congress': case 'budget': case 'orders': case 'cabinet': setTab('gov'); setSeg(r.route === 'congress' ? 'Congress' : r.route === 'budget' ? 'Budget' : r.route === 'orders' ? 'Orders' : 'Cabinet'); break;
+      case 'situation-room': setTab('gov'); setSeg('Situation Room'); break;
+      case 'america': setTab('america'); break;
+      case 'approval': setTab('approval'); break;
+      case 'world': setTab('more'); setMorePage('world'); break;
+      case 'scenarios': setTab('more'); setMorePage('scenarios'); break; // opens the list only; never starts a scenario or buys a pack
+      case 'achievements': setTab('more'); openGameCenterDashboard('achievements').then((ok) => { if (!ok) toast('Sign in to Game Center in iOS Settings to view achievements.'); }).catch(() => undefined); break;
+      default: break;
+    }
+  };
+  const queueLink = (url: string | null) => { if (!url) return; linkArrived.current = true; pendingLink.current = url; };
+  useEffect(() => {
+    Linking.getInitialURL().then((u) => { if (u && !linkArrived.current) queueLink(u); }).catch(() => undefined);
+    const sub = Linking.addEventListener('url', (e) => queueLink(e.url));
+    return () => sub.remove();
+  }, []);
+  useEffect(() => {
+    if (!growthReady || !slotsReady || pendingLink.current === null) return;
+    const u = pendingLink.current; pendingLink.current = null; applyLink(u).catch(() => undefined);
+  }, [growthReady, slotsReady, growth]);
+
   const openLink = (u: string) => { Linking.openURL(u).catch(() => toast('Could not open the link. Visit ' + u)); };
   const flushAchievements = () => { const s = gRef.current; if (!s?.newAchievements?.length) return; const ids = s.newAchievements.splice(0); const titles = ids.map((id) => E.ACHIEVEMENTS.find((a) => a.id === id)?.title).filter(Boolean); setBanner('Achievement unlocked: ' + titles.join(', ')); FX.success(); setTimeout(() => setBanner(''), 2500); E.recordLifetime(asyncStorageAdapter, ids); };
-  const doBuy = async () => { const r = await E.buyFullGame(store, asyncStorageAdapter); setEnt(r.ent); if (gRef.current) E.applyEntitlements(gRef.current, r.ent); toast(r.result === 'purchased' ? 'Full Game unlocked. Thank you!' : r.result === 'unavailable' ? 'The App Store is not available right now. Your game is safe; try again later.' : r.result === 'cancelled' ? 'Purchase canceled.' : 'Purchase could not be completed.'); if (r.ent.fullUnlock) { setOverlay(null); setUpgrade(null); syncNow(false); } };
+  const doBuy = async () => { const r = await E.buyFullGame(store, asyncStorageAdapter); if (r.result === 'purchased') trackGrowth('purchase', { product: 'full_unlock' }); setEnt(r.ent); if (gRef.current) E.applyEntitlements(gRef.current, r.ent); toast(r.result === 'purchased' ? 'Full Game unlocked. Thank you!' : r.result === 'unavailable' ? 'The App Store is not available right now. Your game is safe; try again later.' : r.result === 'cancelled' ? 'Purchase canceled.' : 'Purchase could not be completed.'); if (r.ent.fullUnlock) { setOverlay(null); setUpgrade(null); syncNow(false); } };
   const doRestore = async () => { const r = await E.restorePurchases(store, asyncStorageAdapter); setEnt(r.ent); if (gRef.current) E.applyEntitlements(gRef.current, r.ent); toast(r.result === 'restored' ? 'Purchase restored.' : r.result === 'unavailable' ? 'The App Store is not available right now.' : r.result === 'nothing-to-restore' ? 'No previous purchase found for this Apple ID.' : 'Restore failed.'); };
   const exportSave = async () => { if (!g) return; try { const uri = (FileSystem.documentDirectory ?? '') + 'president-save-' + g.year + '.json'; await FileSystem.writeAsStringAsync(uri, E.serialize(g)); if (await Sharing.isAvailableAsync()) await Sharing.shareAsync(uri, { mimeType: 'application/json' }); else toast('Saved to ' + uri); } catch { toast('Export failed'); } };
   const importSave = async () => { try { const r = await DocumentPicker.getDocumentAsync({ type: ['application/json', '*/*'], copyToCacheDirectory: true }); if (r.canceled || !r.assets?.length) return; setG(E.deserialize(await FileSystem.readAsStringAsync(r.assets[0].uri))); setTab('desk'); toast('Save imported'); } catch (e) { toast('Import failed: ' + ((e as Error)?.message ?? '')); } };
   const advance = () => { const s = gRef.current; if (!s) return; if (s.gameOver) { setTab('desk'); return; } E.applyEntitlements(s, ent); if (E.freeLimitReached(s)) { openPaywall(); return; } const rep = E.nextMonth(s); flushAchievements(); syncGameCenter(s).catch(() => undefined); E.saveSlot(asyncStorageAdapter, 'autosave', s); if (rep.election) { setOverlay({ kind: 'election', n: rep.election }); FX.success(); } else if (E.transitionDue(s) && !E.ensureTransition(s)?.seen) { setTab('desk'); setSheet({ kind: 'transition' }); } else { setTab('desk'); const top = rep.deltas.find((d) => d.key === 'approval'); toast(E.hud(s).dateLabel + (top ? ' \u00b7 Approval ' + (top.delta > 0 ? '+' : '') + top.delta : '') + (s.inbox.length ? ' \u00b7 ' + s.inbox.length + ' on your desk' : '')); } bump(); };
-  const startPresidency = () => { if (E.isDifficultyLocked(ent, diff)) { openPaywall(true, 'Hardcore (Crisis Mode) is part of the Full Game.'); return; } const s = E.inaugurate({ profile, party, homeState: home, difficulty: diff, seed: Math.floor(Math.random() * 1e9), fullGameUnlocked: ent.fullUnlock }); if (scenarioPick && E.isPackUnlocked(ent, scenarioPick, { preview: SCENARIO_PREVIEW })) E.startScenarioPack(s, scenarioPick); setG(s); setTab('desk'); setOverlay(null); FX.success(); syncGameCenter(s).catch(() => undefined); E.saveSlot(asyncStorageAdapter, 'autosave', s); };
+  const startPresidency = () => { if (E.isDifficultyLocked(ent, diff)) { openPaywall(true, 'Hardcore (Crisis Mode) is part of the Full Game.'); return; } const s = E.inaugurate({ profile, party, homeState: home, difficulty: diff, seed: Math.floor(Math.random() * 1e9), fullGameUnlocked: ent.fullUnlock }); if (scenarioPick && E.isPackUnlocked(ent, scenarioPick, { preview: SCENARIO_PREVIEW })) E.startScenarioPack(s, scenarioPick); setG(s); setTab('desk'); setOverlay(null); FX.success(); updateGrowth((x) => GR.markOnboardingComplete(x, Date.now())); syncGameCenter(s).catch(() => undefined); E.saveSlot(asyncStorageAdapter, 'autosave', s); };
   const P = (s: string) => (g ? E.personalize(g, s) : s);
 
   const Paywall = () => (<View style={{ padding: 16 }}>
@@ -154,7 +279,7 @@ export default function App() {
         {auto ? <Btn kind="ghost" label={'Continue \u00b7 ' + auto.label + ' \u00b7 ' + auto.year} onPress={async () => { const s = await E.loadSlot(asyncStorageAdapter, 'autosave'); if (s) { setG(s); setTab('desk'); } else toast('That save could not be loaded.'); }} /> : null}
         {slots.filter((m) => m && m.slot !== 'autosave').map((m) => m ? <Btn key={m.slot} kind="ghost" small label={'Load ' + m.slot.replace('slot', 'slot ') + ' \u00b7 ' + m.label + ' \u00b7 ' + m.year} onPress={async () => { const s = await E.loadSlot(asyncStorageAdapter, m.slot); if (s) { setG(s); setTab('desk'); } }} /> : null)}
         <Btn kind="quiet" label={moreWays ? 'Hide other ways to play' : 'More ways to play'} onPress={() => setMoreWays(!moreWays)} />
-        {moreWays ? <Card bar={K.brass}><View style={{ flexDirection: 'row', alignItems: 'center' }}><T b flex>Career Climb</T><Chip tone={ent.fullUnlock ? 'green' : 'brass'} label={ent.fullUnlock ? 'UNLOCKED' : E.CAREER_BADGE.toUpperCase()} /></View><T s={13} c={K.sub} mt={4}>Start as an ordinary citizen and climb from Congress to the Senate or a governorship, then the White House.</T><Btn kind="ghost" small testID="career-climb" label={ent.fullUnlock ? 'Start the Career Climb' : '\ud83d\udd12 Unlock the Career Climb'} onPress={() => { if (E.isCareerLocked(ent)) { openPaywall(true, 'The Career Climb is part of the Full Game.'); return; } setG(E.newGame({ scenario: 'citizen', mode: 'career', difficulty: 'standard', party, playerName: profile.firstName + ' ' + profile.lastName, seed: Math.floor(Math.random() * 1e9), fullGameUnlocked: ent.fullUnlock })); setTab('desk'); }} /><Btn kind="ghost" small label="Import a save file" onPress={importSave} /></Card> : null}
+        {moreWays ? <Card bar={K.brass}><View style={{ flexDirection: 'row', alignItems: 'center' }}><T b flex>Career Climb</T><Chip tone={ent.fullUnlock ? 'green' : 'brass'} label={ent.fullUnlock ? 'UNLOCKED' : E.CAREER_BADGE.toUpperCase()} /></View><T s={13} c={K.sub} mt={4}>Start as an ordinary citizen and climb from Congress to the Senate or a governorship, then the White House.</T><Btn kind="ghost" small testID="career-climb" label={ent.fullUnlock ? 'Start the Career Climb' : '\ud83d\udd12 Unlock the Career Climb'} onPress={() => { if (E.isCareerLocked(ent)) { openPaywall(true, 'The Career Climb is part of the Full Game.'); return; } updateGrowth((x) => GR.markOnboardingComplete(x, Date.now())); setG(E.newGame({ scenario: 'citizen', mode: 'career', difficulty: 'standard', party, playerName: profile.firstName + ' ' + profile.lastName, seed: Math.floor(Math.random() * 1e9), fullGameUnlocked: ent.fullUnlock })); setTab('desk'); }} /><Btn kind="ghost" small label="Import a save file" onPress={importSave} /></Card> : null}
         {!ent.fullUnlock ? <Btn kind="quiet" label="Unlock Full Game" onPress={() => openPaywall()} /> : null}
         <Btn kind="quiet" label="Restore Purchases" onPress={doRestore} />
         <T s={11} c={K.faint} center mt={10}>{DISCLAIMER}</T><Links open={openLink} />
@@ -213,7 +338,7 @@ export default function App() {
       <ActiveScenariosDesk g={g} onOpen={(id) => { FX.tap(); setOverlay({ kind: 'scx', id }); }} />
       {inbox.map((p) => eventCard(p.eventId))}
       {inbox.length === 0 ? <Card><T s={17} serif b>Your desk is clear.</T><T s={14} c={K.sub} mt={4}>Use Next Month to move the clock forward, or hold a press briefing first.</T></Card> : null}
-      {E.shouldOfferReminder(g, promptState, settings.notificationsEnabled) ? <ReminderOffer hour={settings.reminderHour} onAccept={() => { setPS({ ...promptRef.current, reminderOffer: 'accepted' }); updateSettings({ notificationsEnabled: true }); }} onDismiss={() => { setPS({ ...promptRef.current, reminderOffer: 'dismissed' }); toast('No problem. You can turn it on anytime in Settings.'); }} /> : null}
+      {offerOpen && tab === 'desk' && !overlay && !sheet ? <ReminderOffer hour={settings.reminderHour} onAccept={acceptReminderOffer} onDismiss={dismissReminderOffer} /> : null}
       {cd.length ? <Card><Caps>Coming up</Caps>{cd.map((c, i) => <View key={i} style={{ flexDirection: 'row', justifyContent: 'space-between', marginTop: 8 }}><View style={{ flex: 1, marginRight: 8 }}><T s={14} lines={1}>{c.label}</T></View><T s={14} b c={c.turns <= 1 ? K.gold : K.sub}>{c.turns <= 0 ? 'Now' : c.turns + ' mo'}</T></View>)}</Card> : null}
     </>); };
 
@@ -265,7 +390,7 @@ export default function App() {
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', marginTop: 12, marginHorizontal: -4 }}>{r.deltas.slice(0, 6).map((d) => <View key={d.key} style={{ width: '33.33%', padding: 4 }}><View style={{ backgroundColor: K.card, borderRadius: 12, borderWidth: 1, borderColor: d.good ? K.green : K.red, padding: 10, alignItems: 'center' }}><Text maxFontSizeMultiplier={1.35} style={{ color: d.good ? K.green : K.red, fontSize: 22, fontWeight: '800' }}>{(d.delta > 0 ? '+' : '') + d.delta}</Text><Text maxFontSizeMultiplier={1.35} style={{ color: K.sub, fontSize: 11, fontWeight: '700', textAlign: 'center' }} numberOfLines={1}>{d.label}</Text></View></View>)}{r.deltas.length === 0 ? <T s={14} c={K.sub}>No immediate change. The effects may come later.</T> : null}</View>
       {r.front ? <FrontPageView paper={r.front.paper} kicker={P(r.front.kicker)} headline={r.front.headline} deck={r.front.deck} date={h.dateLabel} /> : null}
       <Btn testID="back-to-desk" label={g.inbox.length ? 'Back to the Desk (' + g.inbox.length + ')' : 'Back to the Desk'} onPress={() => setOverlay(null)} /></View>); }
-    if (overlay.kind === 'election') return <ElectionNightView n={overlay.n} name={pr.lastName} party={g.settings.party} width={W - 32} onDone={() => setOverlay(null)} />;
+    if (overlay.kind === 'election') return <ElectionNightView n={overlay.n} name={pr.lastName} party={g.settings.party} width={W - 32} onDone={() => setOverlay(null)} onShare={() => shareElection((overlay as { kind: 'election'; n: E.ElectionNight }).n)} />;
     if (overlay.kind === 'scx') return <ScenarioOverlay g={g} scenarioId={overlay.id} onDecided={(r) => { FX.tap(); setOverlay({ kind: 'scxReport', r }); bump(); }} onClose={() => setOverlay(null)} />;
     if (overlay.kind === 'scxReport') return <ScenarioReportOverlay report={overlay.r} onClose={() => { setOverlay(null); bump(); }} />;
     if (overlay.kind === 'briefing') return <BriefingView g={g} onDone={() => { setOverlay(null); bump(); }} />;
@@ -302,13 +427,13 @@ function BriefingView({ g, onDone }: { g: GameState; onDone: () => void }) {
       {(Object.keys(E.ANSWERS) as E.AnswerStyle[]).map((st) => <Pressable key={st} testID={'ans-' + st} accessibilityRole="button" onPress={() => { const r = E.answerBriefing(g, st, Math.random); setMood(mood + r.mood); setLast(r.text); FX.tap(); setI(i + 1); }} style={({ pressed }) => ({ backgroundColor: pressed ? K.card2 : K.card, borderRadius: 14, borderWidth: 1, borderColor: K.border, padding: 14, marginTop: 10 })}><T s={16} b>{E.ANSWERS[st].label}</T><T s={13} c={K.sub} mt={3}>{E.ANSWERS[st].explain}</T></Pressable>)}</>
       : <><Card tint={mood >= 0 ? K.green : K.red}><T s={20} serif b>{mood >= 4 ? 'You owned the room.' : mood >= 0 ? 'You held your ground.' : 'A bruising afternoon.'}</T><T s={14} c={K.sub} mt={4}>The papers will run with it tomorrow.</T></Card><Btn label="Leave the podium" onPress={() => { E.finishBriefing(g, mood); onDone(); }} /></>}</View>);
 }
-function ElectionNightView({ n, name, party, width, onDone }: { n: E.ElectionNight; name: string; party: string; width: number; onDone: () => void }) {
+function ElectionNightView({ n, name, party, width, onDone, onShare }: { n: E.ElectionNight; name: string; party: string; width: number; onDone: () => void; onShare?: () => void }) {
   const total = n.kind === 'president' ? n.order.length : 20; const [k, setK] = useState(0); const done = k >= total;
   useEffect(() => { if (done) return; const t = setTimeout(() => setK((x) => x + 1), n.kind === 'president' ? 260 : 120); return () => clearTimeout(t); }, [k, done, n.kind]);
   if (n.kind === 'midterm') { const f = Math.min(1, k / total); const hs = Math.round(n.houseBefore + (n.houseAfter - n.houseBefore) * f); const ss = Math.round(n.senateBefore + (n.senateAfter - n.senateBefore) * f); const dh = n.houseAfter - n.houseBefore; const ds = n.senateAfter - n.senateBefore;
     return (<View style={{ padding: 16 }}><Caps c={K.gold}>{'Election Night \u00b7 Midterms ' + n.year}</Caps><T s={30} serif b mt={4}>{'The verdict on President ' + name}</T>
       <Card><View style={{ flexDirection: 'row', justifyContent: 'space-between' }}><T b>House</T><T s={22} b c={hs >= 218 ? K.green : K.red}>{String(hs)}</T></View><Bar v={hs} max={435} color={PARTY_COLOR[party]} mark={218} /><View style={{ flexDirection: 'row', justifyContent: 'space-between', marginTop: 16 }}><T b>Senate</T><T s={22} b c={ss >= 50 ? K.green : K.red}>{String(ss)}</T></View><Bar v={ss} max={100} color={PARTY_COLOR[party]} mark={51} /></Card>
-      {!done ? <T s={14} c={K.sub} mt={12} center>{'Polls are closing. ' + Math.round((k / total) * 435) + ' of 435 House races called\u2026'}</T> : null}{done ? <><Card tint={n.won ? K.green : K.red}><T s={22} serif b c={n.won ? K.green : K.red}>{n.won ? (n.houseBefore >= 218 ? 'Your party holds the House' : 'You flipped the House') : n.houseBefore >= 218 ? 'You lost the House' : 'The House stays out of reach'}</T><T s={14} c={K.sub} mt={4}>{(dh >= 0 ? 'Gained ' : 'Lost ') + Math.abs(dh) + ' House seats and ' + (ds >= 0 ? 'gained ' : 'lost ') + Math.abs(ds) + ' Senate seats. ' + n.note + '.'}</T></Card><Btn label="Back to the Oval Office" onPress={onDone} /></> : <Btn kind="quiet" label="Skip to results" onPress={() => setK(total)} />}</View>); }
+      {!done ? <T s={14} c={K.sub} mt={12} center>{'Polls are closing. ' + Math.round((k / total) * 435) + ' of 435 House races called\u2026'}</T> : null}{done ? <><Card tint={n.won ? K.green : K.red}><T s={22} serif b c={n.won ? K.green : K.red}>{n.won ? (n.houseBefore >= 218 ? 'Your party holds the House' : 'You flipped the House') : n.houseBefore >= 218 ? 'You lost the House' : 'The House stays out of reach'}</T><T s={14} c={K.sub} mt={4}>{(dh >= 0 ? 'Gained ' : 'Lost ') + Math.abs(dh) + ' House seats and ' + (ds >= 0 ? 'gained ' : 'lost ') + Math.abs(ds) + ' Senate seats. ' + n.note + '.'}</T></Card><Btn label="Back to the Oval Office" onPress={onDone} />{onShare ? <Btn kind="ghost" testID="share-election" label="Share Election Result" onPress={onShare} /> : null}</> : <Btn kind="quiet" label="Skip to results" onPress={() => setK(total)} />}</View>); }
   const called = n.order.slice(0, k); const hidden = new Set(n.order.slice(k)); let us = 0, them = 0; for (const c of called) { const s = E.STATE_BY_CODE[c]; if ((n.states?.[c] ?? 0) > 0) us += s.ev; else them += s.ev; }
   if (done) { us = n.evFor ?? us; them = n.evAgainst ?? them; } const lastCalls = called.slice(-3).reverse();
   return (<View style={{ padding: 16 }}><Caps c={K.gold}>{'Election Night \u00b7 ' + n.year}</Caps><T s={28} serif b mt={4}>{done ? (n.won ? 'Four more years' : 'The people have spoken') : 'The country is voting'}</T>
@@ -316,5 +441,5 @@ function ElectionNightView({ n, name, party, width, onDone }: { n: E.ElectionNig
     <View style={{ height: 12, flexDirection: 'row', backgroundColor: K.card2, borderRadius: 6, overflow: 'hidden', marginTop: 6 }}><View style={{ width: pct((us / 538) * 100), backgroundColor: K.green }} /><View style={{ flex: 1 }} /><View style={{ width: pct((them / 538) * 100), backgroundColor: K.red }} /><View style={{ position: 'absolute', left: '50%', top: 0, bottom: 0, width: 2, backgroundColor: K.text }} /></View>
     <View style={{ marginTop: 12 }}><ElectoralMap width={width} margins={n.states ?? {}} onPick={() => {}} mode="results" textColor={K.text} hidden={done ? undefined : hidden} compact /></View>
     {!done ? lastCalls.map((c) => <T key={c} s={14} mt={4} c={(n.states?.[c] ?? 0) > 0 ? K.green : K.red}>{E.STATE_BY_CODE[c].name + ' (' + E.STATE_BY_CODE[c].ev + ') called for ' + ((n.states?.[c] ?? 0) > 0 ? 'President ' + name : 'the challenger')}</T>) : <Card tint={n.won ? K.green : K.red}><T s={20} serif b c={n.won ? K.green : K.red}>{n.won ? 'President ' + name + ' wins re-election' : 'President ' + name + ' is defeated'}</T><T s={14} c={K.sub} mt={4}>{(n.evFor ?? 0) + ' to ' + (n.evAgainst ?? 0) + ' in the Electoral College.'}</T></Card>}
-    {done ? <Btn label="Continue" onPress={onDone} /> : <Btn kind="quiet" label="Skip to the result" onPress={() => setK(total)} />}</View>);
+    {done ? <><Btn label="Continue" onPress={onDone} />{onShare ? <Btn kind="ghost" testID="share-election" label="Share Election Result" onPress={onShare} /> : null}</> : <Btn kind="quiet" label="Skip to the result" onPress={() => setK(total)} />}</View>);
 }

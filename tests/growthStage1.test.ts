@@ -13,9 +13,10 @@ describe('Growth Stage 1: App Store links', () => {
     expect(line).not.toContain('requestReview');
     expect(E.SUPPORT.appStoreId).toBe('6846552727');
   });
-  it('the automatic prompt after good moments is unchanged', () => {
-    expect(app).toContain('if (E.shouldPromptRating(s, st, APP_VERSION))');
-    expect(app).toContain('setTimeout(() => { requestReview(); }, 1200)');
+  it('the automatic prompt after good moments now goes through the guarded review rules', () => {
+    expect(app).toContain('if (s && GR.reviewMilestoneReached(s)) updateGrowth((x) => GR.markReviewMilestone(x));');
+    expect(app).toContain('GR.canRequestReview(cur');
+    expect(app).toContain('requestReview()');
   });
   it('the shared legacy card carries the App Store link and no Modern Life branding', () => {
     expect(app).toContain("card.text + '\\n' + APP_STORE_LINK");
