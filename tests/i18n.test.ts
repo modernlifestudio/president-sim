@@ -627,7 +627,7 @@ describe.each([
 
   it(loc + ': shared stage-2 templates match the German key set with placeholder parity', () => {
     const deScenarioKeys = Object.keys(deCat).filter((k) => k.startsWith('scenario.'));
-    expect(deScenarioKeys.length).toBe(48);
+    expect(deScenarioKeys.length).toBe(66);
     const bad: string[] = [];
     for (const k of deScenarioKeys) {
       const v = catalog[k];
@@ -698,6 +698,182 @@ describe.each([
       expect(localizedScenarioName(def.id, def.name, L)).toBe(meta[def.id].title);
       expect(JSON.stringify(def)).toBe(before);
       expect(out).not.toBe(def);
+    }
+  });
+});
+
+import { scenarioBodyOverlayIds } from '../src/i18n/content';
+import deTaiwanChina from '../src/i18n/locales/de/content/scenarios/taiwan-china.json';
+import deIranMideast from '../src/i18n/locales/de/content/scenarios/iran-mideast.json';
+import deRussiaEurope from '../src/i18n/locales/de/content/scenarios/russia-europe.json';
+import deGlobalConflicts from '../src/i18n/locales/de/content/scenarios/global-conflicts.json';
+
+type StageLike = { headline: string; situation: string; intelBriefing: string; intelUncertainty: string; intelRecommendation: string; options: { id: string; label: string; benefits: string; risks: string; publicReaction: string; internationalReaction: string; delayed?: { summary: string; headline?: string }[] }[] };
+
+function stage1Of(def: { id: string; name: string; initialSituation: string; intelBriefing: string; intelUncertainty: string; intelRecommendation: string; options: unknown[] }): StageLike {
+  return Engine.getActiveStage(def as never, { scenarioId: def.id, startedTurn: 1, stage: 1, branch: 'initial', escalationScore: 0, intelConfidence: 70, intelMisleading: false, intelPlanted: false, turnsInStage: 0, awaitingDecision: true, decisionsMade: [] }) as unknown as StageLike;
+}
+
+/** Every user-facing string of a scenario across the definition and all three stage views, keyed by field path. */
+function scenarioStrings(def: AnyRec, locale: Locale): Record<string, string> {
+  const out: Record<string, string> = {};
+  const loc = localizeScenario(def as never, locale) as unknown as AnyRec;
+  for (const f of ['name', 'initialSituation', 'background', 'intelBriefing', 'intelUncertainty', 'intelRecommendation']) if (typeof loc[f] === 'string') out['def.' + f] = loc[f];
+  (loc.options as AnyRec[]).forEach((o, i) => {
+    for (const f of ['label', 'benefits', 'risks', 'publicReaction', 'internationalReaction']) out['def.o' + i + '.' + f] = o[f];
+    ((o.delayed ?? []) as AnyRec[]).forEach((d, j) => { out['def.o' + i + '.delayed' + j] = d.summary; });
+  });
+  const views: [string, StageLike, 'initial' | 'escalation' | 'resolution'][] = [
+    ['stage1', stage1Of(def as never), 'initial'],
+    ['escalation', def.escalationStage, 'escalation'],
+    ['resolution', def.resolutionStage, 'resolution'],
+  ];
+  for (const [name, stage, branch] of views) {
+    const s = localizeScenarioStage(def as never, stage as never, branch, locale) as unknown as StageLike;
+    for (const f of ['headline', 'situation', 'intelBriefing', 'intelUncertainty', 'intelRecommendation'] as const) out[name + '.' + f] = s[f];
+    s.options.forEach((o, i) => {
+      for (const f of ['label', 'benefits', 'risks', 'publicReaction', 'internationalReaction'] as const) out[name + '.o' + i + '.' + f] = o[f];
+      (o.delayed ?? []).forEach((d, j) => { out[name + '.o' + i + '.delayed' + j] = d.summary; if (d.headline) out[name + '.o' + i + '.delayedHeadline' + j] = d.headline; });
+    });
+  }
+  return out;
+}
+
+describe('i18n: empty actor-tag brackets in shared stage-2 reactions', () => {
+  Engine.ensureScenariosRegistered();
+  const scenarios = Engine.getAllScenarios();
+  const empty = /[(\uFF08][\s\u00A0\u3000]*[)\uFF09]/;
+
+  it('covers all 170 scenarios', () => { expect(scenarios.length).toBe(170); });
+
+  for (const L of ['de', 'ja', 'ko'] as const) {
+    it(L + ': no empty () or （） remains and the English actor tag is preserved', () => {
+      const bad: string[] = [];
+      let tagged = 0;
+      for (const def of scenarios) {
+        for (const branch of ['escalation', 'resolution'] as const) {
+          const stage = branch === 'escalation' ? def.escalationStage : def.resolutionStage;
+          const loc = localizeScenarioStage(def, stage, branch, L);
+          loc.options.forEach((o, i) => {
+            if (empty.test(o.internationalReaction)) bad.push(def.id + '.' + branch + '.' + i + '.empty');
+            const tag = stage.options[i].internationalReaction.match(/\(([^()]+)\)[.\s]*$/);
+            if (tag) {
+              tagged++;
+              if (!o.internationalReaction.includes('(' + tag[1] + ')')) bad.push(def.id + '.' + branch + '.' + i + '.tag');
+            }
+          });
+          const viaDef = localizeScenario(def, L);
+          const stored = branch === 'escalation' ? viaDef.escalationStage : viaDef.resolutionStage;
+          for (const o of stored.options) if (empty.test(o.internationalReaction)) bad.push(def.id + '.' + branch + '.stored.empty');
+        }
+      }
+      expect(bad).toEqual([]);
+      expect(tagged).toBe(170);
+    });
+  }
+
+  it('strips empty brackets even when the source reaction carries no tag', () => {
+    const def = scenarios[0];
+    const stage = { ...def.escalationStage, options: def.escalationStage.options.map((o, i) => (i === 0 ? { ...o, internationalReaction: 'Rivals take note of American resolve while cautious allies urge restraint.' } : o)) };
+    expect(localizeScenarioStage(def, stage, 'escalation', 'de').options[0].internationalReaction).toBe('Rivalen nehmen die amerikanische Entschlossenheit zur Kenntnis, während vorsichtige Verbündete zur Zurückhaltung mahnen.');
+    expect(localizeScenarioStage(def, stage, 'escalation', 'ja').options[0].internationalReaction).toBe('ライバル国はアメリカの決意に注目する一方、慎重な同盟国は自制を求めている。');
+    expect(localizeScenarioStage(def, stage, 'escalation', 'ko').options[0].internationalReaction).toBe('경쟁국들은 미국의 결의를 주목하고, 신중한 동맹국들은 자제를 권고하고 있다.');
+  });
+});
+
+describe('i18n: German scenario bodies, Taiwan & China and Iran & Middle East', () => {
+  Engine.ensureScenariosRegistered();
+  const scenarios = Engine.getAllScenarios();
+  const chunks: Record<string, Record<string, AnyRec>> = {
+    'taiwan-china': deTaiwanChina as Record<string, AnyRec>,
+    'iran-mideast': deIranMideast as Record<string, AnyRec>,
+  };
+  const covered = scenarios.filter((s) => s.category === 'taiwan_china' || s.category === 'iran_mideast');
+  const meta = deScenarioMeta as Record<string, { title?: string; subtitle?: string; summary?: string }>;
+
+  it('chunk files hold exactly the 8 Taiwan & China and 9 Iran & Middle East scenarios', () => {
+    expect(Object.keys(chunks['taiwan-china']).sort()).toEqual(scenarios.filter((s) => s.category === 'taiwan_china').map((s) => s.id).sort());
+    expect(Object.keys(chunks['iran-mideast']).sort()).toEqual(scenarios.filter((s) => s.category === 'iran_mideast').map((s) => s.id).sort());
+    expect(Object.keys(chunks['taiwan-china']).length).toBe(8);
+    expect(Object.keys(chunks['iran-mideast']).length).toBe(9);
+    expect(covered.length).toBe(17);
+    expect(deRussiaEurope).toEqual({});
+    expect(deGlobalConflicts).toEqual({});
+    expect(scenarioBodyOverlayIds('de').sort()).toEqual(covered.map((s) => s.id).sort());
+  });
+
+  it('every overlay entry carries background, intel texts and all four stage-1 options', () => {
+    const bad: string[] = [];
+    for (const def of covered) {
+      const o = { ...chunks['taiwan-china'], ...chunks['iran-mideast'] }[def.id] ?? {};
+      for (const f of ['background', 'whyDeveloped', 'intelBriefing', 'intelUncertainty', 'intelRecommendation']) if (typeof o[f] !== 'string' || !o[f].trim()) bad.push(def.id + '.' + f);
+      if (!Array.isArray(o.options) || o.options.length !== def.options.length) { bad.push(def.id + '.options'); continue; }
+      o.options.forEach((opt: AnyRec, i: number) => {
+        for (const f of ['label', 'benefits', 'risks']) if (typeof opt[f] !== 'string' || !opt[f].trim()) bad.push(def.id + '.o' + i + '.' + f);
+      });
+      if (!o.background.startsWith(meta[def.id].summary!)) bad.push(def.id + '.background-premise');
+    }
+    expect(bad).toEqual([]);
+  });
+
+  it('every covered scenario resolves 100% in German with no untranslated English strings', () => {
+    const bad: string[] = [];
+    for (const def of covered) {
+      const en = scenarioStrings(def as unknown as AnyRec, 'en');
+      const de = scenarioStrings(def as unknown as AnyRec, 'de');
+      expect(Object.keys(de)).toEqual(Object.keys(en));
+      for (const k of Object.keys(en)) {
+        if (!de[k] || !de[k].trim()) bad.push(def.id + '.' + k + '.empty');
+        else if (de[k] === en[k]) bad.push(def.id + '.' + k + '.english');
+        if (de[k] && de[k].includes(def.name) && !meta[def.id].title!.includes(def.name)) bad.push(def.id + '.' + k + '.english-name');
+      }
+      const loc = localizeScenario(def, 'de');
+      if (loc.background !== ({ ...chunks['taiwan-china'], ...chunks['iran-mideast'] }[def.id]).background) bad.push(def.id + '.background-overlay');
+      if (loc.initialSituation !== meta[def.id].summary) bad.push(def.id + '.situation');
+    }
+    expect(bad).toEqual([]);
+  });
+
+  it('placeholder parity, zero prohibited wording and no faith branding in the German bodies', () => {
+    const bad: string[] = [];
+    for (const def of covered) {
+      const en = scenarioStrings(def as unknown as AnyRec, 'en');
+      const de = scenarioStrings(def as unknown as AnyRec, 'de');
+      for (const k of Object.keys(en)) if (braceTokens(en[k]) !== braceTokens(de[k])) bad.push(def.id + '.' + k);
+    }
+    expect(bad).toEqual([]);
+    const text = JSON.stringify([deTaiwanChina, deIranMideast]);
+    expect(text).not.toMatch(AI_WORDS);
+    expect(text).not.toMatch(FAITH);
+    expect(text).not.toMatch(/\bAI\b/);
+  });
+
+  it('scenarios outside the batch keep their English bodies, and English stays unchanged', () => {
+    const later = scenarios.find((s) => s.category === 'russia_europe')!;
+    const loc = localizeScenario(later, 'de');
+    expect(loc.background).toBe(later.background);
+    expect(loc.options[0].label).toBe(later.options[0].label);
+    expect(loc.name).toBe(meta[later.id].title);
+    for (const def of covered) {
+      const en = localizeScenario(def, 'en');
+      expect(en.background).toBe(def.background);
+      expect(en.options.map((o) => o.label)).toEqual(def.options.map((o) => o.label));
+      expect(stage1Of(def).situation).toBe(def.initialSituation);
+      expect((localizeScenarioStage(def, stage1Of(def) as never, 'initial', 'en') as unknown as StageLike).options[0].label).toBe(def.options[0].label);
+    }
+  });
+
+  it('localisation leaves ids, effects and the source objects untouched', () => {
+    for (const def of covered) {
+      const before = JSON.stringify(def);
+      const loc = localizeScenario(def, 'de');
+      expect(loc.id).toBe(def.id);
+      expect(loc.options.map((o) => o.id)).toEqual(def.options.map((o) => o.id));
+      expect(loc.options.map((o) => o.effects)).toEqual(def.options.map((o) => o.effects));
+      expect(loc.escalationStage.options.map((o) => o.escalationDelta)).toEqual(def.escalationStage.options.map((o) => o.escalationDelta));
+      const s1 = localizeScenarioStage(def, stage1Of(def) as never, 'initial', 'de') as unknown as StageLike;
+      expect(s1.options.map((o) => o.id)).toEqual(def.options.map((o) => o.id));
+      expect(JSON.stringify(def)).toBe(before);
     }
   });
 });

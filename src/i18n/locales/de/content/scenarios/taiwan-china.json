@@ -1,0 +1,234 @@
+{
+  "sc-001-taiwan-strait-war": {
+    "background": "Peking hat eine koordinierte amphibische, Raketen- und Luftkampagne über die Taiwanstraße hinweg gestartet, Flugplätze, Radaranlagen und Küstenkommandozentralen angegriffen und den Luftraum zum aktiven Kriegsgebiet erklärt. Monatelang eskalierende Patrouillen in der Grauzone, Flottenmanöver und ins Stocken geratene Geheimdiplomatie brachen zusammen, nachdem eine hartlinige Führungsfraktion in Peking zu dem Schluss gekommen war, weiteres Abwarten würde nur die regionale Abschreckung stärken. Die weltweite Halbleiterproduktion, Billionen an Handelsvolumen auf den Seewegen des Pazifiks und die Glaubwürdigkeit jeder amerikanischen Bündnisverpflichtung im Indopazifik hängen nun von Ihrer ersten Reaktion ab. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Monatelang eskalierende Patrouillen in der Grauzone, Flottenmanöver und ins Stocken geratene Geheimdiplomatie brachen zusammen, nachdem eine hartlinige Führungsfraktion in Peking zu dem Schluss gekommen war, weiteres Abwarten würde nur die regionale Abschreckung stärken.",
+    "intelBriefing": "Satellitenbilder bestätigen, dass amphibische Verbände aus Häfen in Fujian auslaufen und Salven ballistischer Raketen die taiwanische Luftverteidigung treffen.",
+    "intelUncertainty": "Analysten sind uneins, ob Peking mit einem direkten Eingreifen Washingtons rechnet oder auf vollendete Tatsachen setzt, bevor US-Trägerkampfgruppen herangeführt werden können.",
+    "intelRecommendation": "Verteidigungs- und Außenministerium empfehlen eine sofortige Abstimmung mit den Verbündeten sowie eine defensive Flottenpositionierung, um weitergehende Angriffe auf regionale Stützpunkte abzuschrecken.",
+    "options": [
+      {
+        "label": "US-Trägerkampfgruppen entsenden und eine Verteidigungskoalition im Indopazifik anführen",
+        "benefits": "Zeigt unmissverständliche Entschlossenheit, beruhigt Japan und die Bündnispartner und macht Peking die Kontrolle über die Meerenge sofort streitig.",
+        "risks": "Birgt das unmittelbare Risiko von Gefechtsverlusten zwischen den USA und China, schwerer Marktturbulenzen und innenpolitischen Gegenwinds wegen der Kriegskosten."
+      },
+      {
+        "label": "Defensive Waffen und Aufklärung liefern und weitreichende multilaterale Sanktionen verhängen",
+        "benefits": "Stärkt Taiwans Widerstandskraft und fügt Peking schweren wirtschaftlichen Schaden zu, ohne dass US-Truppen direkt in Kämpfe verwickelt werden.",
+        "risks": "Kann eine rasche amphibische Landung womöglich nicht verhindern, provoziert heftige chinesische Handelsvergeltung und löst weltweite Lieferengpässe aus."
+      },
+      {
+        "label": "Einen Notgipfel der Großmächte mit der G7 und den Staaten der Region für einen Waffenstillstand einberufen",
+        "benefits": "Schafft sofort einen diplomatischen Ausweg, beruhigt die Weltmärkte etwas und positioniert Washington als stabilisierende Kraft.",
+        "risks": "Kritiker werfen dem Weißen Haus Beschwichtigung vor, während Peking die Verhandlungszeit nutzt, um seine Brückenköpfe auszubauen."
+      },
+      {
+        "label": "Strikte Neutralität erklären und sich darauf konzentrieren, die US-Wirtschaft abzuschirmen",
+        "benefits": "Vermeidet amerikanische Militärverluste und erspart unmittelbare Kriegsausgaben.",
+        "risks": "Zerstört die Glaubwürdigkeit der Bündnisse im Indopazifik, alarmiert Japan und Südkorea und lädt zu künftiger Nötigung ein."
+      }
+    ]
+  },
+  "sc-002-taiwan-naval-blockade": {
+    "background": "Chinesische Zerstörer und Küstenwachschiffe haben eine verbindliche Seeblockade um Taiwan verhängt und halten LNG-Tanker und Containerschiffe auf, sofern sie sich nicht Zollkontrollen des Festlands unterziehen. Peking will Taipeh zu politischen Zugeständnissen zwingen, ohne die Verluste und die weltweite Empörung einer umfassenden amphibischen Invasion in Kauf zu nehmen. Taiwan verfügt über Erdgasreserven für etwa zwei Wochen, und die Versicherungsprämien auf den Schifffahrtsrouten Ostasiens haben sich über Nacht bereits verdreifacht. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Peking will Taipeh zu politischen Zugeständnissen zwingen, ohne die Verluste und die weltweite Empörung einer umfassenden amphibischen Invasion in Kauf zu nehmen.",
+    "intelBriefing": "Über sechzig chinesische Schiffe und Trawler der maritimen Miliz setzen Kontrollkorridore vor Taiwans West- und Südküste durch.",
+    "intelUncertainty": "Die Nachrichtendienste können nicht bestätigen, ob chinesische Kommandeure den Befehl haben, auf Handelsschiffe unter US-Flagge oder auf Geleitschutz der Verbündeten zu feuern.",
+    "intelRecommendation": "Die Vereinigten Stabschefs raten, mit den Verbündeten Konvois zur Wahrung der freien Schifffahrt zu koordinieren und diese mit gezielten Finanzsanktionen zu verbinden.",
+    "options": [
+      {
+        "label": "Mit verbündeten Kriegsschiffen Geleitzüge für Handelskonvois organisieren, um die Blockade zu durchbrechen",
+        "benefits": "Stellt sich der Nötigung direkt entgegen, hält Taiwans Energie- und Chiphandel am Laufen und schart die Verbündeten der Region hinter sich.",
+        "risks": "Eine einzige Kollision oder ein einziger Warnschuss könnte einen umfassenden Krieg in der Taiwanstraße auslösen."
+      },
+      {
+        "label": "Koordinierte Finanzsanktionen verhängen und Notversorgungsgüter per Luftbrücke einfliegen",
+        "benefits": "Erhöht Pekings wirtschaftliche Kosten und hält Überwasserkampfschiffe zugleich außerhalb unmittelbarer Schussweite.",
+        "risks": "Luftbrücken können große LNG-Tanker nicht lange ersetzen, und Sanktionen treiben die Importpreise im Inland in die Höhe."
+      },
+      {
+        "label": "Über Vermittler aus der Region einen vorläufigen Waffenstillstand bei den Seekontrollen aushandeln",
+        "benefits": "Verhindert einen sofortigen Schusswechsel und stellt den Handelsschiffsverkehr binnen Wochen teilweise wieder her.",
+        "risks": "Legitimiert Pekings Anspruch, die Meerenge zu kontrollieren, und ruft scharfe Kritik aus Taipeh und von Falken im Kongress hervor."
+      },
+      {
+        "label": "Das Handeln der USA auf diplomatische Proteste beschränken und im Inland Chipvorräte anlegen",
+        "benefits": "Hält amerikanische Seeleute aus der Gefahrenzone heraus und lenkt Bundesmittel auf die Versorgungssicherheit im Inland.",
+        "risks": "Signalisiert Schwäche im gesamten Indopazifik und setzt Taiwan einer langwierigen Abschnürung aus."
+      }
+    ]
+  },
+  "sc-003-taiwan-independence-declaration": {
+    "background": "Nach einer deutlichen Abstimmung im Parlament in Taipeh hat die Führung Taiwans eine förmliche verfassungsrechtliche Erklärung der staatlichen Unabhängigkeit verkündet und damit jahrzehntelange strategische Mehrdeutigkeit beendet. Eine innenpolitische Neuordnung in Taipeh und die Frustration über den internationalen Ausschluss trieben die Abgeordneten über Pekings erklärte rote Linie hinaus. Peking hat sein Östliches Kriegsschauplatzkommando in höchste Alarmbereitschaft versetzt, und jedes Wort vom Rednerpult des Weißen Hauses könnte eine Invasion entweder verhindern oder auslösen. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Eine innenpolitische Neuordnung in Taipeh und die Frustration über den internationalen Ausschluss trieben die Abgeordneten über Pekings erklärte rote Linie hinaus.",
+    "intelBriefing": "Chinesische Raketenstreitkräfte und Luftwaffengeschwader haben Urlaubssperren verhängt und begonnen, Flugzeuge in gehärtete Unterstände an der Küste zu verlegen.",
+    "intelUncertainty": "Die Analysten der CIA sind gespalten, ob Peking binnen Tagen zuschlagen oder zunächst prüfen wird, ob Washington Taipehs Schritt unterstützt.",
+    "intelRecommendation": "Das Außenministerium empfiehlt, beide Seiten eindringlich zur sofortigen Zurückhaltung aufzufordern und Peking zugleich im Stillen vor militärischer Gewalt zu warnen.",
+    "options": [
+      {
+        "label": "Taiwans Unabhängigkeit förmlich anerkennen und Verteidigungsunterstützung zusagen",
+        "benefits": "Bringt historisches Lob von Verfechtern der Demokratie ein und sendet ein mutiges Signal gegen autoritäre Einschüchterung.",
+        "risks": "Führt mit an Sicherheit grenzender Wahrscheinlichkeit zum Abbruch der diplomatischen Beziehungen zwischen den USA und China und erhöht das Kriegsrisiko deutlich."
+      },
+      {
+        "label": "Die bisherige Status-quo-Politik bekräftigen und Taipeh unter vier Augen bitten, die Umsetzung auszusetzen",
+        "benefits": "Erhält die diplomatischen Kanäle nach Peking und senkt das unmittelbare Risiko eines katastrophalen Krieges.",
+        "risks": "Löst heftige innenpolitische Kritik aus, Washington habe sich chinesischem Druck gebeugt."
+      },
+      {
+        "label": "Eine dringende Pendeldiplomatie zu dritt mit Tokio und Singapur starten",
+        "benefits": "Verteilt die diplomatische Verantwortung auf die Akteure der Region und verschafft entscheidende Zeit zur Abkühlung.",
+        "risks": "Weder Peking noch Taipeh dürften Kompromissbedingungen Dritter akzeptieren."
+      },
+      {
+        "label": "Peking öffentlich vor Gewaltanwendung warnen, die förmliche Anerkennung aber zurückhalten",
+        "benefits": "Wahrt die strategische Mehrdeutigkeit, schreckt einen opportunistischen Angriff ab und sichert überparteiliche Unterstützung im Kongress.",
+        "risks": "Lässt Taipeh wie Peking unzufrieden zurück und hält die militärische Alarmbereitschaft auf gefährlich hohem Niveau."
+      }
+    ]
+  },
+  "sc-004-chinese-cyberattack": {
+    "background": "Ein synchronisierter Angriff, der staatlich unterstützten chinesischen Akteuren zugeschrieben wird, hat US-Clearingstellen, regionale Telekommunikationsknoten und die Hafenlogistiksoftware an beiden Küsten lahmgelegt. Spannungen um Technologie-Exportkontrollen und Marinepatrouillen im Indopazifik veranlassten verdeckte Einheiten, vorab platzierte Schadsoftware in zivilen Netzwerken zu aktivieren. Geldautomatennetze, die Lohnabrechnung und Frachtterminals laufen mit manuellen Notlösungen, und die Wall Street verlangt den Nachweis, dass die Bundesregierung ihre eigenen Netzwerke im Griff hat. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Spannungen um Technologie-Exportkontrollen und Marinepatrouillen im Indopazifik veranlassten verdeckte Einheiten, vorab platzierte Schadsoftware in zivilen Netzwerken zu aktivieren.",
+    "intelBriefing": "Forensische Analysen von NSA und CISA führen die Steuerungsserver und eigens entwickelten Angriffswerkzeuge auf eine dem Militär nahestehende Cyber-Einheit in Shanghai zurück.",
+    "intelUncertainty": "Analysten können noch nicht bestätigen, ob der Angriff von der Führungsspitze in Peking genehmigt oder von einem aggressiven Einsatzkommando ausgeführt wurde.",
+    "intelRecommendation": "Das Cyber Command empfiehlt, die öffentliche Zuordnung des Angriffs mit einer gezielten offensiven Störung der Infrastruktur dieser Einheit zu verbinden.",
+    "options": [
+      {
+        "label": "Den Angriff öffentlich zuordnen und verhältnismäßige Cyber-Gegenmaßnahmen genehmigen",
+        "benefits": "Schafft eine glaubwürdige digitale Abschreckung und zeigt, dass die amerikanische Infrastruktur entschlossen geschützt wird.",
+        "risks": "Birgt das Risiko einer Eskalationsspirale von Vergeltungshacks gegen Stromnetze und Krankenhäuser in den USA."
+      },
+      {
+        "label": "Gezielte Finanzsanktionen verhängen und die Täter gemeinsam mit den Five-Eyes-Partnern anklagen",
+        "benefits": "Schmiedet eine internationale Rechtskoalition und isoliert die verantwortlichen chinesischen Tech-Firmen, ohne verdeckt zu eskalieren.",
+        "risks": "Bringt spürbare Entlastung nur langsam und könnte Peking zu Vergeltung gegen US-Exporteure veranlassen."
+      },
+      {
+        "label": "Ein bundesweites Notprogramm zur Absicherung von Banken und Häfen gegen Cyberangriffe starten",
+        "benefits": "Stellt das Vertrauen im Inland rasch wieder her, schließt Sicherheitslücken und schützt die Haushalte vor längeren Ausfällen.",
+        "risks": "Lässt Peking vorerst ungestraft und belastet das Defizit mit zusätzlichen Notausgaben."
+      },
+      {
+        "label": "Eine diplomatische Demarche im Stillen übermitteln und zugleich eine gemeinsame technische Untersuchung einberufen",
+        "benefits": "Verhindert eine sofortige Marktpanik und bietet Peking einen gesichtswahrenden Weg, eigenmächtig handelnde Einheiten zu bändigen.",
+        "risks": "Wirkt schwach, falls durch Indiskretionen das volle Ausmaß des Eindringens an die Presse gelangt."
+      }
+    ]
+  },
+  "sc-005-chinese-economic-retaliation": {
+    "background": "Peking hat weitreichende Exportverbote für seltene Erden, Arzneimittelvorprodukte und Batteriekomponenten mit Ziel USA verhängt und zusätzlich Strafzölle auf amerikanische Agrarexporte erhoben. Die Vergeltung für strategische US-Zölle, Exportkontrollen oder diplomatische Reibungen ist von der Rhetorik zu einer Nötigung über die gesamte Lieferkette übergegangen. Agrarstaaten im Mittleren Westen, Autohersteller und Rüstungsunternehmen stehen vor sofortigen Engpässen bei Vorprodukten, während die Verbraucherpreise steigen. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Die Vergeltung für strategische US-Zölle, Exportkontrollen oder diplomatische Reibungen ist von der Rhetorik zu einer Nötigung über die gesamte Lieferkette übergegangen.",
+    "intelBriefing": "Zolldaten bestätigen, dass verarbeitetes Gallium, Graphit und pharmazeutische Wirkstoffe in chinesischen Häfen sofort festgehalten werden.",
+    "intelUncertainty": "Die Ökonomen des Finanzministeriums sind sich uneins, wie lange chinesische Exporteure die entgangenen Einnahmen aus den USA verkraften können, bevor Peking im Stillen Ausnahmen gewährt.",
+    "intelRecommendation": "Finanz- und Handelsministerium raten, im Notverfahren die Lieferketten zu diversifizieren und den Handel mit den Verbündeten abzustimmen.",
+    "options": [
+      {
+        "label": "Gegenzölle einführen und Mittel für Mineralien nach dem Defense Production Act bereitstellen",
+        "benefits": "Beschleunigt die Unabhängigkeit der heimischen Industrie und zeigt den Wählern, dass Sie wirtschaftlicher Nötigung nicht nachgeben.",
+        "risks": "Treibt die Verbraucherpreisinflation kurzfristig weiter an und verschärft einen bilateralen Handelskrieg."
+      },
+      {
+        "label": "Mit der EU, Japan und Kanada einen Käuferclub der Verbündeten für kritische Mineralien aufbauen",
+        "benefits": "Bündelt Kaufkraft, erschließt alternative Lieferungen aus Australien und Kanada und stärkt die Handelsbündnisse.",
+        "risks": "Braucht Monate, um akute Engpässe in den Fabriken auszugleichen, und erfordert heikle Zollkompromisse."
+      },
+      {
+        "label": "Nothilfen für Landwirtschaft und Industrie beschließen und strategische Reserven anzapfen",
+        "benefits": "Schützt amerikanische Arbeitsplätze und Agrarstaaten sofort und hält die Inflation teilweise im Zaum.",
+        "risks": "Erhöht das Bundesdefizit deutlich und löst die zugrunde liegende Handelskonfrontation nicht."
+      },
+      {
+        "label": "Handelsgespräche auf hoher Ebene aufnehmen und einen schrittweisen gegenseitigen Zollabbau anbieten",
+        "benefits": "Beruhigt die Wall Street rasch und bietet einen schnellen Weg zurück zu normalen Lieferketten.",
+        "risks": "Zieht parteiübergreifende Angriffe im Kongress nach sich, weil wirtschaftliche Erpressung belohnt werde."
+      }
+    ]
+  },
+  "sc-006-accidental-military-confrontation": {
+    "background": "Ein Zusammenstoß in der Luft zwischen einem chinesischen Abfangjäger und einem US-Seeaufklärungsflugzeug im internationalen Luftraum hat die amerikanische Besatzung zu einer Notlandung gezwungen, während ein chinesischer Pilot vermisst wird. Immer aggressivere Abfangmanöver über umstrittenen Gewässern ließen bei schlechtem Wetter keinerlei Fehlerspielraum. Nationalistische Medien in Peking und Nachrichtensender in Washington fordern gleichermaßen Vergeltung, und die militärischen Hotlines sind seit sechs Stunden unbeantwortet. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Immer aggressivere Abfangmanöver über umstrittenen Gewässern ließen bei schlechtem Wetter keinerlei Fehlerspielraum.",
+    "intelBriefing": "Telemetriedaten des Flugschreibers, die vor der Landung übermittelt wurden, deuten darauf hin, dass der chinesische Jet den Flugweg der Amerikaner mit unsicherer Geschwindigkeit kreuzte.",
+    "intelUncertainty": "Widersprüchliche Radardaten regionaler Partner lassen offen, ob die US-Besatzung kurzzeitig in die Nähe einer umstrittenen Luftverteidigungszone geraten war.",
+    "intelRecommendation": "Das Pentagon drängt darauf, freigegebene Flugrouten sofort zu veröffentlichen und die Krise über einen direkten Kontakt zwischen den Staatsführungen zu entschärfen.",
+    "options": [
+      {
+        "label": "Die Telemetriedaten öffentlich freigeben und die sofortige sichere Rückkehr der US-Besatzung fordern",
+        "benefits": "Legt den Sachverhalt weltweit offen und vermittelt ruhige, entschlossene präsidiale Führung.",
+        "risks": "Drängt Peking öffentlich in die Enge und erschwert eine stille, gesichtswahrende Freilassung."
+      },
+      {
+        "label": "Geheimdiplomatie aktivieren, um die Freilassung der Besatzung und ein gemeinsames Sicherheitsprotokoll zu erreichen",
+        "benefits": "Maximiert die Chancen auf eine rasche Rückführung der Besatzung und verringert die Gefahren künftiger Abfangmanöver.",
+        "risks": "Kritiker werfen der Regierung während der Wartezeit Geheimniskrämerei oder mangelnde Härte vor."
+      },
+      {
+        "label": "Such- und Rettungskräfte der Marine als Machtdemonstration in das Gebiet verlegen",
+        "benefits": "Zeigt die Bereitschaft, amerikanisches Personal zu schützen, und schreckt davor ab, empfindliche Flugzeugausrüstung in Besitz zu nehmen.",
+        "risks": "Bringt bewaffnete Zerstörer auf wenige Meilen an chinesische Patrouillen heran, während die Emotionen hochkochen."
+      },
+      {
+        "label": "Bedauern über den vermissten Piloten äußern und Routinepatrouillen für 72 Stunden aussetzen",
+        "benefits": "Entschärft die nationalistische Wut in Peking rasch und schafft Raum für eine sofortige Freilassung der Besatzung.",
+        "risks": "Löst heftigen innenpolitischen Gegenwind von Falken aus und beunruhigt Bündnispartner in der Region."
+      }
+    ]
+  },
+  "sc-007-china-russia-alliance": {
+    "background": "Peking und Moskau haben einen förmlichen Pakt über gegenseitige Verteidigung, Arktistransit sowie gemeinsame Halbleiter- und Energiezusammenarbeit unterzeichnet und damit ihre informelle Annäherung in einen koordinierten eurasischen Block verwandelt. Gemeinsame westliche Sanktionen, wachsende NATO-Verpflichtungen und sich ergänzende Bedürfnisse bei Energie und Industrie überzeugten beide Hauptstädte, ihre strategische Planung fest miteinander zu verzahnen. Das Pentagon sieht sich nun einem koordinierten Druck auf zwei Schauplätzen in Europa und im Indopazifik gegenüber, was Verteidigungshaushalte und den Zusammenhalt der Verbündeten belastet. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Gemeinsame westliche Sanktionen, wachsende NATO-Verpflichtungen und sich ergänzende Bedürfnisse bei Energie und Industrie überzeugten beide Hauptstädte, ihre strategische Planung fest miteinander zu verzahnen.",
+    "intelBriefing": "Die Vertragsanhänge umfassen gemeinsame Bomberpatrouillen, den Austausch von Daten integrierter Luftverteidigung und Energieverrechnung außerhalb des Dollars.",
+    "intelUncertainty": "Analysten der Nachrichtendienste diskutieren, ob Peking russische Militärabenteuer in Europa wirklich unterstützen will oder sich vor allem verbilligte Energie sichert.",
+    "intelRecommendation": "Die Mitarbeiter des Nationalen Sicherheitsrats raten, die Abstimmung zwischen NATO und Indopazifik zu vertiefen und eine Überdehnung auf einem einzelnen Schauplatz zu vermeiden.",
+    "options": [
+      {
+        "label": "Einen Sicherheitspakt zwischen NATO und Indopazifik auf den Weg bringen und die US-Rüstungsproduktion ausweiten",
+        "benefits": "Setzt dem neuen Block eine geeinnte demokratische Abschreckung entgegen und stärkt die heimische Rüstungsindustrie.",
+        "risks": "Erhöht die Bundesdefizite erheblich und legt die Welt auf einen starren neuen Kalten Krieg fest."
+      },
+      {
+        "label": "Um Schaukelmächte wie Indien, Brasilien und die ASEAN-Staaten mit großen Handels- und Technologieabkommen werben",
+        "benefits": "Verhindert, dass der eurasische Block den Welthandel dominiert, und erweitert Washingtons diplomatischen Spielraum.",
+        "risks": "Erfordert politisch heikle Handelszugeständnisse, die im Kongress auf Widerstand stoßen."
+      },
+      {
+        "label": "Sekundäre Finanzsanktionen gegen Banken verhängen, die gemeinsame Rüstungs- und Energiegeschäfte verrechnen",
+        "benefits": "Erhöht die Reibung innerhalb der Partnerschaft, indem chinesische Geschäftsbanken mit Zugang zu westlichen Märkten unter Druck gesetzt werden.",
+        "risks": "Beschleunigt ausländische Bemühungen, alternative Zahlungssysteme außerhalb des US-Dollars aufzubauen."
+      },
+      {
+        "label": "Die wirtschaftliche Stärke im eigenen Land in den Vordergrund stellen und die diplomatischen Kanäle nach Peking offenhalten",
+        "benefits": "Schont Haushaltsmittel und lotet natürliche Bruchlinien zwischen chinesischen und russischen Interessen aus.",
+        "risks": "Verbündete in Europa und Ostasien fürchten, Washington unterschätze einen epochalen Wandel."
+      }
+    ]
+  },
+  "sc-008-chinese-leadership-crisis": {
+    "background": "Ein beispielloser Machtkampf der Eliten in Peking ist ans Licht gekommen, nachdem hochrangige Militärs und Wirtschaftsfunktionäre aus der Öffentlichkeit verschwunden sind, was eine starke Kapitalflucht und widersprüchliche staatliche Anweisungen ausgelöst hat. Nachlassendes Wachstum im Inland, Schulden im Immobiliensektor und Rivalitäten um die Nachfolge ließen den Konsens im innersten Führungskreis Chinas zerbrechen. Eine verunsicherte Führung könnte entweder eine stabilisierende Einigung mit Washington suchen oder eine nationalistische Krise im Ausland inszenieren, um im Inland Unterstützung zu mobilisieren. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Nachlassendes Wachstum im Inland, Schulden im Immobiliensektor und Rivalitäten um die Nachfolge ließen den Konsens im innersten Führungskreis Chinas zerbrechen.",
+    "intelBriefing": "Abgehörte Signale zeigen verstärkte Einsätze der inneren Sicherheit rund um Peking und ungewöhnliche Truppenrotationen in nördlichen Bezirken.",
+    "intelUncertainty": "Menschliche Quellen liefern widersprüchliche Einschätzungen, ob technokratische Reformer oder militärische Hardliner die Oberhand haben.",
+    "intelRecommendation": "Die Spitzen der Nachrichtendienste warnen vor lautem Triumphgeheul und empfehlen diskrete Einsatzbereitschaft verbunden mit stiller diplomatischer Kontaktaufnahme.",
+    "options": [
+      {
+        "label": "Stille diplomatische Kanäle pflegen, um Stabilität und Gesprächsbereitschaft zu signalisieren",
+        "benefits": "Verringert das Risiko nationalistischer Fehlkalkulationen und bringt Washington in eine gute Position, falls sich die Gemäßigten durchsetzen.",
+        "risks": "Zieht innenpolitische Kritik nach sich, weil es in einer historischen geopolitischen Öffnung passiv wirkt."
+      },
+      {
+        "label": "Die militärische Einsatzbereitschaft im Indopazifik im Stillen erhöhen und sich mit Bündnispartnern abstimmen",
+        "benefits": "Schützt vor einem Ablenkungsangriff auf Taiwan oder das Südchinesische Meer und beruhigt Tokio und Seoul.",
+        "risks": "Wenn paranoide Hardliner in Peking davon erfahren, könnten Maßnahmen zur Einsatzbereitschaft als Opportunismus missdeutet werden."
+      },
+      {
+        "label": "Wirtschaftliche und diplomatische Vorteile nutzen, um Verlagerungen regionaler Lieferketten festzuschreiben",
+        "benefits": "Gewinnt abfließende Investitionen für Hersteller in den USA und bei Verbündeten, während Peking abgelenkt ist.",
+        "risks": "Könnte rivalisierende Fraktionen in Peking gegen eine vermeintliche amerikanische Einmischung einen."
+      },
+      {
+        "label": "Diszipliniertes öffentliches Schweigen anordnen und zugleich die nachrichtendienstliche Aufklärung ausweiten",
+        "benefits": "Vermeidet es, Pekings Innenpolitik anzuheizen, und schafft mehr Klarheit, bevor amerikanischer Einfluss eingesetzt wird.",
+        "risks": "Die Märkte bleiben nervös, weil Anleger ein Führungsvakuum in Washington beklagen."
+      }
+    ]
+  }
+}

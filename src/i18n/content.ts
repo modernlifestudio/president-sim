@@ -40,6 +40,12 @@ import enScenariosMeta from './locales/en/content/scenarios-meta.json';
 import deScenariosMeta from './locales/de/content/scenarios-meta.json';
 import jaScenariosMeta from './locales/ja/content/scenarios-meta.json';
 import koScenariosMeta from './locales/ko/content/scenarios-meta.json';
+// Scenario body overlays, chunked by library group so each file stays reviewable.
+// locales/<locale>/content/scenarios/<group>.json  { "<scenarioId>": { "background", "intelBriefing", "intelUncertainty", "intelRecommendation", "options": [{ "label", "benefits", "risks", ... }] } }
+import deScenTaiwanChina from './locales/de/content/scenarios/taiwan-china.json';
+import deScenIranMideast from './locales/de/content/scenarios/iran-mideast.json';
+import deScenRussiaEurope from './locales/de/content/scenarios/russia-europe.json';
+import deScenGlobalConflicts from './locales/de/content/scenarios/global-conflicts.json';
 
 export type ContentBucket = 'events' | 'scenarios' | 'bills' | 'orders' | 'achievements' | 'catalog';
 export type ContentOverlay = Record<string, unknown>;
@@ -257,8 +263,8 @@ function localizeSharedOption(option: ScenarioOptionLike, englishName: string, l
   if (risks) next.risks = risks;
   if (pub) next.publicReaction = pub;
   if (intl) {
-    const tag = option.internationalReaction.match(/\(([^)]+)\)\s*$/);
-    next.internationalReaction = fill(intl, { p1: tag ? tag[1] : '' }).replace(/\s*\(\)\s*$/, '');
+    const tag = actorTagOf(option.internationalReaction);
+    next.internationalReaction = stripEmptyBrackets(fill(intl, { p1: tag }));
   }
   if (option.delayed) {
     const delayedTpl = catalogText(base + '.delayed', locale);
@@ -266,6 +272,210 @@ function localizeSharedOption(option: ScenarioOptionLike, englishName: string, l
   }
   void englishName;
   return next;
+}
+
+/** Actor tag in a trailing bracket group, e.g. "... restraint (CHINA)." or "...（中国）。"; empty when there is none. */
+function actorTagOf(reaction: string): string {
+  const m = reaction.match(/[(\uFF08]\s*([^()\uFF08\uFF09]*?)\s*[)\uFF09][\s.\u3002!\uFF01?\uFF1F]*$/);
+  return m ? m[1] : '';
+}
+
+/** Removes empty bracket pairs such as "()", "( )" or "（）", plus a space left in front of them. */
+function stripEmptyBrackets(text: string): string {
+  return text.replace(/[ \u00A0\u3000]*[(\uFF08][\s\u00A0\u3000]*[)\uFF09]/g, '');
+}
+
+// ---------------------------------------------------------------------------
+// Scenario body overlays.
+//
+// Each locale can ship scenario body text in chunk files under
+// locales/<locale>/content/scenarios/<group>.json, keyed by scenario id. Chunks are
+// merged over locales/<locale>/content/scenarios.json. Any scenario or field that is
+// missing keeps the English source text (or the shared generated templates below).
+// ---------------------------------------------------------------------------
+
+type ScenarioOptionOverlay = {
+  label?: string;
+  benefits?: string;
+  risks?: string;
+  publicReaction?: string;
+  internationalReaction?: string;
+  delayed?: { summary?: string; headline?: string }[];
+};
+
+type ScenarioStageOverlay = {
+  headline?: string;
+  situation?: string;
+  intelBriefing?: string;
+  intelUncertainty?: string;
+  intelRecommendation?: string;
+  options?: ScenarioOptionOverlay[];
+};
+
+export type ScenarioBodyOverlay = {
+  name?: string;
+  initialSituation?: string;
+  background?: string;
+  whyDeveloped?: string;
+  intelBriefing?: string;
+  intelUncertainty?: string;
+  intelRecommendation?: string;
+  resolutionConditions?: string;
+  escalationPaths?: string[];
+  deescalationPaths?: string[];
+  escalationPath?: string;
+  deescalationPath?: string;
+  options?: ScenarioOptionOverlay[];
+  stage1?: ScenarioStageOverlay;
+  escalationStage?: ScenarioStageOverlay;
+  resolutionStage?: ScenarioStageOverlay;
+};
+
+function mergeChunks(...chunks: unknown[]): Record<string, ScenarioBodyOverlay> {
+  const out: Record<string, ScenarioBodyOverlay> = {};
+  for (const chunk of chunks) if (isPlainObject(chunk)) Object.assign(out, chunk);
+  return out;
+}
+
+const SCENARIO_BODIES: Record<Locale, Record<string, ScenarioBodyOverlay>> = {
+  en: mergeChunks(enScenarios),
+  de: mergeChunks(deScenarios, deScenTaiwanChina, deScenIranMideast, deScenRussiaEurope, deScenGlobalConflicts),
+  ja: mergeChunks(jaScenarios),
+  ko: mergeChunks(koScenarios),
+};
+
+/** Scenario ids that have a body overlay in the given locale (used by coverage tests). */
+export function scenarioBodyOverlayIds(locale: Locale): string[] {
+  return Object.keys(SCENARIO_BODIES[locale] ?? {});
+}
+
+function bodyOf(id: string, locale: Locale): ScenarioBodyOverlay | undefined {
+  const hit = SCENARIO_BODIES[locale]?.[id];
+  return hit && typeof hit === 'object' ? hit : undefined;
+}
+
+function overlayText(value: unknown): string | undefined {
+  return typeof value === 'string' && value.trim() ? value : undefined;
+}
+
+const BG_TAIL =
+  ' Senior national security, economic, and legislative advisers have convened in the Situation Room to present options that balance domestic political survival against long-term strategic credibility. ' +
+  'No single course eliminates every risk: acting forcefully could trigger costly retaliation or fiscal strain, while delaying or conceding could weaken deterrence, rattle markets, and invite further challenges later in your term.';
+
+const ESC_PATH_PREFIX = 'Escalation could broaden ';
+const ESC_PATH_SUFFIX = ' into allied disputes, market shocks, or follow-on crises.';
+const DE_PATH_PREFIX = 'Sustained backchannel diplomacy or targeted domestic stabilization can contain ';
+const DE_PATH_SUFFIX = ' before secondary shocks spread.';
+
+type Stage1Pattern = { stance: string; pubPrefix: string; pubSuffix: string; delPrefix: string; delSuffix: string; intl: string };
+
+const STAGE1_PATTERNS: Stage1Pattern[] = [
+  {
+    stance: 'firm',
+    pubPrefix: 'Supporters praise decisive presidential leadership in ',
+    pubSuffix: ', while skeptics warn the response carries steep long-term costs.',
+    delPrefix: 'Your firm posture during ',
+    delSuffix: ' set a clear precedent, though critics still point to the financial and diplomatic strain.',
+    intl: 'Foreign ministries take immediate notice of Washington\u2019s assertive line, with rivals testing for overreach and allies gauging endurance.',
+  },
+  {
+    stance: 'diplomatic',
+    pubPrefix: 'Moderates and editorial boards welcome coalition diplomacy on ',
+    pubSuffix: ', though hawks argue Washington gave up leverage too early.',
+    delPrefix: 'Multilateral diplomacy from ',
+    delSuffix: ' strengthened allied coordination and eased secondary market jitters.',
+    intl: 'Allied capitals strongly endorse the coordinated diplomatic track and commit envoys to sustain the effort.',
+  },
+  {
+    stance: 'domestic',
+    pubPrefix: 'Families and local officials welcome the tangible domestic focus during ',
+    pubSuffix: ', even as fiscal conservatives question the price tag.',
+    delPrefix: 'Domestic relief and institutional reforms launched during ',
+    delSuffix: ' cushioned households, while adding pressure to the federal deficit.',
+    intl: 'Overseas observers read the move as Washington prioritizing home-front resilience over immediate foreign entanglement.',
+  },
+  {
+    stance: 'bold',
+    pubPrefix: 'The high-stakes initiative in ',
+    pubSuffix: ' dominates national coverage, drawing sharp praise from backers and fierce scrutiny from opponents.',
+    delPrefix: 'The bold gamble in ',
+    delSuffix: ' reshaped expectations in Washington and abroad, producing lasting strategic shifts.',
+    intl: 'Foreign leaders scramble to recalibrate around an unexpectedly ambitious White House play.',
+  },
+  {
+    stance: 'cautious',
+    pubPrefix: 'Cautious voters appreciate avoiding a rushed entanglement over ',
+    pubSuffix: ', while critics accuse the administration of drifting.',
+    delPrefix: 'Restraint during ',
+    delSuffix: ' spared immediate federal resources, though opponents argue hesitation emboldened challengers.',
+    intl: 'Partners note Washington\u2019s restrained posture and quietly begin preparing contingency plans of their own.',
+  },
+];
+
+function wrapped(text: string, prefix: string, suffix: string): boolean {
+  return text.length >= prefix.length + suffix.length && text.startsWith(prefix) && text.endsWith(suffix);
+}
+
+function mergeDelayed<D extends { summary: string; headline?: string }>(english: D[] | undefined, overlay: ScenarioOptionOverlay['delayed']): D[] | undefined {
+  if (!english || !Array.isArray(overlay)) return english;
+  return english.map((d, i) => {
+    const o = overlay[i];
+    if (!o) return d;
+    const next = { ...d };
+    const summary = overlayText(o.summary);
+    if (summary) next.summary = summary;
+    const headline = overlayText(o.headline);
+    if (headline && 'headline' in d) next.headline = headline;
+    return next;
+  });
+}
+
+/** Applies translated option text (by index) over an option, keeping ids, effects and logic fields. */
+function applyOptionOverlay<O extends ScenarioOptionLike>(option: O, overlay: ScenarioOptionOverlay | undefined): O {
+  if (!overlay || typeof overlay !== 'object') return option;
+  const next = { ...option };
+  for (const f of ['label', 'benefits', 'risks', 'publicReaction', 'internationalReaction'] as const) {
+    const v = overlayText(overlay[f]);
+    if (v) next[f] = v;
+  }
+  const delayed = mergeDelayed(option.delayed as ({ summary: string; headline?: string }[] | undefined), overlay.delayed);
+  if (delayed) next.delayed = delayed as O['delayed'];
+  return next;
+}
+
+/**
+ * Localizes one stage-1 option. Overlay text wins; otherwise the generated reaction and
+ * delayed-summary templates (which embed the scenario name) are rewritten in the active language.
+ */
+function localizeStage1Option<O extends ScenarioOptionLike>(english: O, current: O, overlay: ScenarioOptionOverlay | undefined, localizedName: string, locale: Locale): O {
+  let next = applyOptionOverlay({ ...current }, overlay);
+  if (locale === 'en') return next;
+  const pattern = STAGE1_PATTERNS.find((p) => wrapped(english.publicReaction, p.pubPrefix, p.pubSuffix));
+  if (!pattern) return next;
+  const base = 'scenario.stage1.' + pattern.stance;
+  if (!overlayText(overlay?.publicReaction)) {
+    const tpl = catalogText(base + '.public', locale);
+    if (tpl) next.publicReaction = fill(tpl, { p1: localizedName });
+  }
+  if (!overlayText(overlay?.internationalReaction) && english.internationalReaction === pattern.intl) {
+    const tpl = catalogText(base + '.intl', locale);
+    if (tpl) next.internationalReaction = tpl;
+  }
+  if (english.delayed && next.delayed) {
+    const tpl = catalogText(base + '.delayed', locale);
+    next.delayed = next.delayed.map((d, i) => {
+      const src = english.delayed?.[i];
+      if (!tpl || !src || overlayText(overlay?.delayed?.[i]?.summary)) return d;
+      return wrapped(src.summary, pattern.delPrefix, pattern.delSuffix) ? { ...d, summary: fill(tpl, { p1: localizedName }) } : d;
+    }) as O['delayed'];
+  }
+  return next;
+}
+
+function stageOverlayOf(body: ScenarioBodyOverlay | undefined, branch: 'initial' | 'escalation' | 'resolution'): ScenarioStageOverlay | undefined {
+  if (!body) return undefined;
+  const hit = branch === 'initial' ? body.stage1 : branch === 'escalation' ? body.escalationStage : body.resolutionStage;
+  return hit && typeof hit === 'object' ? hit : undefined;
 }
 
 const ESC_SIT_PREFIX = 'The initial response failed to contain the fallout from ';
@@ -282,94 +492,152 @@ function middleOf(situation: string, prefix: string, name: string, suffix: strin
   return situation.slice(head.length, situation.length - suffix.length);
 }
 
-/** Localized copy of one scenario stage. Stage 1 uses the meta tagline; shared stage-2 templates are rewritten in the active language. */
+/**
+ * Localized copy of one scenario stage.
+ * Stage 1 uses the meta tagline and summary, body-overlay text for options, and shared templates for generated reactions.
+ * Stage 2 uses shared templates; the scenario-specific path sentence comes from the body overlay or a shared path template.
+ * `source` is the untranslated English scenario definition.
+ */
 export function localizeScenarioStage<T extends ScenarioStageLike>(
-  def: { id: string; name: string; initialSituation: string },
+  source: { id: string; name: string; initialSituation: string },
   stage: T,
   branch: 'initial' | 'escalation' | 'resolution',
   locale: Locale = getLocale(),
 ): T {
-  const overlayStage = (() => {
-    const hit = OVERLAYS[locale].scenarios?.[def.id];
-    if (!hit || typeof hit !== 'object') return undefined;
-    const rec = hit as Record<string, unknown>;
-    if (branch === 'escalation') return rec.escalationStage;
-    if (branch === 'resolution') return rec.resolutionStage;
-    return rec.stage1;
-  })();
+  const body = bodyOf(source.id, locale);
+  const overlayStage = stageOverlayOf(body, branch);
   const merged = overlayStage === undefined ? clonePlain(stage) : mergeOverlay(clonePlain(stage), overlayStage);
   if (locale === 'en') return merged;
 
-  const meta = metaOf(def.id, locale);
-  const localizedName = textOr(meta?.title, def.name);
-  const localizedSummary = textOr(meta?.summary, def.initialSituation);
+  const meta = metaOf(source.id, locale);
+  const localizedName = textOr(meta?.title, source.name);
+  const localizedSummary = textOr(meta?.summary, source.initialSituation);
 
   if (branch === 'initial') {
-    if (meta?.subtitle) merged.headline = meta.subtitle;
-    else {
-      const tpl = catalogText('scenario.stage1.headline', locale);
-      if (tpl) merged.headline = fill(tpl, { p1: localizedName });
+    if (!overlayText(overlayStage?.headline)) {
+      if (meta?.subtitle) merged.headline = meta.subtitle;
+      else {
+        const tpl = catalogText('scenario.stage1.headline', locale);
+        if (tpl) merged.headline = fill(tpl, { p1: localizedName });
+      }
     }
-    if (stage.situation === def.initialSituation) merged.situation = localizedSummary;
+    if (!overlayText(overlayStage?.situation) && stage.situation === source.initialSituation) merged.situation = localizedSummary;
+    if (!overlayText(overlayStage?.intelBriefing)) merged.intelBriefing = textOr(body?.intelBriefing, merged.intelBriefing);
+    if (!overlayText(overlayStage?.intelUncertainty)) merged.intelUncertainty = textOr(body?.intelUncertainty, merged.intelUncertainty);
+    if (!overlayText(overlayStage?.intelRecommendation)) merged.intelRecommendation = textOr(body?.intelRecommendation, merged.intelRecommendation);
+    const optionOverlays = overlayStage?.options ?? body?.options;
+    merged.options = stage.options.map((o, i) => localizeStage1Option(o, merged.options[i] ?? clonePlain(o), optionOverlays?.[i], localizedName, locale));
     return merged;
   }
 
   const kind = branch === 'escalation' ? 'escalation' : 'resolution';
-  const headlineEn = def.name + (kind === 'escalation' ? ': Escalation Point' : ': Settlement Framework');
-  if (stage.headline === headlineEn) {
+  const headlineEn = source.name + (kind === 'escalation' ? ': Escalation Point' : ': Settlement Framework');
+  if (!overlayText(overlayStage?.headline) && stage.headline === headlineEn) {
     const tpl = catalogText('scenario.' + kind + '.headline', locale);
     if (tpl) merged.headline = fill(tpl, { p1: localizedName });
   }
 
   if (kind === 'escalation') {
-    const mid = middleOf(stage.situation, ESC_SIT_PREFIX, def.name, ESC_SIT_SUFFIX);
+    const mid = middleOf(stage.situation, ESC_SIT_PREFIX, source.name, ESC_SIT_SUFFIX);
     const tpl = catalogText('scenario.escalation.situation', locale);
-    if (mid !== null && tpl) {
-      const path = mid === ESC_PATH_FALLBACK ? (catalogText('scenario.escalation.pathFallback', locale) ?? mid) : mid;
+    if (!overlayText(overlayStage?.situation) && mid !== null && tpl) {
+      let path = mid;
+      const overlayPath = overlayText(body?.escalationPath) ?? overlayText(body?.escalationPaths?.[0]);
+      const pathTpl = catalogText('scenario.escalation.path', locale);
+      if (overlayPath) path = overlayPath;
+      else if (mid === ESC_PATH_FALLBACK) path = catalogText('scenario.escalation.pathFallback', locale) ?? mid;
+      else if (pathTpl && mid === ESC_PATH_PREFIX + source.name + ESC_PATH_SUFFIX) path = fill(pathTpl, { p1: localizedName });
       merged.situation = fill(tpl, { p1: localizedName, p2: path });
     }
     const prefix = catalogText('scenario.escalation.intelPrefix', locale);
-    if (prefix && stage.intelBriefing.startsWith(ESC_INTEL_PREFIX)) merged.intelBriefing = prefix + stage.intelBriefing.slice(ESC_INTEL_PREFIX.length);
+    if (!overlayText(overlayStage?.intelBriefing) && prefix && stage.intelBriefing.startsWith(ESC_INTEL_PREFIX)) {
+      const rest = stage.intelBriefing.slice(ESC_INTEL_PREFIX.length);
+      merged.intelBriefing = prefix + textOr(body?.intelBriefing, rest);
+    }
     const unc = catalogText('scenario.escalation.intelUncertainty', locale);
-    if (unc && stage.intelUncertainty === 'Backchannel intermediaries are sending mixed signals about whether the other side is preparing for a face-saving exit or testing American resolve.') merged.intelUncertainty = unc;
+    if (!overlayText(overlayStage?.intelUncertainty) && unc && stage.intelUncertainty === 'Backchannel intermediaries are sending mixed signals about whether the other side is preparing for a face-saving exit or testing American resolve.') merged.intelUncertainty = unc;
     const rec = catalogText('scenario.escalation.intelRecommendation', locale);
-    if (rec && stage.intelRecommendation === 'Combine credible deterrence or domestic stabilization with a clearly defined diplomatic off-ramp before secondary shocks spread.') merged.intelRecommendation = rec;
+    if (!overlayText(overlayStage?.intelRecommendation) && rec && stage.intelRecommendation === 'Combine credible deterrence or domestic stabilization with a clearly defined diplomatic off-ramp before secondary shocks spread.') merged.intelRecommendation = rec;
   } else {
-    const mid = middleOf(stage.situation, RES_SIT_PREFIX, def.name, RES_SIT_SUFFIX);
+    const mid = middleOf(stage.situation, RES_SIT_PREFIX, source.name, RES_SIT_SUFFIX);
     const tpl = catalogText('scenario.resolution.situation', locale);
-    if (mid !== null && tpl) {
-      const path = mid === RES_PATH_FALLBACK ? (catalogText('scenario.resolution.pathFallback', locale) ?? mid) : mid;
+    if (!overlayText(overlayStage?.situation) && mid !== null && tpl) {
+      let path = mid;
+      const overlayPath = overlayText(body?.deescalationPath) ?? overlayText(body?.deescalationPaths?.[0]);
+      const pathTpl = catalogText('scenario.resolution.path', locale);
+      if (overlayPath) path = overlayPath;
+      else if (mid === RES_PATH_FALLBACK) path = catalogText('scenario.resolution.pathFallback', locale) ?? mid;
+      else if (pathTpl && mid === DE_PATH_PREFIX + source.name + DE_PATH_SUFFIX) path = fill(pathTpl, { p1: localizedName });
       merged.situation = fill(tpl, { p1: localizedName, p2: path });
     }
     const brief = catalogText('scenario.resolution.intelBriefing', locale);
-    if (brief && stage.intelBriefing === 'Diplomatic and economic assessments show that the main parties want predictability, provided they can present the outcome favorably to their own audiences.') merged.intelBriefing = brief;
+    if (!overlayText(overlayStage?.intelBriefing) && brief && stage.intelBriefing === 'Diplomatic and economic assessments show that the main parties want predictability, provided they can present the outcome favorably to their own audiences.') merged.intelBriefing = brief;
     const unc = catalogText('scenario.resolution.intelUncertainty', locale);
-    if (unc && stage.intelUncertainty === 'Compliance mechanisms remain the hardest sticking point; without verification, the arrangement could unravel within two years.') merged.intelUncertainty = unc;
+    if (!overlayText(overlayStage?.intelUncertainty) && unc && stage.intelUncertainty === 'Compliance mechanisms remain the hardest sticking point; without verification, the arrangement could unravel within two years.') merged.intelUncertainty = unc;
     const rec = catalogText('scenario.resolution.intelRecommendation', locale);
-    if (rec && stage.intelRecommendation === 'Lock in measurable verification benchmarks and coordinate public messaging with congressional leaders and key allies.') merged.intelRecommendation = rec;
+    if (!overlayText(overlayStage?.intelRecommendation) && rec && stage.intelRecommendation === 'Lock in measurable verification benchmarks and coordinate public messaging with congressional leaders and key allies.') merged.intelRecommendation = rec;
   }
 
-  merged.options = stage.options.map((o, i) => localizeSharedOption(merged.options[i] ?? o, def.name, localizedName, locale));
+  const optionOverlays = overlayStage?.options;
+  merged.options = stage.options.map((o, i) => {
+    const shared = localizeSharedOption(merged.options[i] ?? o, source.name, localizedName, locale);
+    return optionOverlays?.[i] ? applyOptionOverlay(shared, optionOverlays[i]) : shared;
+  });
   return merged;
 }
 
-/** Localized copy of a scenario definition: title and card summary from scenarios-meta, plus any scenarios.json fields. */
-export function localizeScenario<T extends ScenarioLike>(def: T, locale: Locale = getLocale()): T {
+type ScenarioDefLike = ScenarioLike & {
+  background?: string;
+  whyDeveloped?: string;
+  intelBriefing?: string;
+  intelUncertainty?: string;
+  intelRecommendation?: string;
+  resolutionConditions?: string;
+  escalationPaths?: string[];
+  deescalationPaths?: string[];
+};
+
+/** Localized copy of a scenario definition: title and card summary from scenarios-meta, body text from the scenario body overlays. */
+export function localizeScenario<T extends ScenarioLike>(source: T, locale: Locale = getLocale()): T {
   if (cacheLocale !== locale) { cache.clear(); cacheLocale = locale; }
-  const key = 'scenario:' + def.id;
+  const key = 'scenario:' + source.id;
   const hit = cache.get(key);
   if (hit !== undefined) return hit as T;
-  const overlaid = localizeContent('scenarios', def.id, def, locale);
-  const copy = (overlaid === def ? clonePlain(def) : overlaid) as T;
+  const def = source as T & ScenarioDefLike;
+  const copy = clonePlain(def) as T & ScenarioDefLike;
+  const body = bodyOf(def.id, locale);
   const meta = metaOf(def.id, locale);
-  if (locale !== 'en' && meta) {
-    copy.name = textOr(meta.title, copy.name);
-    copy.initialSituation = textOr(meta.summary, copy.initialSituation);
+  if (locale !== 'en') {
+    if (meta) {
+      copy.name = textOr(meta.title, copy.name);
+      copy.initialSituation = textOr(meta.summary, copy.initialSituation);
+    }
+    copy.name = textOr(body?.name, copy.name);
+    copy.initialSituation = textOr(body?.initialSituation, copy.initialSituation);
+    if (typeof copy.background === 'string') {
+      copy.background = textOr(body?.background, copy.background);
+    }
+    if (typeof copy.whyDeveloped === 'string') copy.whyDeveloped = textOr(body?.whyDeveloped, copy.whyDeveloped);
+    if (typeof copy.intelBriefing === 'string') copy.intelBriefing = textOr(body?.intelBriefing, copy.intelBriefing);
+    if (typeof copy.intelUncertainty === 'string') copy.intelUncertainty = textOr(body?.intelUncertainty, copy.intelUncertainty);
+    if (typeof copy.intelRecommendation === 'string') copy.intelRecommendation = textOr(body?.intelRecommendation, copy.intelRecommendation);
+    if (typeof copy.resolutionConditions === 'string') copy.resolutionConditions = textOr(body?.resolutionConditions, copy.resolutionConditions);
+    if (Array.isArray(copy.escalationPaths) && Array.isArray(body?.escalationPaths)) copy.escalationPaths = copy.escalationPaths.map((p, i) => textOr(body!.escalationPaths![i], p));
+    if (Array.isArray(copy.deescalationPaths) && Array.isArray(body?.deescalationPaths)) copy.deescalationPaths = copy.deescalationPaths.map((p, i) => textOr(body!.deescalationPaths![i], p));
+  } else if (body) {
+    for (const f of ['background', 'whyDeveloped', 'intelBriefing', 'intelUncertainty', 'intelRecommendation', 'resolutionConditions'] as const) {
+      if (typeof copy[f] === 'string') (copy as Record<string, unknown>)[f] = textOr(body[f], copy[f] as string);
+    }
+  }
+  const localizedName = locale === 'en' ? def.name : copy.name;
+  const stage1Overlays = body?.stage1?.options ?? body?.options;
+  if (Array.isArray(copy.options)) {
+    copy.options = def.options!.map((o, i) => localizeStage1Option(o, o, stage1Overlays?.[i], localizedName, locale));
   }
   if (copy.escalationStage && def.escalationStage) copy.escalationStage = localizeScenarioStage(def, def.escalationStage, 'escalation', locale);
   if (copy.resolutionStage && def.resolutionStage) copy.resolutionStage = localizeScenarioStage(def, def.resolutionStage, 'resolution', locale);
   cache.set(key, copy);
-  return copy;
+  return copy as T;
 }
 
 /** Localized stage-1 tagline, or the supplied English headline when none exists. */
