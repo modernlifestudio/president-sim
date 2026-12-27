@@ -1,0 +1,954 @@
+{
+  "fd-nato-east": {
+    "title": "동부 전선으로 병력 파견",
+    "body": "발트 동맹국들이 미군 여단의 영구 주둔을 요청한다.",
+    "options": [
+      {
+        "label": "여단을 배치한다",
+        "explain": "억지력이다."
+      },
+      {
+        "label": "대신 병력을 순환 배치한다",
+        "explain": "유연하다."
+      }
+    ]
+  },
+  "fd-japan-bases": {
+    "title": "오키나와 기지 갈등",
+    "body": "사고 이후 미군 기지를 둘러싼 시위가 격화되고 있다.",
+    "options": [
+      {
+        "label": "사과하고 재검토한다",
+        "explain": "동맹을 배려한다."
+      },
+      {
+        "label": "기지를 옹호한다",
+        "explain": "안보다."
+      }
+    ]
+  },
+  "fd-korea-troops": {
+    "title": "주한미군 주둔 비용",
+    "body": "참모들이 서울에 미군 주둔 비용을 더 내라고 요구하자고 제안한다.",
+    "options": [
+      {
+        "label": "더 요구한다",
+        "explain": "부담 분담이다."
+      },
+      {
+        "label": "기존 합의를 유지한다",
+        "explain": "동맹이다."
+      }
+    ]
+  },
+  "fd-india-pakistan": {
+    "title": "인도·파키스탄 국경 충돌",
+    "body": "통제선을 따라 포격이 벌어졌다.",
+    "options": [
+      {
+        "label": "긴급 셔틀 외교",
+        "explain": "긴장을 낮춘다."
+      },
+      {
+        "label": "자제만 촉구한다",
+        "explain": "개입하지 않는다."
+      }
+    ]
+  },
+  "fd-sudan": {
+    "title": "전쟁 지역의 기근",
+    "body": "내전으로 수백만 명이 기근에 빠졌다.",
+    "options": [
+      {
+        "label": "긴급 식량 지원",
+        "explain": "인도주의다."
+      },
+      {
+        "label": "먼저 휴전을 추진한다",
+        "explain": "외교다."
+      }
+    ]
+  },
+  "fd-egypt-dam": {
+    "title": "나일강 댐 분쟁",
+    "body": "두 동맹국이 거대한 나일강 댐을 두고 맞서고 있다.",
+    "options": [
+      {
+        "label": "중재한다",
+        "explain": "위신이다."
+      },
+      {
+        "label": "발을 뺀다",
+        "explain": "위험하다."
+      }
+    ]
+  },
+  "fd-brazil-amazon": {
+    "title": "아마존 보호 기금",
+    "body": "브라질이 열대우림을 지키기 위한 미국의 기여를 요청한다.",
+    "options": [
+      {
+        "label": "10억 달러를 낸다",
+        "explain": "기후다."
+      },
+      {
+        "label": "거절한다",
+        "explain": "비용이다."
+      }
+    ]
+  },
+  "fd-argentina-debt": {
+    "title": "아르헨티나 부채 위기",
+    "body": "아르헨티나가 IMF에서 미국의 지원을 요청한다.",
+    "options": [
+      {
+        "label": "구제금융을 지지한다",
+        "explain": "안정이다."
+      },
+      {
+        "label": "중립을 지킨다",
+        "explain": "납세자다."
+      }
+    ]
+  },
+  "fd-panama": {
+    "title": "파나마 운하 통행료",
+    "body": "해운업체들이 오르는 운하 통행료를 호소한다.",
+    "options": [
+      {
+        "label": "조용히 협상한다",
+        "explain": "동반자 관계다."
+      },
+      {
+        "label": "결과를 경고한다",
+        "explain": "압박이다."
+      }
+    ]
+  },
+  "fd-turkey-jets": {
+    "title": "튀르키예에 대한 전투기 판매",
+    "body": "튀르키예가 첨단 전투기를 원한다.",
+    "options": [
+      {
+        "label": "판매를 승인한다",
+        "explain": "NATO 단결이다."
+      },
+      {
+        "label": "막는다",
+        "explain": "인권이다."
+      }
+    ]
+  },
+  "fd-philippines": {
+    "title": "남중국해 충돌",
+    "body": "중국 선박이 필리핀 보급선을 들이받았다.",
+    "options": [
+      {
+        "label": "방위 조약을 재확인한다",
+        "explain": "결의다."
+      },
+      {
+        "label": "진정을 촉구한다",
+        "explain": "확전을 피한다."
+      }
+    ]
+  },
+  "fd-uk-trade": {
+    "title": "미국·영국 무역 협정",
+    "body": "런던이 양자 무역 협정을 추진하고 있다.",
+    "options": [
+      {
+        "label": "협상을 시작한다",
+        "explain": "특별한 관계다."
+      },
+      {
+        "label": "지금은 아니다",
+        "explain": "국내 정치다."
+      }
+    ]
+  },
+  "fd-eu-tech-tax": {
+    "title": "유럽 디지털세",
+    "body": "EU가 미국의 거대 기술 기업에 세금을 매긴다.",
+    "options": [
+      {
+        "label": "관세로 맞대응한다",
+        "explain": "미국 기업을 지킨다."
+      },
+      {
+        "label": "OECD에서 협상한다",
+        "explain": "다자주의다."
+      }
+    ]
+  },
+  "fd-canada-dairy": {
+    "title": "캐나다 유제품 쿼터",
+    "body": "미국 낙농가들이 캐나다 시장 개방을 원한다.",
+    "options": [
+      {
+        "label": "강하게 압박한다",
+        "explain": "농가가 먼저다."
+      },
+      {
+        "label": "목재와 맞바꾼다",
+        "explain": "거래다."
+      }
+    ]
+  },
+  "fd-mexico-energy": {
+    "title": "멕시코의 에너지 민족주의",
+    "body": "멕시코가 미국 투자자보다 국영 석유 회사를 우대한다.",
+    "options": [
+      {
+        "label": "무역 규범에 따라 문제를 제기한다",
+        "explain": "규칙이다."
+      },
+      {
+        "label": "협상한다",
+        "explain": "관계다."
+      }
+    ]
+  },
+  "fd-russia-prisoner": {
+    "title": "수감자 교환",
+    "body": "모스크바가 교환 조건으로 수감된 미국인 기자를 석방하겠다고 제안한다.",
+    "options": [
+      {
+        "label": "교환을 받아들인다",
+        "explain": "고국으로 데려온다."
+      },
+      {
+        "label": "거부한다",
+        "explain": "인질극에 보상하지 않는다."
+      }
+    ]
+  },
+  "fd-china-students": {
+    "title": "중국인 유학생 비자",
+    "body": "강경파가 과학 분야 중국인 유학생을 제한하자고 한다.",
+    "options": [
+      {
+        "label": "비자를 제한한다",
+        "explain": "안보다."
+      },
+      {
+        "label": "열어 둔다",
+        "explain": "인재다."
+      }
+    ]
+  },
+  "fd-un-dues": {
+    "title": "미납 유엔 분담금",
+    "body": "의회가 유엔 분담금을 보류했다.",
+    "options": [
+      {
+        "label": "분담금 납부를 추진한다",
+        "explain": "영향력이다."
+      },
+      {
+        "label": "계속 보류한다",
+        "explain": "지렛대다."
+      }
+    ]
+  },
+  "fd-who": {
+    "title": "세계 보건 기구",
+    "body": "참모들이 세계 보건 기구에 다시 가입할지, 개혁을 요구할지 논의하고 있다.",
+    "options": [
+      {
+        "label": "개혁을 조건으로 관여한다",
+        "explain": "영향력이다."
+      },
+      {
+        "label": "밖에 머문다",
+        "explain": "주권이다."
+      }
+    ]
+  },
+  "fd-nukes-test": {
+    "title": "핵실험 재개?",
+    "body": "국방부가 비축 핵무기를 점검하기 위한 핵실험을 검토하고 있다.",
+    "options": [
+      {
+        "label": "승인한다",
+        "explain": "억지력이다."
+      },
+      {
+        "label": "거부한다",
+        "explain": "군비 통제다."
+      }
+    ]
+  },
+  "fd-arms-control": {
+    "title": "새로운 군축 협상",
+    "body": "모스크바가 핵무기 협상에 열려 있다는 신호를 보낸다.",
+    "options": [
+      {
+        "label": "협상을 시작한다",
+        "explain": "더 안전한 세계다."
+      },
+      {
+        "label": "중국의 참여를 요구한다",
+        "explain": "지렛대다."
+      }
+    ]
+  },
+  "fd-space-treaty": {
+    "title": "우주 무기 금지",
+    "body": "동맹국들이 위성 요격 미사일 실험 금지를 제안한다.",
+    "options": [
+      {
+        "label": "금지에 동참한다",
+        "explain": "우주 안전이다."
+      },
+      {
+        "label": "선택지를 남겨 둔다",
+        "explain": "안보다."
+      }
+    ]
+  },
+  "fd-hostage": {
+    "title": "인질 구출 작전",
+    "body": "특수부대가 구호 요원 구출을 시도할 수 있다.",
+    "options": [
+      {
+        "label": "작전을 승인한다",
+        "explain": "위험이 크다."
+      },
+      {
+        "label": "협상한다",
+        "explain": "인내다."
+      }
+    ]
+  },
+  "fd-terror-alert": {
+    "title": "신빙성 있는 테러 위협",
+    "body": "정보 당국이 명절 행사를 겨냥한 음모를 경고한다.",
+    "options": [
+      {
+        "label": "경보를 공개적으로 높인다",
+        "explain": "경계다."
+      },
+      {
+        "label": "조용히 대응한다",
+        "explain": "공황을 피한다."
+      }
+    ]
+  },
+  "fd-guantanamo": {
+    "title": "군사 교도소의 미래",
+    "body": "참모들이 해외 군사 교도소를 폐쇄할지 논의하고 있다.",
+    "options": [
+      {
+        "label": "폐쇄를 추진한다",
+        "explain": "가치다."
+      },
+      {
+        "label": "유지한다",
+        "explain": "안보다."
+      }
+    ]
+  },
+  "fd-veterans-afghan": {
+    "title": "남겨진 현지 협력자들",
+    "body": "미군을 도왔던 통역관들이 여전히 해외에 발이 묶여 있다.",
+    "options": [
+      {
+        "label": "비자 발급을 서두른다",
+        "explain": "약속을 지킨다."
+      },
+      {
+        "label": "일반 절차로 처리한다",
+        "explain": "신중함이다."
+      }
+    ]
+  },
+  "cn-amendment-ec": {
+    "title": "선거인단 폐지?",
+    "body": "활동가들이 전국 국민 직선으로 대통령을 뽑는 개헌을 추진한다.",
+    "options": [
+      {
+        "label": "지지한다",
+        "explain": "다수결이다."
+      },
+      {
+        "label": "현행 제도를 지킨다",
+        "explain": "연방주의다."
+      }
+    ]
+  },
+  "cn-pocket-veto": {
+    "title": "보류 거부권 논란",
+    "body": "의회가 실제로 휴회하지 않았으므로 보류 거부권이 무효라고 주장한다.",
+    "options": [
+      {
+        "label": "거부권을 고수한다",
+        "explain": "행정권이다."
+      },
+      {
+        "label": "법안을 정상적으로 돌려보낸다",
+        "explain": "소송을 피한다."
+      }
+    ]
+  },
+  "cn-signing-statement": {
+    "title": "서명 성명",
+    "body": "변호사들이 한 조항을 집행하지 않겠다는 서명 성명을 내자고 한다.",
+    "options": [
+      {
+        "label": "발표한다",
+        "explain": "권한을 지킨다."
+      },
+      {
+        "label": "조건 없이 서명한다",
+        "explain": "의회를 존중한다."
+      }
+    ]
+  },
+  "cn-inspector-generals": {
+    "title": "감찰관들",
+    "body": "측근들이 적대적으로 보이는 감찰관들을 해임하라고 촉구한다.",
+    "options": [
+      {
+        "label": "해임한다",
+        "explain": "통제다."
+      },
+      {
+        "label": "유임한다",
+        "explain": "감시 기능이다."
+      }
+    ]
+  },
+  "cn-special-counsel": {
+    "title": "특별검사 요구",
+    "body": "의회가 한 각료를 수사할 특별검사를 요구한다.",
+    "options": [
+      {
+        "label": "임명한다",
+        "explain": "독립성이다."
+      },
+      {
+        "label": "거부한다",
+        "explain": "시선을 분산시킨다."
+      }
+    ]
+  },
+  "cn-25th": {
+    "title": "건강 문제",
+    "body": "당신이 발을 헛디딘 뒤 기자들이 건강 상태를 묻는다.",
+    "options": [
+      {
+        "label": "전체 진료 기록을 공개한다",
+        "explain": "투명성이다."
+      },
+      {
+        "label": "요약본을 공개한다",
+        "explain": "사생활이다."
+      }
+    ]
+  },
+  "cn-state-secession": {
+    "title": "분리 독립 발언",
+    "body": "한 주지사가 유세에서 분리 독립을 언급한다.",
+    "options": [
+      {
+        "label": "단호히 질책한다",
+        "explain": "연방의 통합이다."
+      },
+      {
+        "label": "무시한다",
+        "explain": "키우지 않는다."
+      }
+    ]
+  },
+  "cn-federal-guard": {
+    "title": "도시로의 병력 파견",
+    "body": "참모들이 소요 사태 이후 한 도시에 연방 병력을 보내자고 한다.",
+    "options": [
+      {
+        "label": "병력을 보낸다",
+        "explain": "질서다."
+      },
+      {
+        "label": "지역 경찰을 지원한다",
+        "explain": "연방주의다."
+      }
+    ]
+  },
+  "cn-court-expand": {
+    "title": "대법원 증원?",
+    "body": "측근들이 대법원에 대법관 네 자리를 늘리자고 촉구한다.",
+    "options": [
+      {
+        "label": "증원을 지지한다",
+        "explain": "법원을 바꾼다."
+      },
+      {
+        "label": "거부한다",
+        "explain": "제도적 규범이다."
+      }
+    ]
+  },
+  "cn-shadow-docket": {
+    "title": "긴급 심리 결정",
+    "body": "대법원이 서명 없는 긴급 명령으로 당신의 정책을 막았다.",
+    "options": [
+      {
+        "label": "절차를 비판한다",
+        "explain": "책임성이다."
+      },
+      {
+        "label": "조용히 받아들인다",
+        "explain": "자제다."
+      }
+    ]
+  },
+  "cl-heat-schools": {
+    "title": "냉방 없는 학교",
+    "body": "냉방 장치가 없는 학교에서 학생들이 더위에 시달리고 있다.",
+    "options": [
+      {
+        "label": "학교 냉방 지원금",
+        "explain": "아이들이 먼저다."
+      },
+      {
+        "label": "지역에 맡긴다",
+        "explain": "연방주의다."
+      }
+    ]
+  },
+  "cl-loneliness": {
+    "title": "외로움의 확산",
+    "body": "공중보건국장이 외로움이 사회 전반으로 퍼지고 있다고 경고한다.",
+    "options": [
+      {
+        "label": "전국 캠페인을 시작한다",
+        "explain": "돌봄이다."
+      },
+      {
+        "label": "지역 사회에 맡긴다",
+        "explain": "시민 사회다."
+      }
+    ]
+  },
+  "cl-social-media-age": {
+    "title": "소셜 미디어 연령 제한",
+    "body": "부모들이 16세 미만의 소셜 미디어 이용을 금지하기를 원한다.",
+    "options": [
+      {
+        "label": "연령 제한을 지지한다",
+        "explain": "아이들을 지킨다."
+      },
+      {
+        "label": "부모용 관리 도구를 추진한다",
+        "explain": "가벼운 조치다."
+      }
+    ]
+  },
+  "cl-vaccine-schools": {
+    "title": "학교 예방접종 의무",
+    "body": "일부 주가 학교 예방접종 규정을 완화하고 있다.",
+    "options": [
+      {
+        "label": "의무 규정을 지킨다",
+        "explain": "공중 보건이다."
+      },
+      {
+        "label": "주의 선택을 존중한다",
+        "explain": "자유다."
+      }
+    ]
+  },
+  "cl-hollywood-strike": {
+    "title": "할리우드 파업",
+    "body": "작가와 배우들이 보수와 자동화 문제를 두고 파업에 들어갔다.",
+    "options": [
+      {
+        "label": "지지를 표명한다",
+        "explain": "노동자들이다."
+      },
+      {
+        "label": "중립을 지킨다",
+        "explain": "민간 분쟁이다."
+      }
+    ]
+  },
+  "cl-statues": {
+    "title": "논란의 동상",
+    "body": "한 도시가 남부연합 동상을 철거한다.",
+    "options": [
+      {
+        "label": "지역의 결정을 지지한다",
+        "explain": "연방주의다."
+      },
+      {
+        "label": "철거를 규탄한다",
+        "explain": "역사 유산이다."
+      }
+    ]
+  },
+  "cl-holiday": {
+    "title": "새로운 연방 공휴일",
+    "body": "지지자들이 새로운 연방 공휴일 지정을 원한다.",
+    "options": [
+      {
+        "label": "서명한다",
+        "explain": "인정이다."
+      },
+      {
+        "label": "거절한다",
+        "explain": "기업의 비용 부담이다."
+      }
+    ]
+  },
+  "cl-religious-liberty": {
+    "title": "종교의 자유 분쟁",
+    "body": "한 꽃집이 동성 결혼식에 서비스를 제공하기를 거부했고 법정에서 승소했다.",
+    "options": [
+      {
+        "label": "판결을 존중한다",
+        "explain": "법치다."
+      },
+      {
+        "label": "새로운 보호 조치를 요구한다",
+        "explain": "평등이다."
+      }
+    ]
+  },
+  "cl-fast-food": {
+    "title": "초가공 식품",
+    "body": "보건 당국이 초가공 식품에 경고 표시를 붙이기를 원한다.",
+    "options": [
+      {
+        "label": "경고 표시를 지지한다",
+        "explain": "건강이다."
+      },
+      {
+        "label": "대신 교육에 나선다",
+        "explain": "가벼운 손길이다."
+      }
+    ]
+  },
+  "cl-weight-drugs": {
+    "title": "비만 치료제 보장",
+    "body": "메디케어가 새로운 비만 치료제를 보장해야 할까?",
+    "options": [
+      {
+        "label": "보장한다",
+        "explain": "건강이다."
+      },
+      {
+        "label": "가격이 내려갈 때까지 기다린다",
+        "explain": "비용이다."
+      }
+    ]
+  },
+  "cl-ufc": {
+    "title": "스포츠 행사 참석",
+    "body": "수백만 명이 시청하는 대형 스포츠 행사에 초대받았다.",
+    "options": [
+      {
+        "label": "참석한다",
+        "explain": "새로운 유권자에게 닿는다."
+      },
+      {
+        "label": "건너뛴다",
+        "explain": "바쁘다."
+      }
+    ]
+  },
+  "cl-chess": {
+    "title": "화제가 된 토론 밈",
+    "body": "토론의 한 장면이 밈이 되었다.",
+    "options": [
+      {
+        "label": "적극 활용한다",
+        "explain": "친근하다."
+      },
+      {
+        "label": "무시한다",
+        "explain": "품위다."
+      }
+    ]
+  },
+  "el-gerrymander": {
+    "title": "중간 임기 선거구 재조정",
+    "body": "측근들이 우호적인 주에서 하원 선거구를 다시 그리자고 한다.",
+    "options": [
+      {
+        "label": "독려한다",
+        "explain": "강경 승부다."
+      },
+      {
+        "label": "반대한다",
+        "explain": "공정한 선거구다."
+      }
+    ]
+  },
+  "el-ballot-access": {
+    "title": "후보 등록 이의 제기",
+    "body": "상대 진영이 당신의 추천 서명에 이의를 제기한다.",
+    "options": [
+      {
+        "label": "법정에서 싸운다",
+        "explain": "자리를 지킨다."
+      },
+      {
+        "label": "서명을 더 모은다",
+        "explain": "이중으로 대비한다."
+      }
+    ]
+  },
+  "el-mail-ballots": {
+    "title": "우편 투표 독려",
+    "body": "선거팀이 우편 투표 독려에 투자할 수 있다.",
+    "options": [
+      {
+        "label": "투자한다",
+        "explain": "표를 미리 확보한다."
+      },
+      {
+        "label": "현장 투표에 집중한다",
+        "explain": "전통적인 방식이다."
+      }
+    ]
+  },
+  "el-third-party": {
+    "title": "표를 갉아먹는 제3당 후보",
+    "body": "제3당 후보가 당신의 표를 가져가고 있다.",
+    "options": [
+      {
+        "label": "공격한다",
+        "explain": "측면을 지킨다."
+      },
+      {
+        "label": "무시한다",
+        "explain": "키우지 않는다."
+      }
+    ]
+  },
+  "el-recount": {
+    "title": "재검표 기준",
+    "body": "핵심 주의 표 차이가 재검표가 가능한 범위 안에 있다.",
+    "options": [
+      {
+        "label": "전면 재검표를 요구한다",
+        "explain": "한 표 한 표가 중요하다."
+      },
+      {
+        "label": "결과를 받아들인다",
+        "explain": "품위다."
+      }
+    ]
+  },
+  "el-poll-watchers": {
+    "title": "투표 참관인",
+    "body": "당신 정당이 수천 명의 투표 참관인을 원한다.",
+    "options": [
+      {
+        "label": "모집한다",
+        "explain": "경계다."
+      },
+      {
+        "label": "선거 관리 당국에 맡긴다",
+        "explain": "신뢰다."
+      }
+    ]
+  },
+  "el-concession": {
+    "title": "패배 인정 전화",
+    "body": "상대 후보가 선거 당일 밤 품위 있게 패배를 인정한다.",
+    "options": [
+      {
+        "label": "공개적으로 칭찬한다",
+        "explain": "통합이다."
+      },
+      {
+        "label": "짧게 감사를 표한다",
+        "explain": "다음으로 넘어간다."
+      }
+    ]
+  },
+  "el-transition": {
+    "title": "정권 인수 협조",
+    "body": "퇴임하는 행정부가 전면적인 정권 인수 협조를 제안한다.",
+    "options": [
+      {
+        "label": "받아들이고 감사를 표한다",
+        "explain": "순조로운 이양이다."
+      },
+      {
+        "label": "거리를 둔다",
+        "explain": "새로운 출발이다."
+      }
+    ]
+  },
+  "el-inaugural": {
+    "title": "취임 연설 주제",
+    "body": "연설 담당자들이 취임 연설의 주제를 정해야 한다.",
+    "options": [
+      {
+        "label": "통합과 쇄신",
+        "explain": "분열을 치유한다."
+      },
+      {
+        "label": "대담한 위임",
+        "explain": "지지자들을 북돋운다."
+      }
+    ]
+  },
+  "el-cabinet-diverse": {
+    "title": "상대 정당 출신 각료",
+    "body": "참모들이 상대 정당 출신 두 명을 각료로 지명하자고 제안한다.",
+    "options": [
+      {
+        "label": "그렇게 한다",
+        "explain": "초당적이다."
+      },
+      {
+        "label": "당파적으로 구성한다",
+        "explain": "충성스러운 팀이다."
+      }
+    ]
+  },
+  "ec-recession-signal": {
+    "title": "장단기 금리 역전",
+    "body": "채권 시장이 경기 침체 경고 신호를 보내고 있다.",
+    "options": [
+      {
+        "label": "경기 부양책을 준비한다",
+        "explain": "대비한다."
+      },
+      {
+        "label": "대수롭지 않게 넘긴다",
+        "explain": "공황을 피한다."
+      }
+    ]
+  },
+  "ec-bank-merger": {
+    "title": "초대형 은행 합병",
+    "body": "거대 은행 두 곳이 합병하려 한다.",
+    "options": [
+      {
+        "label": "막는다",
+        "explain": "대마불사다."
+      },
+      {
+        "label": "조건을 달아 승인한다",
+        "explain": "안정이다."
+      }
+    ]
+  },
+  "ec-gold-standard": {
+    "title": "금본위제 복귀?",
+    "body": "당내 한 세력이 금본위제를 검토할 위원회를 원한다.",
+    "options": [
+      {
+        "label": "위원회를 만든다",
+        "explain": "달랜다."
+      },
+      {
+        "label": "거부한다",
+        "explain": "건전한 정책이다."
+      }
+    ]
+  },
+  "ec-trillion-coin": {
+    "title": "1조 달러 동전 구상",
+    "body": "평론가들이 부채 한도를 피하려고 1조 달러짜리 동전을 주조하자고 제안한다.",
+    "options": [
+      {
+        "label": "배제한다",
+        "explain": "진지함이다."
+      },
+      {
+        "label": "가능성을 열어 둔다",
+        "explain": "지렛대다."
+      }
+    ]
+  },
+  "ec-wealth-fund": {
+    "title": "국부 펀드",
+    "body": "참모들이 미국 국부 펀드 조성을 제안한다.",
+    "options": [
+      {
+        "label": "조성한다",
+        "explain": "대담하다."
+      },
+      {
+        "label": "보류한다",
+        "explain": "위험하다."
+      }
+    ]
+  },
+  "ec-tax-filing": {
+    "title": "무료 정부 세금 신고",
+    "body": "국세청이 무료 온라인 세금 신고를 제공할 수 있다.",
+    "options": [
+      {
+        "label": "확대한다",
+        "explain": "가계의 돈을 아낀다."
+      },
+      {
+        "label": "폐지한다",
+        "explain": "민간 부문이다."
+      }
+    ]
+  },
+  "ec-irs": {
+    "title": "세무 집행 예산",
+    "body": "국세청이 고소득자를 조사할 세무 조사관을 더 채용해야 할까?",
+    "options": [
+      {
+        "label": "집행에 예산을 투입",
+        "explain": "내야 할 세금을 걷는다."
+      },
+      {
+        "label": "집행을 줄인다",
+        "explain": "납세자 권리다."
+      }
+    ]
+  },
+  "ec-postal": {
+    "title": "우편 서비스 적자",
+    "body": "우편 서비스가 수십억 달러의 적자를 내고 있다.",
+    "options": [
+      {
+        "label": "현대화에 예산을 투입",
+        "explain": "서비스다."
+      },
+      {
+        "label": "요금을 올리고 배달 일수를 줄인다",
+        "explain": "지급 능력이다."
+      }
+    ]
+  },
+  "ec-amtrak": {
+    "title": "여객 철도 확장",
+    "body": "암트랙이 남부와 서부에 새 노선을 원한다.",
+    "options": [
+      {
+        "label": "새 노선에 예산을 투입",
+        "explain": "연결성이다."
+      },
+      {
+        "label": "기존 노선을 고친다",
+        "explain": "신중하다."
+      }
+    ]
+  },
+  "ec-ports-automation": {
+    "title": "항만 자동화",
+    "body": "항만 운영사들이 크레인 자동화를 원한다.",
+    "options": [
+      {
+        "label": "자동화를 지지한다",
+        "explain": "생산성이다."
+      },
+      {
+        "label": "항만 노동자들을 보호한다",
+        "explain": "일자리이다."
+      }
+    ]
+  }
+}
