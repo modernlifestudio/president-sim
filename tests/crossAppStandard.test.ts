@@ -293,6 +293,8 @@ describe('Standalone isolation', () => {
         if (!PROMO.some((p) => p.test(line))) continue;
         // Strip allowed legal fragments, then re-check.
         let rest = line.replace(/President Sim is made by Modern Life Studio\./g, '').replace(/Content and design are \\u00a9 Modern Life Studio\./g, '');
+        // Translated legal lines (de/ja/ko) that name the studio as maker; allowed like the English originals.
+        for (const legal of [/President Sim wird von Modern Life Studio entwickelt\./g, /Inhalt und Gestaltung sind \\u00a9 Modern Life Studio\./g, /President SimはModern Life Studioが制作しています。/g, /\\u00a9 Modern Life Studio に帰属します。/g, /President Sim은 Modern Life Studio가 제작합니다\./g, /\\u00a9 Modern Life Studio에 있습니다\./g]) rest = rest.replace(legal, '');
         if (PROMO.some((p) => p.test(rest))) offenders.push(f + ': ' + line.trim().slice(0, 120));
       }
     }

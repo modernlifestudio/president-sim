@@ -67,6 +67,41 @@ describe('i18n: locale dictionaries', () => {
   });
 });
 
+
+describe('i18n: Phase 3 UI translation coverage', () => {
+  const translated: Locale[] = ['de', 'ja', 'ko'];
+  const tokens = (s: string) => [...s.matchAll(/\{\{\s*([A-Za-z0-9_]+)\s*\}\}/g)].map((m) => m[0]).sort();
+  it('the English source has 708 keys', () => { expect(Object.keys(dicts.en).length).toBe(708); });
+  it.each(translated)('%s/ui.json contains every English key, non-empty, and no extra keys', (loc) => {
+    const d = dicts[loc];
+    const missing = Object.keys(dicts.en).filter((k) => !(k in d));
+    const empty = Object.keys(dicts.en).filter((k) => k in d && (typeof d[k] !== 'string' || d[k].trim().length === 0));
+    const extra = Object.keys(d).filter((k) => !(k in dicts.en));
+    expect(missing, loc + ' missing').toEqual([]);
+    expect(empty, loc + ' empty').toEqual([]);
+    expect(extra, loc + ' extra').toEqual([]);
+    expect(Object.keys(d).length).toBe(Object.keys(dicts.en).length);
+  });
+  it.each(translated)('%s/ui.json keeps every {{placeholder}} verbatim, with the same count', (loc) => {
+    const bad: string[] = [];
+    for (const [k, v] of Object.entries(dicts.en)) {
+      const a = tokens(v).join('|'), b = tokens(dicts[loc][k] ?? '').join('|');
+      if (a !== b) bad.push(k + ': ' + a + ' vs ' + b);
+    }
+    expect(bad).toEqual([]);
+  });
+  it.each(translated)('%s keeps the app name President Sim and the legal copyright escape', (loc) => {
+    expect(dicts[loc]['app.president_sim']).toBe('President Sim');
+    const raw = readFileSync('src/i18n/locales/' + loc + '/ui.json', 'utf8');
+    expect(raw).toContain('\\u00a9 Modern Life Studio');
+    expect(raw).not.toContain('©');
+  });
+  it.each(translated)('%s actually translates the UI (almost no strings left in English)', (loc) => {
+    const same = Object.keys(dicts.en).filter((k) => dicts[loc][k] === dicts.en[k]);
+    expect(same.length).toBeLessThan(30);
+  });
+});
+
 describe('i18n: wording and branding', () => {
   const files = [...walk('src/i18n'), ...walk('locales'), 'app.json'];
   it('zero prohibited wording in locale files and native locales', () => {
