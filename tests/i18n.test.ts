@@ -530,14 +530,14 @@ describe('i18n: German scenario metadata, packs, categories and stage templates'
     }
     const allEvents = Object.values(loadContent().events);
     expect(allEvents.length).toBeGreaterThan(0);
-    // Every event now has German and Japanese text, so the English fallback check covers en and ko; German and Japanese must differ.
+    // Every event now has German and Japanese text, so the English fallback check covers en; German and Japanese must differ.
     const translatedDe = new Set(eventOverlayIds('de'));
     expect(allEvents.every((e) => translatedDe.has(e.id))).toBe(true);
     const ev = allEvents[0];
     expect(ev).toBeDefined();
     const before = JSON.stringify(ev);
     expect(localizeEvent(ev, 'de').title).not.toBe(ev.title);
-    for (const L of ['en', 'ko'] as const) {
+    for (const L of ['en'] as const) {
       const loc = localizeEvent(ev, L);
       expect(loc.id).toBe(ev.id);
       expect(loc.title).toBe(ev.title);
@@ -545,7 +545,18 @@ describe('i18n: German scenario metadata, packs, categories and stage templates'
       expect(loc.options.map((o) => o.label)).toEqual(ev.options.map((o) => o.label));
       expect(loc.options.map((o) => o.effects)).toEqual(ev.options.map((o) => o.effects));
     }
-    // Every event now has Japanese text too, so Japanese must differ from English; only Korean events still fall back.
+    // Every event now has Japanese text too, so Japanese must differ from English.
+    // Korean covers its first 114 events; an event outside those chunks still falls back to English.
+    const koCovered = new Set(eventOverlayIds('ko'));
+    const koFallback = allEvents.find((e) => !koCovered.has(e.id));
+    expect(koFallback).toBeDefined();
+    const koLoc = localizeEvent(koFallback!, 'ko');
+    expect(koLoc.id).toBe(koFallback!.id);
+    expect(koLoc.title).toBe(koFallback!.title);
+    expect(koLoc.body).toBe(koFallback!.body);
+    expect(koLoc.options.map((o) => o.label)).toEqual(koFallback!.options.map((o) => o.label));
+    expect(koLoc.options.map((o) => o.effects)).toEqual(koFallback!.options.map((o) => o.effects));
+    expect(localizeEvent(ev, 'en').title).toBe(ev.title);
     const translatedJa = new Set(eventOverlayIds('ja'));
     expect(allEvents.every((e) => translatedJa.has(e.id))).toBe(true);
     expect(localizeEvent(ev, 'ja').title).not.toBe(ev.title);
@@ -1457,7 +1468,8 @@ describe('i18n: German events, library, presidency/Build 10, crises2, chains2, c
     expect([...coveredIds].sort()).toEqual(db.list.map((e) => e.id).sort());
     expect(db.list.length).toBe(1385);
     expect(eventOverlayIds('de').sort()).toEqual([...coveredIds].sort());
-    for (const L of ['en', 'ko'] as const) expect(eventOverlayIds(L)).toEqual([]);
+    expect(eventOverlayIds('en')).toEqual([]);
+    expect(eventOverlayIds('ko').length).toBe(114);
   });
 
   it('every translated event resolves via localizeEvent with German title, body and option texts', () => {
@@ -1483,7 +1495,7 @@ describe('i18n: German events, library, presidency/Build 10, crises2, chains2, c
       if (JSON.stringify(ev) !== before) bad.push(id + '.mutated');
       const en = localizeEvent(ev, 'en');
       if (en.title !== ev.title || en.body !== ev.body) bad.push(id + '.en-changed');
-      if (localizeEvent(ev, 'ko').title !== ev.title) bad.push(id + '.ko-changed');
+      if (!new Set(eventOverlayIds('ko')).has(id) && localizeEvent(ev, 'ko').title !== ev.title) bad.push(id + '.ko-changed');
       if (!new Set(eventOverlayIds('ja')).has(id) && localizeEvent(ev, 'ja').title !== ev.title) bad.push(id + '.ja-changed');
     }
     expect(bad).toEqual([]);
@@ -1669,7 +1681,7 @@ describe('i18n: Japanese events, library, presidency/Build 10, crises2, chains2,
     expect(db.list.length).toBe(1385);
     expect(eventOverlayIds('ja').sort()).toEqual([...coveredIds].sort());
     expect(eventOverlayIds('ja').length).toBe(1385);
-    expect(eventOverlayIds('ko')).toEqual([]);
+    expect(eventOverlayIds('ko').length).toBe(114);
     expect(eventOverlayIds('en')).toEqual([]);
   });
 
@@ -1696,7 +1708,7 @@ describe('i18n: Japanese events, library, presidency/Build 10, crises2, chains2,
       if (JSON.stringify(ev) !== before) bad.push(id + '.mutated');
       const en = localizeEvent(ev, 'en');
       if (en.title !== ev.title || en.body !== ev.body) bad.push(id + '.en-changed');
-      if (localizeEvent(ev, 'ko').title !== ev.title) bad.push(id + '.ko-changed');
+      if (!new Set(eventOverlayIds('ko')).has(id) && localizeEvent(ev, 'ko').title !== ev.title) bad.push(id + '.ko-changed');
       const de = localizeEvent(ev, 'de');
       if (!de.title.trim() || de.title === ev.title) bad.push(id + '.de-changed');
     }
@@ -1747,6 +1759,116 @@ describe('i18n: Japanese events, library, presidency/Build 10, crises2, chains2,
       if (!ja.title.trim() || ja.title === ev.title || !hasJapanese(ja.title) || !ja.body.trim() || ja.body === ev.body || !hasJapanese(ja.body)) bad.push(ev.id);
       if (ja.options.length !== ev.options.length) bad.push(ev.id + '.option-count');
       if (ja.options.some((o, i) => !o.label.trim() || !o.explain.trim() || o.label === ev.options[i].label || o.explain === ev.options[i].explain || !hasJapanese(o.label) || !hasJapanese(o.explain))) bad.push(ev.id + '.options');
+    }
+    expect(bad).toEqual([]);
+  });
+});
+
+import koEventsLibrary from '../src/i18n/locales/ko/content/events/library.json';
+import koEventsPresidencyAnd10 from '../src/i18n/locales/ko/content/events/presidency-and-10.json';
+
+describe('i18n: Korean events, library and presidency/Build 10 chunks', () => {
+  const db = loadContent();
+  const libraryIds = (LIBRARY_EVENTS as unknown as [string][]).map((e) => e[0]);
+  const pipeIds = (block: string) => block.split('\n').filter((l) => l.trim()).map((l) => l.split('|')[0]);
+  const presidencyIds = pipeIds(PRESIDENCY_EVENTS);
+  const events10Ids = pipeIds(EV10);
+  const lib = koEventsLibrary as Record<string, EventOverlayRec>;
+  const p10 = koEventsPresidencyAnd10 as Record<string, EventOverlayRec>;
+  const chunks = { ...lib, ...p10 };
+  const coveredIds = [...libraryIds, ...presidencyIds, ...events10Ids];
+  const eventTokens = (s: string) => [...s.matchAll(/\{\{[^{}]*\}\}|\{[^{}]*\}/g)].map((m) => m[0]).sort().join('|');
+  const hasKorean = (s: string) => /[\uac00-\ud7af]/.test(s);
+
+  it('chunk files hold exactly the 89 library and 25 presidency and Build 10 events, matching the German chunk ids and order (114 in total)', () => {
+    expect(libraryIds.length).toBe(89);
+    expect(presidencyIds).toEqual(['pv-day-one', 'pv-100-days', 'pv-sotu']);
+    expect(events10Ids.length).toBe(22);
+    expect(Object.keys(lib)).toEqual(Object.keys(deEventsLibrary));
+    expect(Object.keys(p10)).toEqual(Object.keys(deEventsPresidencyAnd10));
+    expect(Object.keys(lib)).toEqual(Object.keys(jaEventsLibrary));
+    expect(Object.keys(p10)).toEqual(Object.keys(jaEventsPresidencyAnd10));
+    expect(Object.keys(lib).sort()).toEqual([...libraryIds].sort());
+    expect(Object.keys(p10).sort()).toEqual([...presidencyIds, ...events10Ids].sort());
+    expect(Object.keys(lib).length).toBe(89);
+    expect(Object.keys(p10).length).toBe(25);
+    expect(new Set(coveredIds).size).toBe(coveredIds.length);
+    expect(coveredIds.length).toBe(114);
+    expect(db.list.length).toBe(1385);
+    expect(eventOverlayIds('ko').sort()).toEqual([...coveredIds].sort());
+    expect(eventOverlayIds('ko').length).toBe(114);
+    expect(eventOverlayIds('en')).toEqual([]);
+  });
+
+  it('every translated event resolves via localizeEvent with non-empty Korean title, body and option texts differing from English', () => {
+    const bad: string[] = [];
+    for (const id of coveredIds) {
+      const ev = db.events[id];
+      const o = chunks[id];
+      if (!ev || !o) { bad.push(id + '.missing'); continue; }
+      const before = JSON.stringify(ev);
+      const ko = localizeEvent(ev, 'ko');
+      if (!ko.title.trim() || ko.title !== o.title || ko.title === ev.title || !hasKorean(ko.title)) bad.push(id + '.title');
+      if (!ko.body.trim() || ko.body !== o.body || ko.body === ev.body || !hasKorean(ko.body)) bad.push(id + '.body');
+      if (!Array.isArray(o.options) || o.options.length !== ev.options.length || ko.options.length !== ev.options.length) { bad.push(id + '.option-count'); continue; }
+      ev.options.forEach((opt, i) => {
+        const t = o.options![i];
+        if (!ko.options[i].label.trim() || ko.options[i].label !== t.label || ko.options[i].label === opt.label || !hasKorean(ko.options[i].label)) bad.push(id + '.o' + i + '.label');
+        if (!ko.options[i].explain.trim() || ko.options[i].explain !== t.explain || ko.options[i].explain === opt.explain || !hasKorean(ko.options[i].explain)) bad.push(id + '.o' + i + '.explain');
+        if (Object.keys(t).sort().join(',') !== 'explain,label') bad.push(id + '.o' + i + '.keys');
+      });
+      if (Object.keys(o).sort().join(',') !== 'body,options,title') bad.push(id + '.keys');
+      if (ko.id !== ev.id || ko.source !== ev.source || ko.category !== ev.category) bad.push(id + '.logic');
+      if (JSON.stringify(ko.options.map((x) => x.effects)) !== JSON.stringify(ev.options.map((x) => x.effects))) bad.push(id + '.effects');
+      if (JSON.stringify(ev) !== before) bad.push(id + '.mutated');
+      const en = localizeEvent(ev, 'en');
+      if (en.title !== ev.title || en.body !== ev.body) bad.push(id + '.en-changed');
+      const de = localizeEvent(ev, 'de');
+      if (!de.title.trim() || de.title === ev.title) bad.push(id + '.de-changed');
+      const ja = localizeEvent(ev, 'ja');
+      if (!ja.title.trim() || ja.title === ev.title) bad.push(id + '.ja-changed');
+    }
+    expect(bad).toEqual([]);
+  });
+
+  it('keeps every placeholder token identical, including the presidency set pieces', () => {
+    const bad: string[] = [];
+    for (const id of coveredIds) {
+      const ev = db.events[id];
+      const ko = localizeEvent(ev, 'ko');
+      if (eventTokens(ev.title) !== eventTokens(ko.title)) bad.push(id + '.title');
+      if (eventTokens(ev.body) !== eventTokens(ko.body)) bad.push(id + '.body');
+      ev.options.forEach((opt, i) => {
+        if (eventTokens(opt.label) !== eventTokens(ko.options[i].label)) bad.push(id + '.o' + i + '.label');
+        if (eventTokens(opt.explain) !== eventTokens(ko.options[i].explain)) bad.push(id + '.o' + i + '.explain');
+      });
+    }
+    expect(bad).toEqual([]);
+    expect(eventTokens(localizeEvent(db.events['pv-day-one'], 'ko').body)).toBe('{ADDRESS}|{LAST}');
+    expect(eventTokens(localizeEvent(db.events['pv-day-one'], 'ko').options[2].label)).toBe('{STATE}');
+    expect(eventTokens(localizeEvent(db.events['pv-100-days'], 'ko').body)).toBe('{LAST}');
+    expect(eventTokens(localizeEvent(db.events['pv-sotu'], 'ko').body)).toBe('{ADDRESS}');
+  });
+
+  it('has zero prohibited or faith wording in the Korean events', () => {
+    const text = JSON.stringify([koEventsLibrary, koEventsPresidencyAnd10]);
+    expect(text).not.toMatch(AI_WORDS);
+    expect(text).not.toMatch(/\bAI\b/);
+    expect(text).not.toMatch(/인공지능|챗봇|チャットボット|artificial intelligence|chatbot/i);
+    expect(text).not.toMatch(FAITH);
+    expect(text).not.toMatch(/modern life/i);
+  });
+
+  it('covers 114 of 1,385 events in Korean, and the remaining 1,271 fall back to English', () => {
+    const covered = new Set(coveredIds);
+    const rest = db.list.filter((e) => !covered.has(e.id));
+    expect(rest.length).toBe(1385 - 114);
+    expect(rest.length).toBe(1271);
+    const bad: string[] = [];
+    for (const ev of rest) {
+      const ko = localizeEvent(ev, 'ko');
+      if (ko.title !== ev.title || ko.body !== ev.body) bad.push(ev.id);
+      if (ko.options.some((o, i) => o.label !== ev.options[i].label || o.explain !== ev.options[i].explain)) bad.push(ev.id + '.options');
     }
     expect(bad).toEqual([]);
   });
