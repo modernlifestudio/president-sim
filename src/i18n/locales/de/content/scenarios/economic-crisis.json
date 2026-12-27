@@ -1,0 +1,582 @@
+{
+  "sc-081-global-financial-crash": {
+    "background": "Eine plötzliche Welle kreditfinanzierter Zahlungsausfälle in London, Tokio und New York hat einen weltweiten Einbruch der Aktienmärkte ausgelöst, Billionen aus Altersvorsorgekonten vernichtet und den Interbankenkredit weltweit eingefroren. Jahrelang verborgene Hebelwirkung im Schattenbankensektor brach zusammen, nachdem ein großer Abverkauf von Staatsanleihen eine Kaskade von Nachschussforderungen ausgelöst hatte. Ohne koordinierte Notfallstabilisierung wird die Kreditlähmung innerhalb weniger Wochen von der Wall Street auf Lohnzahlungen und kleine Unternehmen übergreifen. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Jahrelang verborgene Hebelwirkung im Schattenbankensektor brach zusammen, nachdem ein großer Abverkauf von Staatsanleihen eine Kaskade von Nachschussforderungen ausgelöst hatte.",
+    "intelBriefing": "Das Finanzministerium und die Federal Reserve berichten, dass Notfall-Swap-Linien bereitstehen, und die Finanzminister der G7 suchen umgehend Führung durch das Weiße Haus.",
+    "intelUncertainty": "Die Aufsichtsbehörden können noch nicht sagen, welche mittelgroßen inländischen Kreditgeber toxische Auslandsrisiken in ihren Büchern halten.",
+    "intelRecommendation": "Das Finanzministerium rät zu sofortiger Koordinierung der G7-Zentralbanken, verbunden mit gezielten Liquiditätsgarantien und strengen Obergrenzen für Managergehälter.",
+    "options": [
+      {
+        "label": "Einen Notfall-Liquiditätspakt der G7 anführen und gezielte Stabilisierungsfazilitäten des Finanzministeriums genehmigen",
+        "benefits": "Stellt die Funktionsfähigkeit der globalen Märkte rasch wieder her und zeigt stetige internationale wirtschaftspolitische Führung.",
+        "risks": "Erhöht das Haushaltsdefizit des Bundes erheblich und zieht populistischen Zorn über vermeintliche Rettungen der Wall Street auf sich."
+      },
+      {
+        "label": "Übermäßig verschuldete Institute scheitern lassen und zugleich versicherte Einleger und kleine Unternehmen vor Ort schützen",
+        "benefits": "Vermeidet Fehlanreize und bringt populistisches Lob dafür, Rettungspakete für Finanzakteure zu verweigern.",
+        "risks": "Birgt die Gefahr einer katastrophalen Ansteckung der Kreditmärkte bis hin zu großen inländischen Banken."
+      },
+      {
+        "label": "Notfallgarantien für die Märkte mit einem umfassenden überparteilichen Paket aus Finanzreform und Konjunkturhilfen verbinden",
+        "benefits": "Stabilisiert die Kreditvergabe, belebt zugleich die Nachfrage der Haushalte und verschärft die künftige Aufsicht.",
+        "risks": "Erfordert intensive gesetzgeberische Verhandlungen, während die Märkte volatil bleiben."
+      },
+      {
+        "label": "Die Krisenintervention strikt der Geldpolitik der Federal Reserve überlassen, ohne neue fiskalische Ausgaben",
+        "benefits": "Wahrt die Haushaltsdisziplin und vermeidet Streit im Kongress über Rettungspakete.",
+        "risks": "Liquidität der Zentralbank allein verhindert möglicherweise keine schwere weltweite Rezession."
+      }
+    ]
+  },
+  "sc-082-national-banking-crisis": {
+    "background": "Drei große regionale und Geschäftsbanken in den USA stehen nach schnellen Zinsänderungen und Verlusten bei Gewerbeimmobilien, die landesweit digitale Einlagenabflüsse ausgelöst haben, vor der unmittelbaren Zahlungsunfähigkeit. Konzentrierte nicht versicherte Einlagen und nicht abgesicherte Anleiheportfolios machten große Kreditgeber anfällig für eine durch soziale Medien angeheizte Panik. Wenn die Einleger das Vertrauen in das Bankensystem verlieren, werden Lohnzahlungen kleiner Unternehmen einfrieren und die Kreditmärkte landesweit zum Erliegen kommen. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Konzentrierte nicht versicherte Einlagen und nicht abgesicherte Anleiheportfolios machten große Kreditgeber anfällig für eine durch soziale Medien angeheizte Panik.",
+    "intelBriefing": "Abwicklungsteams der FDIC stehen bereit, und das Finanzministerium bestätigt, dass der Einlagensicherungsfonds geordnete Abwicklungen absichern kann, sofern er selbst abgesichert wird.",
+    "intelUncertainty": "Die Aufsichtsbehörden versuchen fieberhaft festzustellen, ob gesunde Regionalbanken am Montagmorgen Nachahmer-Abhebungen erleben werden.",
+    "intelRecommendation": "Finanzministerium und FDIC empfehlen, alle Einleger sofort zu garantieren, die Aktionäre gescheiterter Banken zu enteignen und strengere Kapitalregeln einzuführen.",
+    "options": [
+      {
+        "label": "Die Befugnis bei Systemrisiken nutzen, um alle Einleger zu schützen, zugleich die Aktionäre zu enteignen und die Führungsspitzen auszutauschen",
+        "benefits": "Stoppt Bankanstürme über Nacht und schützt die Lohnzahlungen kleiner Unternehmen, ohne rücksichtslose Führung zu belohnen.",
+        "risks": "Kritiker bezeichnen die Garantie dennoch als versteckte Rettung durch den Bund."
+      },
+      {
+        "label": "Schnelle Übernahmen durch stärkere landesweit tätige Banken vermitteln, abgesichert durch Verlustteilung mit der FDIC",
+        "benefits": "Minimiert die Belastung der Steuerzahler und hält die Filialnetze offen.",
+        "risks": "Konzentriert noch mehr Macht im Bankensektor bei den größten Instituten der Wall Street."
+      },
+      {
+        "label": "Die strengen gesetzlichen Einlagengrenzen durchsetzen und jede außerordentliche Absicherung durch den Bund verweigern",
+        "benefits": "Wahrt strikte Marktdisziplin und schützt die Steuerzahler vor Rettungskosten.",
+        "risks": "Verluste bei nicht versicherten Unternehmenseinlagen für Lohnzahlungen könnten Panik bei Dutzenden Regionalbanken auslösen."
+      },
+      {
+        "label": "Vorübergehende Kredite über das Diskontfenster der Federal Reserve bereitstellen, während die Aufsicht die Zahlungsfähigkeit langsam prüft",
+        "benefits": "Verschafft Zeit, um die tatsächlichen Bilanzverluste zu bewerten.",
+        "risks": "Anhaltende Unsicherheit hält die Einleger nervös und lässt die Bankaktien weiter fallen."
+      }
+    ]
+  },
+  "sc-083-sovereign-debt-crisis": {
+    "background": "Eine gescheiterte Auktion von Staatsanleihen und stark steigende Anleiherenditen haben eine Vertrauenskrise unter globalen Staatsanleiheinvestoren signalisiert und die Hypothekenzinsen und die Kosten des Schuldendienstes des Bundes stark erhöht. Jahrelang angewachsene strukturelle Defizite und politisches Pokern am Abgrund haben die Geduld des Anleihemarkts schließlich erschöpft. In die Höhe schießende Renditen drohen jede Priorität des Bundes zu verdrängen, den Wohnungsbau und die Kreditaufnahme der Unternehmen zu erdrücken und das globale Finanzsystem zu destabilisieren. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Jahrelang angewachsene strukturelle Defizite und politisches Pokern am Abgrund haben die Geduld des Anleihemarkts schließlich erschöpft.",
+    "intelBriefing": "Primärhändler berichten, dass ausländische Zentralbanken ihre Käufe von US-Staatsanleihen zurückgefahren haben und eine glaubwürdige, mehrjährige Defizitreduzierung verlangen.",
+    "intelUncertainty": "Ökonomen sind sich uneinig, ob sich die Anleihemärkte nach einem glaubwürdigen Fiskalpakt stabilisieren oder eine schärfere Sparpolitik verlangen werden.",
+    "intelRecommendation": "Das Finanzministerium drängt auf einen sofortigen überparteilichen großen Kompromiss zur fiskalischen Stabilisierung, der ausgewogene Einnahmen- und Ausgabenreformen verbindet.",
+    "options": [
+      {
+        "label": "Einen überparteilichen großen Kompromiss zum Defizitabbau über zehn Jahre aushandeln, der Ausgabenobergrenzen und Einnahmenreformen verbindet",
+        "benefits": "Stellt das Vertrauen des Anleihemarkts rasch wieder her und senkt die Kreditkosten in der gesamten Wirtschaft.",
+        "risks": "Erzürnt ideologische Hardliner in beiden Parteien und bremst das Wachstum kurzfristig."
+      },
+      {
+        "label": "Sofort drastische Notkürzungen bei den frei verfügbaren Ausgaben des Bundes durchsetzen",
+        "benefits": "Signalisiert den globalen Anleihegläubigern unmissverständliche Haushaltsdisziplin.",
+        "risks": "Löst heftigen innenpolitischen Widerstand aus und droht, die Wirtschaft in eine Schrumpfung zu treiben."
+      },
+      {
+        "label": "Staatsanleihen mit längerer Laufzeit begeben und die Verbündeten der G7 hinter einer koordinierten Stabilisierung des Anleihemarkts versammeln",
+        "benefits": "Glättet den kurzfristigen Refinanzierungsdruck ohne abrupte Sparmaßnahmen.",
+        "risks": "Behandelt nur die Symptome statt der strukturellen Defizite, wenn der Kongress nicht nachlegt."
+      },
+      {
+        "label": "Abwarten, bis sich Inflation und Marktschwankungen von selbst beruhigen, bevor Fiskalreformen verhandelt werden",
+        "benefits": "Vermeidet kurzfristig schmerzhafte Auseinandersetzungen über Steuern oder Ausgaben.",
+        "risks": "Lädt zu einer Herabstufung der Staatsbonität und einer anhaltenden Aushöhlung der Reservewährung ein."
+      }
+    ]
+  },
+  "sc-084-hyperinflation": {
+    "background": "Außer Kontrolle geratene Preisspiralen bei Lebensmitteln, Wohnen und Energie haben die jährliche Inflation in den zweistelligen Bereich getrieben, Ersparnisse der Haushalte vernichtet und das alltägliche Vertrauen in die Kaufkraft des Dollars untergraben. Gleichzeitige Schocks beim Energieangebot, eine übermäßige Finanzierung der Defizite durch die Notenpresse und nicht mehr verankerte Lohn-Preis-Erwartungen entfachten eine sich selbst verstärkende Spirale. Ungebremste Inflation verarmt arbeitende Familien, destabilisiert Unternehmen und hat historisch Regierungen zu Fall gebracht. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Gleichzeitige Schocks beim Energieangebot, eine übermäßige Finanzierung der Defizite durch die Notenpresse und nicht mehr verankerte Lohn-Preis-Erwartungen entfachten eine sich selbst verstärkende Spirale.",
+    "intelBriefing": "Finanzministerium und Arbeitsministerium berichten, dass die Reallöhne jeden Monat stark sinken, während kleine Einzelhändler Mühe haben, ihre Lagerbestände schnell genug neu zu bepreisen.",
+    "intelUncertainty": "Ökonomen warnen, dass das Brechen verfestigter Inflationserwartungen eine schmerzhafte vorübergehende Abschwächung erfordern könnte.",
+    "intelRecommendation": "Die Wirtschaftsberater empfehlen, eine aggressive Straffung durch die Federal Reserve zu unterstützen, die Defizitausgaben zu kürzen und das inländische Angebot freizusetzen.",
+    "options": [
+      {
+        "label": "Entschlossene Zinserhöhungen der Federal Reserve unterstützen, verbunden mit fiskalischer Zurückhaltung und Deregulierung des Energieangebots",
+        "benefits": "Durchbricht die Inflationsspirale glaubwürdig und stellt langfristige Preisstabilität wieder her.",
+        "risks": "Bremst das Wirtschaftswachstum und erhöht die Arbeitslosigkeit kurzfristig schmerzhaft."
+      },
+      {
+        "label": "Gezielte Inflationshilfen für Haushalte mit niedrigem Einkommen mit überparteilichen Defizitgegenfinanzierungen und Zollsenkungen verbinden",
+        "benefits": "Federt die Lage gefährdeter Familien ab, senkt zugleich die Importkosten und dämpft die Defizite.",
+        "risks": "Braucht länger, um die Gesamtpreise zu senken, und zieht Kritik von inländischen Herstellern auf sich."
+      },
+      {
+        "label": "Vorübergehende bundesweite Preisobergrenzen für lebensnotwendige Grundnahrungsmittel und Energie verhängen und zugleich Ermittlungen wegen Wucherpreisen von Unternehmen einleiten",
+        "benefits": "Bringt sofortigen populistischen Applaus von gebeutelten Verbrauchern.",
+        "risks": "Schafft schwere Versorgungsengpässe und Schwarzmärkte, die die wirtschaftlichen Störungen verschärfen."
+      },
+      {
+        "label": "Zu freiwilliger Preismäßigung der Unternehmen aufrufen und störende fiskalische oder geldpolitische Eingriffe vermeiden",
+        "benefits": "Verhindert eine unmittelbar politisch verursachte Rezession.",
+        "risks": "Lässt die außer Kontrolle geratene Inflation das Vertrauen in die Währung zerstören."
+      }
+    ]
+  },
+  "sc-085-currency-collapse": {
+    "background": "Der US-Dollar ist im hektischen Devisenhandel gegenüber den wichtigsten Weltwährungen stark gefallen, hat die Importpreise in die Höhe getrieben und die internationalen Rohstoffmärkte erschüttert. Eine toxische Mischung aus fiskalischer Blockade, schwindendem Vertrauen in die Unabhängigkeit der Geldpolitik und Kapitalabflüssen löste spekulative Verkäufe aus. Ein ungeordneter Währungsverfall schürt die Inflation im Inland, erhöht die Energiekosten und bedroht Amerikas weltweite Vormachtstellung im Finanzwesen. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Eine toxische Mischung aus fiskalischer Blockade, schwindendem Vertrauen in die Unabhängigkeit der Geldpolitik und Kapitalabflüssen löste spekulative Verkäufe aus.",
+    "intelBriefing": "Der Wechselkursstabilisierungsfonds des Finanzministeriums kann gemeinsam mit verbündeten Zentralbanken eingreifen, doch eine dauerhafte Stabilisierung erfordert eine glaubwürdige Politik im Inland.",
+    "intelUncertainty": "Die Handelstische beobachten, ob rivalisierende Handelsblöcke während der Turbulenzen Abkommen über Abrechnungen außerhalb des Dollars beschleunigen werden.",
+    "intelRecommendation": "Das Finanzministerium rät, die strikte Unabhängigkeit der Federal Reserve zu bekräftigen, eine Währungsintervention der G7 zu koordinieren und glaubwürdige Haushaltsdisziplin zu beschließen.",
+    "options": [
+      {
+        "label": "Die Unabhängigkeit der Zentralbank bekräftigen, eine Währungsintervention der G7 einsetzen und sich zum Defizitabbau verpflichten",
+        "benefits": "Stoppt spekulative Verkäufe rasch und stellt das internationale Vertrauen in die amerikanische Finanzpolitik wieder her.",
+        "risks": "Schränkt kurzfristige Ausgabenpläne im Inland ein."
+      },
+      {
+        "label": "Notfallbeschränkungen für Kapitalströme verhängen und Handelspartner drängen, Wechselkursbänder zu stabilisieren",
+        "benefits": "Bremst unmittelbare spekulative Abflüsse.",
+        "risks": "Beunruhigt globale Anleger, die offene US-Kapitalmärkte schätzen."
+      },
+      {
+        "label": "Den schwächeren Dollar nutzen, um eine aggressive Offensive für die amerikanische Exportindustrie zu starten und zugleich die Inflation zu stabilisieren",
+        "benefits": "Stärkt die Wettbewerbsfähigkeit der heimischen Industrie und verringert das Handelsdefizit.",
+        "risks": "Die Verbraucher tragen kurzfristig dennoch höhere Preise für importierte Waren."
+      },
+      {
+        "label": "Die Wechselkurse ohne Eingriff des Finanzministeriums frei schwanken lassen",
+        "benefits": "Schont die Reserven und vermeidet einen Kampf gegen die globalen Devisenmärkte.",
+        "risks": "Birgt die Gefahr anhaltender Schwankungen und zunehmender Herausforderungen für die Reservewährung."
+      }
+    ]
+  },
+  "sc-086-global-recession": {
+    "background": "Gleichzeitige Schrumpfungen in Europa, Ostasien und den Schwellenländern haben den Welthandel in eine Rezession gezogen, amerikanische Exportaufträge stark verringert, Einstellungen gebremst und die Steuereinnahmen des Bundes belastet. Knappe globale Kredite, Immobilienabschwünge im Ausland und schwache Verbrauchernachfrage trafen in den größten Handelsblöcken der Welt zusammen. Ein synchroner weltweiter Abschwung stellt auf die Probe, ob die Regierung amerikanische Arbeitnehmer abfedern kann, ohne Inflation oder Handelskriege zu entfachen. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Knappe globale Kredite, Immobilienabschwünge im Ausland und schwache Verbrauchernachfrage trafen in den größten Handelsblöcken der Welt zusammen.",
+    "intelBriefing": "Handelsministerium und Arbeitsministerium erwarten in den nächsten zwei Quartalen steigende Entlassungen in Industrie und Logistik, falls die Nachfrage gedrückt bleibt.",
+    "intelUncertainty": "Ökonomen sind sich uneinig, ob Konjunkturprogramme in Europa und Asien die weltweite Nachfrage bis zum nächsten Jahr anheben werden.",
+    "intelRecommendation": "Der Nationale Wirtschaftsrat empfiehlt ein gezieltes, befristetes Paket für Infrastruktur und kleine Unternehmen im Inland, abgestimmt mit den Partnern der G20.",
+    "options": [
+      {
+        "label": "Ein gezieltes Gesetz für Arbeitsplätze im Inland, Kredite für kleine Unternehmen und beschleunigte Infrastruktur verabschieden",
+        "benefits": "Stützt die Beschäftigung in den USA und modernisiert produktive nationale Anlagen.",
+        "risks": "Weitet das Haushaltsdefizit des Bundes aus, während die Steuereinnahmen bereits sinken."
+      },
+      {
+        "label": "Einen Pakt der G20 für Wachstum und offenen Handel koordinieren, um protektionistische Politik auf Kosten der Nachbarn zu verhindern",
+        "benefits": "Stabilisiert die weltweite Exportnachfrage und stärkt die diplomatische Führung Amerikas.",
+        "risks": "Heimische Industrien verlangen sofortige Zölle statt multilateraler Zusagen."
+      },
+      {
+        "label": "Breite Schutzzölle verhängen, um amerikanische Fabriken vor billigen ausländischen Überschusswaren abzuschirmen",
+        "benefits": "Bringt sofortige Unterstützung in umkämpften Industriestaaten.",
+        "risks": "Lädt zu ausländischer Vergeltung ein, die den weltweiten Handelsrückgang vertieft."
+      },
+      {
+        "label": "Sich auf automatische Stabilisatoren der Arbeitslosenversicherung und Zinssenkungen der Federal Reserve verlassen, ohne neue Ausgaben",
+        "benefits": "Hält die Haushaltsdefizite während eines konjunkturellen Abschwungs im Rahmen.",
+        "risks": "Verlängert Arbeitsplatzverluste und lässt das Weiße Haus gleichgültig gegenüber kämpfenden Familien wirken."
+      }
+    ]
+  },
+  "sc-087-energy-crisis": {
+    "background": "Eine starke weltweite Angebotsknappheit hat die Preise für Rohöl, Erdgas und Strom in die Höhe getrieben, Haushaltsbudgets belastet, die Versorgungssicherheit beim Heizen im Winter gefährdet und die Frachtkosten im ganzen Land erhöht. Abgestimmte Förderkürzungen im Ausland, Raffinerieausfälle und regionale Netzengpässe fielen mit der saisonalen Nachfragespitze zusammen. Extrem hohe Kraftstoff- und Energiekosten treffen die Wähler jede Woche an der Zapfsäule und schlagen rasch auf die breitere Inflation durch. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Abgestimmte Förderkürzungen im Ausland, Raffinerieausfälle und regionale Netzengpässe fielen mit der saisonalen Nachfragespitze zusammen.",
+    "intelBriefing": "Das Energieministerium berichtet, dass die Strategische Erdölreserve eine sofortige Überbrückung von 60 Tagen abdecken kann, während inländische Förderer die Produktion ausweiten können, wenn Genehmigungen erteilt werden.",
+    "intelUncertainty": "Die OPEC-Förderer senden gemischte Signale, ob sie die Förderbegrenzungen lockern werden, falls die Weltmarktpreise hoch bleiben.",
+    "intelRecommendation": "Energieministerium und Nationaler Wirtschaftsrat raten zu einer ausgewogenen Antwort: koordinierte Freigaben aus den Reserven der IEA, beschleunigte inländische Energieproduktion und gezielte Entlastung der Haushalte bei den Energiekosten.",
+    "options": [
+      {
+        "label": "Mit Verbündeten eine Freigabe aus den strategischen Erdölreserven der IEA koordinieren und zugleich inländische Energiegenehmigungen beschleunigen",
+        "benefits": "Senkt die Kraftstoffpreise rasch und beruhigt verbündete Volkswirtschaften.",
+        "risks": "Zieht Kritik von Umweltschützern wegen ausgeweiteter Förderung fossiler Energien auf sich."
+      },
+      {
+        "label": "Den Ausbau sauberer Energienetze, Laufzeitverlängerungen für Kernkraftwerke und Notfallrabatte für Heizkosten beschleunigen",
+        "benefits": "Schafft dauerhafte Energieunabhängigkeit und schützt Familien mit niedrigem Einkommen.",
+        "risks": "Braucht länger, um die Benzinpreise sofort zu senken, und erhöht die Ausgaben des Bundes."
+      },
+      {
+        "label": "Ölexportierende Partner diplomatisch unter Druck setzen und US-Energieexporte vorübergehend beschränken",
+        "benefits": "Hält kurzfristig mehr inländisches Angebot im Land.",
+        "risks": "Belastet Bündnisse in Europa und Asien, die auf amerikanische LNG-Lieferungen angewiesen sind."
+      },
+      {
+        "label": "Hohe Preise ohne Eingriff des Bundes die private Förderung und Einsparungen anreizen lassen",
+        "benefits": "Vermeidet Verzerrungen der Energiemärkte und das Leeren strategischer Reserven.",
+        "risks": "Lässt die Haushalte schmerzhafte Energierechnungen tragen, die die politische Unterstützung untergraben."
+      }
+    ]
+  },
+  "sc-088-food-shortage": {
+    "background": "Sich verstärkende Ernteausfälle, sprunghaft gestiegene Düngemittelpreise und Engpässe im Güterverkehr haben in mehreren Grundnahrungsmittelbereichen die Supermarktregale geleert und die Lebensmittelrechnungen auf Rekordhöhen getrieben. Extremwetter in wichtigen Agrarregionen fiel mit gestörten Agrarimporten und gedrosselter Produktion in Verarbeitungsbetrieben zusammen. Nichts beunruhigt Familien schneller als leere Supermarktregale und unbezahlbare Lebensmittel; Hamsterkäufe könnten knappe Vorräte in Panik verwandeln. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Extremwetter in wichtigen Agrarregionen fiel mit gestörten Agrarimporten und gedrosselter Produktion in Verarbeitungsbetrieben zusammen.",
+    "intelBriefing": "Das Landwirtschaftsministerium bestätigt, dass die inländische Kalorienversorgung insgesamt ausreicht, doch die Verteilung von Frischwaren, Getreide und Geflügel weist schwere regionale Lücken auf.",
+    "intelUncertainty": "Die Prognosen für die Agrarstaaten bleiben unsicher, ob sich die Erträge der nächsten Aussaatsaison rasch erholen werden.",
+    "intelRecommendation": "Das Landwirtschaftsministerium rät, die Nothilfen für Ernährung auszuweiten, Einfuhrzölle auf Grundnahrungsmittel vorübergehend auszusetzen und Agrarfrachten im Güterverkehr Vorrang zu geben.",
+    "options": [
+      {
+        "label": "Einfuhrzölle auf Lebensmittel vorübergehend aussetzen, Agrarfrachten Vorrang geben und die Ernährungshilfen ausweiten",
+        "benefits": "Stabilisiert die Supermarktregale rasch und schützt Familien mit geringerem Einkommen vor Hunger.",
+        "risks": "Erhöht die Ausgaben des Bundes und zieht Beschwerden einiger heimischer Agrarlobbygruppen auf sich."
+      },
+      {
+        "label": "Notfallabkommen über Getreide- und Düngemittellieferungen mit Kanada, Mexiko und Partnern in Lateinamerika aushandeln",
+        "benefits": "Stärkt die Ernährungssicherheit auf dem amerikanischen Kontinent und senkt die Kosten für Betriebsmittel der US-Landwirte.",
+        "risks": "Erfordert gegenseitige Handelszugeständnisse, die sorgfältige Diplomatie verlangen."
+      },
+      {
+        "label": "US-Agrarexporte vorübergehend beschränken, um zuerst die inländischen Vorräte zu sichern",
+        "benefits": "Erhöht die inländische Verfügbarkeit rasch.",
+        "risks": "Verschärft die weltweite Lebensmittelknappheit und löst heftigen diplomatischen Gegenwind aus."
+      },
+      {
+        "label": "Sich darauf verlassen, dass private Lebensmittelhändler und Agrarmärkte Angebot und Nachfrage von selbst ausgleichen",
+        "benefits": "Vermeidet kostspielige Marktverzerrungen durch den Bund.",
+        "risks": "Lässt gefährdete Haushalte mit schwerer Lebensmittelinflation und Unruhen zurück."
+      }
+    ]
+  },
+  "sc-089-semiconductor-crisis": {
+    "background": "Eine schwere Störung in ostasiatischen Fertigungszentren hat das weltweite Angebot an fortschrittlichen und älteren Mikrochips gedrosselt, amerikanische Autowerke stillgelegt, Verteidigungselektronik verzögert und Technologieexporte gefährdet. Geopolitische Spannungen, Exportbeschränkungen und die Konzentration der Kapazitäten für fortschrittliche Lithografie machten die weltweite Fertigung gefährlich verwundbar. Moderne Autos, Krankenhäuser, Smartphones und Präzisionswaffen hängen alle von stetigen Chip-Lieferungen ab; anhaltende Engpässe könnten Prozentpunkte vom Bruttoinlandsprodukt kosten. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Geopolitische Spannungen, Exportbeschränkungen und die Konzentration der Kapazitäten für fortschrittliche Lithografie machten die weltweite Fertigung gefährlich verwundbar.",
+    "intelBriefing": "Das Handelsministerium berichtet, dass US-Autohersteller und Rüstungsunternehmen für kritische Steuerchips Pufferbestände von weniger als vier Wochen haben.",
+    "intelUncertainty": "Betreiber von Chipfabriken in Taiwan und Südkorea können ohne diplomatische Stabilisierung keine vollständige Erholung der Lieferungen garantieren.",
+    "intelRecommendation": "Handelsministerium und Verteidigungsministerium raten, die vorrangige Zuteilung nach dem Defense Production Act für kritische Sektoren anzuordnen und zugleich Investitionen in verbündete und inländische Chipfabriken zu beschleunigen.",
+    "options": [
+      {
+        "label": "Einen Notfallpakt mit Taiwan, Japan, Südkorea und der EU zur Versorgung mit Halbleitern unter Verbündeten starten",
+        "benefits": "Bündelt globale Pufferbestände und sichert widerstandsfähige grenzüberschreitende Fertigungskorridore.",
+        "risks": "Erfordert heikle Kompromisse beim Technologietransfer mit verbündeten Regierungen."
+      },
+      {
+        "label": "Den Defense Production Act anwenden, um Chips für Medizin, Verteidigung und Stromnetze zu priorisieren und zugleich rasche US-Chipfabriken zu finanzieren",
+        "benefits": "Schützt lebenswichtige Systeme der nationalen Sicherheit und beschleunigt die Unabhängigkeit der heimischen Fertigung.",
+        "risks": "Unterhaltungselektronik und Autoproduktion sind kurzfristig weiterhin von Verzögerungen betroffen, und die Kosten für den Bund steigen."
+      },
+      {
+        "label": "Vergeltende Exportkontrollen gegen rivalisierende Chiphersteller verschärfen, um Zugeständnisse am Verhandlungstisch zu erzwingen",
+        "benefits": "Setzt strategischen Druck auf Gegner durch.",
+        "risks": "Droht, sich zu einem ausgewachsenen internationalen Handelskrieg auszuweiten."
+      },
+      {
+        "label": "Private Hersteller ohne Zuteilung durch den Bund um knappe Lieferungen bieten lassen",
+        "benefits": "Vermeidet, dass die Regierung Gewinner unter privaten Branchen auswählt.",
+        "risks": "Lässt kleinere Zulieferer und Subunternehmer der Verteidigung leer ausgehen."
+      }
+    ]
+  },
+  "sc-090-major-company-collapse": {
+    "background": "Ein traditionsreicher amerikanischer Industrie- und Luftfahrtarbeitgeber mit über 180.000 direkten und Zuliefererarbeitsplätzen steht nach wachsenden Schulden, Sicherheitsrückrufen und eingefrorenen Kreditlinien wenige Tage vor einer ungeordneten Liquidation. Jahrelange Finanzkonstruktionen, vernachlässigte Qualitätskontrollen und hohe Kreditkosten brachten das Vorzeigeunternehmen an den Rand des Abgrunds. Eine abrupte Liquidation würde regionale Industriestädte verwüsten, nationale Lieferketten der Luftfahrt und Verteidigung stören und die Aktienmärkte erschüttern. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Jahrelange Finanzkonstruktionen, vernachlässigte Qualitätskontrollen und hohe Kreditkosten brachten das Vorzeigeunternehmen an den Rand des Abgrunds.",
+    "intelBriefing": "Finanzministerium und Arbeitsministerium bestätigen, dass Tausende spezialisierte Zulieferer der zweiten Stufe innerhalb von sechzig Tagen scheitern würden, wenn der Betrieb abrupt stillsteht.",
+    "intelUncertainty": "Private Restrukturierungsfonds warten ab, ob Washington einen geordneten Überbrückungskredit für ein Insolvenzverfahren nach Chapter 11 unterstützt.",
+    "intelRecommendation": "Das Finanzministerium rät zu einem strengen Restrukturierungskredit für die Schuldnerverwaltung, geknüpft an eine neue Führung, die Enteignung der Aktionäre und den Schutz der Betriebsrenten.",
+    "options": [
+      {
+        "label": "Einen strengen Überbrückungskredit für ein Verfahren nach Chapter 11 bereitstellen, der eine Neuordnung der Führung, die Enteignung der Anteilseigner und den Schutz der Renten verlangt",
+        "benefits": "Erhält lebenswichtige Lieferketten und Arbeitsplätze und setzt zugleich echte Verantwortlichkeit durch.",
+        "risks": "Zieht Kritik von Fiskalkonservativen auf sich, die Rettungen von Unternehmen ablehnen."
+      },
+      {
+        "label": "Die Insolvenzgerichte das Unternehmen ohne Bundesmittel liquidieren lassen und zugleich Umschulungshilfen für Beschäftigte finanzieren",
+        "benefits": "Schützt die Steuerzahler und wahrt die Disziplin des freien Marktes.",
+        "risks": "Löst schmerzhafte Werksschließungen und Verzögerungen bei Verteidigungslieferungen in wichtigen Bundesstaaten aus."
+      },
+      {
+        "label": "Einen Konsortialverkauf der Kerngeschäftsbereiche an gesunde heimische Wettbewerber und verbündete Verteidigungspartner vermitteln",
+        "benefits": "Hält spezialisierte Werke mit minimaler Belastung der Steuerzahler in Betrieb.",
+        "risks": "Wirft kartellrechtliche Bedenken auf und führt dennoch zu teilweisen Entlassungen."
+      },
+      {
+        "label": "Unterstützende Erklärungen abgeben und das Weiße Haus aus privaten Restrukturierungsgesprächen heraushalten",
+        "benefits": "Vermeidet politische Verantwortung für ein chaotisches Unternehmensversagen.",
+        "risks": "Die Unsicherheit beschleunigt Panik bei Zulieferern und Stellenabbau."
+      }
+    ]
+  },
+  "sc-091-mass-unemployment": {
+    "background": "Eine Welle von Unternehmensumstrukturierungen, rascher Automatisierung am Arbeitsplatz und nachlassender Verbrauchernachfrage hat die Arbeitslosigkeit im Land stark ansteigen lassen, die Arbeitsämter der Bundesstaaten überlastet und in besonders betroffenen Gemeinden besorgte Proteste ausgelöst. Strukturelle Veränderungen in Logistik, Einzelhandel und kaufmännischer Verwaltung fielen mit einem konjunkturellen Einstellungsstopp zusammen. Anhaltende Massenarbeitslosigkeit untergräbt die Stabilität der Familien, vertieft die Haushaltsdefizite und schürt gefährliche politische Radikalisierung. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Strukturelle Veränderungen in Logistik, Einzelhandel und kaufmännischer Verwaltung fielen mit einem konjunkturellen Einstellungsstopp zusammen.",
+    "intelBriefing": "Das Arbeitsministerium berichtet, dass sich die freigesetzten Arbeitskräfte auf Verwaltungs- und Fertigungsberufe mit mittlerer Qualifikation konzentrieren, in denen die örtliche Wiederbeschäftigung nur langsam vorankommt.",
+    "intelUncertainty": "Ökonomen streiten darüber, wie schnell neue Technologie- und Infrastrukturbranchen freigesetzte Arbeitskräfte aufnehmen können.",
+    "intelRecommendation": "Arbeitsministerium und Nationaler Wirtschaftsrat raten zu einem Notfallpaket für Arbeitsplätze und Umschulung, das Einstellungen für Infrastrukturprojekte des Bundes mit Ausbildungszuschüssen für Arbeitgeber verbindet.",
+    "options": [
+      {
+        "label": "Eine landesweite Einstellungsoffensive für Infrastrukturprojekte, ausgeweitete Arbeitslosenleistungen und übertragbare Umschulungsgutscheine starten",
+        "benefits": "Bringt Menschen direkt wieder in Arbeit und stabilisiert die Einkommen der Haushalte.",
+        "risks": "Ist mit erheblichen Kosten für den Bund verbunden und braucht Monate, bis die Einstellungen ihren Höhepunkt erreichen."
+      },
+      {
+        "label": "Umfassende Befreiungen von der Lohnsteuer und Einstellungsanreize für kleine Unternehmen einführen, um die private Schaffung von Arbeitsplätzen anzukurbeln",
+        "benefits": "Fördert rasche Einstellungen in der Privatwirtschaft, ohne die Bundesbürokratie auszuweiten.",
+        "risks": "Senkt die Einnahmen des Bundes stark und hilft strukturell freigesetzten Arbeitskräften möglicherweise nicht."
+      },
+      {
+        "label": "Mit großen Arbeitgebern und Gewerkschaften einen nationalen Pakt zum Übergang der Arbeitskräfte aushandeln, um abrupte Entlassungen zu verlangsamen",
+        "benefits": "Schafft überparteiliches Wohlwollen und finanziert Umschulungen in der Privatwirtschaft.",
+        "risks": "Freiwillige Zusagen binden angeschlagene Unternehmen, die mit Quartalsverlusten kämpfen, möglicherweise nicht."
+      },
+      {
+        "label": "Sich auf die bestehende Arbeitslosenversicherung der Bundesstaaten verlassen und abwarten, bis sich die Marktlöhne anpassen",
+        "benefits": "Vermeidet eine Ausweitung des Haushaltsdefizits des Bundes.",
+        "risks": "Vertieft die wirtschaftliche Verzweiflung und schürt weitverbreitete Unruhen."
+      }
+    ]
+  },
+  "sc-092-international-trade-war": {
+    "background": "Eskalierende Zollschläge zwischen Washington, Peking und europäischen Hauptstädten sind zu einem Handelskrieg an mehreren Fronten ausgeartet, der amerikanische Landwirte, Hersteller und Verbraucher mit hohen Vergeltungszöllen trifft. Streit über Industriesubventionen, Zölle aus Gründen der nationalen Sicherheit und protektionistischer Druck im Inland eskalierten über gezielte Gegenmaßnahmen hinaus. Eine anhaltende Eskalation der Zölle erhöht die Verbraucherpreise, stört grenzüberschreitende Lieferketten und schwächt strategische Bündnisse. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Streit über Industriesubventionen, Zölle aus Gründen der nationalen Sicherheit und protektionistischer Druck im Inland eskalierten über gezielte Gegenmaßnahmen hinaus.",
+    "intelBriefing": "Das Büro des Handelsbeauftragten der USA berichtet, dass Vergeltungszölle gezielt auf US-Agrarexporte, Flugzeuge und Industriemaschinen in politisch umkämpften Bundesstaaten gerichtet sind.",
+    "intelUncertainty": "Handelsunterhändler glauben, dass verbündete Hauptstädte einen gegenseitigen Waffenstillstand begrüßen würden, wenn Washington die Zölle auf unfaire staatliche Subventionen eingrenzt.",
+    "intelRecommendation": "Das Büro des Handelsbeauftragten und das Finanzministerium raten, Waffenstillstandsabkommen mit Verbündeten auszuhandeln und zugleich gezielten, durchsetzbaren Druck gegen unfaire Handelspraktiken aufrechtzuerhalten.",
+    "options": [
+      {
+        "label": "Einen raschen Zollwaffenstillstand mit verbündeten Volkswirtschaften aushandeln und zugleich eine geschlossene Front gegen unfaire staatliche Subventionen aufbauen",
+        "benefits": "Stellt die Handelsströme mit Verbündeten wieder her, schützt US-Exporteure und bündelt den Druck strategisch.",
+        "risks": "Zieht Widerstand von Protektionisten im Inland auf sich, die allgemeine Zölle fordern."
+      },
+      {
+        "label": "Gegenzölle breit ausweiten und Notfallhilfen an betroffene amerikanische Landwirte zahlen",
+        "benefits": "Zeigt kompromisslose Härte bei Handelsdefiziten und heimischer Industrie.",
+        "risks": "Erhöht die Verbraucherpreise, bläht die Defizite auf und birgt die Gefahr einer weltweiten Konjunkturabschwächung."
+      },
+      {
+        "label": "Ein modernes globales Handelsabkommen für digitale und klimafreundliche Fertigung vorschlagen, um die Regeln dauerhaft neu zu ordnen",
+        "benefits": "Positioniert Amerika als Architekten der Handelsstandards der nächsten Generation.",
+        "risks": "Komplexe Verhandlungen brauchen Zeit, während die aktuellen Zölle die Exporteure weiterhin belasten."
+      },
+      {
+        "label": "Die bestehenden Zölle unverändert lassen, ohne zu eskalieren oder Zugeständnisse anzubieten",
+        "benefits": "Vermeidet, schwach zu wirken, und verhindert zugleich eine unmittelbare neue Spirale.",
+        "risks": "Lässt US-Landwirte und Importeure die anhaltenden Belastungen tragen."
+      }
+    ]
+  },
+  "sc-093-dollar-currency-reserve-crisis": {
+    "background": "Ein Block großer Schwellenländer und Energieexporteure hat eine abgestimmte Verlagerung hin zur Rohstoffabrechnung außerhalb des Dollars und zur Diversifizierung der Währungsreserven der Zentralbanken angekündigt und damit die acht Jahrzehnte währende globale Dominanz des US-Dollars herausgefordert. Der häufige Einsatz von Sanktionen, steigende US-Schulden und konkurrierende Initiativen zur Zahlungsabwicklung beschleunigten die ausländische Nachfrage nach Alternativen zum Dollar. Der Verlust der Vormachtstellung als Reservewährung würde die Kreditkosten Amerikas dauerhaft erhöhen und Washingtons mächtigstes nichtmilitärisches diplomatisches Instrument abstumpfen. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Der häufige Einsatz von Sanktionen, steigende US-Schulden und konkurrierende Initiativen zur Zahlungsabwicklung beschleunigten die ausländische Nachfrage nach Alternativen zum Dollar.",
+    "intelBriefing": "Das Finanzministerium bestätigt, dass der Dollar die tiefen globalen Kapitalmärkte weiterhin dominiert, doch die Anteile an den Währungsreserven der Zentralbanken sind schneller gesunken als prognostiziert.",
+    "intelUncertainty": "Finanzanalysten bezweifeln, dass konkurrierende Währungen die Liquidität von US-Staatsanleihen bald ersetzen können, sofern sich die US-Haushaltspolitik nicht weiter verschlechtert.",
+    "intelRecommendation": "Das Finanzministerium rät, die Glaubwürdigkeit des Dollars durch Haushaltsdisziplin, modernisierte Systeme für die sofortige Dollar-Abwicklung und maßvolle Zurückhaltung bei Sanktionen zu stärken.",
+    "options": [
+      {
+        "label": "Die globalen Abwicklungssysteme für den Dollar modernisieren, Swap-Linien mit Verbündeten vertiefen und sich zur fiskalischen Glaubwürdigkeit der USA verpflichten",
+        "benefits": "Macht den Dollar durch seine Vorzüge statt durch Zwang unverzichtbar und beruhigt die Zentralbanken weltweit.",
+        "risks": "Erfordert disziplinierte fiskalische Zurückhaltung und multilaterale Koordinierung."
+      },
+      {
+        "label": "Staaten, die sich vom Dollarhandel abwenden, mit Sekundärzöllen und Strafen beim Marktzugang drohen",
+        "benefits": "Schreckt zögernde Handelspartner davon ab, sich rasch konkurrierenden Abrechnungsblöcken anzuschließen.",
+        "risks": "Könnte nach hinten losgehen, indem es den ausländischen Entschluss beschleunigt, unabhängige Finanzsysteme aufzubauen."
+      },
+      {
+        "label": "Mit den Zentralbanken der G7 eine regulierte Initiative für einen digitalen Großhandelsdollar der nächsten Generation starten",
+        "benefits": "Hält die amerikanische Finanzinfrastruktur an der Spitze des globalen grenzüberschreitenden Zahlungsverkehrs.",
+        "risks": "Stößt auf innenpolitische Debatten über den Datenschutz und Skepsis im Kongress."
+      },
+      {
+        "label": "Konkurrierende Blöcke öffentlich herunterspielen und sich auf die natürliche Tiefe der US-Kapitalmärkte verlassen",
+        "benefits": "Vermeidet eine Überreaktion auf symbolische Ankündigungen.",
+        "risks": "Lässt eine schleichende Aushöhlung der Reserven ungehindert fortschreiten."
+      }
+    ]
+  },
+  "sc-094-housing-market-collapse": {
+    "background": "Die Immobilienwerte im ganzen Land sind innerhalb weniger Monate um mehr als 20 Prozent eingebrochen, während die Zahl der Hypothekenausfälle sprunghaft steigt, Millionen Hausbesitzer mit Schulden über dem Wert ihrer Häuser zurücklässt und hypothekenbesicherte Wertpapiere erschüttert. Hohe Kreditzinsen, überdehnte Schulden der Haushalte und sinkende regionale Beschäftigung trafen auf einen überhitzten Immobilienmarkt. Wohneigentum ist der Kern des Vermögens der Mittelschicht; eine Welle von Zwangsversteigerungen könnte die Konsumausgaben und Regionalbanken mit nach unten ziehen. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Hohe Kreditzinsen, überdehnte Schulden der Haushalte und sinkende regionale Beschäftigung trafen auf einen überhitzten Immobilienmarkt.",
+    "intelBriefing": "Das Wohnungsbauministerium und die Aufsichtsbehörde für Wohnungsbaufinanzierung berichten, dass die Zahlungsrückstände in wachstumsstarken Ballungsräumen des Südens und in vorstädtischen Pendlerbezirken am schnellsten steigen.",
+    "intelUncertainty": "Die Bankenaufsicht prüft in Stresstests, ob Hypothekenversicherer und regionale Kreditgeber einen weiteren Rückgang um 10 Prozent verkraften können.",
+    "intelRecommendation": "Finanzministerium und Wohnungsbauministerium raten zu gezielten Anreizen für die Anpassung von Hypotheken selbstnutzender Eigentümer statt pauschaler Rettungen für Spekulanten.",
+    "options": [
+      {
+        "label": "Ein Bundesprogramm zur Anpassung von Hypotheken und zur Verhinderung von Zwangsversteigerungen für Familien starten, die ihr Eigenheim selbst bewohnen",
+        "benefits": "Hält Familien in ihren Häusern, stabilisiert Wohnviertel und bremst Notverkäufe.",
+        "risks": "Kostet Dutzende Milliarden und zieht Kritik von Mietern und Sparpolitikern auf sich."
+      },
+      {
+        "label": "Gezielte Anreize für Reformen der Bebauungsvorschriften mit Steuergutschriften für Erstkäufer verbinden, um eine gesunde Nachfrage wieder aufzubauen",
+        "benefits": "Fördert langfristig bezahlbaren Wohnraum und bringt Arbeitsplätze im Bauwesen zurück.",
+        "risks": "Braucht Zeit, um den kurzfristigen Preisverfall aufzuhalten."
+      },
+      {
+        "label": "Die Immobilienpreise sich von selbst neu einpendeln lassen und zugleich strenge Verlustrücklagen der Banken durchsetzen",
+        "benefits": "Stellt die Bezahlbarkeit für junge Käufer ohne Verzerrung durch Steuergelder wieder her.",
+        "risks": "Löst starke Vermögensverluste der Haushalte und mögliche Belastungen der Zahlungsfähigkeit von Banken aus."
+      },
+      {
+        "label": "Bescheidene Zuschüsse für Beratung anbieten und die Umschuldung von Hypotheken privaten Kreditgebern überlassen",
+        "benefits": "Hält die Ausgaben des Bundes minimal.",
+        "risks": "Lässt die Wellen von Zwangsversteigerungen in umkämpften Bundesstaaten weiter anschwellen."
+      }
+    ]
+  },
+  "sc-095-pension-fund-crisis": {
+    "background": "Mehrere der größten Pensionsfonds für Beschäftigte des öffentlichen Dienstes und für Beschäftigte mehrerer Arbeitgeber haben gravierende Finanzierungslücken offengelegt und gewarnt, dass innerhalb eines Jahres geplante Leistungskürzungen oder kommunale Insolvenzen drohen. Jahrelang unzureichende Beiträge der Bundesstaaten, die demografische Alterung und schwankende Marktrenditen legten zugesagte Verpflichtungen in Billionenhöhe offen. Rentnern drohen verheerende Einkommenseinbußen, während sich Steuerzahler und Haushalte der Bundesstaaten auf schmerzhafte Forderungen nach Rettungspaketen einstellen. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Jahrelang unzureichende Beiträge der Bundesstaaten, die demografische Alterung und schwankende Marktrenditen legten zugesagte Verpflichtungen in Billionenhöhe offen.",
+    "intelBriefing": "Finanzministerium und Arbeitsministerium berichten, dass über vier Millionen pensionierte Lehrkräfte, Feuerwehrleute und Gewerkschaftsmitglieder ohne Eingreifen Leistungskürzungen hinnehmen müssten.",
+    "intelUncertainty": "Kreditanalysten warnen, dass erzwungene Vermögensverkäufe der Pensionsfonds auch die Märkte für Kommunalanleihen erschüttern könnten.",
+    "intelRecommendation": "Das Finanzministerium rät zu bedingten Liquiditätskrediten des Bundes, verbunden mit verbindlichen Reformen der Führung und Finanzierung in den Bundesstaaten.",
+    "options": [
+      {
+        "label": "Bedingte Stabilisierungskredite des Bundes bereitstellen, die strenge Reformen der Finanzierung und Führung in den Bundesstaaten verlangen",
+        "benefits": "Schützt Rentner und verhindert zugleich wiederholtes fiskalisches Missmanagement.",
+        "risks": "Führt zu Reibungen mit Gouverneuren und Gewerkschaften über die Reformbedingungen."
+      },
+      {
+        "label": "Rettungspakete des Bundes für Pensionsfonds der Bundesstaaten verweigern und darauf bestehen, dass die Bundesstaaten ihre Verpflichtungen selbst umstrukturieren",
+        "benefits": "Schützt die Steuerzahler des Bundes davor, schlecht geführte Fonds der Bundesstaaten zu subventionieren.",
+        "risks": "Löst heftige Proteste von Rentnern und Abverkäufe von Kommunalanleihen aus."
+      },
+      {
+        "label": "Eine umfassende nationale Reform der Alterssicherung vorschlagen, die übertragbare Ersparnisse neben Absicherungen für Pensionen stärkt",
+        "benefits": "Geht sowohl die unmittelbare Not der Rentner als auch den langfristigen demografischen Druck an.",
+        "risks": "Erfordert große gesetzgeberische Anstrengungen und erhebliche Vorfinanzierung."
+      },
+      {
+        "label": "Eine Studienkommission des Bundes einsetzen, die langfristige Standards für Pensionen empfehlen soll",
+        "benefits": "Vermeidet unmittelbare fiskalische Verpflichtungen.",
+        "risks": "Trägt nichts dazu bei, besorgte Rentner oder die Märkte für Kommunalanleihen zu beruhigen."
+      }
+    ]
+  },
+  "sc-096-national-debt-downgrade": {
+    "background": "Zwei große internationale Ratingagenturen haben den Vereinigten Staaten ihre höchste Bonitätsbewertung entzogen und dies mit chronischen Haushaltsdefiziten, steigenden Zinskosten und wiederholten Machtproben im Kongress begründet. Jahrelange polarisierte Haushaltskonflikte und steigende Schuldenquoten überzeugten die Analysten, dass die politischen Risiken der Regierungsführung strukturell sind. Selbst eine symbolische Herabstufung erhöht die Kreditkosten für Staatsanleihen, erschüttert die globalen Aktienhandelstische und liefert Kritikern im In- und Ausland politische Munition. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Jahrelange polarisierte Haushaltskonflikte und steigende Schuldenquoten überzeugten die Analysten, dass die politischen Risiken der Regierungsführung strukturell sind.",
+    "intelBriefing": "Das Finanzministerium bestätigt, dass kein unmittelbares Risiko eines technischen Zahlungsausfalls besteht, doch institutionelle Fonds mit strengen Vorgaben für die Bestnote AAA verringern ihre US-Bestände.",
+    "intelUncertainty": "Die Märkte warten ab, ob Washington mit glaubwürdiger fiskalischer Einigkeit oder parteipolitischen Schuldzuweisungen reagiert.",
+    "intelRecommendation": "Das Finanzministerium empfiehlt, die überparteiliche Führung des Kongresses sofort zusammenzurufen, um sich zu einer messbaren mehrjährigen Stabilisierung des Defizits zu verpflichten.",
+    "options": [
+      {
+        "label": "Einen überparteilichen Fiskalgipfel einberufen und sich zu verbindlichen mehrjährigen Zielen zur Stabilisierung der Schulden verpflichten",
+        "benefits": "Beruhigt die Anleihemärkte rasch und zeigt reife wirtschaftspolitische Führung.",
+        "risks": "Erfordert politisch unpopuläre Kompromisse sowohl bei Steuern als auch bei Ausgaben."
+      },
+      {
+        "label": "Den Ratingagenturen entschieden entgegentreten und zugleich die unübertroffene Stärke der US-Wirtschaft hervorheben",
+        "benefits": "Zeigt Zuversicht und vermeidet panikgetriebene Sparmaßnahmen.",
+        "risks": "Wirkt abweisend, falls die Anleiherenditen weiter steigen."
+      },
+      {
+        "label": "Einen wachstumsorientierten Plan für Produktivität und Effizienz des Bundes vorstellen, der darauf ausgelegt ist, aus der Schuldenquote herauszuwachsen",
+        "benefits": "Vermeidet abrupte Sparmaßnahmen und signalisiert zugleich ernsthafte Aufmerksamkeit für die Haushaltsarithmetik.",
+        "risks": "Skeptische Anleiheanalysten verlangen konkrete gesetzlich verankerte Einsparungen, keine Prognosen."
+      },
+      {
+        "label": "Die Herabstufung als gewöhnliches Marktrauschen behandeln und den Kurs der aktuellen Haushalte beibehalten",
+        "benefits": "Schützt bestehende Ausgabenschwerpunkte.",
+        "risks": "Birgt die Gefahr eines tieferen Schocks bei den Staatsanleiherenditen, wenn die Defizite weiter wachsen."
+      }
+    ]
+  },
+  "sc-097-foreign-investment-exodus": {
+    "background": "Globale institutionelle Anleger und multinationale Hersteller haben begonnen, Milliarden an Kapital aus den US-Märkten abzuziehen und geplante Werksinvestitionen in Amerika auf Eis zu legen, und verweisen auf unberechenbare Regulierung und politische Turbulenzen. Abrupte Steuerdrohungen, sprunghafte Handelsregeln und innenpolitische Unbeständigkeit untergruben Amerikas langjährigen Ruf als sicherster Kapitalhafen der Welt. Anhaltende Kapitalflucht schwächt den Dollar, bremst den Bau arbeitsplatzschaffender Fabriken und erhöht die Finanzierungskosten amerikanischer Unternehmen. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Abrupte Steuerdrohungen, sprunghafte Handelsregeln und innenpolitische Unbeständigkeit untergruben Amerikas langjährigen Ruf als sicherster Kapitalhafen der Welt.",
+    "intelBriefing": "Das Handelsministerium berichtet, dass angekündigte ausländische Neuinvestitionen in die Fertigung im Umfang von über 90 Milliarden Dollar auf unbestimmte Zeit zurückgestellt wurden.",
+    "intelUncertainty": "Staatsfonds und europäische Führungskräfte deuten an, dass sie rasch zurückkehren könnten, wenn Washington klare, berechenbare Regeln wiederherstellt.",
+    "intelRecommendation": "Handelsministerium und Finanzministerium raten zu einem klaren investitionsfreundlichen Fahrplan: berechenbare Fristen bei der Regulierung, bilaterale Investitionszusagen und beschleunigte Genehmigungen für Industrieprojekte.",
+    "options": [
+      {
+        "label": "Einen internationalen Investitionsgipfel ausrichten, der berechenbare Fristen bei der Regulierung und beschleunigte Genehmigungen garantiert",
+        "benefits": "Stellt das Vertrauen des globalen Kapitals wieder her und setzt festgefahrene Fabrikprojekte im Inland frei.",
+        "risks": "Erfordert eine Mäßigung der populistischen Rhetorik gegenüber multinationalen Unternehmen."
+      },
+      {
+        "label": "Gezielte Steueranreize für die heimische Kapitalbildung einführen, um ausländische Finanzierung zu ersetzen",
+        "benefits": "Stärkt Industrieinvestitionen in US-Besitz und verringert die Abhängigkeit vom Ausland.",
+        "risks": "Senkt die Steuereinnahmen des Bundes kurzfristig und braucht Zeit, um Wirkung zu entfalten."
+      },
+      {
+        "label": "Ausstiegssteuern auf abfließendes Kapital erheben und Beschränkungen für Auslandsinvestitionen verschärfen",
+        "benefits": "Bremst unmittelbare Abflüsse kurzfristig.",
+        "risks": "Beschädigt das langfristige Vertrauen der Anleger schwer und löst Vergeltung aus."
+      },
+      {
+        "label": "Davon ausgehen, dass die Kapitalabflüsse vorübergehend sind, und abwarten, bis sich die Marktzyklen umkehren",
+        "benefits": "Vermeidet politische Kehrtwenden.",
+        "risks": "Lässt konkurrierende Investitionsstandorte in Europa und Asien sich langfristige Projekte sichern."
+      }
+    ]
+  },
+  "sc-098-critical-infrastructure-bankruptcy": {
+    "background": "Ein privater Versorgungs- und Telekommunikationskonzern, der in neun Bundesstaaten regionale Stromübertragung, Wassersysteme und ländliches Breitband betreibt, hat Insolvenz angemeldet und gewarnt, die Instandhaltung nicht über das Monatsende hinaus finanzieren zu können. Hohe Schuldenlasten durch Private-Equity-Eigentümer trafen mit steigenden Zinsen und nicht versicherbaren Kosten für Sturmschäden zusammen. Unterbrechungen bei Strom, Wasser und Notfalltelekommunikation in neun Bundesstaaten würden Menschenleben gefährden und die regionale Wirtschaft lahmlegen. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Hohe Schuldenlasten durch Private-Equity-Eigentümer trafen mit steigenden Zinsen und nicht versicherbaren Kosten für Sturmschäden zusammen.",
+    "intelBriefing": "Energieministerium und die Kommunikationsbehörde FCC bestätigen, dass die Einsatzkräfte für wesentliche Dienste vorerst im Dienst bleiben, doch Ausrüstungslieferanten haben begonnen, Vorauskasse zu verlangen.",
+    "intelUncertainty": "Die Versorgungsaufsichtsbehörden der Bundesstaaten sind sich uneinig, ob sie starke Gebührenerhöhungen genehmigen oder eine vorübergehende Zwangsverwaltung durch den Bund anstreben sollen.",
+    "intelRecommendation": "Energieministerium und Finanzministerium raten, kritische Netzanlagen unter eine vorübergehende öffentlich-private Stabilisierung zu stellen und zugleich Managementgebühren zurückzufordern.",
+    "options": [
+      {
+        "label": "Eine vorübergehende Stabilisierungsbehörde von Bund und Bundesstaaten einrichten, um Strom und Wasser während einer geordneten Übertragung am Laufen zu halten",
+        "benefits": "Garantiert ununterbrochene wesentliche Dienste und schützt die Gebührenzahler vor plötzlichen Preissprüngen.",
+        "risks": "Erfordert Kreditlinien des Bundes im Voraus und eine komplexe rechtliche Zwangsverwaltung."
+      },
+      {
+        "label": "Eine Notübernahme durch gesunde regionale Versorger vermitteln, abgesichert durch Kreditgarantien des Bundes für Infrastruktur",
+        "benefits": "Stellt die betriebliche Stabilität in privater Hand rasch und mit moderaten fiskalischen Kosten wieder her.",
+        "risks": "Kann zu moderaten Erhöhungen der Versorgungsgebühren für betroffene Haushalte führen."
+      },
+      {
+        "label": "Strenge Insolvenzverfahren durchsetzen und die Grenzen des Bundes für die Verschuldung aller privaten Infrastruktureigentümer verschärfen",
+        "benefits": "Deckt räuberische Schuldenaufladung bei kritischen Versorgern auf und schreckt davon ab.",
+        "risks": "Birgt die Gefahr von Versorgungsunterbrechungen, während die Gläubiger vor dem Insolvenzgericht streiten."
+      },
+      {
+        "label": "Die Lösung vollständig den Versorgungsaufsichtsbehörden der Bundesstaaten und den Insolvenzrichtern überlassen",
+        "benefits": "Respektiert die Zuständigkeit der Bundesstaaten und begrenzt die finanzielle Belastung des Bundes.",
+        "risks": "Eine langsamere regionale Koordinierung birgt die Gefahr rollierender Stromausfälle und öffentlicher Empörung."
+      }
+    ]
+  },
+  "sc-099-global-shipping-crisis": {
+    "background": "Gleichzeitige Störungen an maritimen Engpässen, Dürrebeschränkungen an Kanälen und Rückstaus der Containerflotte haben die weltweiten Seefrachtraten verdreifacht, Schiffe vor der Küste festgesetzt und Engpässe in den US-Häfen verschärft. Regionale Sicherheitsbedrohungen nahe wichtiger Seewege trafen mit niedrigen Wasserständen in Kanälen und überlasteten Hafenterminals zusammen. Anhaltende Engpässe im Seeverkehr treiben die alltäglichen Einzelhandelspreise in die Höhe, legen Montagelinien in Fabriken still und belasten internationale Lieferketten. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Regionale Sicherheitsbedrohungen nahe wichtiger Seewege trafen mit niedrigen Wasserständen in Kanälen und überlasteten Hafenterminals zusammen.",
+    "intelBriefing": "Verkehrsministerium und Marine berichten, dass die Versicherungsprämien für Handelsschiffe sprunghaft gestiegen sind und Reedereien auf deutlich längere Seerouten ausweichen.",
+    "intelUncertainty": "Die Hafenbehörden warnen, dass der Abbau bestehender Containerrückstaus Monate dauern wird, selbst wenn sich die Seewege normalisieren.",
+    "intelRecommendation": "Verkehrsministerium und Verteidigungsministerium raten, den Umschlag in den US-Häfen rund um die Uhr zu beschleunigen, verbunden mit Sicherheitsgeleiten verbündeter Marinen.",
+    "options": [
+      {
+        "label": "Eine Mission verbündeter Marinen zum Schutz von Handelsschiffen anführen und zugleich den Abbau von Rückstaus in US-Häfen und im Schienenverkehr rund um die Uhr finanzieren",
+        "benefits": "Öffnet Seewege wieder, senkt die Frachtraten und mildert den Inflationsdruck im Inland.",
+        "risks": "Erfordert einen anhaltenden Einsatz der Marine und Ausgaben des Bundes für die Logistik."
+      },
+      {
+        "label": "Beschränkungen für die inländische Küstenschifffahrt vorübergehend aussetzen und die staatliche Kriegsrisikoversicherung für die Schifffahrt ausweiten",
+        "benefits": "Setzt sofort inländische Frachtkapazitäten frei und senkt die Versicherungskosten der Reedereien.",
+        "risks": "Stößt auf Widerstand von heimischen Seefahrtsgewerkschaften und Schiffbauern."
+      },
+      {
+        "label": "Ausländischen Seereedereien, denen Wucherpreise gegenüber amerikanischen Exporteuren vorgeworfen werden, mit hohen Strafen drohen",
+        "benefits": "Kommt bei frustrierten Einzelhändlern und Landwirten politisch gut an.",
+        "risks": "Könnte Reedereien dazu veranlassen, US-Häfen noch stärker zu meiden."
+      },
+      {
+        "label": "Private Reedereien und Importeure Routen und Fahrpläne von selbst anpassen lassen",
+        "benefits": "Vermeidet Eingriffe des Bundes in die globale Preisbildung der Schifffahrt.",
+        "risks": "Verlängert Engpässe für Verbraucher und hält die Inflation hoch."
+      }
+    ]
+  },
+  "sc-100-cryptocurrency-financial-crisis": {
+    "background": "Der plötzliche Zusammenbruch einer großen globalen Börse für digitale Vermögenswerte und eines algorithmischen Stablecoins hat Hunderte Milliarden an Anlegervermögen vernichtet, Ersparnisse von Kleinanlegern ausgelöscht und ist auf regulierte Fintech-Kreditgeber übergesprungen. Undurchsichtige Reserven im Ausland, vermischte Kundengelder und ungedeckte Hebelwirkung brachen in einem 72-stündigen digitalen Bankansturm zusammen. Millionen Kleinanleger fordern Verantwortlichkeit, während die Aufsichtsbehörden darum kämpfen, die Ansteckung durch digitale Vermögenswerte von den traditionellen Banken fernzuhalten. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Undurchsichtige Reserven im Ausland, vermischte Kundengelder und ungedeckte Hebelwirkung brachen in einem 72-stündigen digitalen Bankansturm zusammen.",
+    "intelBriefing": "Die Börsenaufsicht SEC, die Terminmarktaufsicht CFTC und das Finanzministerium bestätigen, dass die zentralen Geschäftsbanken weiterhin abgeschirmt sind, obwohl mehrere Fintech-Zahlungsdienstleister unter akutem Liquiditätsdruck stehen.",
+    "intelUncertainty": "Ermittler verfolgen noch, ob sanktionierte ausländische Akteure die strauchelnde Börse ausgenutzt haben, bevor die Auszahlungen eingefroren wurden.",
+    "intelRecommendation": "Das Finanzministerium empfiehlt rasche Strafverfolgung wegen Betrugs, eine strikte Abschirmung versicherter Banken und überparteiliche gesetzliche Regeln für Reserven digitaler Vermögenswerte.",
+    "options": [
+      {
+        "label": "Regulierte Banken abschirmen, Betrug an der Börse energisch strafrechtlich verfolgen und klare überparteiliche Regeln für Reserven digitaler Vermögenswerte verabschieden",
+        "benefits": "Dämmt die Ansteckung ein, schützt Verbraucher und schafft dauerhafte Klarheit am Markt.",
+        "risks": "Zieht Kritik sowohl von strengen Skeptikern als auch von Lobbyisten der Kryptobranche auf sich."
+      },
+      {
+        "label": "Umfassende Notfallbeschränkungen verhängen, die Plattformen für digitale Vermögenswerte vom US-Bankensystem abschneiden",
+        "benefits": "Beseitigt das Risiko eines Übergreifens auf das traditionelle Finanzwesen sofort.",
+        "risks": "Drängt finanzielle Innovationen ins Ausland und verärgert Millionen Kleinanleger."
+      },
+      {
+        "label": "Einen internationalen Rahmen der G7 zur Aufsicht über digitale Vermögenswerte und eine Arbeitsgruppe zur Rückführung von Vermögenswerten koordinieren",
+        "benefits": "Schließt regulatorische Schlupflöcher im Ausland und hilft, gestohlene Kundengelder zurückzuholen.",
+        "risks": "Die grenzüberschreitende Durchsetzung kommt nur langsam voran, während die Opfer auf Entlastung warten."
+      },
+      {
+        "label": "Den Zusammenbruch als spekulatives Marktrisiko behandeln und neue Bundesgesetze ablehnen",
+        "benefits": "Vermeidet den Eindruck, die Steuerzahler seien für unregulierte Vermögenswerte verantwortlich.",
+        "risks": "Lässt regulatorische blinde Flecken für künftige Ansteckungen durch Fintech-Firmen offen."
+      }
+    ]
+  }
+}

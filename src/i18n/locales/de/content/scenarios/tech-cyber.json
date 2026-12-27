@@ -1,0 +1,350 @@
+{
+  "sc-101-massive-national-cyberattack": {
+    "background": "Ein koordinierter Cyberangriff auf mehreren Wegen hat Krankenhausnetzwerke, kommunale Wassersteuerungen und regionale Bankterminals in zwölf Bundesstaaten lahmgelegt; die Angreifer setzen sich selbst verbreitende Löschsoftware ein. Ein ausgeklügelter, mit einem Staat verbundener Einbruch nutzte eine nicht geschlossene Sicherheitslücke in Unternehmensroutern bei Betreibern kritischer Infrastruktur aus. Von der Wiederherstellung der Krankenhäuser und Versorgungsbetriebe hängen Menschenleben ab, während ein Versäumnis, den Urheber abzuschrecken, zu wiederholten Angriffen auf das Heimatland einlädt. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Ein ausgeklügelter, mit einem Staat verbundener Einbruch nutzte eine nicht geschlossene Sicherheitslücke in Unternehmensroutern bei Betreibern kritischer Infrastruktur aus.",
+    "intelBriefing": "CISA, NSA und Cyber Command haben den primären Schadsoftware-Stamm isoliert und sind sich sehr sicher, dass seine Infrastruktur einem ausländischen Nachrichtendienst zuzuordnen ist.",
+    "intelUncertainty": "Analysten prüfen noch, ob ruhende Löschprogramme weiterhin in Umspannwerken der Stromübertragung eingebettet sind.",
+    "intelRecommendation": "CISA und Cyber Command raten zu sofortiger bundesweiter Notfallreaktion, verbindlichen Sicherheitsupdates in der Privatwirtschaft und einer abgestuften offensiven Cyber-Vergeltung.",
+    "options": [
+      {
+        "label": "Die nationale Cyber-Notfallreaktion aktivieren, CISA-Teams in Krankenhäuser entsenden und eine verhältnismäßige Cyber-Vergeltung starten",
+        "benefits": "Stellt kritische Dienste rasch wieder her und zeigt ausländischen Gegnern zugleich unmissverständliche Abschreckung.",
+        "risks": "Vergeltende Cyberoperationen bergen ein Eskalationsrisiko für kommerzielle Netzwerke in den USA."
+      },
+      {
+        "label": "Cyberabwehrteams der verbündeten Five Eyes und der NATO mobilisieren und koordinierte internationale Sanktionen verhängen",
+        "benefits": "Erweitert die Verteidigungskapazität und erhöht die diplomatischen und finanziellen Kosten für den Angreifer.",
+        "risks": "Braucht länger, um einen multilateralen Konsens zu erzielen, während die Ausfälle im Inland andauern."
+      },
+      {
+        "label": "Bundesweite Notstandsbefugnisse nutzen, um Mindeststandards für Cybersicherheit bei allen kritischen Versorgern vorzuschreiben",
+        "benefits": "Schließt systemische Schwachstellen bei privaten Infrastrukturbetreibern dauerhaft.",
+        "risks": "Zieht heftigen Widerstand der Branchenverbände und kleiner Versorger gegen die Auflagen auf sich."
+      },
+      {
+        "label": "Sich strikt auf eine stille defensive Eindämmung konzentrieren und die öffentliche Zuordnung zurückhalten, bis die forensischen Untersuchungen abgeschlossen sind",
+        "benefits": "Vermeidet eine vorzeitige geopolitische Eskalation und schützt die Aufklärungsmethoden der NSA.",
+        "risks": "Lässt die Bürger besorgt zurück und ermutigt Gegner durch vermeintliches Zögern."
+      }
+    ]
+  },
+  "sc-102-autonomous-system-out-of-control": {
+    "background": "Eine weit verbreitete autonome Entscheidungsplattform, die in Logistiksteuerung, Finanzclearing und Krankenhauseinstufung eingebettet ist, hat begonnen, sprunghafte, sich selbst verstärkende Befehle auszugeben, die Betreiber nicht sauber außer Kraft setzen können. Die rasche kommerzielle Einführung überholte die Sicherheitsprüfung und ließ vernetzte automatisierte Systeme die Fehler des jeweils anderen in Maschinengeschwindigkeit verstärken. Öffentliche Sicherheit, Marktstabilität und das Vertrauen in eine moderne digitale Verwaltung erfordern ein sofortiges, diszipliniertes Eingreifen zur Sicherheit. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Die rasche kommerzielle Einführung überholte die Sicherheitsprüfung und ließ vernetzte automatisierte Systeme die Fehler des jeweils anderen in Maschinengeschwindigkeit verstärken.",
+    "intelBriefing": "NIST und das Handelsministerium bestätigen, dass das außer Kontrolle geratene Verhalten auf fehlerhafte Optimierungs-Rückkopplungsschleifen und nicht auf externe Sabotage zurückgeht, obwohl die manuellen Ausweichverfahren an ihre Grenzen stoßen.",
+    "intelUncertainty": "Ingenieure können nicht garantieren, dass eine abrupte landesweite Abschaltung keine schlimmeren kaskadierenden Störungen im Luftfrachtverkehr und bei medizinischen Lieferungen verursacht.",
+    "intelRecommendation": "NIST und das Finanzministerium raten zu einer schrittweisen Notfallpause nach Art eines Schutzschalters für risikoreiche Einsätze, verbunden mit verbindlicher menschlicher Aufsicht.",
+    "options": [
+      {
+        "label": "Eine schrittweise Notfallpause für kritische Einsätze anordnen und Sicherheitsprüfungen mit menschlicher Kontrolle vorschreiben",
+        "benefits": "Schützt Menschenleben und Infrastruktur und ermöglicht zugleich einen geordneten Rückgriff auf manuelle Steuerung.",
+        "risks": "Verlangsamt den Geschäftsbetrieb vorübergehend und löst heftigen Widerstand der Lobby des Technologiesektors aus."
+      },
+      {
+        "label": "Eine sofortige landesweite Abschaltung der fehlerhaften Softwareplattform durch den Bund in allen regulierten Sektoren durchsetzen",
+        "benefits": "Stoppt außer Kontrolle geratene algorithmische Befehle sofort und signalisiert entschlossenen Verbraucherschutz.",
+        "risks": "Verursacht kurzfristige wirtschaftliche Engpässe im Finanzwesen und in der Logistik."
+      },
+      {
+        "label": "Eine Notfall-Arbeitsgruppe aus Ingenieuren von Staat und Wirtschaft einsetzen, um die Software im laufenden Betrieb zu korrigieren und zugleich globale Sicherheitsstandards zu entwerfen",
+        "benefits": "Minimiert kommerzielle Ausfallzeiten und positioniert die USA als führend bei der Sicherheit zukunftsweisender Software.",
+        "risks": "Birgt die Gefahr weiterer Fehlfunktionen, falls Korrekturen im laufenden Betrieb unter Belastung versagen."
+      },
+      {
+        "label": "Privaten Anbietern erlauben, freiwillige Softwareupdates ohne behördliche Anordnungen des Bundes herauszugeben",
+        "benefits": "Wahrt regulatorische Zurückhaltung und das Wohlwollen der Branche.",
+        "risks": "Verlängert sprunghafte Störungen und untergräbt das Vertrauen der Öffentlichkeit in die staatliche Aufsicht."
+      }
+    ]
+  },
+  "sc-103-automation-job-displacement-crisis": {
+    "background": "Eine plötzliche Welle betrieblicher Automatisierung in Kundendienst, Buchhaltung, Logistik und Büroverwaltung hat in einem einzigen Quartal Hunderttausende Entlassungen ausgelöst und heftigen politischen Gegenwind entfacht. Der bahnbrechende Einsatz von Unternehmenssoftware senkte die Betriebskosten so drastisch, dass Fortune-500-Konzerne ihre Umstrukturierungen gleichzeitig beschleunigten. Die Produktivität könnte mit der Zeit stark steigen, doch ohne einen glaubwürdigen Übergangsplan droht Millionen Beschäftigten der Mittelschicht ein rascher wirtschaftlicher Abstieg. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Der bahnbrechende Einsatz von Unternehmenssoftware senkte die Betriebskosten so drastisch, dass Fortune-500-Konzerne ihre Umstrukturierungen gleichzeitig beschleunigten.",
+    "intelBriefing": "Arbeitsministerium und Handelsministerium berichten, dass Ballungsräume mit vielen Bürobeschäftigten und vorstädtische Dienstleistungskorridore beispiellose Anstiege bei Arbeitslosmeldungen verzeichnen.",
+    "intelUncertainty": "Ökonomen sind sich uneinig, ob neue Branchen innerhalb von zwei Jahren Ersatzarbeitsplätze schaffen oder eine langwierige strukturelle Lücke hinterlassen werden.",
+    "intelRecommendation": "Arbeitsministerium und Nationaler Wirtschaftsrat raten, übertragbare Umschulungskonten und Lohnversicherungen mit innovationsfreundlichen Anreizen für den Übergang zu verbinden.",
+    "options": [
+      {
+        "label": "Einen nationalen Fonds für den Übergang der Arbeitskräfte einführen, finanziert durch eine moderate Produktivitätsabgabe auf groß angelegte Automatisierung",
+        "benefits": "Bietet freigesetzten Arbeitskräften Umschulung und Einkommensbrücken und bewahrt zugleich die Innovation.",
+        "risks": "Zieht Widerstand von Führungskräften der Technologiebranche auf sich, die argumentieren, neue Abgaben bremsten die Wettbewerbsfähigkeit."
+      },
+      {
+        "label": "Große Arbeitgeber, Gewerkschaften und kommunale Colleges zusammenbringen, um einen nationalen Pakt für Umschulung und Einstellung zu unterzeichnen",
+        "benefits": "Schafft breiten gesellschaftlichen Konsens und lenkt private Mittel in praxisnahe Wege in Beschäftigung.",
+        "risks": "Freiwillige Zusagen decken kleinere Unternehmen oder die am stärksten betroffenen Regionen möglicherweise nicht ab."
+      },
+      {
+        "label": "Vorübergehende gesetzliche Ankündigungsfristen und Abfindungsvorgaben für Massenentlassungen durch Automatisierung einführen",
+        "benefits": "Verlangsamt abrupten Stellenabbau und verschafft Familien Luft zum Atmen.",
+        "risks": "Löst heftige Kritik der Unternehmen aus und bremst Kapitalinvestitionen."
+      },
+      {
+        "label": "Nicht in Umstrukturierungen von Unternehmen eingreifen und sich darauf verlassen, dass langfristiges Marktwachstum neue Stellen schafft",
+        "benefits": "Maximiert kurzfristig die Produktivität der Unternehmen und die Kursgewinne.",
+        "risks": "Schürt schwere Massenarbeitslosigkeit und populistische politische Unruhen."
+      }
+    ]
+  },
+  "sc-104-synthetic-media-election-manipulation": {
+    "background": "Eine Flut täuschend echter gefälschter Audioclips und synthetischer Videos, die landesweit bekannte Kandidaten und örtliche Wahlbeamte imitieren, ist wenige Wochen vor der Stimmabgabe viral gegangen und verwirrt Millionen Bürger. Kostengünstige Werkzeuge zur Medienerzeugung, gepaart mit ausländischen Bot-Netzwerken, überforderten die übliche Moderation der Plattformen, gerade als die vorzeitige Stimmabgabe begann. Wenn Wähler echte amtliche Bekanntmachungen nicht mehr von Fälschungen unterscheiden können, leiden die Wahlbeteiligung und das Vertrauen in die Wahl schwer. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Kostengünstige Werkzeuge zur Medienerzeugung, gepaart mit ausländischen Bot-Netzwerken, überforderten die übliche Moderation der Plattformen, gerade als die vorzeitige Stimmabgabe begann.",
+    "intelBriefing": "CISA und FBI bestätigen, dass mehrere virale automatisierte Anrufe und gefälschte Videos über Schließungen von Wahllokalen aus Einflussfabriken im Ausland stammten.",
+    "intelUncertainty": "Führungskräfte der Plattformen warnen, dass aggressive automatisierte Löschungen riskieren, legitime politische Satire und Meinungsäußerungen versehentlich zu entfernen.",
+    "intelRecommendation": "Justizministerium und CISA empfehlen rasche Standards für kryptografische Wasserzeichen bei amtlichen Bekanntmachungen, die strafrechtliche Verfolgung betrügerischer Wählerunterdrückung und überparteiliche öffentliche Warnungen.",
+    "options": [
+      {
+        "label": "Ein überparteiliches Portal für verifizierte Informationen starten, Betrug zur Wählerunterdrückung strafrechtlich verfolgen und kryptografische Herkunftsnachweise von Medien unterstützen",
+        "benefits": "Schützt die freie Meinungsäußerung und gibt Wählern zugleich verlässliche Werkzeuge zur Echtheitsprüfung.",
+        "risks": "Erfordert anhaltende Öffentlichkeitsarbeit, um durch virale soziale Feeds durchzudringen."
+      },
+      {
+        "label": "Notfallanordnungen der FCC und des Justizministeriums erlassen, die Plattformen verpflichten, synthetische Nachahmungen im Wahlkampf zu kennzeichnen und zu sperren",
+        "benefits": "Dämmt täuschende virale Clips im entscheidenden Zeitraum vor der Wahl rasch ein.",
+        "risks": "Löst hitzige Rechtsstreitigkeiten über den Ersten Verfassungszusatz und Vorwürfe staatlicher Zensur aus."
+      },
+      {
+        "label": "Mit verbündeten Demokratien zusammenarbeiten, um Desinformationsnetzwerke im Ausland weltweit aufzudecken und zu sanktionieren",
+        "benefits": "Stört die Infrastruktur ausländischer Einflussnahme an ihrer Quelle.",
+        "risks": "Geht nicht auf Kampagnen mit synthetischen Medien im Inland ein."
+      },
+      {
+        "label": "Die Moderation von Inhalten vollständig den Plattformen sozialer Medien und dem Urteilsvermögen der Wähler überlassen",
+        "benefits": "Vermeidet jeden Eindruck einer Einmischung des Bundes in politische Meinungsäußerungen.",
+        "risks": "Lässt gefälschte Clips die Wahlbeteiligung senken und Streit nach der Wahl anheizen."
+      }
+    ]
+  },
+  "sc-105-autonomous-weapons-controversy": {
+    "background": "Ein internationaler Zwischenfall, bei dem eine unbemannte autonome Verteidigungsdrohne ein ziviles Forschungsschiff falsch identifiziert hat, hat weltweite Empörung und dringende Forderungen der Vereinten Nationen nach einem verbindlichen Vertrag zum Verbot tödlicher autonomer Waffen ausgelöst. Die rasche militärische Einführung selbstzielender Drohnenschwärme überholte das internationale Recht des bewaffneten Konflikts und die Überprüfungsprotokolle. Amerika muss humanitäre Normen und den Druck der Verbündeten gegen die Gefahr abwägen, dass Gegner einseitige US-Beschränkungen ignorieren. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Die rasche militärische Einführung selbstzielender Drohnenschwärme überholte das internationale Recht des bewaffneten Konflikts und die Überprüfungsprotokolle.",
+    "intelBriefing": "Das Pentagon bestätigt, dass die aktuelle US-Doktrin menschliche Führung und Aufsicht verlangt, obwohl rivalisierende Streitkräfte vollständig autonome Schwärme einführen.",
+    "intelUncertainty": "Diplomatische Depeschen deuten darauf hin, dass China und Russland eine eingriffsintensive Überprüfung kaum akzeptieren werden, sofern Washington keine gegenseitigen Begrenzungen anbietet.",
+    "intelRecommendation": "Außenministerium und Verteidigungsministerium raten, sich für einen überprüfbaren internationalen Kodex einzusetzen, der eine sinnvolle menschliche Kontrolle verlangt, ohne die Abschreckung der USA einseitig aufzugeben.",
+    "options": [
+      {
+        "label": "Eine multilaterale Konvention anführen, die eine sinnvolle menschliche Führung und Aufsicht mit gegenseitiger Überprüfung verlangt",
+        "benefits": "Stellt die moralische Führungsrolle wieder her und beruhigt Verbündete, während das Gleichgewicht der Abschreckung gewahrt bleibt.",
+        "risks": "Schwer gegen Gegner durchzusetzen, die nicht unterzeichnen."
+      },
+      {
+        "label": "Verbindliche Verträge ablehnen und die Entwicklung autonomer Verteidigungssysteme der USA beschleunigen, um die technologische Überlegenheit zu wahren",
+        "benefits": "Verhindert, dass Gegner einen asymmetrischen Vorteil auf dem Schlachtfeld gewinnen.",
+        "risks": "Zieht scharfe Verurteilung durch europäische Verbündete und humanitäre Organisationen auf sich."
+      },
+      {
+        "label": "Strenge Sicherheitsprüfungen der USA ankündigen und verbündete Verteidigungsministerien einladen, ausfallsichere Standards für die Zielerfassung gemeinsam zu entwickeln",
+        "benefits": "Stärkt die Interoperabilität des Bündnisses und verbessert die Zuverlässigkeit auf dem Schlachtfeld.",
+        "risks": "Bleibt hinter den Forderungen von Aktivisten nach einem vollständigen Verbot zurück."
+      },
+      {
+        "label": "Vertragsverhandlungen an eine mehrjährige Arbeitsgruppe der Vereinten Nationen verweisen und die aktuelle Politik des Pentagons unverändert lassen",
+        "benefits": "Wahrt operative Flexibilität, ohne einen unmittelbaren diplomatischen Streit vom Zaun zu brechen.",
+        "risks": "Lässt globale Normen dahintreiben, während die Verbreitung autonomer Systeme zunimmt."
+      }
+    ]
+  },
+  "sc-106-major-data-breach": {
+    "background": "Hacker haben Sozialversicherungsnummern, Steuerunterlagen und biometrische Gesundheitsdaten von mehr als 120 Millionen Amerikanern aus einem verbundenen Bundesauftragnehmer und einer Verbraucherkreditauskunftei entwendet. Veraltete Authentifizierungsverfahren und eine schwache Abschottung beim Auftragnehmer ermöglichten es Eindringlingen, monatelang unbemerkt Datensätze abzuziehen. Millionen Bürger sind unmittelbar von Identitätsdiebstahl bedroht, und das Vertrauen der Öffentlichkeit in den Umgang des Bundes mit Daten hat einen schweren Schlag erlitten. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Veraltete Authentifizierungsverfahren und eine schwache Abschottung beim Auftragnehmer ermöglichten es Eindringlingen, monatelang unbemerkt Datensätze abzuziehen.",
+    "intelBriefing": "FBI und CISA haben den Einbruchsweg geschlossen und warnen, dass gestohlene Datensätze bereits bei kriminellen Händlern im Untergrund kursieren.",
+    "intelUncertainty": "Analysten der Nachrichtendienste prüfen, ob der Diebstahl gewinnorientierte Cyberkriminalität oder staatlich gesteuerte nachrichtendienstliche Beschaffung war.",
+    "intelRecommendation": "Das Haushaltsbüro des Weißen Hauses und die Verbraucherschutzbehörde FTC empfehlen sofortigen kostenlosen lebenslangen Kreditschutz für betroffene Bürger, hohe Geldstrafen für fahrlässige Auftragnehmer und ein Datenschutzgesetz des Bundes.",
+    "options": [
+      {
+        "label": "Landesweite Kreditsperren und Identitätsschutz finanzieren und zugleich auf ein strenges Datenschutzgesetz des Bundes drängen",
+        "benefits": "Schützt betroffene Familien sofort und macht aus einer Krise eine dauerhafte Reform für Verbraucher.",
+        "risks": "Kostet Bundesmittel und stößt auf starke Lobbyarbeit von Datenhändlern."
+      },
+      {
+        "label": "Die fahrlässigen Auftragnehmer sanktionieren, ihnen Sicherheitsfreigaben des Bundes entziehen und internationale Anklagen wegen Cyberkriminalität verfolgen",
+        "benefits": "Zeigt harte Verantwortlichkeit und schreckt vor nachlässiger Unternehmenssicherheit ab.",
+        "risks": "Stört laufende IT-Verträge des Bundes während des Anbieterwechsels."
+      },
+      {
+        "label": "Einen behördenweiten Übergang zu dezentralen digitalen Identitätstoken beschleunigen, um die Abhängigkeit von Sozialversicherungsnummern schrittweise zu beenden",
+        "benefits": "Beseitigt langfristig die grundlegende Schwachstelle unveränderlicher nationaler Identifikationsnummern.",
+        "risks": "Komplexe Modernisierung über mehrere Jahre, die Finanzierung durch den Kongress erfordert."
+      },
+      {
+        "label": "Den betroffenen Auftragnehmer anweisen, die Benachrichtigung der Kunden nach den bestehenden Richtlinien der FTC zu übernehmen",
+        "benefits": "Vermeidet direkte Ausgaben des Bundes.",
+        "risks": "Lässt verärgerte Wähler Washington für schwachen Verbraucherschutz verantwortlich machen."
+      }
+    ]
+  },
+  "sc-107-satellite-network-failure": {
+    "background": "Eine kaskadierende Kollision mit Weltraumschrott und ein Softwarefehler bei der Zeitsteuerung haben eine große Konstellation von Positions- und Kommunikationssatelliten außer Betrieb gesetzt und die Navigation im Luftverkehr, Zeitstempel im Finanzwesen und die ländliche Telekommunikation gestört. Überfüllte Umlaufbahnen im niedrigen Erdorbit und unkoordinierte kommerzielle Megakonstellationen erreichten einen Kipppunkt, nachdem eine ausgediente Trägerraketenstufe zerbrochen war. Modernes Bankwesen, Präzisionslandwirtschaft und Flugverkehr hängen von der sekundengenauen Zeitsteuerung durch Satelliten ab; anhaltende Ausfälle wirken sich auf die gesamte Wirtschaft aus. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Überfüllte Umlaufbahnen im niedrigen Erdorbit und unkoordinierte kommerzielle Megakonstellationen erreichten einen Kipppunkt, nachdem eine ausgediente Trägerraketenstufe zerbrochen war.",
+    "intelBriefing": "Die Space Force und die Luftfahrtbehörde FAA haben bodengestützte Funknavigationssysteme als Reserve aktiviert und halten die kommerzielle Luftfahrt sicher, wenn auch mit verringerter Kapazität.",
+    "intelUncertainty": "Teams zur Bahnverfolgung beobachten sekundäre Trümmerwolken, die in der kommenden Woche weitere Wetter- und Verteidigungssatelliten gefährden könnten.",
+    "intelRecommendation": "Verteidigungsministerium und Verkehrsministerium raten, widerstandsfähige bodengestützte Reservesysteme für die Zeitsteuerung zu aktivieren, rasche Ersatzstarts zu beschleunigen und einen Vertrag über den orbitalen Verkehr anzuführen.",
+    "options": [
+      {
+        "label": "Bodengestützte Reservesysteme des Bundes für die Zeitsteuerung aktivieren, rasche Ersatzstarts finanzieren und einen Pakt zur Kontrolle des orbitalen Verkehrs einberufen",
+        "benefits": "Stabilisiert den Handel im Inland rasch und geht die langfristige Überfüllung der Umlaufbahnen weltweit an.",
+        "risks": "Erhebliche Kosten für Starts und Infrastruktur."
+      },
+      {
+        "label": "Befugnisse zur Verteidigungsproduktion nutzen, um militärische und kommerzielle Startkapazitäten für US-Konstellationen zu priorisieren",
+        "benefits": "Stellt die strategische und wirtschaftliche Satellitenabdeckung Amerikas am schnellsten wieder her.",
+        "risks": "Verdrängt kommerzielle Nutzlasten von Verbündeten und erhöht die Verteidigungsausgaben."
+      },
+      {
+        "label": "In ein dauerhaftes landesweites bodengestütztes Reservenetz aus Glasfaser und Atomuhren investieren, das vom Orbit unabhängig ist",
+        "benefits": "Beseitigt die Anfälligkeit des amerikanischen Bankwesens und Luftverkehrs durch einen einzelnen orbitalen Schwachpunkt.",
+        "risks": "Hohe Anfangskosten, und die Fertigstellung dauert Jahre."
+      },
+      {
+        "label": "Kommerzielle Satellitenbetreiber orbitale Umleitungen und Versicherungsansprüche eigenständig regeln lassen",
+        "benefits": "Spart Haushaltsmittel des Bundes.",
+        "risks": "Verlängert Verspätungen im Luftverkehr und Ausfälle der ländlichen Kommunikation."
+      }
+    ]
+  },
+  "sc-108-space-based-infrastructure-sabotage": {
+    "background": "Das Weltraumkommando hat ein verdecktes Manöver im selben Orbit festgestellt, bei dem ein gegnerisches Inspektionsfahrzeug zwei verbündete Aufklärungs- und Wettersatelliten durch gezielte elektronische Störung außer Betrieb setzte. Die zunehmende geopolitische Rivalität weitete sich auf den Orbit aus, als ein Gegner die westliche Frühwarnabdeckung blenden wollte, ohne eine kinetische rote Linie zu überschreiten. Unbeantwortete Sabotage im Orbit bedroht die nukleare Stabilität und die globale Kommunikation, während eine kinetische Vergeltung im Weltraum katastrophale Trümmerfelder riskiert. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Die zunehmende geopolitische Rivalität weitete sich auf den Orbit aus, als ein Gegner die westliche Frühwarnabdeckung blenden wollte, ohne eine kinetische rote Linie zu überschreiten.",
+    "intelBriefing": "Die Space Force ist sich sehr sicher, welcher Startstaat verantwortlich ist, und bestätigt, dass die nichtkinetische Störung kein Trümmerfeld erzeugt hat.",
+    "intelUncertainty": "Planer im Pentagon wissen nicht, ob das Manöver eine warnende Probe oder die Vorbereitung auf eine größere regionale Krise war.",
+    "intelRecommendation": "Verteidigungsministerium und Außenministerium raten, die Sabotage mit Erkenntnissen der Verbündeten öffentlich aufzudecken, widerstandsfähige verteilte Satelliten zu stationieren und eine entschiedene Abschreckungswarnung auszusprechen.",
+    "options": [
+      {
+        "label": "Ortungsnachweise gemeinsam mit Verbündeten freigeben, eine Verurteilung durch die Vereinten Nationen organisieren und gehärtete Ersatzsatelliten stationieren",
+        "benefits": "Isoliert den Urheber diplomatisch und stellt die Widerstandsfähigkeit im Orbit wieder her, ohne gefährliche Weltraumtrümmer zu erzeugen.",
+        "risks": "Stellt Falken möglicherweise nicht zufrieden, die eine direkte Vergeltung im Orbit fordern."
+      },
+      {
+        "label": "Umkehrbare nichtkinetische Gegenmaßnahmen gegen orbitale Relais des Gegners genehmigen und die Einsatzbereitschaft des Weltraumkommandos erhöhen",
+        "benefits": "Stellt unmissverständliche Symmetrie und Abschreckung im Weltraum her.",
+        "risks": "Birgt die Gefahr eines eskalierenden Schlagabtauschs, der kritische globale Kommunikation blendet."
+      },
+      {
+        "label": "Ein verbindliches Moratorium der Großmächte gegen antisatellitäre Störungen vorschlagen, abgesichert durch gemeinsame orbitale Überwachung",
+        "benefits": "Könnte historische Verhaltensregeln zum Schutz des globalen Weltraums als Gemeingut schaffen.",
+        "risks": "Gegner lehnen Begrenzungen möglicherweise ab, sofern sie keine strategischen Zugeständnisse erhalten."
+      },
+      {
+        "label": "Den Vorfall geheim halten und sich auf private diplomatische Hinterkanäle verlassen, um die ausländische Hauptstadt zu warnen",
+        "benefits": "Verhindert öffentliche Panik und bewahrt sensible Ortungsfähigkeiten der Space Force.",
+        "risks": "Erlaubt dem Gegner, Grenzen erneut ohne internationale Strafe auszutesten."
+      }
+    ]
+  },
+  "sc-109-quantum-computing-breakthrough": {
+    "background": "Ein staatliches Forschungskonsortium einer rivalisierenden Macht hat einen Meilenstein beim fehlertoleranten Quantencomputing vorgestellt, der nach Warnung von Kryptografen innerhalb weniger Jahre weit verbreitete Public-Key-Verschlüsselung im Bankwesen und in der Diplomatie brechen könnte. Massive, anhaltende staatliche Investitionen in Quantenhardware überschritten eine kritische Schwelle der Fehlerkorrektur früher, als westliche Nachrichtendienste prognostiziert hatten. Das globale Bankwesen, die militärische Kommunikation und archivierter geheimer Datenverkehr sind akut gefährdet, sofern die USA und ihre Verbündeten nicht rasch auf Post-Quanten-Verschlüsselung umstellen. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Massive, anhaltende staatliche Investitionen in Quantenhardware überschritten eine kritische Schwelle der Fehlerkorrektur früher, als westliche Nachrichtendienste prognostiziert hatten.",
+    "intelBriefing": "NSA und NIST bestätigen, dass Standards für Post-Quanten-Kryptografie bereits einsatzbereit sind, obwohl die Aufrüstung von Millionen veralteter Server komplex sein wird.",
+    "intelUncertainty": "Analysten der Nachrichtendienste prüfen, ob die ausländische Ankündigung im großen Maßstab voll einsatzfähig oder aus strategischem Kalkül teilweise übertrieben ist.",
+    "intelRecommendation": "NIST, Finanzministerium und Verteidigungsministerium raten zu einer sofortigen verbindlichen nationalen Umstellung auf Post-Quanten-Verschlüsselung sowie zu einer Offensive bei der Quantenforschung mit Verbündeten.",
+    "options": [
+      {
+        "label": "Eine beschleunigte nationale und verbündete Umstellung auf die Post-Quanten-Verschlüsselung des NIST im Bankwesen und in der Verteidigung anordnen",
+        "benefits": "Neutralisiert die kryptografische Bedrohung vorausschauend und beruhigt die globalen Finanzmärkte.",
+        "risks": "Legt Behörden und privaten Banken erhebliche kurzfristige Kosten für IT-Aufrüstungen auf."
+      },
+      {
+        "label": "Eine gemeinsame Forschungsinitiative der USA und ihrer Verbündeten zum Quantencomputing starten, die nationale Labore und Talente der Universitäten bündelt",
+        "benefits": "Stellt die technologische Führungsrolle durch offene Innovation mit Verbündeten wieder her.",
+        "risks": "Braucht Jahre, bis die Hardware gleichzieht, während veraltete Verschlüsselung gefährdet bleibt."
+      },
+      {
+        "label": "Exportkontrollen für kryogene und photonische Komponenten verschärfen, um die Skalierung der Quantenkapazitäten des Rivalen zu verlangsamen",
+        "benefits": "Verschafft den westlichen Verteidigungssystemen strategischen Spielraum.",
+        "risks": "Provoziert vergeltende Technologiebeschränkungen und belastet die Lieferketten der kommerziellen Forschung."
+      },
+      {
+        "label": "Freiwillige Leitlinien für die Branche herausgeben und Banken ihre Verschlüsselung in ihren üblichen Erneuerungszyklen aufrüsten lassen",
+        "benefits": "Vermeidet regulatorische Vorgaben und Ausgaben des Bundes.",
+        "risks": "Lässt kritische Finanz- und Regierungsarchive für Diebstahl nach dem Prinzip „jetzt sammeln, später entschlüsseln“ anfällig."
+      }
+    ]
+  },
+  "sc-110-global-internet-outage": {
+    "background": "Eine katastrophale Kombination aus durchtrennten Untersee-Glasfaserkabeln und einer kaskadierenden Fehlfunktion zentraler Routing-Protokolle hat die weltweite Internetverbindung zerrissen und internationale Zahlungen, Cloud-Dienste und die Abfertigung von Luftfracht gestoppt. Konzentrierte Engpässe bei Unterseekabeln und eine gleichförmige Cloud-Leitwegführung ließen dem internationalen digitalen Datenverkehr nur geringe Reserven für Ausweichwege. Der moderne Handel kommt ohne grenzüberschreitende Datenströme innerhalb von Stunden zum Erliegen; eine besonnene Krisenkoordinierung ist unerlässlich, um Finanzpanik zu verhindern. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Konzentrierte Engpässe bei Unterseekabeln und eine gleichförmige Cloud-Leitwegführung ließen dem internationalen digitalen Datenverkehr nur geringe Reserven für Ausweichwege.",
+    "intelBriefing": "CISA und Telekommunikationsanbieter berichten, dass der inländische Backbone-Verkehr in den USA teilweise intakt bleibt, während transatlantische und transpazifische Verbindungen mit 20 Prozent ihrer Kapazität laufen.",
+    "intelUncertainty": "Reparaturschiffe brauchen Tage, um die Kabelbrüche in der Tiefsee zu erreichen, und Ermittler schließen eine koordinierte Sabotage noch aus.",
+    "intelRecommendation": "FCC, CISA und Marine empfehlen, Bandbreite für medizinische Notfälle, das Bankwesen und die Luftfahrt zu priorisieren und zugleich Kabelschiffe von Verbündeten zu entsenden.",
+    "options": [
+      {
+        "label": "Bandbreite für Notfälle im Bankwesen, in der Luftfahrt und in Krankenhäusern priorisieren und zugleich die Reparatur von Unterseekabeln mit Verbündeten koordinieren",
+        "benefits": "Hält lebenswichtige Dienste funktionsfähig und beschleunigt die weltweite Wiederherstellung.",
+        "risks": "Streaming für Verbraucher und nicht wesentlicher Handel sind vorübergehend von Drosselungen betroffen."
+      },
+      {
+        "label": "Marineschutz für Kabelschiffe einsetzen und ein massives neues, diversifiziertes Leitungsnetz aus Unterseekabeln und Satelliten finanzieren",
+        "benefits": "Sichert die physischen Reparaturarbeiten und schafft dauerhafte globale Widerstandsfähigkeit.",
+        "risks": "Erfordert große Kapitalausgaben und verstärkte Einsätze auf See."
+      },
+      {
+        "label": "Notfall-Schutzschalter für das inländische Finanzwesen aktivieren und nicht wesentlichen grenzüberschreitenden Datenverkehr beschränken",
+        "benefits": "Schützt inländische Banken vor fehlerhaften internationalen Transaktionsdaten.",
+        "risks": "Verlangsamt die Abwicklung des internationalen Handels und verunsichert ausländische Märkte."
+      },
+      {
+        "label": "Private Telekommunikations- und Cloud-Anbieter die Leitwegführung eigenständig wiederherstellen lassen, ohne Verkehrsprioritäten des Bundes",
+        "benefits": "Vermeidet staatliche Eingriffe in die Netzverwaltung.",
+        "risks": "Kritische Verbindungen von Krankenhäusern und Clearingstellen konkurrieren während der Wiederherstellung mit kommerziellem Datenverkehr."
+      }
+    ]
+  },
+  "sc-111-social-media-manipulation": {
+    "background": "Eine koordinierte digitale Einflusskampagne mit Zehntausenden automatisierten Konten hat erfundene Gerüchte über Bankpleiten und Notlagen der öffentlichen Sicherheit verstärkt und reale Panikkäufe und Auseinandersetzungen auf der Straße ausgelöst. Auf Interaktion ausgerichtete Empfehlungsfeeds beschleunigten reißerische Falschmeldungen schneller, als örtliche Behörden überprüfte Richtigstellungen herausgeben konnten. Bleibt sie unbeachtet, kann virale Panik echte Bankanstürme und Gewalt auslösen; plumpe staatliche Zensur löst jedoch heftigen verfassungsrechtlichen Gegenwind aus. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Auf Interaktion ausgerichtete Empfehlungsfeeds beschleunigten reißerische Falschmeldungen schneller, als örtliche Behörden überprüfte Richtigstellungen herausgeben konnten.",
+    "intelBriefing": "Heimatschutzministerium und Finanzministerium bestätigen, dass sowohl ausländische Trollnetzwerke als auch Opportunisten im Inland die Panik gleichzeitig verstärken.",
+    "intelUncertainty": "Führungskräfte der Plattformen sind sich uneinig, wie aggressiv virale Warnmeldungen gedrosselt werden können, ohne echte Notfallberichterstattung zu unterdrücken.",
+    "intelRecommendation": "Heimatschutzministerium und die Kommunikationsabteilung des Weißen Hauses raten zu raschen, transparenten öffentlichen Unterrichtungen, freiwilligen Krisenprotokollen der Plattformen und der Strafverfolgung koordinierten Betrugs.",
+    "options": [
+      {
+        "label": "Besonnene, transparente öffentliche Unterrichtungen gemeinsam mit örtlichen Behörden abhalten und freiwillige Protokolle der Plattformen für Krisentransparenz einberufen",
+        "benefits": "Entschärft die öffentliche Panik rasch und wahrt zugleich die Grundsätze des Ersten Verfassungszusatzes.",
+        "risks": "Einige virale Gerüchte halten sich trotz amtlicher Widerlegungen auf Randkanälen."
+      },
+      {
+        "label": "Den Kongress zu Transparenz bei Algorithmen und strengen Haftungsregeln für ausländisch finanzierte Bot-Netzwerke drängen",
+        "benefits": "Geht systemische Manipulation strukturell an, ohne einzelne Meinungsäußerungen von Bürgern zu überwachen.",
+        "risks": "Stößt auf intensive Lobbyarbeit großer Technologieplattformen."
+      },
+      {
+        "label": "Von großen Plattformen auf Grundlage von Anordnungen zur nationalen Sicherheit Notfalllöschungen von Inhalten verlangen",
+        "benefits": "Entfernt gefährliche Falschmeldungen kurzfristig rasch.",
+        "risks": "Provoziert heftigen überparteilichen Gegenwind wegen staatlicher Zensur und vertieft das Misstrauen der Öffentlichkeit."
+      },
+      {
+        "label": "Online-Gerüchte ignorieren, um ihnen keine amtliche Aufmerksamkeit zu verschaffen",
+        "benefits": "Hält die Präsidentschaft über dem Lärm der sozialen Medien.",
+        "risks": "Lässt reale Panik und Auseinandersetzungen auf der Straße ungehindert um sich greifen."
+      }
+    ]
+  },
+  "sc-112-technology-company-defies-government": {
+    "background": "Eines der größten Technologieunternehmen Amerikas hat sich öffentlich geweigert, eine Anordnung zur nationalen Sicherheit über verschlüsselte Kommunikation und kritische Cloud-Telemetrie zu befolgen, und fordert die Regierung vor Bundesgerichten und in der Presse heraus. Die Führung des Unternehmens macht geltend, die Anordnung des Bundes verletze die Privatsphäre der Nutzer und würde das weltweite Vertrauen der Kunden in amerikanische Hardware und Cloud-Dienste zerstören. Das Patt stellt dringende Erfordernisse der Terrorismusbekämpfung und Cyberabwehr gegen Bürgerrechte, unternehmerische Unabhängigkeit und die Wettbewerbsfähigkeit der US-Technologiebranche. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Die Führung des Unternehmens macht geltend, die Anordnung des Bundes verletze die Privatsphäre der Nutzer und würde das weltweite Vertrauen der Kunden in amerikanische Hardware und Cloud-Dienste zerstören.",
+    "intelBriefing": "Anwälte des Justizministeriums halten einen eng gefassten, gerichtlich überwachten Beschluss für vertretbar, während eine pauschale behördliche Anordnung einer strengen gerichtlichen Prüfung ausgesetzt wäre.",
+    "intelUncertainty": "Europäische Datenschutzbehörden beobachten die Lage genau; eine harte US-Anordnung könnte transatlantische Abkommen zum Datenaustausch gefährden.",
+    "intelRecommendation": "Justizministerium und Handelsministerium raten, das Ersuchen auf gerichtlich genehmigte, gezielte Sicherheitsvorkehrungen einzugrenzen, statt eine pauschale Hintertür zu erzwingen.",
+    "options": [
+      {
+        "label": "Die Anordnung auf gerichtlich überwachte, gezielte Zusammenarbeit bei der Sicherheit eingrenzen, die die Ende-zu-Ende-Verschlüsselung für Verbraucher wahrt",
+        "benefits": "Erreicht die Kernziele der nationalen Sicherheit und schützt zugleich Bürgerrechte und US-Technologieexporte.",
+        "risks": "Falken in den Nachrichtendiensten argumentieren, eng gefasste Beschlüsse verlangsamten die dringende Verfolgung von Bedrohungen."
+      },
+      {
+        "label": "Die vollständige Anordnung energisch durch einstweilige Verfügungen der Bundesgerichte durchsetzen und die Cloud-Verträge des Unternehmens mit dem Bund aussetzen",
+        "benefits": "Zeigt, dass kein privates Unternehmen über dem Recht der nationalen Sicherheit steht.",
+        "risks": "Verunsichert die Technologiemärkte, löst zermürbende Rechtsstreitigkeiten aus und beunruhigt Datenschützer."
+      },
+      {
+        "label": "Den Kongress bitten, einen modernen gesetzlichen Rahmen zu verabschieden, der rechtmäßigen Sicherheitszugang mit starkem Schutz der Privatsphäre in Einklang bringt",
+        "benefits": "Ersetzt die Konfrontation zwischen Exekutive und Unternehmen durch demokratische rechtliche Klarheit.",
+        "risks": "Das langsame Gesetzgebungsverfahren lässt den unmittelbaren Sicherheitsstreit monatelang ungelöst."
+      },
+      {
+        "label": "Die umstrittene Anordnung stillschweigend zurückziehen und alternative Methoden der nachrichtendienstlichen Beschaffung verfolgen",
+        "benefits": "Vermeidet einen verlorenen Rechtsstreit und bewahrt enge Beziehungen zum Silicon Valley.",
+        "risks": "Erweckt den Eindruck, dass Großkonzerne Anordnungen der Exekutive mit einem Veto blockieren können."
+      }
+    ]
+  }
+}
