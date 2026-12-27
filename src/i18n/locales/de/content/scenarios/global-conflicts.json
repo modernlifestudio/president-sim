@@ -1,1 +1,495 @@
-{}
+{
+  "sc-028-north-korea-attacks-south-korea": {
+    "background": "Nordkoreanische Artillerie- und Raketenbatterien haben über die demilitarisierte Zone hinweg das Feuer eröffnet, während Kommandoeinheiten südkoreanische Küstenstützpunkte angreifen, was 28.000 US-Soldaten in unmittelbare Gefahr bringt. Innerer Druck auf das Regime in Pjöngjang und eine Fehleinschätzung des diplomatischen Spielraums der USA lösten einen plötzlichen bewaffneten Schlag gegen den Süden aus. Die Bevölkerung des Großraums Seoul, die ostasiatische Halbleiter- und Automobilfertigung und der gegenseitige Verteidigungspakt zwischen den USA und Südkorea stehen auf dem Spiel. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Innerer Druck auf das Regime in Pjöngjang und eine Fehleinschätzung des diplomatischen Spielraums der USA lösten einen plötzlichen bewaffneten Schlag gegen den Süden aus.",
+    "intelBriefing": "Das gemeinsame Radar der USA und Südkoreas erfasste schwere Raketensalven und die Mobilmachung mechanisierter Divisionen nördlich von Kaesong.",
+    "intelUncertainty": "Die Nachrichtendienste können nicht bestätigen, ob Pjöngjang einen begrenzten Strafbeschuss oder einen umfassenden Vorstoß auf Seoul plant.",
+    "intelRecommendation": "Das Indopazifik-Kommando drängt auf die sofortige Aktivierung gemeinsamer Verteidigungspläne und auf eine dringende direkte Kontaktaufnahme mit Peking, um die Eskalation einzudämmen.",
+    "options": [
+      {
+        "label": "Die volle gemeinsame Artilleriebekämpfung und Luftüberlegenheit der USA und Südkoreas aktivieren",
+        "benefits": "Erfüllt das Bündnis aus dem Vertrag, schwächt Pjöngjangs Offensive und beruhigt Tokio und Seoul.",
+        "risks": "Birgt schwere amerikanische und koreanische Verluste und das Risiko nuklearer Vergeltung durch Pjöngjang."
+      },
+      {
+        "label": "Die gemeinsame Luftverteidigung koordinieren und zugleich von Peking die Vermittlung eines sofortigen Waffenstillstands verlangen",
+        "benefits": "Schützt Südkorea und setzt China zugleich unter Druck, seinen Nachbarn zurückzuhalten, bevor ein umfassender Krieg ausbricht.",
+        "risks": "Peking könnte im Gegenzug für ein diplomatisches Eingreifen hohe Zugeständnisse der USA verlangen."
+      },
+      {
+        "label": "Begrenzte Präzisionsschläge auf Abschussbatterien genehmigen, verbunden mit einem Ultimatum zur Feuereinstellung",
+        "benefits": "Zeigt abgestufte Entschlossenheit, ohne sich auf einen sofortigen Bodenvormarsch nach Norden festzulegen.",
+        "risks": "Pjöngjang könnte abgestufte Schläge als Beginn eines Krieges zum Regimewechsel missdeuten."
+      },
+      {
+        "label": "US-Zivilisten evakuieren und die US-Streitkräfte in Verteidigungsstellungen halten, während Gespräche bei den Vereinten Nationen angestrebt werden",
+        "benefits": "Begrenzt anfängliche amerikanische Verluste und prüft zugleich, ob der Beschuss von selbst endet.",
+        "risks": "Löst in Seoul und Tokio heftige Besorgnis über die amerikanische Vertragstreue aus."
+      }
+    ]
+  },
+  "sc-029-north-korean-nuclear-escalation": {
+    "background": "Pjöngjang hat einen unterirdischen thermonuklearen Test durchgeführt und eine feststoffbetriebene Interkontinentalrakete über japanischen Luftraum gestartet; es droht mit weiteren Tests, falls die Sanktionen nicht aufgehoben werden. Rasche Fortschritte beim Raketenantrieb und eine ins Stocken geratene Diplomatie ermutigten Nordkorea, eine überlebensfähige interkontinentale Schlagfähigkeit vorzuführen. Tokio und Seoul erwägen, eigene Atomwaffenarsenale aufzubauen, sofern Washington nicht beweist, dass seine erweiterte Abschreckung lückenlos ist. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Rasche Fortschritte beim Raketenantrieb und eine ins Stocken geratene Diplomatie ermutigten Nordkorea, eine überlebensfähige interkontinentale Schlagfähigkeit vorzuführen.",
+    "intelBriefing": "Seismische Stationen zeichneten eine Detonation hoher Sprengkraft auf, und Telemetriedaten bestätigten eine steile Flugbahn, die das US-amerikanische Festland erreichen kann.",
+    "intelUncertainty": "Analysten sind weiterhin uneins, ob Pjöngjang eine zuverlässige Abschirmung der Sprengköpfe beim Wiedereintritt in die Atmosphäre beherrscht.",
+    "intelRecommendation": "Das Verteidigungsministerium empfiehlt, strategische Abschreckungsmittel auf die Halbinsel zu verlegen und zugleich die dreiseitige Integration der Raketenabwehr zu vertiefen.",
+    "options": [
+      {
+        "label": "Nuklearfähige Bomber entsenden und die Raketenabwehrschirme der USA, Japans und Südkoreas ausbauen",
+        "benefits": "Beruhigt Seoul und Tokio hinsichtlich des Aufbaus eigener Bomben und signalisiert feste Abschreckung.",
+        "risks": "Provoziert scharfe diplomatische Proteste aus Peking und Moskau und erhöht die regionalen Spannungen."
+      },
+      {
+        "label": "Direkte hochrangige Gespräche zur Risikominderung im Austausch für ein überprüfbares Einfrieren der Tests anbieten",
+        "benefits": "Schafft einen Kanal, um das Wachstum des Arsenals zu begrenzen, und senkt die unmittelbare Panik in der Region.",
+        "risks": "Kritiker argumentieren, direkte Gespräche belohnten nukleare Konfrontation am Abgrund mit präsidialem Prestige."
+      },
+      {
+        "label": "Kontrollen zur See und Sekundärsanktionen gegen Pjöngjangs Krypto- und Schifffahrtsnetzwerke durchsetzen",
+        "benefits": "Entzieht den Raketenprogrammen Devisen, ohne militärisch zu eskalieren.",
+        "risks": "Erfordert eine harte Durchsetzung gegen chinesische und russische Tarnfirmen."
+      },
+      {
+        "label": "Die Mittel für Raketenabwehrsysteme zum Schutz des US-amerikanischen Heimatgebiets beschleunigen und die bestehende Haltung beibehalten",
+        "benefits": "Konzentriert die Mittel darauf, amerikanische Städte unmittelbar zu schützen.",
+        "risks": "Trägt wenig dazu bei, die Debatten über nukleare Weiterverbreitung in Südkorea und Japan zu beruhigen."
+      }
+    ]
+  },
+  "sc-030-north-korean-leadership-collapse": {
+    "background": "Nach der plötzlichen Handlungsunfähigkeit des obersten Führers Nordkoreas sind rivalisierende Armeekorps vor Pjöngjang aneinandergeraten, was dringende Sorgen um ungesicherte Atomsprengköpfe und Massenflucht auslöst. Das Fehlen eines festgelegten Nachfolgewegs ließ die Loyalität unter den führenden Eliten von Partei und Militär zerbrechen. China und Südkorea könnten gleichzeitig in nordkoreanisches Gebiet vorstoßen, sofern Washington keinen abgestimmten Rahmen zur Stabilisierung ohne Zusammenstöße koordiniert. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Das Fehlen eines festgelegten Nachfolgewegs ließ die Loyalität unter den führenden Eliten von Partei und Militär zerbrechen.",
+    "intelBriefing": "Grenzsensoren zeigen, dass sich chinesische Panzerbrigaden entlang des Yalu bereitstellen, während die nordkoreanischen Staatsmedien verstummt sind.",
+    "intelUncertainty": "Die Nachrichtendienste können nicht bestätigen, wer derzeit über die Autorisierungscodes für Pjöngjangs mobile Raketenbrigaden verfügt.",
+    "intelRecommendation": "Außen- und Verteidigungsministerium drängen auf eine sofortige Vierparteien-Hotline mit Seoul, Tokio und Peking, um versehentliche Zusammenstöße zu verhindern und zugleich die Nuklearstandorte zu sichern.",
+    "options": [
+      {
+        "label": "Einen dringenden Pakt zur Konfliktvermeidung zwischen den USA, Südkorea und China einberufen, um die Atomwaffen gemeinsam zu sichern",
+        "benefits": "Verhindert einen versehentlichen Zusammenstoß zwischen den USA und China auf der Halbinsel und räumt der Sicherheit der Sprengköpfe Vorrang ein.",
+        "risks": "Erfordert einen heiklen Austausch von Geheimdienstinformationen und Kompromisse über die künftige politische Landkarte Koreas."
+      },
+      {
+        "label": "Südkoreanische Spezialkräfte dabei unterstützen, zuerst die Grenzzugänge und Nuklearstandorte zu sichern",
+        "benefits": "Stärkt Seouls Position für eine friedliche Wiedervereinigung unter demokratischer Führung.",
+        "risks": "Birgt das Risiko einer direkten militärischen Konfrontation mit chinesischen Streitkräften, die aus dem Norden vorrücken."
+      },
+      {
+        "label": "Eine massive internationale humanitäre Luftbrücke und einen Hilfskorridor an der Grenze einrichten",
+        "benefits": "Verhindert weitverbreitete Hungersnot und Flüchtlingschaos in Nordostasien.",
+        "risks": "Lässt die militärische Kontrolle über Waffenlager in den ersten Wochen ungeklärt."
+      },
+      {
+        "label": "Die US-Streitkräfte südlich der demilitarisierten Zone halten und die Entwicklungen über verbündete Nachrichtendienste beobachten",
+        "benefits": "Hält amerikanische Soldaten aus einem unberechenbaren inneren Konflikt heraus.",
+        "risks": "Erlaubt Peking, das politische Ergebnis auf der koreanischen Halbinsel zu diktieren."
+      }
+    ]
+  },
+  "sc-031-india-pakistan-war": {
+    "background": "Ein Terroranschlag über die Grenze und Vergeltungsluftangriffe sind entlang der Kontrolllinie zwischen den Atommächten Indien und Pakistan zu Panzergefechten und Luftkämpfen eskaliert. Eskalierende nationalistische Politik und unterbrochene bilaterale Krisen-Hotlines beseitigten nach einem Grenzvorfall mit hohen Opferzahlen die herkömmlichen Auswege. Ein umfassender Krieg zwischen zwei Atommächten könnte katastrophale Menschenverluste verursachen, weltweite Pharma- und IT-Dienstleistungen unterbrechen und China in den Konflikt hineinziehen. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Eskalierende nationalistische Politik und unterbrochene bilaterale Krisen-Hotlines beseitigten nach einem Grenzvorfall mit hohen Opferzahlen die herkömmlichen Auswege.",
+    "intelBriefing": "Beide Luftwaffen haben tiefe Schläge jenseits der Grenze geführt, und taktische Raketenbatterien haben ihre Garnisonen verlassen und sich verteilt.",
+    "intelUncertainty": "Analysten können nicht feststellen, wie nah das militärische Kommando Islamabads daran ist, seine taktische nukleare Schwelle zu senken.",
+    "intelRecommendation": "Das Außenministerium drängt auf eine rund um die Uhr laufende präsidiale Pendeldiplomatie gemeinsam mit Vermittlern aus London und den Golfstaaten, um einen sofortigen Waffenstillstand zu erreichen.",
+    "options": [
+      {
+        "label": "Eine Notfall-Pendeldiplomatie mit Partnern am Golf und im Vereinigten Königreich anführen, um einen überprüften Waffenstillstand zu vermitteln",
+        "benefits": "Nutzt die diplomatische Glaubwürdigkeit Amerikas bei beiden Hauptstädten, um eine nukleare Katastrophe abzuwenden.",
+        "risks": "Geraten die Gespräche ins Stocken, könnten beide Seiten Washington vorwerfen, sich ihrem Rivalen zuzuneigen."
+      },
+      {
+        "label": "Indien diplomatisch unterstützen und Satellitenaufklärung teilen, während Islamabad unter Druck gesetzt wird",
+        "benefits": "Vertieft die strategische Partnerschaft mit Neu-Delhi als wichtiges Gegengewicht im Indopazifik.",
+        "risks": "Treibt Pakistan näher an Peking und erhöht die nukleare Verzweiflung in Islamabad."
+      },
+      {
+        "label": "Rüstungslieferungen an beide Seiten einfrieren und mit Handelssanktionen drohen, bis die Kämpfe enden",
+        "benefits": "Übt symmetrischen finanziellen Druck aus, um eine rasche Deeskalation zu erzwingen.",
+        "risks": "Beschädigt die langfristige verteidigungspolitische Zusammenarbeit zwischen den USA und Indien und verärgert beide Regierungen."
+      },
+      {
+        "label": "Über den UN-Sicherheitsrat zur Zurückhaltung mahnen und US-Bürger in der Region schützen",
+        "benefits": "Vermeidet eine Verwicklung in eine erbitterte bilaterale Rivalität.",
+        "risks": "Lässt einen nuklearen Brennpunkt ohne starke präsidiale Vermittlung zurück."
+      }
+    ]
+  },
+  "sc-032-india-china-border-war": {
+    "background": "In umstrittenen Tälern des Himalaya sind zwischen Indien und China Artilleriegefechte in großer Höhe und Panzerscharmützel ausgebrochen, bei denen auf beiden Seiten Hunderte Soldaten getötet wurden. Konkurrierende Infrastrukturprojekte an der Grenze und ungeklärte Patrouillenzonen verwandelten eine örtlich begrenzte Konfrontation in koordinierte Kämpfe auf Brigadeebene. Ein Krieg zwischen den beiden bevölkerungsreichsten Nationen der Welt bedroht die weltweite Diversifizierung der Fertigung, die Stabilität Asiens und die strategische Abstimmung der Quad. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Konkurrierende Infrastrukturprojekte an der Grenze und ungeklärte Patrouillenzonen verwandelten eine örtlich begrenzte Konfrontation in koordinierte Kämpfe auf Brigadeebene.",
+    "intelBriefing": "Chinesische Gebirgsdivisionen und indische Luftwaffengeschwader verstärken Ladakh und Arunachal Pradesh rasch.",
+    "intelUncertainty": "Die Nachrichtendienste sind uneins, ob Peking ein begrenztes territoriales Zugeständnis anstrebt oder Neu-Delhis wachsende Annäherung an Washington zerschlagen will.",
+    "intelRecommendation": "Das Verteidigungsministerium empfiehlt, Indien rasch Aufklärung, Logistik für kaltes Wetter und diplomatische Rückendeckung anzubieten, ohne US-Truppen zu entsenden.",
+    "options": [
+      {
+        "label": "Indien Satellitenaufklärung in Echtzeit und dringend benötigte Verteidigungsgüter bereitstellen",
+        "benefits": "Festigt eine generationenübergreifende Partnerschaft zwischen den USA und Indien und erhöht die Kosten chinesischer Expansion.",
+        "risks": "Verschärft die Feindseligkeit zwischen den USA und China und lädt zu wirtschaftlicher Vergeltung Pekings ein."
+      },
+      {
+        "label": "Die Quad-Partner einberufen, um auf eine sofortige Entflechtung im Gebirge und auf Vermittlung zu drängen",
+        "benefits": "Zeigt geschlossene demokratische Solidarität und sucht zugleich einen friedlichen Ausweg, bevor sich die Eskalation ausweitet.",
+        "risks": "Peking weist eine Beteiligung der Quad als voreingenommen zurück, was die diplomatische Wirkung verlangsamt."
+      },
+      {
+        "label": "Anreize der USA für Unternehmen beschleunigen, Lieferketten in Fabriken in Indien und den ASEAN-Staaten zu verlagern",
+        "benefits": "Verwandelt einen geopolitischen Schock in langfristige wirtschaftliche Widerstandskraft.",
+        "risks": "Beeinflusst die unmittelbaren Ergebnisse auf dem Schlachtfeld im Himalaya kaum."
+      },
+      {
+        "label": "Öffentlich neutral bleiben und beide Hauptstädte auffordern, bestehende Grenzabkommen einzuhalten",
+        "benefits": "Vermeidet es, Peking während heikler bilateraler Handelsverhandlungen zu verärgern.",
+        "risks": "Enttäuscht Neu-Delhi zutiefst und schwächt das Vertrauen der Koalition im Indopazifik."
+      }
+    ]
+  },
+  "sc-033-pakistan-government-collapse": {
+    "background": "Staatsbankrott, landesweite Stromausfälle und gewaltsame Straßenkämpfe haben das zivile Kabinett Pakistans gestürzt, während regionale Aufständische Militärgarnisonen angreifen. Nicht tragfähige Schuldentilgungen, verheerende Überschwemmungen und eine erbitterte Blockade zwischen Zivilregierung und Militär ließen den Staat außerstande, Gehälter zu zahlen oder Treibstoff einzuführen. Internationale Befürchtungen richten sich auf die Sicherheit von Pakistans Atomwaffenarsenal, das Wiedererstarken regionaler Militanter und ein Übergreifen über die Grenze nach Indien. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Nicht tragfähige Schuldentilgungen, verheerende Überschwemmungen und eine erbitterte Blockade zwischen Zivilregierung und Militär ließen den Staat außerstande, Gehälter zu zahlen oder Treibstoff einzuführen.",
+    "intelBriefing": "Der Zentralbank fehlen die Devisen, wichtige Fernstraßen sind blockiert, und Notverordnungen zum Kriegsrecht werden beraten.",
+    "intelUncertainty": "Analysten können nicht überprüfen, ob hochrangige Armeebefehlshaber weiterhin geschlossen hinter einer einzigen Übergangsautorität stehen.",
+    "intelRecommendation": "Finanz- und Außenministerium raten, ein Notfall-Überbrückungspaket des IWF zu koordinieren, das an strenge Zusicherungen zur nuklearen Sicherheit gebunden ist.",
+    "options": [
+      {
+        "label": "Eine Notrettung durch IWF und Weltbank mobilisieren, verbunden mit einem Dialog zur nuklearen Sicherheit",
+        "benefits": "Stabilisiert rasch die Einfuhren von Nahrungsmitteln und Treibstoff und hält die Kommunikation mit den militärischen Verwahrern offen.",
+        "risks": "Kritiker sträuben sich dagegen, dass Rettungsgelder an eine Regierung mit problematischer Reformbilanz fließen."
+      },
+      {
+        "label": "Sich mit Neu-Delhi und Peking unmittelbar über regionale Eindämmung und die Beobachtung der Terrorismusbekämpfung abstimmen",
+        "benefits": "Verringert die Gefahr opportunistischer grenzüberschreitender Angriffe während des innenpolitischen Chaos.",
+        "risks": "Pakistanische Nationalisten könnten Gespräche auswärtiger Großmächte als Affront gegen die Souveränität werten."
+      },
+      {
+        "label": "Die nachrichtendienstliche Überwachung der USA und die Bereitschaft zur Terrorismusbekämpfung in ganz Südasien ausweiten",
+        "benefits": "Schützt davor, dass extremistische Gruppen das Machtvakuum ausnutzen.",
+        "risks": "Geht den zugrunde liegenden wirtschaftlichen Zusammenbruch, der die Unruhen auf den Straßen antreibt, nicht an."
+      },
+      {
+        "label": "Nur humanitäre Nahrungsmittelhilfe leisten und sich aus Islamabads innerem Machtkampf heraushalten",
+        "benefits": "Vermeidet kostspielige finanzielle Verwicklungen und politischen Gegenwind.",
+        "risks": "Überlässt China und Gläubigern am Golf den langfristigen Einfluss in einer Atommacht."
+      }
+    ]
+  },
+  "sc-034-south-china-sea-war": {
+    "background": "Eine Seeschlacht um umstrittene Riffe im Südchinesischen Meer hat verbündete Patrouillenboote versenkt und Raketenschläge auf einer der meistbefahrenen Handelsrouten der Welt ausgelöst. Jahre der Militarisierung künstlicher Inseln und aggressiver Rammmanöver der Küstenwache gingen schließlich in tödliche Seegefechte über. Über drei Billionen Dollar des jährlichen Welthandels passieren diese Gewässer, und die Bündnisverpflichtungen gegenüber Manila werden in Echtzeit auf die Probe gestellt. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Jahre der Militarisierung künstlicher Inseln und aggressiver Rammmanöver der Küstenwache gingen schließlich in tödliche Seegefechte über.",
+    "intelBriefing": "Chinesische Überwasserverbände haben um die Spratly-Inseln eine Sperrzone erklärt, während verbündete Schiffe Rettungseinsätze durchführen.",
+    "intelUncertainty": "Analysten können nicht überprüfen, ob Peking umstrittene philippinische Außenposten dauerhaft besetzen oder einen örtlich begrenzten Waffenstillstand erzwingen will.",
+    "intelRecommendation": "Das Verteidigungsministerium empfiehlt, Luftschirm durch Flugzeugträger bereitzustellen, um die internationale Durchfahrt zur See durchzusetzen, und zugleich die ASEAN und Japan zu mobilisieren.",
+    "options": [
+      {
+        "label": "Einheiten der Siebten US-Flotte entsenden, um die Bündnisverteidigung zu erfüllen und die Seewege wieder zu öffnen",
+        "benefits": "Wahrt die Freiheit der Schifffahrt und beweist, dass amerikanische Sicherheitsgarantien auch unter Beschuss Bestand haben.",
+        "risks": "Birgt ein erhebliches Risiko direkter Verluste der US-amerikanischen und chinesischen Marine und weltweiter Störungen im Frachtverkehr."
+      },
+      {
+        "label": "Die ASEAN, Japan und Australien hinter einem maritimen Notkorridor für einen Waffenstillstand versammeln",
+        "benefits": "Schafft breite regionale Legitimität und isoliert die Aggression diplomatisch.",
+        "risks": "Die ASEAN-Staaten sind wirtschaftlich gespalten und könnten zu langsam handeln, um die Besetzung von Riffen aufzuhalten."
+      },
+      {
+        "label": "Weitreichende Sanktionen bei Seeversicherungen und Hafenzugang gegen chinesische staatliche Reedereien verhängen",
+        "benefits": "Trifft Pekings kommerziellen Handel, ohne unmittelbar Raketen abzufeuern.",
+        "risks": "Treibt die Verbraucherpreise für Einfuhren in den gesamten Vereinigten Staaten rasch in die Höhe."
+      },
+      {
+        "label": "Die Beteiligung der USA auf Suche und Rettung sowie diplomatische Verurteilung beschränken",
+        "benefits": "Vermeidet direkte Gefechte mit der chinesischen Marine.",
+        "risks": "Zerstört die Glaubwürdigkeit der USA bei Manila und den Bündnispartnern in ganz Asien."
+      }
+    ]
+  },
+  "sc-035-philippines-china-crisis": {
+    "background": "Chinesische Küstenwachschiffe haben philippinische Versorgungsboote am Second Thomas Shoal mit Wasserwerfern beschossen und geentert, Seeleute verletzt und Manila zu der Frage veranlasst, ob der gegenseitige Verteidigungspakt greift. Peking lotet mit aggressiven maritimen Taktiken in der Grauzone die Schwelle der amerikanischen Bündnisverpflichtung aus. Wie Sie hier rote Linien des Vertrags definieren und durchsetzen, wird in Taipeh, Tokio und Peking genau beobachtet werden. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Peking lotet mit aggressiven maritimen Taktiken in der Grauzone die Schwelle der amerikanischen Bündnisverpflichtung aus.",
+    "intelBriefing": "Drohnenvideos zeigen bewaffnete Entertrupps, die Versorgungskisten beschlagnahmen, während chinesische Marinefregatten knapp hinter dem Horizont bereitstehen.",
+    "intelUncertainty": "Die Nachrichtendienste sind unsicher, ob Manila einen stillen Kompromiss bei der Versorgung akzeptieren oder sichtbare Eskorten der US-Marine verlangen wird.",
+    "intelRecommendation": "Außen- und Verteidigungsministerium raten zu gemeinsamen Eskorten der Küstenwachen der USA, der Philippinen und Japans, verbunden mit einer klaren öffentlichen Rückendeckung des Vertrags.",
+    "options": [
+      {
+        "label": "Gemeinsame Versorgungseskorten der USA, der Philippinen und Japans durchführen und die Geltung des Vertrags bekräftigen",
+        "benefits": "Schreckt weitere Enterungen in der Grauzone ab und stärkt die dreiseitige Solidarität im Indopazifik.",
+        "risks": "Erhöht die Wahrscheinlichkeit eines direkten Zusammenstoßes mit chinesischen Schiffen."
+      },
+      {
+        "label": "Einen von der ASEAN unterstützten maritimen Verhaltenskodex vermitteln und die Rückgabe beschlagnahmter Ausrüstung erreichen",
+        "benefits": "Deeskaliert friedlich und stellt zugleich das Völkerrecht in den Mittelpunkt.",
+        "risks": "Peking hat maritime Verhaltenskodizes jahrelang blockiert und könnte den Druck fortsetzen."
+      },
+      {
+        "label": "Manila modernisierte Patrouillenboote, Küstenradar und rechtliche Unterstützung liefern",
+        "benefits": "Stärkt die philippinische Fähigkeit zur Selbstverteidigung, ohne US-Schiffe an die Frontlinie zu stellen.",
+        "risks": "Braucht Zeit für die Umsetzung, während Versorgungsfahrten schon heute verwundbar bleiben."
+      },
+      {
+        "label": "Diplomatischen Protest einlegen und Manila zugleich ermutigen, unmittelbar mit Peking zu verhandeln",
+        "benefits": "Hält Washington aus einem örtlich begrenzten Streit um ein Riff heraus.",
+        "risks": "Untergräbt das Vertrauen in die Verteidigungsverträge der USA in ganz Südostasien."
+      }
+    ]
+  },
+  "sc-036-japan-china-military-crisis": {
+    "background": "Eine anhaltende Konfrontation um die Senkaku-Inseln ist zu Radarerfassungen und einem beschädigten japanischen Küstenwachschiff eskaliert; Tokio hat die USA förmlich um Einsatzbereitschaft nach Artikel 5 des Vertrags gebeten. Eskalierende Patrouillen in der Luftverteidigungszone und nationalistischer innenpolitischer Druck in Tokio wie in Peking verengten den Spielraum für einen stillen Kompromiss. Japan ist Amerikas wichtigster Verbündeter im Indopazifik; ein Schwanken jetzt würde Washingtons gesamte Sicherheitsordnung in Asien zum Einsturz bringen. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Eskalierende Patrouillen in der Luftverteidigungszone und nationalistischer innenpolitischer Druck in Tokio wie in Peking verengten den Spielraum für einen stillen Kompromiss.",
+    "intelBriefing": "Über vierzig Boote der chinesischen maritimen Miliz und Zerstörer der Marine umkreisen die Inseln, während japanische Kampfflugzeuge stündlich aufsteigen.",
+    "intelUncertainty": "Die Nachrichtendienste gehen davon aus, dass Peking die Entschlossenheit der USA testet, statt einen Krieg anzustreben, auch wenn das Risiko einer Fehlkalkulation hoch ist.",
+    "intelRecommendation": "Das Pentagon drängt auf eine unmissverständliche Bekräftigung des US-Vertrags, verbunden mit einer gemeinsamen Abschreckungspatrouille zur Luft und zur See und einer direkten Kontaktaufnahme über die Hotline.",
+    "options": [
+      {
+        "label": "Artikel 5 öffentlich bekräftigen und sofort gemeinsame Marinepatrouillen der USA und Japans durchführen",
+        "benefits": "Zeigt eherne Einigkeit des Bündnisses und schreckt chinesische Versuche einer Besetzung nachdrücklich ab.",
+        "risks": "Erhöht kurzfristig das Risiko eines echten Zwischenfalls zur See und belastet die Handelsgespräche zwischen den USA und China."
+      },
+      {
+        "label": "Eine stille Rückversicherung zum Vertrag mit einem direkten präsidialen Anruf in Peking für einen beiderseitigen Rückzug verbinden",
+        "benefits": "Schützt Japan und bietet Peking zugleich einen gesichtswahrenden gleichzeitigen Rückzug an.",
+        "risks": "Erfordert eine behutsame Abstimmung, damit sich Tokio niemals zu einseitigen Zugeständnissen gedrängt fühlt."
+      },
+      {
+        "label": "Die dreiseitigen Übungen der USA, Japans und Südkoreas zur maritimen Aufklärung und Luftverteidigung ausweiten",
+        "benefits": "Verwandelt die Krise in eine dauerhafte Stärkung der regionalen Abschreckung.",
+        "risks": "Zieht heftige diplomatische Proteste aus Peking und Pjöngjang nach sich."
+      },
+      {
+        "label": "Beide Hauptstädte zur Ruhe aufrufen und die US-Kriegsschiffe außerhalb der umstrittenen Zone halten",
+        "benefits": "Verringert das unmittelbare Risiko einer amerikanischen Verwicklung in einen Zusammenstoß um die Inseln.",
+        "risks": "Alarmiert Tokio zutiefst und löst in Japan eine Debatte über eigenständige Verteidigungsautonomie aus."
+      }
+    ]
+  },
+  "sc-037-azerbaijan-armenia-war": {
+    "background": "An der Grenze im Südkaukasus sind erneut Artillerie- und Drohnenkämpfe ausgebrochen, die wichtige kaspische Energiepipelines bedrohen und eine humanitäre Notlage auslösen. Ins Stocken geratene Gespräche zur Grenzziehung und der sich wandelnde russische Einfluss im Kaukasus schufen ein unbeständiges Sicherheitsvakuum. Die europäische Diversifizierung der Energieversorgung stützt sich auf kaspische Korridore, während Diasporagemeinschaften und Menschenrechtsgruppen in den USA zum Handeln drängen. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Ins Stocken geratene Gespräche zur Grenzziehung und der sich wandelnde russische Einfluss im Kaukasus schufen ein unbeständiges Sicherheitsvakuum.",
+    "intelBriefing": "Drohnenangriffe haben regionale Verkehrsverbindungen gestört und Zehntausende Grenzbewohner vertrieben.",
+    "intelUncertainty": "Analysten beobachten genau, ob die Türkei oder der Iran Streitkräfte näher an umstrittene Transitkorridore heranführen.",
+    "intelRecommendation": "Das Außenministerium empfiehlt, gemeinsam mit der Europäischen Union einen sofortigen Waffenstillstand und eine internationale Beobachtermission zu vermitteln.",
+    "options": [
+      {
+        "label": "Gemeinsam mit der EU eine Notinitiative der USA für einen Waffenstillstand und eine Grenzbeobachtung anführen",
+        "benefits": "Schützt Zivilisten und Energiepipelines und stärkt zugleich die transatlantische Diplomatie.",
+        "risks": "Beide Seiten könnten die Waffenstillstandslinien auf die Probe stellen, sofern kein klarer diplomatischer Druck dahintersteht."
+      },
+      {
+        "label": "Gezielte Waffenembargos und Sanktionen gegen Befehlshaber verhängen, die die Grenze verletzen",
+        "benefits": "Signalisiert entschiedene Ablehnung einer gewaltsamen Grenzverschiebung.",
+        "risks": "Belastet die Energiediplomatie mit kaspischen Lieferanten und verärgert Ankara."
+      },
+      {
+        "label": "Humanitäre Hilfe und Unterstützung für Flüchtlinge stark ausweiten, ohne militärisch Partei zu ergreifen",
+        "benefits": "Rettet Leben und kommt innenpolitischen Forderungen von Interessengruppen bei überschaubaren politischen Kosten nach.",
+        "risks": "Hält Vorstöße auf dem Schlachtfeld nicht unmittelbar auf."
+      },
+      {
+        "label": "Die regionale Vermittlung in erster Linie europäischen und regionalen Mächten überlassen",
+        "benefits": "Schont die Aufmerksamkeit des Präsidenten für zentrale Schauplätze der Großmächte.",
+        "risks": "Erlaubt Moskau und Teheran, diplomatischen Einfluss im Kaukasus zurückzugewinnen."
+      }
+    ]
+  },
+  "sc-038-turkey-greece-confrontation": {
+    "background": "Ein Rammvorfall zur See und ein Luftkampf zwischen Kampfflugzeugen über umstrittenen Energieerkundungsgebieten in der Ägäis haben zwei NATO-Verbündete, die Türkei und Griechenland, an den Rand eines bewaffneten Konflikts gebracht. Innenpolitische Wahlkampfrhetorik und überlappende Ansprüche auf Seegrenzen prallten um neu erkundete Gasfelder im östlichen Mittelmeer aufeinander. Ein Krieg zwischen zwei NATO-Mitgliedern würde die Südflanke des Bündnisses lähmen und Moskau ein gewaltiges strategisches Geschenk machen. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Innenpolitische Wahlkampfrhetorik und überlappende Ansprüche auf Seegrenzen prallten um neu erkundete Gasfelder im östlichen Mittelmeer aufeinander.",
+    "intelBriefing": "Beide Marinen haben ihre Überwasserflotten in der Ägäis mobilisiert, und Warnhinweise zu Scharfschießen überlappen sich um umstrittene Inselchen.",
+    "intelUncertainty": "Die Nachrichtendienste glauben, dass keine der beiden Hauptstädte einen umfassenden Krieg will, doch nationalistischer Stolz macht es politisch verheerend, als Erster nachzugeben.",
+    "intelRecommendation": "Das Außenministerium drängt auf sofortige präsidiale Telefondiplomatie mit beiden Staatschefs, verbunden mit einem Mechanismus der NATO zur Konfliktvermeidung.",
+    "options": [
+      {
+        "label": "Persönlich einen sofortigen, von der NATO gestützten Rückzug zur See und gemeinsame Gasgespräche vermitteln",
+        "benefits": "Verhindert einen Krieg innerhalb der NATO und stellt unverzichtbare amerikanische Bündnisführung unter Beweis.",
+        "risks": "Erfordert harten vertraulichen Druck auf beide Hauptstädte, der innenpolitischen Gegenwind auslösen könnte."
+      },
+      {
+        "label": "Beide Hauptstädte warnen, dass Rüstungsverkäufe und die Zusammenarbeit bei Stützpunkten eingefroren werden, falls Schüsse fallen",
+        "benefits": "Nutzt greifbaren amerikanischen Einfluss, um rasche militärische Zurückhaltung zu erzwingen.",
+        "risks": "Birgt das Risiko, Ankaras strategische Zusammenarbeit in Fragen des Schwarzen Meeres und des Nahen Ostens zu entfremden."
+      },
+      {
+        "label": "Ein internationales Schiedsgericht und ein gemeinsames Energiekonsortium für das östliche Mittelmeer vorschlagen",
+        "benefits": "Verwandelt einen territorialen Nullsummenkonflikt in gemeinsame wirtschaftliche Erträge.",
+        "risks": "Braucht Monate der Verhandlung, während Kriegsschiffe gefährlich nah beieinander bleiben."
+      },
+      {
+        "label": "Das NATO-Hauptquartier und Brüssel die Gespräche zur Konfliktvermeidung im Stillen führen lassen",
+        "benefits": "Vermeidet es, das Weiße Haus in bilaterale Streitigkeiten in der Ägäis hineinzuziehen.",
+        "risks": "Ohne präsidiales Gewicht könnte ein versehentlicher Zusammenstoß rasch eskalieren."
+      }
+    ]
+  },
+  "sc-039-serbia-kosovo-war": {
+    "background": "Bewaffnete Zusammenstöße im Norden des Kosovo sind zu grenzüberschreitendem Artilleriefeuer und einem Aufmarsch serbischer Panzertruppen eskaliert und gefährden die NATO-Friedenstruppen vor Ort. Gescheiterte Normalisierungsgespräche der EU, örtliche kommunale Boykotte und russische Desinformation fachten alte Bruchlinien auf dem Balkan erneut zu offener Gewalt an. Ein neuer Balkankrieg würde den östlichen Schwerpunkt der NATO belasten, Südosteuropa destabilisieren und US-Friedenstruppen in der KFOR gefährden. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Gescheiterte Normalisierungsgespräche der EU, örtliche kommunale Boykotte und russische Desinformation fachten alte Bruchlinien auf dem Balkan erneut zu offener Gewalt an.",
+    "intelBriefing": "Die KFOR-Einheiten der NATO wurden in höchste Alarmbereitschaft versetzt, während bewaffnete Milizen Straßensperren um wichtige Flussübergänge errichten.",
+    "intelUncertainty": "Die Nachrichtendienste prüfen, ob Belgrad die Eskalation angeordnet hat oder darum ringt, nationalistische Paramilitärs zurückzuhalten.",
+    "intelRecommendation": "Verteidigungs- und Außenministerium empfehlen, die KFOR gemeinsam mit der EU zu verstärken und zugleich mit sofortiger wirtschaftlicher Isolation für jeden grenzüberschreitenden Einmarsch zu drohen.",
+    "options": [
+      {
+        "label": "Die Friedenstruppen der NATO-KFOR verstärken und einen sofortigen Truppenrückzug fordern",
+        "benefits": "Schützt Zivilisten und US-Personal und verhindert zugleich einen umfassenderen Balkankrieg.",
+        "risks": "Bindet zusätzliche Kräfte und löst scharfe diplomatische Verurteilung durch Russland aus."
+      },
+      {
+        "label": "Eine gemeinsame Notdiplomatie der USA und der EU starten, die den Zugang zum EU-Markt an einen Waffenstillstand knüpft",
+        "benefits": "Nutzt Europas stärkstes wirtschaftliches Druckmittel, um beide Hauptstädte an den Verhandlungstisch zurückzubringen.",
+        "risks": "Hardliner vor Ort könnten sich wirtschaftlichem Druck in einem Moment höchster Emotionen widersetzen."
+      },
+      {
+        "label": "Gezielte Finanzsanktionen gegen extremistische Anführer und russische Agitatoren verhängen",
+        "benefits": "Stört die Finanzierung bewaffneter Störenfriede, ohne die militärischen Stationierungen auszuweiten.",
+        "risks": "Wirkt langsamer, um laufende Feuergefechte entlang der Grenze zu beenden."
+      },
+      {
+        "label": "Die europäischen Verbündeten bitten, die Hauptlast der Verstärkung der Friedenstruppen zu tragen",
+        "benefits": "Schont die militärischen Kapazitäten der USA für vorrangige globale Schauplätze.",
+        "risks": "Könnte die anfängliche Stabilisierung verlangsamen, falls europäische Hauptstädte über Einsatzregeln debattieren."
+      }
+    ]
+  },
+  "sc-040-african-regional-war": {
+    "background": "Ein grenzüberschreitender Krieg mit vier afrikanischen Staaten und ausländischen Söldnereinheiten hat wichtige Kobalt- und Kupferabbaugebiete erfasst und über zwei Millionen Menschen vertrieben. Umstrittene Bergbaukonzessionen, eine Ansteckung durch Putsche und rivalisierende auswärtige Waffenlieferanten verwandelten einen Grenzaufstand in einen Konflikt mehrerer Nationen. Globale Lieferketten für Batterien und Elektronik stehen vor akuten Störungen bei Mineralien, während humanitäre Organisationen vor einer unmittelbar drohenden Hungersnot warnen. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Umstrittene Bergbaukonzessionen, eine Ansteckung durch Putsche und rivalisierende auswärtige Waffenlieferanten verwandelten einen Grenzaufstand in einen Konflikt mehrerer Nationen.",
+    "intelBriefing": "Ausländische paramilitärische Auftragnehmer bewachen umkämpfte Minen, während regionale Armeen entlang von Eisenbahnkorridoren aufeinanderprallen.",
+    "intelUncertainty": "Analysten bezweifeln, ob die Vermittlung der Afrikanischen Union über genügend finanziellen und logistischen Einfluss verfügt, um einen Waffenstillstand durchzusetzen.",
+    "intelRecommendation": "Das Außenministerium rät, Friedenstruppen der Afrikanischen Union mit Logistik, humanitärer Finanzierung und gezielten Sanktionen gegen Händler von Konfliktmineralien zu unterstützen.",
+    "options": [
+      {
+        "label": "Friedenstruppen der Afrikanischen Union mit US-Lufttransport, Finanzierung und Sanktionen gegen Konfliktmineralien unterstützen",
+        "benefits": "Stärkt die regionale Führung, schützt Zivilisten und wirkt dem Einfluss ausländischer Söldner entgegen.",
+        "risks": "Erfordert dauerhafte Hilfsausgaben und eine komplexe Durchsetzung entlang der Lieferketten."
+      },
+      {
+        "label": "Auswärtige Geldgeber von Söldnern sanktionieren und alternative Mineralienverträge mit Verbündeten sichern",
+        "benefits": "Schützt die Lieferketten der US-amerikanischen Umwelttechnik und bestraft räuberische Waffenhändler.",
+        "risks": "Beendet die Kämpfe vor Ort womöglich nicht sofort."
+      },
+      {
+        "label": "Eine große, von den USA geführte Nothilfemission für Nahrungsmittel und medizinische Versorgung starten",
+        "benefits": "Rettet Zehntausende Menschenleben und stärkt Amerikas humanitäres Ansehen.",
+        "risks": "Kritiker merken an, dass Hilfe ohne diplomatischen Druck festgefahrene Kriege verlängern kann."
+      },
+      {
+        "label": "Diplomatische Erklärungen bei den Vereinten Nationen abgeben und die Mittel der USA auf andere Schauplätze konzentrieren",
+        "benefits": "Vermeidet eine ausländische Verwicklung und fiskalische Kosten.",
+        "risks": "Überlässt rivalisierenden Mächten den strategischen Einfluss auf afrikanische Mineralien und zieht humanitäre Kritik nach sich."
+      }
+    ]
+  },
+  "sc-041-ethiopia-egypt-water-crisis": {
+    "background": "Nach einer unangekündigten schnellen Füllung eines riesigen Nilstaudamms flussaufwärts während einer regionalen Dürre hat Ägypten seine Luftwaffe in Gefechtsbereitschaft versetzt und mit Angriffen gedroht, falls die Wasserabgabe nicht wieder aufgenommen wird. Eine schwere Dürre in Ostafrika traf auf ungeklärte Rechtsstreitigkeiten über Garantien für den Durchfluss des Nils. Ein Krieg um den Nil würde den Suezkanal destabilisieren, die weltweite Schifffahrt stören und die Ernährungssicherheit von über hundert Millionen Menschen gefährden. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Eine schwere Dürre in Ostafrika traf auf ungeklärte Rechtsstreitigkeiten über Garantien für den Durchfluss des Nils.",
+    "intelBriefing": "Ägyptische Angriffsstaffeln wurden nach Süden verlegt, während äthiopische Luftverteidigungsbatterien den Dammkomplex umgeben.",
+    "intelUncertainty": "Diplomaten sind unsicher, ob Kairos Alarmbereitschaft nötigungsorientierte Diplomatie oder die Vorbereitung eines unmittelbar bevorstehenden Angriffs ist.",
+    "intelRecommendation": "Das Außenministerium empfiehlt, ein dringendes, von Washington vermitteltes hydrologisches Abkommen mit einer Finanzierung von Dürreversicherungen durch die Weltbank einzuberufen.",
+    "options": [
+      {
+        "label": "Einen Notgipfel im Weißen Haus für einen Nil-Wasservertrag mit Dürrefinanzierung der Weltbank ausrichten",
+        "benefits": "Bietet einen wissenschaftlich fundierten Kompromiss, der die ägyptische Landwirtschaft und die äthiopische Stromerzeugung schützt.",
+        "risks": "Beide Regierungen stehen unter intensivem nationalistischem Druck, keine verbindlichen Wasserquoten zu unterzeichnen."
+      },
+      {
+        "label": "Die militärische und wirtschaftliche Hilfe der USA an beide Hauptstädte an eine sofortige Deeskalation knüpfen",
+        "benefits": "Übt rasch entscheidenden Einfluss aus, um militärische Vorbereitungen zu stoppen.",
+        "risks": "Belastet die bilateralen Beziehungen zu Kairo und birgt das Risiko, Addis Abeba in Richtung Peking zu treiben."
+      },
+      {
+        "label": "Notfallmaßnahmen zur Meerwasserentsalzung und dürrefeste Bewässerung im gesamten Nilbecken finanzieren",
+        "benefits": "Geht die langfristige Knappheit konstruktiv an und schafft regionales Wohlwollen.",
+        "risks": "Infrastruktur braucht Jahre bis zur Fertigstellung und entschärft die aktuelle Alarmbereitschaft nicht sofort."
+      },
+      {
+        "label": "Die Vermittlung der Afrikanischen Union aus dem Hintergrund unterstützen, ohne Mittel der USA zuzusagen",
+        "benefits": "Vermeidet diplomatische Schuldzuweisungen, falls die Gespräche scheitern.",
+        "risks": "Kommt es zu Luftangriffen, werden Störungen der Schifffahrt im Suezkanal die Weltmärkte hart treffen."
+      }
+    ]
+  },
+  "sc-042-venezuela-guyana-war": {
+    "background": "Venezolanische Truppen und Patrouillenboote sind in die ölreiche Essequibo-Region Guyanas eingedrungen und haben Offshore-Förderanlagen gestoppt, die von amerikanischen und verbündeten Konsortien betrieben werden. Innenpolitische wirtschaftliche Not in Caracas veranlasste das Regime, auf eine nationalistische Eroberung neu entdeckter Offshore-Erdölvorkommen zu setzen. Grenznormen der Hemisphäre, die Energieversorgung der westlichen Hemisphäre und die regionale Stabilität in Brasilien und der Karibik werden unmittelbar infrage gestellt. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Innenpolitische wirtschaftliche Not in Caracas veranlasste das Regime, auf eine nationalistische Eroberung neu entdeckter Offshore-Erdölvorkommen zu setzen.",
+    "intelBriefing": "Venezolanische amphibische Einheiten und Küstenraketenbatterien haben Grenzflugplätze besetzt, während Offshore-Plattformen ihr Personal evakuieren.",
+    "intelUncertainty": "Die Nachrichtendienste prüfen, ob Venezuelas Militär die Logistik tief in dichtem Dschungelgelände aufrechterhalten kann, falls es auf Widerstand stößt.",
+    "intelRecommendation": "SOUTHCOM und das Außenministerium empfehlen eine gemeinsame maritime Präsenz der Hemisphäre mit Brasilien, der CARICOM und dem Vereinigten Königreich, verbunden mit wieder eingeführten Ölsanktionen.",
+    "options": [
+      {
+        "label": "Gemeinsam mit dem Vereinigten Königreich und regionalen Partnern Abschreckungspatrouillen der US-Marine und Luftwaffe durchführen",
+        "benefits": "Stoppt den Einmarsch rasch, schützt Offshore-Energieanlagen und wahrt das Recht der Hemisphäre.",
+        "risks": "Zieht von einigen lateinamerikanischen Regierungen Vorwürfe des US-Interventionismus nach sich."
+      },
+      {
+        "label": "Die OAS, Brasilien und die CARICOM hinter weitreichenden Sanktionen und einem Notfallplan für den Abzug versammeln",
+        "benefits": "Isoliert Caracas in ganz Lateinamerika und hält die diplomatische Legitimität hoch.",
+        "risks": "Diplomatischer Konsens kann sich langsam entwickeln, während sich Truppen vor Ort eingraben."
+      },
+      {
+        "label": "Vollständige Energie- und Banksanktionen gegen Caracas wieder einführen und zugleich die guyanischen Verteidiger bewaffnen",
+        "benefits": "Erhöht die Kosten für das Regime erheblich, ohne US-Kampftruppen zu binden.",
+        "risks": "Sanktionen könnten eine neue Welle regionaler Migration nach Norden auslösen."
+      },
+      {
+        "label": "Den Einmarsch bei den Vereinten Nationen verurteilen und sich darauf verlassen, dass regionale Nachbarn vermitteln",
+        "benefits": "Vermeidet eine militärische Verwicklung in Südamerika.",
+        "risks": "Signalisiert eine geschwächte amerikanische Entschlossenheit in der eigenen Hemisphäre."
+      }
+    ]
+  },
+  "sc-043-cuba-missile-crisis-2": {
+    "background": "Aufklärungssatelliten haben hyperschallschnelle, doppelt verwendbare Raketenwerfer und ausländische Techniker entdeckt, die in einem gesicherten kubanischen Marinehafen neunzig Meilen vor Florida entladen werden. Die eskalierende Rivalität der Großmächte veranlasste Moskau, auf vorgeschobene US-Stationierungen in Europa zu antworten, indem es strategische Schlagsysteme in der Karibik stationierte. Die öffentliche Beunruhigung in den gesamten Vereinigten Staaten steigt auf ein Niveau wie im Kalten Krieg, und jeder Fehltritt könnte einen direkten Zusammenstoß der Supermächte vor Amerikas Haustür auslösen. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Die eskalierende Rivalität der Großmächte veranlasste Moskau, auf vorgeschobene US-Stationierungen in Europa zu antworten, indem es strategische Schlagsysteme in der Karibik stationierte.",
+    "intelBriefing": "Aufnahmen bestätigen mobile Startfahrzeuge und verschlüsselte Radarwagen in einem neu eingezäunten Küstenkomplex.",
+    "intelUncertainty": "Die Nachrichtendienste haben noch nicht bestätigt, ob Atomsprengköpfe an Bord begleitender Versorgungsschiffe der Marine eingetroffen sind.",
+    "intelRecommendation": "Die Vereinigten Stabschefs und das Außenministerium legen ein Spektrum vor, das von einer maritimen Quarantäne in der Karibik bis zu dringenden Absprachen zwischen den Staatschefs über Hinterkanäle reicht.",
+    "options": [
+      {
+        "label": "Eine strikte maritime Quarantäne um Kuba durchsetzen und zugleich eine direkte Hotline zum Kreml öffnen",
+        "benefits": "Blockiert weitere Waffenlieferungen und lässt Moskau zugleich Spielraum, sich ohne sofortige Schüsse zurückzuziehen.",
+        "risks": "Ein einziger Zusammenstoß beim Entern auf See könnte einen direkten Krieg der Supermächte entzünden."
+      },
+      {
+        "label": "Einen stillen beiderseitigen Verzicht auf vorgeschobene Raketenstationierungen aushandeln",
+        "benefits": "Beseitigt die Bedrohung in der Karibik friedlich, ohne eine nukleare Konfrontation zu riskieren.",
+        "risks": "Wird dies bekannt, greifen Kritiker das Weiße Haus dafür an, die Raketenhaltung der Verbündeten eingetauscht zu haben."
+      },
+      {
+        "label": "Satellitenbeweise im UN-Sicherheitsrat vorlegen und eine Verurteilung durch die Hemisphäre mobilisieren",
+        "benefits": "Gewinnt überwältigende Unterstützung der Weltöffentlichkeit und setzt Havanna unter intensiven diplomatischen Druck.",
+        "risks": "Die Werfer könnten einsatzbereit werden, während sich die Debatten in New York hinziehen."
+      },
+      {
+        "label": "NORAD und die Raketenabwehr des Heimatgebiets in erhöhte Bereitschaft versetzen und eine Seeblockade vermeiden",
+        "benefits": "Vermeidet eine riskante Konfrontation auf hoher See mit ausländischen Marineeskorten.",
+        "risks": "Sieht sich wütendem parteiübergreifendem Protest gegenüber, weil feindliche Raketen neunzig Meilen vor den Küsten der USA zugelassen werden."
+      }
+    ]
+  },
+  "sc-044-central-american-security-crisis": {
+    "background": "Grenzüberschreitende Kartelle, die mit Militärdrohnen ausgerüstet sind, haben die Sicherheitskräfte in zwei mittelamerikanischen Staaten überwältigt und eine starke Migrationswelle in Richtung der Südgrenze der USA ausgelöst. Korrupte örtliche Institutionen, wirtschaftliche Stagnation und Revierkämpfe der Kartelle ließen die ländliche Verwaltung entlang wichtiger Transitkorridore zusammenbrechen. Grenzstaaten rufen den Notstand aus, der Kongress ist über die Frage von Durchsetzung oder Hilfe zutiefst gespalten, und regionale Handelsrouten sind gestört. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Korrupte örtliche Institutionen, wirtschaftliche Stagnation und Revierkämpfe der Kartelle ließen die ländliche Verwaltung entlang wichtiger Transitkorridore zusammenbrechen.",
+    "intelBriefing": "Kartellsyndikate haben regionale Fernstraßen und Zollstellen in Häfen besetzt, während sich die Asylübertritte verdreifacht haben.",
+    "intelUncertainty": "Analysten sind uneins, ob die Regierungen der Region gemeinsame Einsatzgruppen der US-Strafverfolgung ohne politischen Gegenwind akzeptieren werden.",
+    "intelRecommendation": "Das Heimatschutzministerium und das Außenministerium raten, zusätzliche Mittel für die Bearbeitung an der Grenze mit gezielten regionalen Partnerschaften für Sicherheit und Korruptionsbekämpfung zu verbinden.",
+    "options": [
+      {
+        "label": "Eine gemeinsame Einsatzgruppe der USA, Mexikos und Mittelamerikas gegen die Kartelle und einen regionalen Hilfspakt starten",
+        "benefits": "Geht kriminelle Netzwerke an der Quelle an und schafft dauerhafte Zusammenarbeit in der Hemisphäre.",
+        "risks": "Braucht Monate, bis sichtbare Rückgänge an der Grenze eintreten, und erfordert heikle Abstimmungen über die Finanzierung."
+      },
+      {
+        "label": "Bundespersonal an der Grenze, Asylrichter und logistische Unterstützung der Nationalgarde stark aufstocken",
+        "benefits": "Stellt rasch eine sichtbare Ordnung an der Grenze wieder her und entlastet überforderte Grenzstädte.",
+        "risks": "Zieht von beiden politischen Lagern Kritik wegen der Kosten und der humanitären Standards bei der Bearbeitung nach sich."
+      },
+      {
+        "label": "Große Kartelle als transnationale Sicherheitsbedrohungen einstufen und ihre Finanznetzwerke einfrieren",
+        "benefits": "Trifft die Geldwäsche der Kartelle und signalisiert harte exekutive Entschlossenheit.",
+        "risks": "Belastet die diplomatischen Beziehungen zu Mexiko-Stadt, falls dies als Alleingang wahrgenommen wird."
+      },
+      {
+        "label": "Regionale Zentren zur Asylbearbeitung im Ausland ausbauen und die Innenpolitik unverändert lassen",
+        "benefits": "Verringert chaotische Grenzübertritte mit der Zeit auf humane Weise.",
+        "risks": "Gegner werfen der Regierung vor, während eines anhaltenden Zustroms zu langsam zu handeln."
+      }
+    ]
+  }
+}

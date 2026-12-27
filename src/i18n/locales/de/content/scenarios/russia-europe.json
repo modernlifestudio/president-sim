@@ -1,1 +1,292 @@
-{}
+{
+  "sc-018-russia-nato-war": {
+    "background": "Russische Panzerdivisionen und Langstreckenraketeneinheiten sind an der Ostflanke auf NATO-Gebiet vorgedrungen und haben in Brüssel Notfallberatungen nach Artikel 5 ausgelöst. Eskalierende Grenzscharmützel, hybride Sabotage und eine Fehleinschätzung der NATO-Abschreckung überzeugten Moskau, die Entschlossenheit des Bündnisses unmittelbar auf die Probe zu stellen. Das Überleben der europäischen Sicherheitsordnung der Nachkriegszeit, die Glaubwürdigkeit amerikanischer Bündnisverpflichtungen und die Gefahr einer nuklearen Eskalation zwischen den Supermächten liegen nun auf Ihrem Schreibtisch. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Eskalierende Grenzscharmützel, hybride Sabotage und eine Fehleinschätzung der NATO-Abschreckung überzeugten Moskau, die Entschlossenheit des Bündnisses unmittelbar auf die Probe zu stellen.",
+    "intelBriefing": "Verbündete Radaranlagen bestätigen Marschflugkörperangriffe auf Eisenbahnknotenpunkte und Luftwaffenstützpunkte in östlichen NATO-Mitgliedstaaten.",
+    "intelUncertainty": "Die Nachrichtendienste können noch nicht feststellen, ob Moskau einen begrenzten Gebietsgewinn anstrebt, um Verhandlungen zu erzwingen, oder einen umfassenderen Feldzug.",
+    "intelRecommendation": "Die Vereinigten Stabschefs empfehlen eine sofortige Verstärkung der Luft- und Bodenstreitkräfte nach Artikel 5, verbunden mit einer direkten strategischen Verbindung zur Konfliktvermeidung mit Moskau.",
+    "options": [
+      {
+        "label": "Artikel 5 uneingeschränkt erfüllen und US-Luft-, Panzer- und Raketenabwehrdivisionen entsenden",
+        "benefits": "Wahrt die Glaubwürdigkeit der NATO, stoppt die russischen Vorstöße und eint die westlichen Demokratien.",
+        "risks": "Bringt US-amerikanische und russische Streitkräfte in direkte Gefechte und birgt akute Gefahr einer nuklearen Eskalation."
+      },
+      {
+        "label": "Den Luftverteidigungsschutz der NATO mit einem dringenden Waffenstillstandsultimatum verbinden",
+        "benefits": "Verteidigt den Luftraum der Verbündeten und bietet Moskau zugleich einen sofortigen Ausweg vor einer vollständigen Mobilmachung.",
+        "risks": "Die östlichen Verbündeten fürchten, dass jede Pause das eroberte Grenzgebiet legitimiert."
+      },
+      {
+        "label": "Eine vollständige Wirtschaftsblockade durchsetzen und die verbündeten Armeen ohne US-Bodentruppen beliefern",
+        "benefits": "Begrenzt amerikanische Gefechtsverluste und mobilisiert zugleich europäische Truppen und Industrie.",
+        "risks": "Erschüttert das europäische Vertrauen in Artikel 5 zutiefst und kann mechanisierte Vorstöße womöglich nicht aufhalten."
+      },
+      {
+        "label": "Sofortige, von den Vereinten Nationen vermittelte Verhandlungen fordern, bevor US-Kampfeinheiten verpflichtet werden",
+        "benefits": "Minimiert das kurzfristige nukleare Risiko und vermeidet unmittelbare Kriegsbewilligungen.",
+        "risks": "Demontiert faktisch die Abschreckung der NATO und verwüstet das weltweite Ansehen Amerikas."
+      }
+    ]
+  },
+  "sc-019-russian-attack-on-nato-ally": {
+    "background": "Bewaffnete Einheiten ohne Hoheitszeichen und Drohnenangriffe haben Grenzzollstellen und Umspannwerke in einem NATO-Mitgliedstaat an der Frontlinie getroffen und verbündete Grenzschützer getötet. Moskau prüft, ob hybride Aggression knapp unterhalb einer vollständigen Invasion den konsensbasierten Entscheidungsprozess der NATO lähmen kann. Eine zu schwache Reaktion lädt zu einer größeren Invasion ein; eine unausgewogene Überreaktion könnte in einen umfassenden europäischen Krieg münden. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Moskau prüft, ob hybride Aggression knapp unterhalb einer vollständigen Invasion den konsensbasierten Entscheidungsprozess der NATO lähmen kann.",
+    "intelBriefing": "Abgefangener taktischer Funkverkehr verbindet die Einheiten unmittelbar mit Bereitstellungsräumen des russischen Militärgeheimdienstes jenseits der Grenze.",
+    "intelUncertainty": "Mehrere westeuropäische Hauptstädte zögern weiterhin, ohne hieb- und stichfeste öffentliche Beweise den vollen Artikel 5 auszurufen.",
+    "intelRecommendation": "Das Verteidigungsministerium empfiehlt, Eingreifbrigaden rasch zu dem betroffenen Verbündeten zu verlegen und zugleich eine freigegebene Zuordnung zu veröffentlichen.",
+    "options": [
+      {
+        "label": "Artikel 4 ausrufen und amerikanische Eingreifkräfte der Luftwaffe und des Heeres an die Grenze entsenden",
+        "benefits": "Schließt die Lücke der Grauzone, stabilisiert die Verbündeten an der Frontlinie und schreckt weitere Überfälle ab.",
+        "risks": "Erhöht die Reibung zwischen Truppen entlang der Grenze und steigert die monatlichen Verteidigungsausgaben."
+      },
+      {
+        "label": "Geheimdienstinformationen gemeinsam mit den Verbündeten freigeben und weitreichende Energie- und Banksanktionen verhängen",
+        "benefits": "Schafft einen geeinten europäischen Konsens, ohne sofort zu bewaffneten Auseinandersetzungen zu eskalieren.",
+        "risks": "Die Staaten an der Frontlinie befürchten, dass Sanktionen allein weitere Grenzüberfälle nicht verhindern."
+      },
+      {
+        "label": "Verdeckte Gegenüberfälle und eine Cyberstörung des Bereitstellungskommandos genehmigen",
+        "benefits": "Fügt den Tätern unmittelbare taktische Kosten zu und wahrt zugleich die öffentliche Abstreitbarkeit.",
+        "risks": "Birgt ein erhebliches Eskalationsrisiko, falls Einsatzkräfte gefangen genommen oder enttarnt werden."
+      },
+      {
+        "label": "Vor der Entsendung weiterer Kräfte eine internationale Untersuchungsmission fordern",
+        "benefits": "Vermeidet eine überstürzte Reaktion, falls sich die Erkenntnisse als unvollständig erweisen.",
+        "risks": "Ermutigt Moskaus hybrides Vorgehen und vertieft das Misstrauen unter den östlichen NATO-Mitgliedern."
+      }
+    ]
+  },
+  "sc-020-russian-nuclear-threat": {
+    "background": "Der Kreml hat seine strategischen Nuklearstreitkräfte in erhöhte Gefechtsbereitschaft versetzt, taktische Sprengköpfe in vorgeschobene Bahndepots verlegt und eine im Fernsehen übertragene Warnung an Washington und Brüssel gerichtet. Rückschläge auf dem konventionellen Schlachtfeld oder akute Angst um das Regime veranlassten Moskau, nukleare Nötigung einzusetzen, um westliche Zugeständnisse zu erzwingen. Die globalen Finanzmärkte stürzen ab, in amerikanischen Städten greift Angst um den Zivilschutz um sich, und jedes Ihrer Worte wird auf Eskalationssignale hin geprüft. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Rückschläge auf dem konventionellen Schlachtfeld oder akute Angst um das Regime veranlassten Moskau, nukleare Nötigung einzusetzen, um westliche Zugeständnisse zu erzwingen.",
+    "intelBriefing": "Sensoren aus der Luft bestätigen die Verlegung von Bombern und Konvois zur Handhabung von Sprengköpfen, die zentrale Lagerstätten verlassen.",
+    "intelUncertainty": "Das Strategische Kommando wertet die Schritte als wahrscheinlich nötigungsorientierte Signale, auch wenn der Spielraum für Fehlkalkulationen gefährlich gering ist.",
+    "intelRecommendation": "Verteidigungs- und Außenministerium mahnen zu ruhigen, vertraulichen Botschaften über die nukleare Hotline, verbunden mit stiller Einigkeit der Verbündeten statt öffentlicher nuklearer Konfrontation am Abgrund.",
+    "options": [
+      {
+        "label": "Über die Hotline feste, vertrauliche rote Linien übermitteln und China und Indien gegen einen Atomwaffeneinsatz mobilisieren",
+        "benefits": "Isoliert Moskau diplomatisch, beruhigt die öffentliche Panik und erhöht die Kosten nuklearer Nötigung.",
+        "risks": "Einige innenpolitische Kritiker fordern eine lautere, sichtbarere Demonstration amerikanischer nuklearer Einsatzbereitschaft."
+      },
+      {
+        "label": "Die Alarmstufe angleichen, indem US-amerikanische strategische Bomber und Raketen-U-Boote verteilt werden",
+        "benefits": "Zeigt unmissverständliche nukleare Abschreckung und beruhigt nervöse Bündnispartner.",
+        "risks": "Erhöht das Risiko von Fehlkalkulationen bei höchster Alarmbereitschaft und löst intensive Angst im Inland aus."
+      },
+      {
+        "label": "Sich ruhig an die Nation wenden und zugleich Notgespräche zur Rüstungskontrolle einleiten",
+        "benefits": "Stabilisiert amerikanische Familien und Märkte und eröffnet zugleich einen strukturierten Kanal zur Deeskalation.",
+        "risks": "Falken warnen, Gespräche unter nuklearer Drohung anzubieten, belohne atomare Erpressung."
+      },
+      {
+        "label": "Vorgeschobene konventionelle Stationierungen zurückfahren, um die Lage sofort zu entspannen",
+        "benefits": "Verringert rasch das unmittelbare Risiko einer versehentlichen nuklearen Konfrontation.",
+        "risks": "Schafft einen gefährlichen Präzedenzfall, wonach nukleare Drohungen einen amerikanischen Rückzug erzwingen können."
+      }
+    ]
+  },
+  "sc-021-russian-political-collapse": {
+    "background": "Die zentrale Autorität in Moskau ist nach wirtschaftlicher Erschöpfung zerfallen, und regionale Gouverneure verweigern föderale Befehle, was dringende Sorgen um die Kontrolle über Russlands Atomwaffenarsenal auslöst. Jahre der Kriegsbelastung, Sanktionen und der fiskalische Zusammenbruch der Regionen höhlten die Fähigkeit des Kremls aus, Loyalität über elf Zeitzonen hinweg durchzusetzen. Ein chaotischer Zerfall könnte ungesichertes Nuklearmaterial, Bürgerkrieg entlang der NATO-Grenzen und opportunistische Gebietsgewinne benachbarter Mächte freisetzen. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Jahre der Kriegsbelastung, Sanktionen und der fiskalische Zusammenbruch der Regionen höhlten die Fähigkeit des Kremls aus, Loyalität über elf Zeitzonen hinweg durchzusetzen.",
+    "intelBriefing": "Mehrere regionale Republiken haben die Überweisung föderaler Steuern ausgesetzt, und die inneren Sicherheitskräfte sind auf rivalisierende Kommandozentralen aufgeteilt.",
+    "intelUncertainty": "Die Nachrichtendienste können nicht bestätigen, ob die Befehlshaber der strategischen Raketen weiterhin unter einer einzigen rechtmäßigen Befehlskette vereint sind.",
+    "intelRecommendation": "Der Stab des Nationalen Sicherheitsrats räumt einer sofortigen Diplomatie zur nuklearen Sicherheit mit allen glaubwürdigen russischen Militärbefehlshabern und den Weltmächten Vorrang ein.",
+    "options": [
+      {
+        "label": "Eine Notinitiative zur kooperativen Bedrohungsreduzierung starten, um Nuklearstandorte zu sichern",
+        "benefits": "Geht die größte Gefahr, nämlich ungesicherte Waffen, unmittelbar an und gewinnt breite internationale Unterstützung.",
+        "risks": "Erfordert die Zusammenarbeit mit umstrittenen Übergangsbefehlshabern und verursacht hohe finanzielle Kosten."
+      },
+      {
+        "label": "Die Ostgrenzen der NATO verstärken und die Flüchtlingsvorsorge mit der EU koordinieren",
+        "benefits": "Schützt die Verbündeten vor grenzüberschreitenden Folgen und bereitet auf humanitäre Verwerfungen vor.",
+        "risks": "Hardliner in Russland könnten sich gegen eine vermeintliche westliche Einkreisung zusammenschließen."
+      },
+      {
+        "label": "Reformorientierte zivilgesellschaftliche Führungspersönlichkeiten öffentlich mit einem an Bedingungen geknüpften Wiederaufbaupaket unterstützen",
+        "benefits": "Könnte einen friedlichen demokratischen Übergang verankern helfen, falls die Reformer an Boden gewinnen.",
+        "risks": "Könnte nach hinten losgehen, falls nationalistische Fraktionen die Reformer als ausländische Handlanger brandmarken."
+      },
+      {
+        "label": "Strikte Nichteinmischung wahren und zugleich die nuklearen Befehlskanäle überwachen",
+        "benefits": "Vermeidet es, den russischen Nationalismus während eines unbeständigen inneren Umbruchs anzuheizen.",
+        "risks": "Überlässt China und regionalen Akteuren unangefochten die Gestaltung Eurasiens nach dem Zusammenbruch."
+      }
+    ]
+  },
+  "sc-022-russian-coup-attempt": {
+    "background": "Panzerkolonnen, die einer abtrünnigen Militärfraktion treu sind, haben wichtige Ministerien und Autobahnen vor Moskau besetzt und die russische Regierung in einen offenen bewaffneten Machtkampf gestürzt. Fraktionsbitterkeit zwischen Militärbefehlshabern und den Sicherheitschefs des Kremls brach in einen offenen Kampf um die Kontrolle aus. Die globalen Energie- und Aktienmärkte schwanken heftig, und die Fraktion, die sich durchsetzt, könnte regionale Konflikte entweder beenden oder dramatisch verschärfen. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Fraktionsbitterkeit zwischen Militärbefehlshabern und den Sicherheitschefs des Kremls brach in einen offenen Kampf um die Kontrolle aus.",
+    "intelBriefing": "Kommunikationssperren erfassen Teile Moskaus, während regierungstreue Lufteinheiten den Rand der Hauptstadt umkreisen.",
+    "intelUncertainty": "Analysten der CIA können noch nicht überprüfen, ob die Putschisten pragmatische Stabilisierer oder ultranationalistische Hardliner sind.",
+    "intelRecommendation": "Die Nachrichtendienste empfehlen, die US-amerikanische nukleare Überwachung auf hohe Wachsamkeit zu setzen und zugleich vorschnelle öffentliche Unterstützungserklärungen zurückzuhalten.",
+    "options": [
+      {
+        "label": "Die strategische Überwachung erhöhen und alle russischen Fraktionen vertraulich zur nuklearen Sicherheit mahnen",
+        "benefits": "Schützt zentrale nationale Sicherheitsinteressen der USA, ohne vorschnell auf einen unsicheren Sieger zu setzen.",
+        "risks": "Lässt Washington reagieren, statt die diplomatischen Folgen mitzugestalten."
+      },
+      {
+        "label": "Die Luftraumüberwachung der NATO entlang der Ostgrenze in erhöhte Alarmbereitschaft versetzen",
+        "benefits": "Verhindert opportunistische Grenzprovokationen während des Chaos in Moskau.",
+        "risks": "Beide russischen Fraktionen könnten Schritte der NATO als feindlichen Opportunismus deuten."
+      },
+      {
+        "label": "Bereitschaft signalisieren, ausgewählte Sanktionen für diejenige Führung aufzuheben, die die regionale Aggression beendet",
+        "benefits": "Schafft einen starken Anreiz für pragmatische Kräfte in Moskau, Beziehungen zum Westen zu suchen.",
+        "risks": "Könnte die Regierung in Verlegenheit bringen, falls Hardliner den Putsch niederschlagen und ihre Haltung verhärten."
+      },
+      {
+        "label": "Eine kurze Erklärung abgeben, die zur Zurückhaltung aufruft, und sich auf die Stabilität der heimischen Märkte konzentrieren",
+        "benefits": "Vermeidet diplomatische Fehltritte, während sich die Ereignisse vor Ort rasch entwickeln.",
+        "risks": "Kritiker nennen das Weiße Haus in einem historischen Moment übermäßig zaghaft."
+      }
+    ]
+  },
+  "sc-023-russian-energy-blackmail": {
+    "background": "Moskau hat vor dem Winter abrupt die Ausfuhr von Erdgas und raffinierten Brennstoffen an europäische Abnehmer gestoppt und als Gegenleistung für die Wiederöffnung der Pipelines die Aufhebung westlicher Sanktionen gefordert. Da das industrielle Wachstum Europas bereits fragil ist, setzt der Kreml darauf, dass der Energieschmerz die transatlantische Einigkeit bei den Sanktionen zerbrechen wird. Europäische Versorger stehen vor Rationierungen, die weltweiten LNG-Preise schießen in die Höhe, und die transatlantische Solidarität steht vor ihrer härtesten wirtschaftlichen Bewährungsprobe. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Da das industrielle Wachstum Europas bereits fragil ist, setzt der Kreml darauf, dass der Energieschmerz die transatlantische Einigkeit bei den Sanktionen zerbrechen wird.",
+    "intelBriefing": "Die Pipelineflüsse sind auf den wichtigsten Korridoren auf null gefallen, und die europäischen Spotpreise für Gas sind innerhalb von achtundvierzig Stunden um 70 Prozent gestiegen.",
+    "intelUncertainty": "Energieanalysten streiten darüber, ob die europäischen Speicherstände einen ungewöhnlich kalten Winter ohne Notlieferungen von US-amerikanischem LNG überstehen können.",
+    "intelRecommendation": "Energie- und Außenministerium raten, Notlieferungen von US-amerikanischem LNG und Vereinbarungen der Verbündeten zur Nachfrageteilung zu koordinieren.",
+    "options": [
+      {
+        "label": "Die US-amerikanischen LNG-Exporte nach Europa stark ausweiten und Engpässe im Seetransport aussetzen",
+        "benefits": "Bewahrt die europäischen Verbündeten vor winterlichen Rationierungen und festigt die transatlantische Einigkeit.",
+        "risks": "Erhöht die inländischen US-Preise für Erdgas und Heizkosten in den Wintermonaten mit dem höchsten Verbrauch."
+      },
+      {
+        "label": "Weitreichende See- und Versicherungsverbote gegen Russlands Schattenflotte von Tankern verhängen",
+        "benefits": "Senkt die Exporteinnahmen des Kremls deutlich und bestraft die Energienötigung.",
+        "risks": "Verengt das weltweite Kraftstoffangebot weiter und treibt die Ölpreise weltweit nach oben."
+      },
+      {
+        "label": "Inländischen Preisobergrenzen für US-Erdgas Vorrang geben und die Exporte stabil halten",
+        "benefits": "Schützt amerikanische Haushalte vor sprunghaft steigenden Energiekosten und sichert die Zustimmung im Inland.",
+        "risks": "Lässt die europäischen Verbündeten harten Rationierungen ausgesetzt und schürt antiamerikanische Ressentiments."
+      },
+      {
+        "label": "Eine begrenzte europäische Sanktionsausnahme unterstützen, um die winterlichen Gasflüsse wiederherzustellen",
+        "benefits": "Verhindert eine unmittelbare europäische Rezession und beruhigt die globalen Energiemärkte.",
+        "risks": "Belohnt Energieerpressung und schwächt die diplomatische Glaubwürdigkeit des Westens."
+      }
+    ]
+  },
+  "sc-024-russian-cyberwarfare-campaign": {
+    "background": "Koordinierte Löschsoftware, die mit dem russischen Militärgeheimdienst in Verbindung steht, hat die europäische Bahnplanung, baltische Banknetzwerke und mehrere regionale Energiepipelines in den USA lahmgelegt. Moskau nutzt abstreitbare digitale Sabotage, um in den NATO-Staaten wirtschaftliche Störungen zu verursachen, ohne herkömmliche militärische Schwellen zu überschreiten. Lieferketten geraten auf beiden Seiten des Atlantiks ins Stocken, und Verantwortliche in Krankenhäusern und Kommunen warnen, ihre Netzwerke könnten als Nächste betroffen sein. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Moskau nutzt abstreitbare digitale Sabotage, um in den NATO-Staaten wirtschaftliche Störungen zu verursachen, ohne herkömmliche militärische Schwellen zu überschreiten.",
+    "intelBriefing": "Die NSA und europäische Cyberbehörden haben gemeinsam übereinstimmende Steuerungssignaturen in allen drei betroffenen Sektoren festgestellt.",
+    "intelUncertainty": "Forensische Teams prüfen noch, ob ruhende Löschprogramme weiterhin in kommunalen Wasserversorgern der USA verborgen sind.",
+    "intelRecommendation": "CISA und das Cyber Command empfehlen, gemeinsame Cyberverteidigungsprotokolle der NATO auszurufen und zugleich im Inland Notfall-Sicherheitsupdates einzuspielen.",
+    "options": [
+      {
+        "label": "Die gemeinsame Cyberverteidigung der NATO aktivieren und verdeckte Ausschaltungen russischer Botnetze genehmigen",
+        "benefits": "Schwächt die angreifende Infrastruktur sofort und begründet eine verbündete Cyberabschreckung.",
+        "risks": "Könnte verschärfte russische Angriffe auf zivile Finanzsysteme provozieren."
+      },
+      {
+        "label": "Notfallteams des Bundes für Cyberabwehr zu US-Versorgern und Pipelines entsenden",
+        "benefits": "Dämmt den Schaden im Inland rasch ein und beruhigt besorgte amerikanische Haushalte.",
+        "risks": "Lässt die europäischen Verbündeten die Hauptlast anhaltender Angriffe tragen, falls sich der Blick der USA nach innen richtet."
+      },
+      {
+        "label": "Eine gemeinsame Zuordnung veröffentlichen und russische Tarnfirmen der Telekommunikation und der Nachrichtendienste sanktionieren",
+        "benefits": "Schafft eine disziplinierte multilaterale Reaktion, gestützt von europäischen Regulierungsbehörden.",
+        "risks": "Sanktionen brauchen Monate, bis sie wirken, während die Malware-Gruppen weiter operieren."
+      },
+      {
+        "label": "Über nachrichtendienstliche Kanäle stille Warnungen übermitteln und zugleich die betroffenen Server wiederherstellen",
+        "benefits": "Vermeidet eine öffentliche Eskalation und begrenzt die Beunruhigung der Märkte.",
+        "risks": "Lädt zu wiederholten Angriffen ein, falls Moskau zu dem Schluss kommt, Washington werde Cyberangriffe stillschweigend hinnehmen."
+      }
+    ]
+  },
+  "sc-025-belarus-crisis": {
+    "background": "Massive prodemokratische Proteste in Minsk sind mit einer plötzlichen Verlegung russischer mechanisierter Truppen nach Belarus im Rahmen eines gemeinsamen Sicherheitsvertrags zusammengefallen, was Polen und die baltischen Staaten alarmiert. Eine umstrittene Nachfolge und ein wirtschaftlicher Abschwung entzündeten landesweite Streiks und veranlassten Minsk, russische Streitkräfte zur Sicherung des Regimes einzuladen. Eine dauerhafte militärische Einverleibung von Belarus durch Russland würde die Ostgrenze der NATO neu gestalten und schwere Panzerverbände in Minutennähe zu verbündeten Hauptstädten bringen. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Eine umstrittene Nachfolge und ein wirtschaftlicher Abschwung entzündeten landesweite Streiks und veranlassten Minsk, russische Streitkräfte zur Sicherung des Regimes einzuladen.",
+    "intelBriefing": "Russische Luftlande- und Luftverteidigungseinheiten haben wichtige belarussische Flugplätze besetzt, während Bereitschaftspolizei gegen Demonstranten vorgeht.",
+    "intelUncertainty": "Analysten können nicht bestätigen, ob die russischen Streitkräfte bei der inneren Ordnungssicherung haltmachen oder Provokationen entlang der polnischen und litauischen Grenzen inszenieren werden.",
+    "intelRecommendation": "Außen- und Verteidigungsministerium raten, die Luftraumüberwachung an der Ostflanke der NATO zu verstärken und zugleich gezielte Sanktionen mit der EU abzustimmen.",
+    "options": [
+      {
+        "label": "Die Stationierungen an der Ostflanke der NATO verstärken und die Sanktionen der EU und der USA gegen das Regime ausweiten",
+        "benefits": "Schreckt ein Übergreifen auf die Grenzen ab und zeigt solide Rückendeckung für die NATO-Mitglieder an der Frontlinie.",
+        "risks": "Verhärtet die militärische Integration von Belarus durch Moskau und erhöht die Spannungen an der Ostgrenze."
+      },
+      {
+        "label": "Humanitäre Visa, die Unterstützung unabhängiger Medien und diplomatische Vermittlung koordinieren",
+        "benefits": "Unterstützt die belarussische Zivilgesellschaft auf friedlichem Weg und stärkt die europäische Abstimmung.",
+        "risks": "Wird die russischen Truppenverlegungen kurzfristig wahrscheinlich nicht rückgängig machen."
+      },
+      {
+        "label": "Moskau einen diplomatischen Ausweg anbieten, der Sanktionserleichterungen an den Abzug russischer Truppen knüpft",
+        "benefits": "Prüft, ob der Kreml eine stabile Pufferzone einer kostspieligen Besatzung vorzieht.",
+        "risks": "Zieht Kritik von Menschenrechtsaktivisten auf sich, weil über die Zukunft von Minsk verhandelt wird."
+      },
+      {
+        "label": "Der Europäischen Union die diplomatische Führung überlassen und zugleich die Truppenbewegungen beobachten",
+        "benefits": "Schont das politische Kapital der USA und fördert die regionale Verantwortung Europas.",
+        "risks": "Die östlichen Verbündeten stellen das amerikanische Engagement für die europäische Sicherheit infrage."
+      }
+    ]
+  },
+  "sc-026-baltic-security-emergency": {
+    "background": "Russische Marineübungen, GPS-Störungen und durchtrennte Untersee-Telekommunikationskabel sind mit einem Truppenaufmarsch nahe dem Suwalki-Korridor zusammengefallen, woraufhin die baltischen Hauptstädte um NATO-Notfallverstärkungen gebeten haben. Eskalierende Reibungen um den Transit nach Kaliningrad und NATO-Marinepatrouillen lösten eine aggressive russische Druckkampagne aus. Wird die schmale Landbrücke durchtrennt, die die baltischen Staaten mit Polen verbindet, steht die NATO vor einer unmittelbaren existenziellen Bewährungsprobe ihrer Glaubwürdigkeit. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Eskalierende Reibungen um den Transit nach Kaliningrad und NATO-Marinepatrouillen lösten eine aggressive russische Druckkampagne aus.",
+    "intelBriefing": "Unterseeische Glasfaserverbindungen zwischen Finnland und Estland wurden durch geschleppte Anker durchtrennt, und Einheiten der elektronischen Kampfführung stören den regionalen zivilen Luftverkehr.",
+    "intelUncertainty": "Die Nachrichtendienste können nicht feststellen, ob der Truppenaufmarsch ein Einschüchterungsmanöver oder das Vorspiel zu einer raschen Besetzung des Korridors ist.",
+    "intelRecommendation": "NATO-Befehlshaber drängen auf eine sofortige Luftverlegung verbündeter Brigaden und auf Seepatrouillen zum Schutz der verbliebenen Unterseekabel.",
+    "options": [
+      {
+        "label": "US-Verstärkungsbrigaden per Lufttransport verlegen und NATO-Patrouillen zum Schutz der Unterseekabel entsenden",
+        "benefits": "Schließt die Abschreckungslücke sofort und beruhigt jeden osteuropäischen Verbündeten.",
+        "risks": "Erhöht die Alarmstufen deutlich und steigert die Gefahr eines versehentlichen Grenzzwischenfalls."
+      },
+      {
+        "label": "Ein dringendes Treffen zwischen NATO und Russland zur Konfliktvermeidung einberufen und zugleich EU-Mittel zur Kabelreparatur bereitstellen",
+        "benefits": "Senkt das Risiko von Fehlkalkulationen und geht zugleich den konkreten Infrastrukturschaden an.",
+        "risks": "Die baltischen Staatschefs warnen, Dialog ohne Truppen lade zu weiterer Nötigung in der Grauzone ein."
+      },
+      {
+        "label": "Russische Seeschifffahrtsversicherer sanktionieren und die Satellitenkommunikation für die baltischen Staaten stark ausbauen",
+        "benefits": "Stellt rasch eine widerstandsfähige Konnektivität wieder her und trifft die Schifffahrtsfinanzen Moskaus.",
+        "risks": "Gleicht gepanzerte Verbände, die sich nahe dem Landkorridor sammeln, nicht unmittelbar aus."
+      },
+      {
+        "label": "Die europäischen Verbündeten auffordern, die unmittelbaren Truppenrotationen ohne neue US-Stationierungen zu bewältigen",
+        "benefits": "Vermeidet eine innenpolitische Debatte über Truppenverpflichtungen in Europa.",
+        "risks": "Schwächt den Zusammenhalt des Bündnisses und ermutigt Moskaus Drucktaktik."
+      }
+    ]
+  },
+  "sc-027-arctic-confrontation": {
+    "background": "Russische Eisbrecher und Patrouillenfregatten haben einen neu eisfrei gewordenen Rücken am arktischen Meeresboden abgeriegelt, den mehrere Arktisstaaten beanspruchen, und bedrängen kanadische und verbündete Forschungsschiffe. Der Rückgang des Meereises hat kürzere transpolare Schifffahrtsrouten und riesige unerschlossene Vorkommen an seltenen Erden und Kohlenwasserstoffen freigelegt. Die Kontrolle über die nördlichen Seewege, die frühzeitige Luft- und Raumfahrtwarnung Nordamerikas und die künftige Ordnung der arktischen Ressourcen stehen auf dem Spiel. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Der Rückgang des Meereises hat kürzere transpolare Schifffahrtsrouten und riesige unerschlossene Vorkommen an seltenen Erden und Kohlenwasserstoffen freigelegt.",
+    "intelBriefing": "Russische nuklearbetriebene Eisbrecher haben um Tiefsee-Bohrschiffe eine nicht angekündigte Sperrzone errichtet und neue Küstenradarstationen aktiviert.",
+    "intelUncertainty": "Analysten sind unsicher, ob Peking die Erkundung des Meeresbodens im Stillen finanziert und dafür Durchfahrtsrechte auf der Nördlichen Seeroute erhält.",
+    "intelRecommendation": "Verteidigungs- und Außenministerium empfehlen eine gemeinsame Seeüberwachung der USA, Kanadas und der nordischen Staaten, verbunden mit einer rechtlichen Anfechtung im Arktischen Rat.",
+    "options": [
+      {
+        "label": "Gemeinsame Patrouillen der USA, Kanadas und der nordischen Staaten zur Freiheit der Schifffahrt durchführen",
+        "benefits": "Bekräftigt das internationale Seerecht und stärkt die nordamerikanischen und nordischen Verteidigungsbeziehungen.",
+        "risks": "Belastet Amerikas kleine Eisbrecherflotte und birgt das Risiko von Flottenkonfrontationen in hohen Breiten."
+      },
+      {
+        "label": "Im Arktischen Rat eine Vertragsinitiative für entmilitarisierte Schifffahrts- und Ressourcenregeln starten",
+        "benefits": "Schafft breite diplomatische Legitimität und schützt empfindliche polare Ökosysteme.",
+        "risks": "Moskau könnte multilaterale Beschlüsse schlicht ignorieren, während die Bohrungen weitergehen."
+      },
+      {
+        "label": "Ein nationales Sofortprogramm für neue schwere US-Eisbrecher und Arktisstützpunkte beschleunigen",
+        "benefits": "Schließt Amerikas langfristige Fähigkeitslücke und schafft Arbeitsplätze im Schiffbau im eigenen Land.",
+        "risks": "Kostet Milliarden und dauert Jahre, bevor neue Schiffe polare Gewässer erreichen."
+      },
+      {
+        "label": "Formellen Protest gegen die Seegrenzen bei den Vereinten Nationen einlegen und eine Konfrontation zur See vermeiden",
+        "benefits": "Hält die Spannungen in der Arktis niedrig und bewahrt diplomatischen Spielraum für akutere Krisen.",
+        "risks": "Erlaubt Russland, die faktische Kontrolle über strategische polare Korridore zu errichten."
+      }
+    ]
+  }
+}
