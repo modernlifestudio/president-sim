@@ -931,15 +931,19 @@ import deEventsLibrary from '../src/i18n/locales/de/content/events/library.json'
 import deEventsPresidencyAnd10 from '../src/i18n/locales/de/content/events/presidency-and-10.json';
 import deEventsCrises2 from '../src/i18n/locales/de/content/events/crises2.json';
 import deEventsChains2 from '../src/i18n/locales/de/content/events/chains2.json';
+import deEventsCrises3 from '../src/i18n/locales/de/content/events/crises3.json';
+import deEventsChains3 from '../src/i18n/locales/de/content/events/chains3.json';
 import { EVENTS as LIBRARY_EVENTS } from '../src/content/library';
 import { EV10 } from '../src/content/events10.txt';
 import { PRESIDENCY_EVENTS } from '../src/content/presidency.txt';
 import { CRISES2 } from '../src/content/crises2';
 import { CHAINS2 } from '../src/content/chains2';
+import { CRISES3 } from '../src/content/crises3';
+import { CHAINS3 } from '../src/content/chains3';
 
 type EventOverlayRec = { title?: string; body?: string; options?: { label?: string; explain?: string }[] };
 
-describe('i18n: German events, library, presidency/Build 10, crises2 and chains2 chunks', () => {
+describe('i18n: German events, library, presidency/Build 10, crises2, chains2, crises3 and chains3 chunks', () => {
   const db = loadContent();
   const libraryIds = (LIBRARY_EVENTS as unknown as [string][]).map((e) => e[0]);
   const pipeIds = (block: string) => block.split('\n').filter((l) => l.trim()).map((l) => l.split('|')[0]);
@@ -951,11 +955,15 @@ describe('i18n: German events, library, presidency/Build 10, crises2 and chains2
   const ch2 = deEventsChains2 as Record<string, EventOverlayRec>;
   const crises2Ids = (CRISES2 as unknown as [string][]).map((e) => e[0]);
   const chains2Ids = (CHAINS2 as unknown as [string][]).map((e) => e[0]);
-  const chunks = { ...lib, ...p10, ...cr2, ...ch2 };
-  const coveredIds = [...libraryIds, ...presidencyIds, ...events10Ids, ...crises2Ids, ...chains2Ids];
+  const cr3 = deEventsCrises3 as Record<string, EventOverlayRec>;
+  const ch3 = deEventsChains3 as Record<string, EventOverlayRec>;
+  const crises3Ids = (CRISES3 as unknown as [string][]).map((e) => e[0]);
+  const chains3Ids = (CHAINS3 as unknown as [string][]).map((e) => e[0]);
+  const chunks = { ...lib, ...p10, ...cr2, ...ch2, ...cr3, ...ch3 };
+  const coveredIds = [...libraryIds, ...presidencyIds, ...events10Ids, ...crises2Ids, ...chains2Ids, ...crises3Ids, ...chains3Ids];
   const eventTokens = (s: string) => [...s.matchAll(/\{\{[^{}]*\}\}|\{[^{}]*\}/g)].map((m) => m[0]).sort().join('|');
 
-  it('chunk files hold exactly the 89 library, 25 presidency and Build 10, 66 crises2 and 47 chains2 events (227 in total)', () => {
+  it('chunk files hold exactly the 89 library, 25 presidency and Build 10, 66 crises2, 47 chains2, 69 crises3 and 72 chains3 events (368 in total)', () => {
     expect(libraryIds.length).toBe(89);
     expect(presidencyIds).toEqual(['pv-day-one', 'pv-100-days', 'pv-sotu']);
     expect(events10Ids.length).toBe(22);
@@ -969,11 +977,17 @@ describe('i18n: German events, library, presidency/Build 10, crises2 and chains2
     expect(Object.keys(ch2).sort()).toEqual([...chains2Ids].sort());
     expect(Object.keys(cr2).length).toBe(66);
     expect(Object.keys(ch2).length).toBe(47);
-    const allChunkIds = [...Object.keys(lib), ...Object.keys(p10), ...Object.keys(cr2), ...Object.keys(ch2)];
+    expect(crises3Ids.length).toBe(69);
+    expect(chains3Ids.length).toBe(72);
+    expect(Object.keys(cr3).sort()).toEqual([...crises3Ids].sort());
+    expect(Object.keys(ch3).sort()).toEqual([...chains3Ids].sort());
+    expect(Object.keys(cr3).length).toBe(69);
+    expect(Object.keys(ch3).length).toBe(72);
+    const allChunkIds = [...Object.keys(lib), ...Object.keys(p10), ...Object.keys(cr2), ...Object.keys(ch2), ...Object.keys(cr3), ...Object.keys(ch3)];
     expect(new Set(allChunkIds).size).toBe(allChunkIds.length);
     expect(new Set(coveredIds).size).toBe(coveredIds.length);
-    expect(coveredIds.length).toBe(89 + 25 + 66 + 47);
-    expect(coveredIds.length).toBe(227);
+    expect(coveredIds.length).toBe(89 + 25 + 66 + 47 + 69 + 72);
+    expect(coveredIds.length).toBe(368);
     expect(db.list.length).toBe(1385);
     expect(eventOverlayIds('de').sort()).toEqual([...coveredIds].sort());
     for (const L of ['en', 'ja', 'ko'] as const) expect(eventOverlayIds(L)).toEqual([]);
@@ -1027,7 +1041,7 @@ describe('i18n: German events, library, presidency/Build 10, crises2 and chains2
   });
 
   it('has zero prohibited or faith wording in the German events', () => {
-    const text = JSON.stringify([deEventsLibrary, deEventsPresidencyAnd10, deEventsCrises2, deEventsChains2]);
+    const text = JSON.stringify([deEventsLibrary, deEventsPresidencyAnd10, deEventsCrises2, deEventsChains2, deEventsCrises3, deEventsChains3]);
     expect(text).not.toMatch(AI_WORDS);
     expect(text).not.toMatch(/\bAI\b/);
     expect(text).not.toMatch(/künstliche/i);
@@ -1035,11 +1049,11 @@ describe('i18n: German events, library, presidency/Build 10, crises2 and chains2
     expect(text).not.toMatch(/modern life/i);
   });
 
-  it('falls back to English for the remaining 1,158 events', () => {
+  it('falls back to English for the remaining 1,017 events', () => {
     const covered = new Set(coveredIds);
     const rest = db.list.filter((e) => !covered.has(e.id));
-    expect(rest.length).toBe(1385 - 227);
-    expect(rest.length).toBe(1158);
+    expect(rest.length).toBe(1385 - 368);
+    expect(rest.length).toBe(1017);
     const bad: string[] = [];
     for (const ev of rest) {
       const de = localizeEvent(ev, 'de');

@@ -1,0 +1,1010 @@
+{
+  "ch3-mentor-1": {
+    "title": "Ein alter Freund kommt in den Stab",
+    "body": "Ihr Mitbewohner aus dem Studium möchte einen leitenden Posten im Weißen Haus.",
+    "options": [
+      {
+        "label": "In den Stab holen",
+        "explain": "Eine vertraute Stimme."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Vetternwirtschaft vermeiden."
+      }
+    ]
+  },
+  "ch3-mentor-2": {
+    "title": "Ihr Freund gerät mit dem Stab aneinander",
+    "body": "Ihr Freund liegt im Streit mit Ihrem Stabschef.",
+    "options": [
+      {
+        "label": "Sich hinter Ihren Freund stellen",
+        "explain": "Loyalität."
+      },
+      {
+        "label": "An eine Botschaft versetzen",
+        "explain": "Eleganter Abgang."
+      }
+    ]
+  },
+  "ch3-mentor-3": {
+    "title": "Die Lobby-Vergangenheit Ihres Freundes",
+    "body": "Reporter graben in den alten Lobbykunden Ihres Freundes.",
+    "options": [
+      {
+        "label": "Zu Ihrem Freund stehen",
+        "explain": "Loyalität."
+      },
+      {
+        "label": "Den Rücktritt annehmen",
+        "explain": "Klarer Schnitt."
+      }
+    ]
+  },
+  "ch3-moonshot-1": {
+    "title": "Großoffensive gegen den Krebs",
+    "body": "Forscher stellen eine zehnjährige Großoffensive gegen den Krebs vor.",
+    "options": [
+      {
+        "label": "Sie starten",
+        "explain": "Ein kühnes Ziel."
+      },
+      {
+        "label": "Die bestehenden Programme finanzieren",
+        "explain": "Beständig bleiben."
+      }
+    ]
+  },
+  "ch3-moonshot-2": {
+    "title": "Frühe Studienergebnisse",
+    "body": "Eine neue Therapie zeigt in Studien vielversprechende Ergebnisse.",
+    "options": [
+      {
+        "label": "Die Zulassung beschleunigen",
+        "explain": "Hoffnung."
+      },
+      {
+        "label": "Auf die vollständigen Daten warten",
+        "explain": "Vorsicht."
+      }
+    ]
+  },
+  "ch3-moonshot-3": {
+    "title": "Ein Durchbruch",
+    "body": "Forscher verkünden einen großen Durchbruch.",
+    "options": [
+      {
+        "label": "Gemeinsam mit den Patienten feiern",
+        "explain": "Geteilter Triumph."
+      },
+      {
+        "label": "Den Wissenschaftlern die Anerkennung geben",
+        "explain": "Bescheidenheit."
+      }
+    ]
+  },
+  "ch3-pipeline3-1": {
+    "title": "Wiederbelebung einer grenzüberschreitenden Pipeline",
+    "body": "Die Industrie bittet Sie, eine gestoppte Pipeline wieder aufzunehmen.",
+    "options": [
+      {
+        "label": "Sie genehmigen",
+        "explain": "Energie und Arbeitsplätze."
+      },
+      {
+        "label": "Sie gestoppt lassen",
+        "explain": "Klimaschutz."
+      }
+    ]
+  },
+  "ch3-pipeline3-2": {
+    "title": "Klage indigener Stämme",
+    "body": "Indigene Stämme klagen wegen der Risiken für das Wasser.",
+    "options": [
+      {
+        "label": "Die Klage bekämpfen",
+        "explain": "Das Projekt zu Ende bringen."
+      },
+      {
+        "label": "Die Trasse verlegen",
+        "explain": "Kompromiss."
+      }
+    ]
+  },
+  "ch3-pipeline3-3": {
+    "title": "Die Pipeline geht in Betrieb",
+    "body": "Das Öl beginnt zu fließen.",
+    "options": [
+      {
+        "label": "Eine feierliche Eröffnung abhalten",
+        "explain": "Dazu stehen."
+      },
+      {
+        "label": "Stille Inbetriebnahme",
+        "explain": "Unauffällig bleiben."
+      }
+    ]
+  },
+  "ch3-whistle-1": {
+    "title": "Hinweisgeber aus dem Nachrichtendienst",
+    "body": "Ein Hinweisgeber wirft Missbrauch bei der Überwachung vor.",
+    "options": [
+      {
+        "label": "Eine Prüfung durch den Generalinspekteur anordnen",
+        "explain": "Rechenschaft."
+      },
+      {
+        "label": "Die Beschwerde als geheim einstufen",
+        "explain": "Geheimnisse schützen."
+      }
+    ]
+  },
+  "ch3-whistle-2": {
+    "title": "Erkenntnisse des Generalinspekteurs",
+    "body": "Die Prüfung bestätigt einige der Missbräuche.",
+    "options": [
+      {
+        "label": "Den Bericht veröffentlichen",
+        "explain": "Transparenz."
+      },
+      {
+        "label": "Eine Zusammenfassung freigeben",
+        "explain": "Abwägung."
+      }
+    ]
+  },
+  "ch3-whistle-3": {
+    "title": "Reformgesetz zur Überwachung",
+    "body": "Der Kongress schlägt eine Reform der Überwachung vor.",
+    "options": [
+      {
+        "label": "Weitreichende Reformen unterzeichnen",
+        "explain": "Bürgerrechte."
+      },
+      {
+        "label": "Das Veto einlegen",
+        "explain": "Sicherheit."
+      }
+    ]
+  },
+  "ch3-summit3-1": {
+    "title": "Geheimer Hinterkanal",
+    "body": "Ein Rivale bietet einen geheimen diplomatischen Kanal an.",
+    "options": [
+      {
+        "label": "Den Kanal öffnen",
+        "explain": "Friedenschancen ausloten."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Keine Geheimabsprachen."
+      }
+    ]
+  },
+  "ch3-summit3-2": {
+    "title": "Vorschlag für einen Gipfel",
+    "body": "Gespräche über den Hinterkanal führen zu einem Angebot für einen Gipfel.",
+    "options": [
+      {
+        "label": "Den Gipfel annehmen",
+        "explain": "Ein historischer Moment."
+      },
+      {
+        "label": "Zuerst Zugeständnisse verlangen",
+        "explain": "Verhandlungsmacht."
+      }
+    ]
+  },
+  "ch3-summit3-3": {
+    "title": "Der Gipfel",
+    "body": "Sie treffen sich von Angesicht zu Angesicht.",
+    "options": [
+      {
+        "label": "Einen Rahmenvertrag unterzeichnen",
+        "explain": "Durchbruch."
+      },
+      {
+        "label": "Den Tisch verlassen",
+        "explain": "Kein schlechtes Abkommen."
+      }
+    ]
+  },
+  "ch3-infrastructure3-1": {
+    "title": "Vorzeigeplan für die Infrastruktur",
+    "body": "Ihr Team entwirft einen Infrastrukturplan über eine Billion Dollar.",
+    "options": [
+      {
+        "label": "Ihn vorstellen",
+        "explain": "Groß denken."
+      },
+      {
+        "label": "Kleinerer, gezielter Plan",
+        "explain": "Haushaltsdisziplin."
+      }
+    ]
+  },
+  "ch3-infrastructure3-2": {
+    "title": "Der Kongress streicht den Plan zusammen",
+    "body": "Der Kongress halbiert den Plan.",
+    "options": [
+      {
+        "label": "Den Kompromiss annehmen",
+        "explain": "Fortschritt."
+      },
+      {
+        "label": "Für den vollen Plan kämpfen",
+        "explain": "Prinzipientreue."
+      }
+    ]
+  },
+  "ch3-infrastructure3-3": {
+    "title": "Der erste Spatenstich",
+    "body": "Bei den ersten Projekten beginnt der Bau.",
+    "options": [
+      {
+        "label": "Die Baustellen besuchen",
+        "explain": "Ergebnisse zeigen."
+      },
+      {
+        "label": "Fortschrittsdaten veröffentlichen",
+        "explain": "Rechenschaft."
+      }
+    ]
+  },
+  "ch3-nominee3-1": {
+    "title": "Ein aufstrebender Mitarbeiter",
+    "body": "Ein brillanter Mitarbeiter aus Ihrem Team wird für einen Bundesposten nominiert.",
+    "options": [
+      {
+        "label": "Die Nominierung unterstützen",
+        "explain": "Loyalität."
+      },
+      {
+        "label": "Neutral bleiben",
+        "explain": "Günstlingswirtschaft vermeiden."
+      }
+    ]
+  },
+  "ch3-nominee3-2": {
+    "title": "Ärger bei der Anhörung",
+    "body": "Alte Texte Ihres früheren Mitarbeiters tauchen auf.",
+    "options": [
+      {
+        "label": "Weiterhin verteidigen",
+        "explain": "Standhaft bleiben."
+      },
+      {
+        "label": "Die Unterstützung zurückziehen",
+        "explain": "Pragmatismus."
+      }
+    ]
+  },
+  "ch3-nominee3-3": {
+    "title": "Abstimmung über die Bestätigung",
+    "body": "Die Abstimmung wird hauchdünn.",
+    "options": [
+      {
+        "label": "Bei Kollegen für die Nominierung werben",
+        "explain": "Es durchbringen."
+      },
+      {
+        "label": "Die Abstimmung laufen lassen",
+        "explain": "Es geschehen lassen."
+      }
+    ]
+  },
+  "ch3-factory3-1": {
+    "title": "Eine Fabrik kommt in die Stadt",
+    "body": "Ein Hersteller erwägt Ihren Wahlkreis für ein neues Werk.",
+    "options": [
+      {
+        "label": "Hart dafür werben",
+        "explain": "Arbeitsplätze gewinnen."
+      },
+      {
+        "label": "Den Bundesstaat das regeln lassen",
+        "explain": "Nicht Ihre Aufgabe."
+      }
+    ]
+  },
+  "ch3-factory3-2": {
+    "title": "Streit um Anreize",
+    "body": "Benachbarte Wahlkreise machen Ihnen mit eigenen Angeboten Konkurrenz.",
+    "options": [
+      {
+        "label": "Einen Bundeszuschuss durchsetzen",
+        "explain": "Den Zuschlag sichern."
+      },
+      {
+        "label": "Die qualifizierten Arbeitskräfte hervorheben",
+        "explain": "Leistung."
+      }
+    ]
+  },
+  "ch3-factory3-3": {
+    "title": "Große Eröffnung",
+    "body": "Das Werk eröffnet mit 1.200 Arbeitsplätzen.",
+    "options": [
+      {
+        "label": "Das Band durchschneiden",
+        "explain": "Anerkennung."
+      },
+      {
+        "label": "Den Arbeitern danken",
+        "explain": "Bescheidenheit."
+      }
+    ]
+  },
+  "ch3-reporter3-1": {
+    "title": "Ein hartnäckiger Reporter",
+    "body": "Ein investigativer Reporter bittet immer wieder um Interviews.",
+    "options": [
+      {
+        "label": "Ein Interview geben",
+        "explain": "Transparenz."
+      },
+      {
+        "label": "Die Anfragen ignorieren",
+        "explain": "Risiken vermeiden."
+      }
+    ]
+  },
+  "ch3-reporter3-2": {
+    "title": "Das harte, aber faire Porträt",
+    "body": "Der Artikel ist hart, aber fair.",
+    "options": [
+      {
+        "label": "Großzügig reagieren",
+        "explain": "Respekt."
+      },
+      {
+        "label": "Den Artikel angreifen",
+        "explain": "Gegenangriff."
+      }
+    ]
+  },
+  "ch3-reporter3-3": {
+    "title": "Ein Folgebericht",
+    "body": "Der Reporter findet einen neuen Blickwinkel auf Ihre Finanzen.",
+    "options": [
+      {
+        "label": "Unterlagen veröffentlichen",
+        "explain": "Transparenz."
+      },
+      {
+        "label": "Eine Stellungnahme ablehnen",
+        "explain": "Schweigen."
+      }
+    ]
+  },
+  "ch3-caucus3-1": {
+    "title": "Gründung eines neuen Caucus",
+    "body": "Sie können einen überparteilichen Zusammenschluss zu Fragen des ländlichen Raums gründen.",
+    "options": [
+      {
+        "label": "Ihn gründen",
+        "explain": "Führung übernehmen."
+      },
+      {
+        "label": "Einem bestehenden beitreten",
+        "explain": "Teamarbeit."
+      }
+    ]
+  },
+  "ch3-caucus3-2": {
+    "title": "Der Zusammenschluss wächst",
+    "body": "Vierzig Abgeordnete treten Ihrem Zusammenschluss bei.",
+    "options": [
+      {
+        "label": "Ein Gesetz des Zusammenschlusses vorantreiben",
+        "explain": "Die neue Macht nutzen."
+      },
+      {
+        "label": "Ihn als Forum belassen",
+        "explain": "Geringes Risiko."
+      }
+    ]
+  },
+  "ch3-caucus3-3": {
+    "title": "Das Gesetz des Zusammenschlusses wird verabschiedet",
+    "body": "Ihr Gesetz wird mit überparteilichen Stimmen verabschiedet.",
+    "options": [
+      {
+        "label": "Gemeinsam feiern",
+        "explain": "Geteilte Anerkennung."
+      },
+      {
+        "label": "Die Anerkennung für sich beanspruchen",
+        "explain": "Im Rampenlicht."
+      }
+    ]
+  },
+  "ch3-statefair3-1": {
+    "title": "Neugestaltung der Landesmesse",
+    "body": "Die Landesmesse macht Verluste.",
+    "options": [
+      {
+        "label": "In eine Neugestaltung investieren",
+        "explain": "Brauchtum bewahren."
+      },
+      {
+        "label": "Sie privatisieren",
+        "explain": "Effizienz."
+      }
+    ]
+  },
+  "ch3-statefair3-2": {
+    "title": "Die Neugestaltung der Messe läuft",
+    "body": "Der Bau überschreitet das Budget.",
+    "options": [
+      {
+        "label": "Weiter finanzieren",
+        "explain": "Zu Ende bringen."
+      },
+      {
+        "label": "Teile der Ausstattung streichen",
+        "explain": "Die Kosten kontrollieren."
+      }
+    ]
+  },
+  "ch3-statefair3-3": {
+    "title": "Rekordbesuch",
+    "body": "Die neue Messe bricht alle Besucherrekorde.",
+    "options": [
+      {
+        "label": "Jeden Tag vorbeischauen",
+        "explain": "Mitfeiern."
+      },
+      {
+        "label": "Den Organisatoren danken",
+        "explain": "Die Anerkennung teilen."
+      }
+    ]
+  },
+  "ch3-guardvet3-1": {
+    "title": "Suizid eines Veteranen der Nationalgarde",
+    "body": "Der Tod eines Veteranen der Nationalgarde legt Lücken in der Versorgung bei psychischen Erkrankungen offen.",
+    "options": [
+      {
+        "label": "Eine Arbeitsgruppe einsetzen",
+        "explain": "Handeln."
+      },
+      {
+        "label": "Beileid aussprechen",
+        "explain": "Mitgefühl."
+      }
+    ]
+  },
+  "ch3-guardvet3-2": {
+    "title": "Bericht der Arbeitsgruppe",
+    "body": "Der Bericht empfiehlt neue Beratungsangebote.",
+    "options": [
+      {
+        "label": "Voll finanzieren",
+        "explain": "Fürsorge."
+      },
+      {
+        "label": "Modellprojekt",
+        "explain": "Erst erproben."
+      }
+    ]
+  },
+  "ch3-guardvet3-3": {
+    "title": "Gerettete Leben",
+    "body": "Erste Daten zeigen weniger Krisenfälle.",
+    "options": [
+      {
+        "label": "Landesweit ausweiten",
+        "explain": "In die Breite tragen."
+      },
+      {
+        "label": "Das Modell im ganzen Land bekannt machen",
+        "explain": "Vorangehen."
+      }
+    ]
+  },
+  "ch3-energy3-1": {
+    "title": "Windpark vor der Küste",
+    "body": "Projektentwickler wollen den ersten Offshore-Windpark des Bundesstaates bauen.",
+    "options": [
+      {
+        "label": "Ihn unterstützen",
+        "explain": "Sauberer Strom."
+      },
+      {
+        "label": "Abwarten",
+        "explain": "Fischer erheben Einwände."
+      }
+    ]
+  },
+  "ch3-energy3-2": {
+    "title": "Fischer protestieren",
+    "body": "Fischer protestieren vor dem Parlamentsgebäude des Bundesstaates.",
+    "options": [
+      {
+        "label": "Entschädigungsfonds",
+        "explain": "Gerechtigkeit."
+      },
+      {
+        "label": "Das Projekt vorantreiben",
+        "explain": "Klimaschutz."
+      }
+    ]
+  },
+  "ch3-energy3-3": {
+    "title": "Die Turbinen drehen sich",
+    "body": "Der Windpark geht ans Netz.",
+    "options": [
+      {
+        "label": "Eine Feier ausrichten",
+        "explain": "Ein Meilenstein."
+      },
+      {
+        "label": "Stiller Start",
+        "explain": "Unauffällig bleiben."
+      }
+    ]
+  },
+  "ch3-rival3-1": {
+    "title": "Ein alter Rivale taucht wieder auf",
+    "body": "Ein früherer Rivale plant, Sie herauszufordern.",
+    "options": [
+      {
+        "label": "Kontakt aufnehmen",
+        "explain": "Entschärfen."
+      },
+      {
+        "label": "Ignorieren",
+        "explain": "Keine Bedrohung."
+      }
+    ]
+  },
+  "ch3-rival3-2": {
+    "title": "Der Rivale startet Angriffe",
+    "body": "Der Rivale greift Sie im Fernsehen an.",
+    "options": [
+      {
+        "label": "Scharf antworten",
+        "explain": "Zurückschlagen."
+      },
+      {
+        "label": "Positiv bleiben",
+        "explain": "Darüberstehen."
+      }
+    ]
+  },
+  "ch3-rival3-3": {
+    "title": "Der Rivale spricht eine Wahlempfehlung aus",
+    "body": "Nach einem harten Wahlkampf bietet der Rivale seine Unterstützung an.",
+    "options": [
+      {
+        "label": "Sie würdevoll annehmen",
+        "explain": "Einigkeit."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Unabhängigkeit."
+      }
+    ]
+  },
+  "ch3-debate3-1": {
+    "title": "Ein Debattentrainer",
+    "body": "Ein legendärer Debattentrainer bietet an, Sie zu schulen.",
+    "options": [
+      {
+        "label": "Engagieren",
+        "explain": "Spitzenleistung."
+      },
+      {
+        "label": "Selbst trainieren",
+        "explain": "Authentisch bleiben."
+      }
+    ]
+  },
+  "ch3-debate3-2": {
+    "title": "Übungseinheiten",
+    "body": "Der Trainer fordert Sie hart.",
+    "options": [
+      {
+        "label": "Weiter trainieren",
+        "explain": "Disziplin."
+      },
+      {
+        "label": "Einen Gang zurückschalten",
+        "explain": "Überlastung vermeiden."
+      }
+    ]
+  },
+  "ch3-debate3-3": {
+    "title": "Der Abend der Debatte",
+    "body": "Ihre Vorbereitung zahlt sich auf der Bühne aus.",
+    "options": [
+      {
+        "label": "Einen vernichtenden Satz liefern",
+        "explain": "Der große Augenblick."
+      },
+      {
+        "label": "Ruhig und sachlich bleiben",
+        "explain": "Präsidial."
+      }
+    ]
+  },
+  "ch3-grassroots3-1": {
+    "title": "Eine Basisbewegung",
+    "body": "Freiwillige bauen eine unabhängige Bewegung für Sie auf.",
+    "options": [
+      {
+        "label": "Sie annehmen",
+        "explain": "Schwung."
+      },
+      {
+        "label": "Auf Abstand halten",
+        "explain": "Kontrolle behalten."
+      }
+    ]
+  },
+  "ch3-grassroots3-2": {
+    "title": "Die Bewegung wird unkontrollierbar",
+    "body": "Einige Freiwillige äußern sich anstößig.",
+    "options": [
+      {
+        "label": "Regeln aufstellen",
+        "explain": "Disziplin."
+      },
+      {
+        "label": "Es laufen lassen",
+        "explain": "Der Schwung zählt."
+      }
+    ]
+  },
+  "ch3-grassroots3-3": {
+    "title": "Die Bewegung liefert",
+    "body": "Freiwillige klopfen an eine Million Türen.",
+    "options": [
+      {
+        "label": "Ihnen bei einer Kundgebung danken",
+        "explain": "Dankbarkeit."
+      },
+      {
+        "label": "Organisatoren einstellen",
+        "explain": "Professionalisieren."
+      }
+    ]
+  },
+  "ch3-ally3-1": {
+    "title": "Ein neuer Verbündeter wirbt um Sie",
+    "body": "Eine aufstrebende Demokratie bittet um eine strategische Partnerschaft.",
+    "options": [
+      {
+        "label": "Annehmen",
+        "explain": "Ein neuer Freund."
+      },
+      {
+        "label": "Vorsichtig bleiben",
+        "explain": "Abwarten."
+      }
+    ]
+  },
+  "ch3-ally3-2": {
+    "title": "Die Partnerschaft vertieft sich",
+    "body": "Der neue Partner bittet um moderne Waffen.",
+    "options": [
+      {
+        "label": "Verkäufe genehmigen",
+        "explain": "Den Partner stärken."
+      },
+      {
+        "label": "Verkäufe begrenzen",
+        "explain": "Vorsicht."
+      }
+    ]
+  },
+  "ch3-ally3-3": {
+    "title": "Staatsbesuch",
+    "body": "Das Staatsoberhaupt des Partners besucht Washington.",
+    "options": [
+      {
+        "label": "Ein Staatsbankett ausrichten",
+        "explain": "Feiern."
+      },
+      {
+        "label": "Arbeitsbesuch",
+        "explain": "Sacharbeit."
+      }
+    ]
+  },
+  "ch3-hacker3-1": {
+    "title": "Jugendlicher Hacker in Gewahrsam",
+    "body": "Ein jugendlicher Hacker ist in eine Bundesbehörde eingedrungen.",
+    "options": [
+      {
+        "label": "Eine Absprache gegen Mithilfe anbieten",
+        "explain": "Das Talent nutzen."
+      },
+      {
+        "label": "Mit voller Härte strafrechtlich verfolgen",
+        "explain": "Abschreckung."
+      }
+    ]
+  },
+  "ch3-hacker3-2": {
+    "title": "Der Hacker hilft",
+    "body": "Der Jugendliche deckt eine große Sicherheitslücke auf.",
+    "options": [
+      {
+        "label": "Ein Cyberkorps für Jugendliche schaffen",
+        "explain": "Talente gewinnen."
+      },
+      {
+        "label": "Die Lücke still schließen",
+        "explain": "Unauffällig bleiben."
+      }
+    ]
+  },
+  "ch3-hacker3-3": {
+    "title": "Erfolg des Cyberkorps",
+    "body": "Das Korps wehrt einen großen Angriff ab.",
+    "options": [
+      {
+        "label": "Öffentlich feiern",
+        "explain": "Begeistern."
+      },
+      {
+        "label": "Es geheim halten",
+        "explain": "Operative Sicherheit."
+      }
+    ]
+  },
+  "ch3-farm3-1": {
+    "title": "Streit um das Agrargesetz",
+    "body": "Beim Agrargesetz entbrennt ein Streit über die Ernährungshilfe.",
+    "options": [
+      {
+        "label": "Die Ernährungshilfe verteidigen",
+        "explain": "Familien ernähren."
+      },
+      {
+        "label": "Sie kürzen",
+        "explain": "Einsparungen."
+      }
+    ]
+  },
+  "ch3-farm3-2": {
+    "title": "Widerstand auf dem Land",
+    "body": "Bauernverbände verlangen höhere Subventionen.",
+    "options": [
+      {
+        "label": "Die Subventionen erhöhen",
+        "explain": "Unterstützung auf dem Land."
+      },
+      {
+        "label": "Standhaft bleiben",
+        "explain": "Haushaltsdisziplin."
+      }
+    ]
+  },
+  "ch3-farm3-3": {
+    "title": "Das Agrargesetz ist unterzeichnet",
+    "body": "Das Gesetz wird nach Monaten verabschiedet.",
+    "options": [
+      {
+        "label": "In ländlichen Regionen feiern",
+        "explain": "Dank an das Land."
+      },
+      {
+        "label": "Eine Erklärung abgeben",
+        "explain": "Schlicht."
+      }
+    ]
+  },
+  "ch3-scandal3-1": {
+    "title": "Ein anonymer Hinweis",
+    "body": "Ein anonymer Hinweis wirft Fehlverhalten in Ihrem Büro vor.",
+    "options": [
+      {
+        "label": "Intern ermitteln",
+        "explain": "Die Sache in die Hand nehmen."
+      },
+      {
+        "label": "Ihn abtun",
+        "explain": "Haltlos."
+      }
+    ]
+  },
+  "ch3-scandal3-2": {
+    "title": "Die Untersuchung findet Fehlverhalten",
+    "body": "Ein Mitarbeiter hat Mittel missbraucht.",
+    "options": [
+      {
+        "label": "Es öffentlich machen",
+        "explain": "Transparenz."
+      },
+      {
+        "label": "Es still regeln",
+        "explain": "Einen Skandal vermeiden."
+      }
+    ]
+  },
+  "ch3-scandal3-3": {
+    "title": "Die Presse erfährt es trotzdem",
+    "body": "Die Geschichte kommt ans Licht.",
+    "options": [
+      {
+        "label": "Auf Ihre Offenlegung verweisen",
+        "explain": "Glaubwürdigkeit."
+      },
+      {
+        "label": "Sich entschuldigen",
+        "explain": "Reue zeigen."
+      }
+    ]
+  },
+  "ch3-housing3-1": {
+    "title": "Pilotprojekt zum Wohnungsbau",
+    "body": "Eine Stadt bietet an, ein neues Wohnmodell zu erproben.",
+    "options": [
+      {
+        "label": "Das Pilotprojekt unterstützen",
+        "explain": "Neuerung."
+      },
+      {
+        "label": "Abwarten",
+        "explain": "Erst der Nachweis."
+      }
+    ]
+  },
+  "ch3-housing3-2": {
+    "title": "Ergebnisse des Pilotprojekts",
+    "body": "Im Pilotgebiet sinken die Mieten.",
+    "options": [
+      {
+        "label": "Es ausweiten",
+        "explain": "In die Breite tragen."
+      },
+      {
+        "label": "Weiter untersuchen",
+        "explain": "Umsichtig."
+      }
+    ]
+  },
+  "ch3-housing3-3": {
+    "title": "Ein Modell für das ganze Land",
+    "body": "Andere Städte übernehmen das Modell.",
+    "options": [
+      {
+        "label": "Es landesweit vorantreiben",
+        "explain": "Führung."
+      },
+      {
+        "label": "Die Städte führen lassen",
+        "explain": "Vor Ort entscheiden."
+      }
+    ]
+  },
+  "ch3-veterans3-1": {
+    "title": "Erkrankungen von Veteranen durch Brandgruben",
+    "body": "Veteranen, die den Abgasen von Brandgruben ausgesetzt waren, beantragen Leistungen.",
+    "options": [
+      {
+        "label": "Sich für ihr Anliegen einsetzen",
+        "explain": "Treue halten."
+      },
+      {
+        "label": "Auf Studien warten",
+        "explain": "Wissenschaft."
+      }
+    ]
+  },
+  "ch3-veterans3-2": {
+    "title": "Gesetz zu Veteranenleistungen",
+    "body": "Ein Gesetz würde den Leistungsanspruch ausweiten.",
+    "options": [
+      {
+        "label": "Es durchbringen",
+        "explain": "Versprechen einlösen."
+      },
+      {
+        "label": "Es eingrenzen",
+        "explain": "Kosten."
+      }
+    ]
+  },
+  "ch3-veterans3-3": {
+    "title": "Die Leistungen kommen an",
+    "body": "Veteranen erhalten erstmals die zugesagte Versorgung.",
+    "options": [
+      {
+        "label": "Ein Krankenhaus der Veteranenbehörde besuchen",
+        "explain": "Sie ehren."
+      },
+      {
+        "label": "Daten veröffentlichen",
+        "explain": "Rechenschaft."
+      }
+    ]
+  },
+  "ch3-classroom3-1": {
+    "title": "Die Lehrkraft des Jahres",
+    "body": "Die nationale Lehrkraft des Jahres bittet um ein Treffen.",
+    "options": [
+      {
+        "label": "Das Treffen annehmen",
+        "explain": "Respekt vor Lehrkräften."
+      },
+      {
+        "label": "Einen Brief schicken",
+        "explain": "Keine Zeit."
+      }
+    ]
+  },
+  "ch3-classroom3-2": {
+    "title": "Der Vorschlag der Lehrkraft",
+    "body": "Die Lehrkraft schlägt ein nationales Nachhilfekorps vor.",
+    "options": [
+      {
+        "label": "Es unterstützen",
+        "explain": "Schülern helfen."
+      },
+      {
+        "label": "Sich bedanken",
+        "explain": "Höflich bleiben."
+      }
+    ]
+  },
+  "ch3-classroom3-3": {
+    "title": "Das Nachhilfekorps startet",
+    "body": "Tausende Nachhilfelehrer melden sich.",
+    "options": [
+      {
+        "label": "Selbst eine Klasse unterrichten",
+        "explain": "Mit gutem Beispiel vorangehen."
+      },
+      {
+        "label": "Im Netz werben",
+        "explain": "Schlicht."
+      }
+    ]
+  },
+  "ch3-space3-1": {
+    "title": "Vorschlag für eine Marsmission",
+    "body": "Die NASA schlägt eine bemannte Marsmission vor.",
+    "options": [
+      {
+        "label": "Sie unterstützen",
+        "explain": "Kühn."
+      },
+      {
+        "label": "Sich auf den Mond konzentrieren",
+        "explain": "Schritt für Schritt."
+      }
+    ]
+  },
+  "ch3-space3-2": {
+    "title": "Kostenüberschreitungen",
+    "body": "Die Mission liegt über dem Budget.",
+    "options": [
+      {
+        "label": "Weiter finanzieren",
+        "explain": "Weitblick."
+      },
+      {
+        "label": "Verschieben",
+        "explain": "Haushaltsdisziplin."
+      }
+    ]
+  },
+  "ch3-space3-3": {
+    "title": "Der Tag des Starts",
+    "body": "Die erste bemannte Rakete hebt zum Mars ab.",
+    "options": [
+      {
+        "label": "Beim Start dabei sein",
+        "explain": "Begeistern."
+      },
+      {
+        "label": "Mit Schulkindern zuschauen",
+        "explain": "Die nächste Generation."
+      }
+    ]
+  }
+}
