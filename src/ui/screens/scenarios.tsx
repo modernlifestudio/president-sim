@@ -5,11 +5,30 @@ import type { GameState } from '../../engine';
 import { K, T, Caps, Card, Btn, Chip, Section } from '../kit';
 import { Icon } from '../Icon';
 import { t, formatHeadingLabel } from '../../i18n';
+import { localizeScenario, localizeScenarioStage, localizeScenarioCategory, localizedScenarioName } from '../../i18n/content';
 
 function severityTone(sev: E.SeverityLevel): 'red' | 'gold' | 'grey' {
   if (sev === 'Critical' || sev === 'Severe') return 'red';
   if (sev === 'High') return 'gold';
   return 'grey';
+}
+
+
+function localizedReportOption(report: E.ScenarioDecisionReport): { label: string; publicReaction: string; internationalReaction: string } {
+  const raw = E.getScenario(report.scenarioId);
+  const fallback = { label: report.optionLabel, publicReaction: report.publicReaction, internationalReaction: report.internationalReaction };
+  if (!raw) return fallback;
+  const loc = localizeScenario(raw);
+  const pools: { id: string; label: string; publicReaction: string; internationalReaction: string }[][] = [
+    loc.options ?? [],
+    loc.escalationStage?.options ?? [],
+    loc.resolutionStage?.options ?? [],
+  ];
+  for (const pool of pools) {
+    const hit = pool.find((o) => o.id === report.optionId);
+    if (hit) return { label: hit.label, publicReaction: hit.publicReaction, internationalReaction: hit.internationalReaction };
+  }
+  return fallback;
 }
 
 /** Compact, uncluttered Desk cards for active scenarios awaiting a presidential decision. */
@@ -21,10 +40,11 @@ export function ActiveScenariosDesk({ g, onOpen }: { g: GameState; onOpen: (scen
   return (
     <>
       {awaiting.map((a) => {
-        const def = E.getScenario(a.scenarioId);
-        if (!def) return null;
-        const stage = E.getActiveStage(def, a);
-        const cat = E.SCENARIO_CATEGORY_LABEL[def.category];
+        const raw = E.getScenario(a.scenarioId);
+        if (!raw) return null;
+        const def = localizeScenario(raw);
+        const stage = localizeScenarioStage(raw, E.getActiveStage(raw, a), a.branch);
+        const cat = localizeScenarioCategory(raw.category, E.SCENARIO_CATEGORY_LABEL[raw.category]);
         return (
           <Pressable
             key={a.scenarioId}
@@ -64,11 +84,12 @@ export function ScenarioOverlay({
 }) {
   const st = E.scx(g);
   const active = st.active.find((a) => a.scenarioId === scenarioId);
-  const def = E.getScenario(scenarioId);
-  if (!active || !def) return null;
+  const raw = E.getScenario(scenarioId);
+  if (!active || !raw) return null;
+  const def = localizeScenario(raw);
 
-  const stage = E.getActiveStage(def, active);
-  const cat = E.SCENARIO_CATEGORY_LABEL[def.category];
+  const stage = localizeScenarioStage(raw, E.getActiveStage(raw, active), active.branch);
+  const cat = localizeScenarioCategory(raw.category, E.SCENARIO_CATEGORY_LABEL[raw.category]);
 
   return (
     <View style={{ padding: 16 }}>
@@ -144,8 +165,8 @@ export function ScenarioReportOverlay({
   return (
     <View style={{ padding: 16 }}>
       <Caps c={K.gold}>{report.resolved ? t('scenarios.scenario_resolved') : t('scenarios.stage_1_decision_made')}</Caps>
-      <T s={24} serif b mt={6}>{report.scenarioName}</T>
-      <T s={15} b c={K.sub} mt={4}>{report.optionLabel}</T>
+      <T s={24} serif b mt={6}>{localizedScenarioName(report.scenarioId, report.scenarioName)}</T>
+      <T s={15} b c={K.sub} mt={4}>{localizedReportOption(report).label}</T>
 
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', marginTop: 12, marginHorizontal: -4 }}>
         {report.statChanges.slice(0, 6).map((d, i) => (
@@ -164,9 +185,9 @@ export function ScenarioReportOverlay({
 
       <Card mt={12}>
         <Caps>{t('scenarios.public_reaction')}</Caps>
-        <T s={14} mt={4}>{report.publicReaction}</T>
+        <T s={14} mt={4}>{localizedReportOption(report).publicReaction}</T>
         <Caps mt={12}>{t('scenarios.international_reaction')}</Caps>
-        <T s={14} mt={4}>{report.internationalReaction}</T>
+        <T s={14} mt={4}>{localizedReportOption(report).internationalReaction}</T>
       </Card>
 
       {report.resolved && report.outcome ? (

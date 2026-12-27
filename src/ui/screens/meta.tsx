@@ -9,6 +9,7 @@ import { Pills } from '../kit';
 import * as FX from '../feedback';
 import { t, formatHeadingLabel, type UiKey, saveLocalePreference, type LocalePreference } from '../../i18n';
 import { localizedPackPrice } from '../../i18n/format';
+import { localizeScenarioPack } from '../../i18n/content';
 import { useLocalePreference } from '../../i18n/react';
 import { asyncStorageAdapter } from '../storage';
 
@@ -63,7 +64,7 @@ export function ScenarioStore(p: StoreProps) {
   const owned = (id: E.ScenarioPackId) => E.isPackUnlocked(p.ent, id, { preview: p.preview }); const all = E.ALL_PACKS.every((x) => (p.ent.scenarioPacks ?? []).includes(x));
   return <>
     {p.preview ? <Banner tone="warn" title={t('meta.testflight_preview')} text={t('meta.all_scenario_packs_are_unlocked_for')} /> : null}
-    {E.ALL_PACKS.map((id) => { const s = E.SCENARIO_PACKS[id]; const has = owned(id); const sel = p.selected === id; return <Card key={id} bar={id === 'greenland' ? K.blue : id === 'debt_crisis' ? K.brass : K.accent} tint={sel ? K.accent : undefined}>
+    {E.ALL_PACKS.map((id) => { const s = localizeScenarioPack(id, E.SCENARIO_PACKS[id]); const has = owned(id); const sel = p.selected === id; return <Card key={id} bar={id === 'greenland' ? K.blue : id === 'debt_crisis' ? K.brass : K.accent} tint={sel ? K.accent : undefined}>
       <View style={{ flexDirection: 'row', alignItems: 'center' }}><View style={{ flex: 1 }}><Caps c={K.sub}>{s.subtitle}</Caps><T s={19} serif b mt={2}>{s.title}</T></View>{has ? <Chip tone="green" label={p.preview && !(p.ent.scenarioPacks ?? []).includes(id) ? t('meta.preview') : t('app.owned')} /> : <Chip tone="ink" label={localizedPackPrice(p.prices, s.productId, E.FALLBACK_PRICES, E.priceFor)} />}</View>
       <T s={14} c={K.sub} mt={6}>{s.blurb}</T>{FEATURES[id].map((f) => <T key={f} s={13} mt={3}>{'\u2022 ' + t(f as UiKey)}</T>)}
       {has ? (p.start ? <Btn small testID={(p.testPrefix ?? 'play-') + id} kind={sel ? 'primary' : 'ink'} label={sel ? t('meta.selected_for_this_presidency') : t('meta.play_this_scenario')} onPress={() => p.start!(id)} /> : null) : <Btn small testID={'buy-' + id} label={t('meta.unlock', { p1: localizedPackPrice(p.prices, s.productId, E.FALLBACK_PRICES, E.priceFor) })} onPress={() => p.buy(id)} />}
@@ -74,11 +75,11 @@ export function ScenarioStore(p: StoreProps) {
   </>;
 }
 export function ScenarioBanner({ c }: { c: Ctx }) {
-  const sc = E.b3(c.g).scenario; if (!sc) return null; const s = E.SCENARIO_PACKS[sc.id];
+  const sc = E.b3(c.g).scenario; if (!sc) return null; const s = localizeScenarioPack(sc.id, E.SCENARIO_PACKS[sc.id]);
   return <Banner testID="scenario-banner" tone={sc.completed ? 'good' : 'ink'} title={sc.completed ? t('meta.scenario_complete_p1', { p1: formatHeadingLabel(s.title) }) : t('meta.mission_p1', { p1: formatHeadingLabel(s.title) })} text={sc.completed ? sc.outcome ?? '' : sc.objectives[0]} action={sc.completed ? undefined : t('meta.open_mission_drawer')} onPress={sc.completed ? undefined : () => c.open({ kind: 'scenario' })} />;
 }
 export function ScenarioSheet({ c }: { c: Ctx }) {
-  const { g } = c; const sc = E.b3(g).scenario; if (!sc) return null; const s = E.SCENARIO_PACKS[sc.id]; const F = sc.flags; const acts = E.scenarioActions(g);
+  const { g } = c; const sc = E.b3(g).scenario; if (!sc) return null; const s = localizeScenarioPack(sc.id, E.SCENARIO_PACKS[sc.id]); const F = sc.flags; const acts = E.scenarioActions(g);
   const gauges: [string, number, string][] = sc.id === 'greenland' ? [[t('meta.greenland_sentiment'), Number(F.sentiment), K.green], [t('meta.purchase_talks'), Number(F.talks), K.blue], [t('meta.nato_strain'), Number(F.natoStrain), K.red], [t('meta.covert_exposure'), Number(F.exposure), K.amber]] : sc.id === 'debt_crisis' ? [[t('meta.reserve_currency_confidence'), Number(F.confidence), K.green], [t('meta.auction_stress'), Number(F.auctionStress), K.red], [t('meta.fed_independence'), Number(F.fedIndependence), K.blue]] : [[t('meta.chip_shock'), Number(F.chipShock), K.red], [t('meta.allied_cohesion'), Number(F.cohesion), K.green], [t('meta.blockade_months_of_30'), Number(F.blockadeMonths) / 30 * 100, K.amber]];
   return <Sheet testID="scenario-sheet" kicker={t('meta.mission_drawer', { p1: s.subtitle })} title={s.title} onClose={c.close}>
     {sc.objectives.map((o, i) => <T key={i} s={14} mt={4}>{(i + 1) + '. ' + o}</T>)}
@@ -138,7 +139,7 @@ export function UpgradePrompt(p: { milestone: E.UpgradeMilestone; g: E.GameState
 }
 /** A locked scenario explains itself before any App Store sheet appears. */
 export function ScenarioPeek(p: { id: E.ScenarioPackId; prices: Record<string, string | null>; ownedAll: boolean; buy: (id: E.ScenarioPackId | 'bundle') => void; restore: () => void; onClose: () => void; links: React.ReactNode }) {
-  const s = E.SCENARIO_PACKS[p.id];
+  const s = localizeScenarioPack(p.id, E.SCENARIO_PACKS[p.id]);
   return <Backdrop testID="scenario-peek">
     <Caps c={K.gold}>{t('meta.scenario_pack', { p1: s.subtitle })}</Caps><T s={24} serif b mt={4}>{s.title}</T><T s={15} c={K.sub} mt={8}>{s.blurb}</T>
     <View style={{ marginTop: 4 }}>{FEATURES[p.id].map((f) => <Check key={f} t={t(f as UiKey)} />)}</View>

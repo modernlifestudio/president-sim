@@ -383,3 +383,163 @@ describe.each([
     expect(localizedOrderTitle({ id: o.id, title: o.title }, L)).toBe(O[o.id].title);
   });
 });
+
+import { localizeScenario, localizeScenarioStage, localizeEvent, localizeScenarioPack, localizeScenarioCategory, localizedScenarioName } from '../src/i18n/content';
+import deScenarioMeta from '../src/i18n/locales/de/content/scenarios-meta.json';
+import { loadContent } from '../src/content/loader';
+
+describe('i18n: German scenario metadata, packs, categories and stage templates', () => {
+  Engine.ensureScenariosRegistered();
+  const scenarios = Engine.getAllScenarios();
+  const meta = deScenarioMeta as Record<string, { title?: string; subtitle?: string; summary?: string }>;
+  const catalog = deCatalog as Record<string, string>;
+
+  it('covers all 170 scenarios with non-empty German titles, subtitles and summaries', () => {
+    expect(scenarios.length).toBe(170);
+    expect(Object.keys(meta).length).toBe(170);
+    const ids = scenarios.map((s) => s.id);
+    expect(ids.filter((id) => !(id in meta))).toEqual([]);
+    expect(Object.keys(meta).filter((id) => !ids.includes(id))).toEqual([]);
+    const bad: string[] = [];
+    for (const s of scenarios) {
+      const m = meta[s.id] ?? {};
+      for (const f of ['title', 'subtitle', 'summary'] as const) {
+        if (typeof m[f] !== 'string' || !m[f]!.trim()) bad.push(s.id + '.' + f);
+      }
+      if (m.subtitle && !m.subtitle.startsWith('EILMELDUNG: ')) bad.push(s.id + '.subtitle-prefix');
+      if (m.title && m.subtitle && m.subtitle !== 'EILMELDUNG: ' + m.title) bad.push(s.id + '.subtitle-mismatch');
+    }
+    expect(bad).toEqual([]);
+  });
+
+  it('German scenario metadata has placeholder parity and zero prohibited or faith wording', () => {
+    const bad: string[] = [];
+    for (const s of scenarios) {
+      const m = meta[s.id] ?? {};
+      if (tokensOf(s.name) !== tokensOf(m.title ?? '')) bad.push(s.id + '.title');
+      if (tokensOf(s.initialSituation) !== tokensOf(m.summary ?? '')) bad.push(s.id + '.summary');
+    }
+    expect(bad).toEqual([]);
+    const text = JSON.stringify(meta);
+    expect(text).not.toMatch(AI_WORDS);
+    expect(text).not.toMatch(FAITH);
+  });
+
+  it('translates all 12 scenario categories and all 3 scenario packs into German', () => {
+    const cats = Object.entries(Engine.SCENARIO_CATEGORY_LABEL);
+    expect(cats.length).toBe(12);
+    for (const [id, english] of cats) {
+      const de = catalog['scenarioCategory.' + id];
+      expect(de, id).toBeTypeOf('string');
+      expect(de.trim().length, id).toBeGreaterThan(0);
+      expect(localizeScenarioCategory(id, english, 'de')).toBe(de);
+      for (const loc of ['en', 'ja', 'ko'] as const) expect(localizeScenarioCategory(id, english, loc)).toBe(english);
+    }
+    const packs = Object.entries(Engine.SCENARIO_PACKS);
+    expect(packs.length).toBe(3);
+    for (const [id, pack] of packs) {
+      for (const f of ['title', 'subtitle', 'blurb'] as const) {
+        const de = catalog['pack.' + id + '.' + f];
+        expect(de, id + '.' + f).toBeTypeOf('string');
+        expect(de.trim().length, id + '.' + f).toBeGreaterThan(0);
+        expect(de).not.toBe(pack[f]);
+      }
+      const loc = localizeScenarioPack(id, pack, 'de');
+      expect(loc.title).toBe(catalog['pack.' + id + '.title']);
+      expect(loc.subtitle).toBe(catalog['pack.' + id + '.subtitle']);
+      expect(loc.blurb).toBe(catalog['pack.' + id + '.blurb']);
+      expect(loc.productId).toBe(pack.productId);
+      expect(loc.price).toBe(pack.price);
+      expect(loc).not.toBe(pack);
+      for (const L of ['en', 'ja', 'ko'] as const) {
+        const fb = localizeScenarioPack(id, pack, L);
+        expect(fb.title).toBe(pack.title);
+        expect(fb.subtitle).toBe(pack.subtitle);
+        expect(fb.blurb).toBe(pack.blurb);
+      }
+    }
+  });
+
+  it('resolves shared stage-2 templates in German and keeps English for untranslated locales', () => {
+    const keys = [
+      'scenario.stage1.headline',
+      'scenario.escalation.headline',
+      'scenario.escalation.situation',
+      'scenario.resolution.headline',
+      'scenario.resolution.situation',
+      'scenario.esc.resolve.label',
+      'scenario.res.accord.label',
+    ];
+    for (const k of keys) {
+      expect(catalog[k], k).toBeTypeOf('string');
+      expect(catalog[k].trim().length, k).toBeGreaterThan(0);
+    }
+    expect(catalog['scenario.escalation.headline']).toContain('{{p1}}');
+    expect(catalog['scenario.escalation.situation']).toContain('{{p1}}');
+    expect(catalog['scenario.escalation.situation']).toContain('{{p2}}');
+    expect(catalog['scenario.resolution.situation']).toContain('{{p1}}');
+    expect(catalog['scenario.resolution.situation']).toContain('{{p2}}');
+
+    const def = scenarios[0];
+    const before = JSON.stringify(def);
+    const esc = localizeScenarioStage(def, def.escalationStage, 'escalation', 'de');
+    const res = localizeScenarioStage(def, def.resolutionStage, 'resolution', 'de');
+    expect(esc.headline).toBe(catalog['scenario.escalation.headline'].replace('{{p1}}', meta[def.id].title!));
+    expect(res.headline).toBe(catalog['scenario.resolution.headline'].replace('{{p1}}', meta[def.id].title!));
+    expect(esc.situation).toContain(meta[def.id].title!);
+    expect(esc.situation).not.toContain(def.name + '.');
+    expect(esc.headline).not.toContain('Escalation Point');
+    expect(res.headline).not.toContain('Settlement Framework');
+    expect(esc.options[0].label).toBe(catalog['scenario.esc.resolve.label']);
+    const stage1 = Engine.getActiveStage(def, { scenarioId: def.id, startedTurn: 1, stage: 1, branch: 'initial', escalationScore: 0, intelConfidence: 70, intelMisleading: false, intelPlanted: false, turnsInStage: 0, awaitingDecision: true, decisionsMade: [] });
+    const loc1 = localizeScenarioStage(def, stage1, 'initial', 'de');
+    expect(loc1.headline).toBe(meta[def.id].subtitle);
+    expect(loc1.situation).toBe(meta[def.id].summary);
+    for (const L of ['en', 'ja', 'ko'] as const) {
+      expect(localizeScenarioStage(def, def.escalationStage, 'escalation', L).headline).toBe(def.escalationStage.headline);
+      expect(localizeScenarioStage(def, stage1, 'initial', L).headline).toBe(stage1.headline);
+    }
+    expect(JSON.stringify(def)).toBe(before);
+  });
+
+  it('localizeScenario returns German titles and summaries without mutating ids, effects or the source', () => {
+    for (const def of scenarios) {
+      const before = JSON.stringify(def);
+      const loc = localizeScenario(def, 'de');
+      expect(loc.id).toBe(def.id);
+      expect(loc.name).toBe(meta[def.id].title);
+      expect(loc.initialSituation).toBe(meta[def.id].summary);
+      expect(loc.category).toBe(def.category);
+      expect(loc.options.map((o) => o.id)).toEqual(def.options.map((o) => o.id));
+      expect(loc.options.map((o) => o.effects)).toEqual(def.options.map((o) => o.effects));
+      expect(localizedScenarioName(def.id, def.name, 'de')).toBe(meta[def.id].title);
+      expect(JSON.stringify(def)).toBe(before);
+      expect(loc).not.toBe(def);
+    }
+    const again = localizeScenario(scenarios[0], 'de');
+    expect(again).toBe(localizeScenario(scenarios[0], 'de'));
+  });
+
+  it('falls back to English scenario and event text for en, ja and ko', () => {
+    const def = scenarios[4];
+    for (const L of ['en', 'ja', 'ko'] as const) {
+      const loc = localizeScenario(def, L);
+      expect(loc.name).toBe(def.name);
+      expect(loc.initialSituation).toBe(def.initialSituation);
+      expect(loc.id).toBe(def.id);
+    }
+    const events = Object.values(loadContent().events);
+    expect(events.length).toBeGreaterThan(0);
+    const ev = events[0];
+    const before = JSON.stringify(ev);
+    for (const L of ['en', 'de', 'ja', 'ko'] as const) {
+      const loc = localizeEvent(ev, L);
+      expect(loc.id).toBe(ev.id);
+      expect(loc.title).toBe(ev.title);
+      expect(loc.body).toBe(ev.body);
+      expect(loc.options.map((o) => o.label)).toEqual(ev.options.map((o) => o.label));
+      expect(loc.options.map((o) => o.effects)).toEqual(ev.options.map((o) => o.effects));
+    }
+    expect(JSON.stringify(ev)).toBe(before);
+  });
+});
