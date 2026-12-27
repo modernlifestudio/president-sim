@@ -1,0 +1,954 @@
+{
+  "fd-nato-east": {
+    "title": "Truppen an die Ostflanke",
+    "body": "Die baltischen Verbündeten bitten um eine dauerhafte US-Brigade.",
+    "options": [
+      {
+        "label": "Eine Brigade entsenden",
+        "explain": "Abschreckung."
+      },
+      {
+        "label": "Stattdessen Truppen rotieren lassen",
+        "explain": "Flexibel."
+      }
+    ]
+  },
+  "fd-japan-bases": {
+    "title": "Spannungen um den Stützpunkt auf Okinawa",
+    "body": "Nach einem Unfall flammen Proteste gegen einen US-Stützpunkt auf.",
+    "options": [
+      {
+        "label": "Sich entschuldigen und prüfen",
+        "explain": "Rücksicht auf den Verbündeten."
+      },
+      {
+        "label": "Den Stützpunkt verteidigen",
+        "explain": "Sicherheit."
+      }
+    ]
+  },
+  "fd-korea-troops": {
+    "title": "Kosten der Truppen in Korea",
+    "body": "Berater schlagen vor, dass Seoul mehr für die US-Truppen zahlt.",
+    "options": [
+      {
+        "label": "Mehr verlangen",
+        "explain": "Lastenteilung."
+      },
+      {
+        "label": "Die Vereinbarung beibehalten",
+        "explain": "Bündnis."
+      }
+    ]
+  },
+  "fd-india-pakistan": {
+    "title": "Grenzgefecht zwischen Indien und Pakistan",
+    "body": "Entlang der Kontrolllinie bricht Artilleriefeuer aus.",
+    "options": [
+      {
+        "label": "Dringende Pendeldiplomatie",
+        "explain": "Deeskalieren."
+      },
+      {
+        "label": "Nur zur Zurückhaltung aufrufen",
+        "explain": "Heraushalten."
+      }
+    ]
+  },
+  "fd-sudan": {
+    "title": "Hungersnot in einem Kriegsgebiet",
+    "body": "Ein Bürgerkrieg hat für Millionen Menschen eine Hungersnot ausgelöst.",
+    "options": [
+      {
+        "label": "Nahrungsmittel-Soforthilfe",
+        "explain": "Humanitär."
+      },
+      {
+        "label": "Zuerst auf einen Waffenstillstand drängen",
+        "explain": "Diplomatie."
+      }
+    ]
+  },
+  "fd-egypt-dam": {
+    "title": "Streit um einen Staudamm am Nil",
+    "body": "Zwei Verbündete sind wegen eines riesigen Staudamms am Nil zerstritten.",
+    "options": [
+      {
+        "label": "Vermitteln",
+        "explain": "Ansehen."
+      },
+      {
+        "label": "Sich heraushalten",
+        "explain": "Riskant."
+      }
+    ]
+  },
+  "fd-brazil-amazon": {
+    "title": "Fonds zum Schutz des Amazonas",
+    "body": "Brasilien bittet die USA um einen Beitrag zur Rettung des Regenwalds.",
+    "options": [
+      {
+        "label": "1 Milliarde Dollar beitragen",
+        "explain": "Klima."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Kosten."
+      }
+    ]
+  },
+  "fd-argentina-debt": {
+    "title": "Schuldenkrise in Argentinien",
+    "body": "Argentinien bittet die USA um Unterstützung beim IWF.",
+    "options": [
+      {
+        "label": "Die Rettung unterstützen",
+        "explain": "Stabilität."
+      },
+      {
+        "label": "Neutral bleiben",
+        "explain": "Steuerzahler."
+      }
+    ]
+  },
+  "fd-panama": {
+    "title": "Gebühren am Panamakanal",
+    "body": "Reedereien beklagen steigende Kanalgebühren.",
+    "options": [
+      {
+        "label": "Still verhandeln",
+        "explain": "Partnerschaft."
+      },
+      {
+        "label": "Mit Konsequenzen drohen",
+        "explain": "Druck."
+      }
+    ]
+  },
+  "fd-turkey-jets": {
+    "title": "Kampfjets für die Türkei",
+    "body": "Die Türkei will moderne Kampfjets.",
+    "options": [
+      {
+        "label": "Den Verkauf genehmigen",
+        "explain": "Geschlossenheit der NATO."
+      },
+      {
+        "label": "Blockieren",
+        "explain": "Menschenrechte."
+      }
+    ]
+  },
+  "fd-philippines": {
+    "title": "Zusammenstoß im Südchinesischen Meer",
+    "body": "Ein chinesisches Schiff hat ein philippinisches Versorgungsboot gerammt.",
+    "options": [
+      {
+        "label": "Den Verteidigungsvertrag bekräftigen",
+        "explain": "Entschlossenheit."
+      },
+      {
+        "label": "Zur Besonnenheit mahnen",
+        "explain": "Eskalation vermeiden."
+      }
+    ]
+  },
+  "fd-uk-trade": {
+    "title": "Handelsabkommen zwischen den USA und Großbritannien",
+    "body": "London drängt auf ein bilaterales Handelsabkommen.",
+    "options": [
+      {
+        "label": "Verhandlungen aufnehmen",
+        "explain": "Besondere Beziehung."
+      },
+      {
+        "label": "Jetzt nicht",
+        "explain": "Innenpolitik."
+      }
+    ]
+  },
+  "fd-eu-tech-tax": {
+    "title": "Europäische Digitalsteuer",
+    "body": "Die EU besteuert die großen Technologiekonzerne der USA.",
+    "options": [
+      {
+        "label": "Mit Zöllen vergelten",
+        "explain": "US-Firmen verteidigen."
+      },
+      {
+        "label": "Bei der OECD verhandeln",
+        "explain": "Im Verbund mit anderen."
+      }
+    ]
+  },
+  "fd-canada-dairy": {
+    "title": "Kanadische Milchquoten",
+    "body": "US-Milchbauern wollen Zugang zum kanadischen Markt.",
+    "options": [
+      {
+        "label": "Hart drängen",
+        "explain": "Die Bauern zuerst."
+      },
+      {
+        "label": "Gegen Holz eintauschen",
+        "explain": "Geschäft."
+      }
+    ]
+  },
+  "fd-mexico-energy": {
+    "title": "Energie-Nationalismus in Mexiko",
+    "body": "Mexiko bevorzugt seinen staatlichen Ölkonzern gegenüber US-Investoren.",
+    "options": [
+      {
+        "label": "Nach den Handelsregeln anfechten",
+        "explain": "Regeln."
+      },
+      {
+        "label": "Verhandeln",
+        "explain": "Beziehung."
+      }
+    ]
+  },
+  "fd-russia-prisoner": {
+    "title": "Gefangenenaustausch",
+    "body": "Moskau bietet an, einen inhaftierten amerikanischen Journalisten im Austausch freizulassen.",
+    "options": [
+      {
+        "label": "Den Austausch annehmen",
+        "explain": "Ihn nach Hause holen."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Geiselnahmen nicht belohnen."
+      }
+    ]
+  },
+  "fd-china-students": {
+    "title": "Visa für chinesische Studierende",
+    "body": "Falken wollen Grenzen für chinesische Studierende in naturwissenschaftlichen Fächern.",
+    "options": [
+      {
+        "label": "Visa beschränken",
+        "explain": "Sicherheit."
+      },
+      {
+        "label": "Offen halten",
+        "explain": "Talente."
+      }
+    ]
+  },
+  "fd-un-dues": {
+    "title": "Unbezahlte UN-Beiträge",
+    "body": "Der Kongress hat die Finanzierung der UN zurückgehalten.",
+    "options": [
+      {
+        "label": "Auf die Zahlung der Beiträge drängen",
+        "explain": "Einfluss."
+      },
+      {
+        "label": "Zurückhalten",
+        "explain": "Druckmittel."
+      }
+    ]
+  },
+  "fd-who": {
+    "title": "Weltgesundheitsorganisation",
+    "body": "Berater streiten darüber, ob man der Weltgesundheitsorganisation wieder beitreten oder sie reformieren soll.",
+    "options": [
+      {
+        "label": "Mit Reformen mitwirken",
+        "explain": "Einfluss."
+      },
+      {
+        "label": "Draußen bleiben",
+        "explain": "Souveränität."
+      }
+    ]
+  },
+  "fd-nukes-test": {
+    "title": "Atomtests wieder aufnehmen?",
+    "body": "Das Pentagon bringt einen Atomtest ins Spiel, um das Arsenal zu überprüfen.",
+    "options": [
+      {
+        "label": "Genehmigen",
+        "explain": "Abschreckung."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Rüstungskontrolle."
+      }
+    ]
+  },
+  "fd-arms-control": {
+    "title": "Neue Gespräche zur Rüstungskontrolle",
+    "body": "Moskau signalisiert Offenheit für Gespräche über Atomwaffen.",
+    "options": [
+      {
+        "label": "Gespräche aufnehmen",
+        "explain": "Eine sicherere Welt."
+      },
+      {
+        "label": "Die Teilnahme Chinas verlangen",
+        "explain": "Druckmittel."
+      }
+    ]
+  },
+  "fd-space-treaty": {
+    "title": "Verbot von Weltraumwaffen",
+    "body": "Verbündete schlagen vor, Tests von Antisatellitenraketen zu verbieten.",
+    "options": [
+      {
+        "label": "Dem Verbot beitreten",
+        "explain": "Sicherheit im Weltraum."
+      },
+      {
+        "label": "Optionen offenhalten",
+        "explain": "Sicherheit."
+      }
+    ]
+  },
+  "fd-hostage": {
+    "title": "Mission zur Geiselbefreiung",
+    "body": "Spezialkräfte können versuchen, Helfer zu befreien.",
+    "options": [
+      {
+        "label": "Den Einsatz genehmigen",
+        "explain": "Hohes Risiko."
+      },
+      {
+        "label": "Verhandeln",
+        "explain": "Geduld."
+      }
+    ]
+  },
+  "fd-terror-alert": {
+    "title": "Glaubwürdige Terrorgefahr",
+    "body": "Der Geheimdienst warnt vor einem Anschlag auf eine Feiertagsveranstaltung.",
+    "options": [
+      {
+        "label": "Die Warnstufe öffentlich erhöhen",
+        "explain": "Wachsamkeit."
+      },
+      {
+        "label": "Still handeln",
+        "explain": "Panik vermeiden."
+      }
+    ]
+  },
+  "fd-guantanamo": {
+    "title": "Zukunft des Militärgefängnisses",
+    "body": "Berater streiten über die Schließung des Militärgefängnisses außerhalb des Landes.",
+    "options": [
+      {
+        "label": "Auf die Schließung drängen",
+        "explain": "Werte."
+      },
+      {
+        "label": "Offen halten",
+        "explain": "Sicherheit."
+      }
+    ]
+  },
+  "fd-veterans-afghan": {
+    "title": "Zurückgelassene Verbündete",
+    "body": "Dolmetscher, die US-Truppen geholfen haben, sitzen noch immer im Ausland fest.",
+    "options": [
+      {
+        "label": "Visa beschleunigen",
+        "explain": "Wort halten."
+      },
+      {
+        "label": "Reguläre Bearbeitung",
+        "explain": "Vorsicht."
+      }
+    ]
+  },
+  "cn-amendment-ec": {
+    "title": "Das Wahlmännerkollegium abschaffen?",
+    "body": "Aktivisten drängen auf eine Verfassungsänderung für die bundesweite Direktwahl.",
+    "options": [
+      {
+        "label": "Befürworten",
+        "explain": "Mehrheitsprinzip."
+      },
+      {
+        "label": "Das System verteidigen",
+        "explain": "Föderalismus."
+      }
+    ]
+  },
+  "cn-pocket-veto": {
+    "title": "Streit um ein Taschenveto",
+    "body": "Der Kongress behauptet, ein Taschenveto sei ungültig, weil er nicht wirklich vertagt war.",
+    "options": [
+      {
+        "label": "Auf dem Veto beharren",
+        "explain": "Macht der Exekutive."
+      },
+      {
+        "label": "Das Gesetz regulär zurückgeben",
+        "explain": "Ein Gerichtsverfahren vermeiden."
+      }
+    ]
+  },
+  "cn-signing-statement": {
+    "title": "Erklärung zur Unterzeichnung",
+    "body": "Juristen wollen eine Erklärung zur Unterzeichnung, wonach Sie eine Bestimmung nicht anwenden werden.",
+    "options": [
+      {
+        "label": "Abgeben",
+        "explain": "Befugnisse schützen."
+      },
+      {
+        "label": "Ohne Vorbehalt unterzeichnen",
+        "explain": "Den Kongress achten."
+      }
+    ]
+  },
+  "cn-inspector-generals": {
+    "title": "Generalinspekteure",
+    "body": "Verbündete drängen Sie, Generalinspekteure zu entlassen, die als feindselig gelten.",
+    "options": [
+      {
+        "label": "Entlassen",
+        "explain": "Kontrolle."
+      },
+      {
+        "label": "Behalten",
+        "explain": "Aufsicht."
+      }
+    ]
+  },
+  "cn-special-counsel": {
+    "title": "Forderung nach einem Sonderermittler",
+    "body": "Der Kongress verlangt einen Sonderermittler, um ein Kabinettsmitglied zu untersuchen.",
+    "options": [
+      {
+        "label": "Einen einsetzen",
+        "explain": "Unabhängigkeit."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Ablenkung."
+      }
+    ]
+  },
+  "cn-25th": {
+    "title": "Fragen zur Gesundheit",
+    "body": "Reporter fragen nach Ihrer Gesundheit, nachdem Sie gestolpert sind.",
+    "options": [
+      {
+        "label": "Die vollständigen Krankenakten veröffentlichen",
+        "explain": "Transparenz."
+      },
+      {
+        "label": "Eine Zusammenfassung veröffentlichen",
+        "explain": "Privatsphäre."
+      }
+    ]
+  },
+  "cn-state-secession": {
+    "title": "Rhetorik zur Abspaltung",
+    "body": "Ein Gouverneur sinniert bei einer Kundgebung über eine Abspaltung.",
+    "options": [
+      {
+        "label": "Entschieden zurückweisen",
+        "explain": "Zusammenhalt der Union."
+      },
+      {
+        "label": "Ignorieren",
+        "explain": "Nicht verstärken."
+      }
+    ]
+  },
+  "cn-federal-guard": {
+    "title": "Truppen in eine Stadt",
+    "body": "Berater wollen nach Unruhen Bundestruppen in eine Stadt schicken.",
+    "options": [
+      {
+        "label": "Truppen schicken",
+        "explain": "Ordnung."
+      },
+      {
+        "label": "Die örtliche Polizei unterstützen",
+        "explain": "Föderalismus."
+      }
+    ]
+  },
+  "cn-court-expand": {
+    "title": "Den Supreme Court erweitern?",
+    "body": "Verbündete drängen darauf, dem Gericht vier Sitze hinzuzufügen.",
+    "options": [
+      {
+        "label": "Die Erweiterung unterstützen",
+        "explain": "Das Gericht verändern."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Institutionelle Normen."
+      }
+    ]
+  },
+  "cn-shadow-docket": {
+    "title": "Entscheidung im Eilverfahren",
+    "body": "Das Gericht hat Ihre Politik mit einer nicht unterzeichneten Eilanordnung blockiert.",
+    "options": [
+      {
+        "label": "Das Verfahren kritisieren",
+        "explain": "Rechenschaft."
+      },
+      {
+        "label": "Still hinnehmen",
+        "explain": "Zurückhaltung."
+      }
+    ]
+  },
+  "cl-heat-schools": {
+    "title": "Keine Klimaanlage in Schulen",
+    "body": "Schüler schwitzen in Schulen ohne Klimaanlage.",
+    "options": [
+      {
+        "label": "Zuschüsse zur Kühlung von Schulen",
+        "explain": "Kinder zuerst."
+      },
+      {
+        "label": "Vor Ort entscheiden lassen",
+        "explain": "Föderalismus."
+      }
+    ]
+  },
+  "cl-loneliness": {
+    "title": "Epidemie der Einsamkeit",
+    "body": "Der oberste Gesundheitsbeamte warnt vor einer Epidemie der Einsamkeit.",
+    "options": [
+      {
+        "label": "Eine landesweite Kampagne starten",
+        "explain": "Fürsorge."
+      },
+      {
+        "label": "Den Gemeinden überlassen",
+        "explain": "Zivilgesellschaft."
+      }
+    ]
+  },
+  "cl-social-media-age": {
+    "title": "Altersgrenze für soziale Medien",
+    "body": "Eltern wollen soziale Medien für unter 16-Jährige verbieten.",
+    "options": [
+      {
+        "label": "Eine Altersgrenze unterstützen",
+        "explain": "Kinder schützen."
+      },
+      {
+        "label": "Werkzeuge für Eltern vorantreiben",
+        "explain": "Weniger einschneidend."
+      }
+    ]
+  },
+  "cl-vaccine-schools": {
+    "title": "Impfpflicht an Schulen",
+    "body": "Einige Bundesstaaten lockern die Impfvorschriften an Schulen.",
+    "options": [
+      {
+        "label": "Die Pflichten verteidigen",
+        "explain": "Öffentliche Gesundheit."
+      },
+      {
+        "label": "Die Entscheidungen der Bundesstaaten achten",
+        "explain": "Freiheit."
+      }
+    ]
+  },
+  "cl-hollywood-strike": {
+    "title": "Streik in Hollywood",
+    "body": "Autoren und Schauspieler treten wegen Bezahlung und Automatisierung in den Streik.",
+    "options": [
+      {
+        "label": "Unterstützung bekunden",
+        "explain": "Arbeitnehmer."
+      },
+      {
+        "label": "Neutral bleiben",
+        "explain": "Privater Streit."
+      }
+    ]
+  },
+  "cl-statues": {
+    "title": "Umstrittene Statuen",
+    "body": "Eine Stadt entfernt eine Statue der Konföderierten.",
+    "options": [
+      {
+        "label": "Die örtliche Entscheidung unterstützen",
+        "explain": "Föderalismus."
+      },
+      {
+        "label": "Die Entfernung verurteilen",
+        "explain": "Erbe."
+      }
+    ]
+  },
+  "cl-holiday": {
+    "title": "Neuer bundesweiter Feiertag",
+    "body": "Fürsprecher wollen einen neuen bundesweiten Feiertag.",
+    "options": [
+      {
+        "label": "Unterzeichnen",
+        "explain": "Anerkennung."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Kosten für die Wirtschaft."
+      }
+    ]
+  },
+  "cl-religious-liberty": {
+    "title": "Streit um die Religionsfreiheit",
+    "body": "Eine Floristin weigert sich, eine gleichgeschlechtliche Hochzeit auszurichten, und gewinnt vor Gericht.",
+    "options": [
+      {
+        "label": "Das Urteil achten",
+        "explain": "Rechtsstaat."
+      },
+      {
+        "label": "Neue Schutzvorschriften fordern",
+        "explain": "Gleichheit."
+      }
+    ]
+  },
+  "cl-fast-food": {
+    "title": "Hochverarbeitete Lebensmittel",
+    "body": "Gesundheitsbehörden wollen Warnhinweise auf hochverarbeiteten Lebensmitteln.",
+    "options": [
+      {
+        "label": "Warnhinweise unterstützen",
+        "explain": "Gesundheit."
+      },
+      {
+        "label": "Stattdessen aufklären",
+        "explain": "Zurückhaltend."
+      }
+    ]
+  },
+  "cl-weight-drugs": {
+    "title": "Kostenübernahme für Abnehmmittel",
+    "body": "Soll Medicare neue Medikamente zum Abnehmen übernehmen?",
+    "options": [
+      {
+        "label": "Übernehmen",
+        "explain": "Gesundheit."
+      },
+      {
+        "label": "Warten, bis die Preise fallen",
+        "explain": "Kosten."
+      }
+    ]
+  },
+  "cl-ufc": {
+    "title": "Auftritt bei einem Sportereignis",
+    "body": "Sie sind zu einem großen Sportereignis eingeladen, das Millionen verfolgen.",
+    "options": [
+      {
+        "label": "Hingehen",
+        "explain": "Neue Wähler erreichen."
+      },
+      {
+        "label": "Auslassen",
+        "explain": "Keine Zeit."
+      }
+    ]
+  },
+  "cl-chess": {
+    "title": "Viral gehendes Debatten-Meme",
+    "body": "Ein Moment aus der Debatte wird zum Meme.",
+    "options": [
+      {
+        "label": "Darauf eingehen",
+        "explain": "Nahbar."
+      },
+      {
+        "label": "Ignorieren",
+        "explain": "Würde."
+      }
+    ]
+  },
+  "el-gerrymander": {
+    "title": "Neuzuschnitt der Wahlkreise mitten im Jahrzehnt",
+    "body": "Verbündete wollen die Wahlkreise für das Repräsentantenhaus in befreundeten Bundesstaaten neu ziehen.",
+    "options": [
+      {
+        "label": "Dazu ermutigen",
+        "explain": "Hartes Spiel."
+      },
+      {
+        "label": "Dagegen sein",
+        "explain": "Faire Wahlkreise."
+      }
+    ]
+  },
+  "el-ballot-access": {
+    "title": "Anfechtung der Zulassung zur Wahl",
+    "body": "Gegner fechten die Unterschriften auf Ihren Wahlvorschlägen an.",
+    "options": [
+      {
+        "label": "Vor Gericht kämpfen",
+        "explain": "Ihren Platz verteidigen."
+      },
+      {
+        "label": "Mehr Unterschriften sammeln",
+        "explain": "Doppelt abgesichert."
+      }
+    ]
+  },
+  "el-mail-ballots": {
+    "title": "Vorstoß zur Briefwahl",
+    "body": "Ihr Team kann in die Ansprache zur Briefwahl investieren.",
+    "options": [
+      {
+        "label": "Investieren",
+        "explain": "Stimmen früh sichern."
+      },
+      {
+        "label": "Sich auf die Stimmabgabe vor Ort konzentrieren",
+        "explain": "Traditionell."
+      }
+    ]
+  },
+  "el-third-party": {
+    "title": "Kandidat, der Stimmen abzieht",
+    "body": "Ein Kandidat einer dritten Partei zieht Stimmen von Ihnen ab.",
+    "options": [
+      {
+        "label": "Ihn angreifen",
+        "explain": "Die eigene Flanke verteidigen."
+      },
+      {
+        "label": "Ihn ignorieren",
+        "explain": "Nicht verstärken."
+      }
+    ]
+  },
+  "el-recount": {
+    "title": "Schwelle für eine Nachzählung",
+    "body": "In einem entscheidenden Bundesstaat liegt das Ergebnis innerhalb der Spanne für eine Nachzählung.",
+    "options": [
+      {
+        "label": "Eine vollständige Nachzählung verlangen",
+        "explain": "Jede Stimme."
+      },
+      {
+        "label": "Das Ergebnis anerkennen",
+        "explain": "Größe."
+      }
+    ]
+  },
+  "el-poll-watchers": {
+    "title": "Wahlbeobachter",
+    "body": "Ihre Partei will Tausende Wahlbeobachter.",
+    "options": [
+      {
+        "label": "Sie anwerben",
+        "explain": "Wachsamkeit."
+      },
+      {
+        "label": "Auf die Wahlleitung setzen",
+        "explain": "Vertrauen."
+      }
+    ]
+  },
+  "el-concession": {
+    "title": "Anruf zur Anerkennung der Niederlage",
+    "body": "Ein Rivale räumt in der Wahlnacht die Niederlage mit Anstand ein.",
+    "options": [
+      {
+        "label": "Ihn öffentlich loben",
+        "explain": "Einheit."
+      },
+      {
+        "label": "Kurzer Dank",
+        "explain": "Weitergehen."
+      }
+    ]
+  },
+  "el-transition": {
+    "title": "Zusammenarbeit beim Übergang",
+    "body": "Die scheidende Regierung bietet volle Zusammenarbeit beim Übergang an.",
+    "options": [
+      {
+        "label": "Annehmen und danken",
+        "explain": "Reibungslose Übergabe."
+      },
+      {
+        "label": "Auf Abstand halten",
+        "explain": "Neuanfang."
+      }
+    ]
+  },
+  "el-inaugural": {
+    "title": "Thema der Antrittsrede",
+    "body": "Ihre Redenschreiber brauchen ein Leitmotiv für die Antrittsrede.",
+    "options": [
+      {
+        "label": "Einheit und Erneuerung",
+        "explain": "Gräben überwinden."
+      },
+      {
+        "label": "Ein klares Mandat",
+        "explain": "Verbündete begeistern."
+      }
+    ]
+  },
+  "el-cabinet-diverse": {
+    "title": "Kabinettsmitglieder aus der anderen Partei",
+    "body": "Berater schlagen vor, zwei Kabinettsmitglieder aus der anderen Partei zu berufen.",
+    "options": [
+      {
+        "label": "Tun",
+        "explain": "Überparteilich."
+      },
+      {
+        "label": "Bei der eigenen Partei bleiben",
+        "explain": "Loyales Team."
+      }
+    ]
+  },
+  "ec-recession-signal": {
+    "title": "Inverse Zinsstrukturkurve",
+    "body": "Die Anleihemärkte senden ein Warnsignal für eine Rezession.",
+    "options": [
+      {
+        "label": "Einen Konjunkturplan vorbereiten",
+        "explain": "Vorbereitet."
+      },
+      {
+        "label": "Herunterspielen",
+        "explain": "Panik vermeiden."
+      }
+    ]
+  },
+  "ec-bank-merger": {
+    "title": "Fusion von Großbanken",
+    "body": "Zwei riesige Banken wollen fusionieren.",
+    "options": [
+      {
+        "label": "Blockieren",
+        "explain": "Zu groß zum Scheitern."
+      },
+      {
+        "label": "Mit Auflagen genehmigen",
+        "explain": "Stabilität."
+      }
+    ]
+  },
+  "ec-gold-standard": {
+    "title": "Zurück zum Gold?",
+    "body": "Ein Flügel Ihrer Partei will eine Kommission zum Goldstandard.",
+    "options": [
+      {
+        "label": "Die Kommission einsetzen",
+        "explain": "Beschwichtigen."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Solide Politik."
+      }
+    ]
+  },
+  "ec-trillion-coin": {
+    "title": "Idee einer Billionen-Dollar-Münze",
+    "body": "Kommentatoren schlagen vor, eine Münze im Wert von einer Billion Dollar zu prägen, um die Schuldengrenze zu umgehen.",
+    "options": [
+      {
+        "label": "Ausschließen",
+        "explain": "Ernsthaftigkeit."
+      },
+      {
+        "label": "Im Spiel lassen",
+        "explain": "Druckmittel."
+      }
+    ]
+  },
+  "ec-wealth-fund": {
+    "title": "Staatsfonds",
+    "body": "Berater schlagen einen Staatsfonds der USA vor.",
+    "options": [
+      {
+        "label": "Einrichten",
+        "explain": "Mutig."
+      },
+      {
+        "label": "Auf Eis legen",
+        "explain": "Riskant."
+      }
+    ]
+  },
+  "ec-tax-filing": {
+    "title": "Kostenlose Steuererklärung beim Staat",
+    "body": "Die Steuerbehörde kann eine kostenlose Online-Abgabe anbieten.",
+    "options": [
+      {
+        "label": "Ausweiten",
+        "explain": "Familien Geld sparen."
+      },
+      {
+        "label": "Beenden",
+        "explain": "Privatwirtschaft."
+      }
+    ]
+  },
+  "ec-irs": {
+    "title": "Mittel für die Steuerprüfung",
+    "body": "Soll die Steuerbehörde mehr Prüfer für Spitzenverdiener einstellen?",
+    "options": [
+      {
+        "label": "Die Durchsetzung finanzieren",
+        "explain": "Eintreiben, was geschuldet wird."
+      },
+      {
+        "label": "Die Durchsetzung kürzen",
+        "explain": "Rechte der Steuerzahler."
+      }
+    ]
+  },
+  "ec-postal": {
+    "title": "Verluste des Postdienstes",
+    "body": "Der Postdienst verliert Milliarden.",
+    "options": [
+      {
+        "label": "Die Modernisierung finanzieren",
+        "explain": "Dienstleistung."
+      },
+      {
+        "label": "Preise erhöhen und Zustelltage streichen",
+        "explain": "Zahlungsfähigkeit."
+      }
+    ]
+  },
+  "ec-amtrak": {
+    "title": "Ausbau des Personenverkehrs auf der Schiene",
+    "body": "Amtrak will neue Strecken im Süden und Westen.",
+    "options": [
+      {
+        "label": "Neue Strecken finanzieren",
+        "explain": "Anbindung."
+      },
+      {
+        "label": "Bestehende Strecken instand setzen",
+        "explain": "Umsichtig."
+      }
+    ]
+  },
+  "ec-ports-automation": {
+    "title": "Automatisierung der Häfen",
+    "body": "Hafenbetreiber wollen die Kräne automatisieren.",
+    "options": [
+      {
+        "label": "Die Automatisierung unterstützen",
+        "explain": "Produktivität."
+      },
+      {
+        "label": "Die Hafenarbeiter schützen",
+        "explain": "Arbeitsplätze."
+      }
+    ]
+  }
+}
