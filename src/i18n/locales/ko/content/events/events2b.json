@@ -1,0 +1,1542 @@
+{
+  "dc-min-wage": {
+    "title": "연방 최저임금",
+    "body": "지지자들이 연방 최저임금을 17달러로 올리자고 압박한다.",
+    "options": [
+      {
+        "label": "17달러 지지",
+        "explain": "대담하다."
+      },
+      {
+        "label": "지역별 12달러 지지",
+        "explain": "타협이다."
+      },
+      {
+        "label": "반대",
+        "explain": "중소기업이다."
+      }
+    ]
+  },
+  "dc-paid-leave": {
+    "title": "전국 유급 휴가",
+    "body": "유급 가족 휴가 계획이 탄력을 받고 있다.",
+    "options": [
+      {
+        "label": "12주 추진",
+        "explain": "가족이다."
+      },
+      {
+        "label": "고용주 세액공제",
+        "explain": "비용이 덜 든다."
+      }
+    ]
+  },
+  "dc-childcare": {
+    "title": "보육 비용 부담",
+    "body": "20개 주에서 보육비가 집세를 넘어섰다.",
+    "options": [
+      {
+        "label": "보육 보조금 계획",
+        "explain": "부모를 돕는다."
+      },
+      {
+        "label": "아동 세액공제 확대",
+        "explain": "더 간단하다."
+      },
+      {
+        "label": "보육 시설 규제 완화",
+        "explain": "공급이다."
+      }
+    ]
+  },
+  "dc-insulin": {
+    "title": "인슐린 가격 상한",
+    "body": "모든 환자를 대상으로 인슐린 가격을 35달러로 제한하는 방안이 제안되었다.",
+    "options": [
+      {
+        "label": "지지",
+        "explain": "인기가 있다."
+      },
+      {
+        "label": "메디케어에만 적용",
+        "explain": "범위가 좁다."
+      }
+    ]
+  },
+  "dc-tariff-steel": {
+    "title": "철강 관세",
+    "body": "철강 노동자들은 더 높은 관세를 원하고, 자동차 업체들은 비용 부담을 경고한다.",
+    "options": [
+      {
+        "label": "철강 관세 인상",
+        "explain": "일자리를 지킨다."
+      },
+      {
+        "label": "유지",
+        "explain": "현상 유지다."
+      },
+      {
+        "label": "인하",
+        "explain": "비용을 낮춘다."
+      }
+    ]
+  },
+  "dc-gas-export": {
+    "title": "LNG 수출 허가",
+    "body": "가스 회사들이 새로운 수출 허가를 원한다.",
+    "options": [
+      {
+        "label": "수출 승인",
+        "explain": "동맹국과 일자리."
+      },
+      {
+        "label": "검토를 위해 보류",
+        "explain": "기후다."
+      }
+    ]
+  },
+  "dc-antitrust-grocery": {
+    "title": "식료품 업계 초대형 합병",
+    "body": "가장 큰 식료품 체인 두 곳이 합병을 계획하고 있다.",
+    "options": [
+      {
+        "label": "소송으로 저지",
+        "explain": "경쟁이다."
+      },
+      {
+        "label": "사업 매각 조건으로 허용",
+        "explain": "현실적이다."
+      }
+    ]
+  },
+  "dc-price-gouging": {
+    "title": "폭리 금지",
+    "body": "참모진이 식품 폭리를 연방 차원에서 금지하는 방안을 띄운다.",
+    "options": [
+      {
+        "label": "금지안 제안",
+        "explain": "포퓰리즘이다."
+      },
+      {
+        "label": "대신 꼼수 수수료 겨냥",
+        "explain": "범위가 더 좁다."
+      }
+    ]
+  },
+  "dc-junk-fees": {
+    "title": "꼼수 수수료 단속",
+    "body": "규제 당국이 티켓과 호텔의 숨은 수수료를 금지할 수 있다.",
+    "options": [
+      {
+        "label": "금지",
+        "explain": "소비자다."
+      },
+      {
+        "label": "공개 의무만 부과",
+        "explain": "가벼운 규제다."
+      }
+    ]
+  },
+  "dc-crypto-reserve": {
+    "title": "전략 비트코인 비축",
+    "body": "암호화폐 후원자들이 연방 비트코인 비축을 원한다.",
+    "options": [
+      {
+        "label": "조성",
+        "explain": "대담하다."
+      },
+      {
+        "label": "연구",
+        "explain": "위험을 분산한다."
+      },
+      {
+        "label": "거부",
+        "explain": "신중함이다."
+      }
+    ]
+  },
+  "dc-social-security-age": {
+    "title": "은퇴 연령 제안",
+    "body": "한 위원회가 은퇴 연령을 69세로 올리자고 제안한다.",
+    "options": [
+      {
+        "label": "지지",
+        "explain": "재정 지속 가능성이다."
+      },
+      {
+        "label": "거부",
+        "explain": "노인을 보호한다."
+      },
+      {
+        "label": "대신 급여세 상한 폐지",
+        "explain": "부자에게 과세한다."
+      }
+    ]
+  },
+  "dc-medicare-negotiate": {
+    "title": "메디케어 약가 협상",
+    "body": "약가 협상 대상을 50개 의약품으로 확대한다.",
+    "options": [
+      {
+        "label": "확대",
+        "explain": "절감이다."
+      },
+      {
+        "label": "현행 목록 유지",
+        "explain": "안정성이다."
+      }
+    ]
+  },
+  "dc-public-option": {
+    "title": "공공 건강보험 선택지",
+    "body": "진보 진영이 공공 건강보험 선택지를 밀어붙인다.",
+    "options": [
+      {
+        "label": "지지",
+        "explain": "대담한 개혁이다."
+      },
+      {
+        "label": "반대",
+        "explain": "너무 지나치다."
+      }
+    ]
+  },
+  "dc-abortion-pill": {
+    "title": "낙태약 판결",
+    "body": "한 법원 판결이 약물 낙태 이용을 위협하고 있다.",
+    "options": [
+      {
+        "label": "식품의약국 승인 방어",
+        "explain": "과학이다."
+      },
+      {
+        "label": "중립 유지",
+        "explain": "문화 전쟁을 피한다."
+      }
+    ]
+  },
+  "dc-abortion-federal": {
+    "title": "연방 낙태법",
+    "body": "여당이 연방 낙태법 표결을 원한다.",
+    "options": [
+      {
+        "label": "표결 추진",
+        "explain": "지지층의 요구다."
+      },
+      {
+        "label": "주에 맡기기",
+        "explain": "연방주의다."
+      }
+    ]
+  },
+  "dc-guns-redflag": {
+    "title": "위험 인물 총기 제한법 지원",
+    "body": "초당파 계획이 주의 위험 인물 총기 제한법에 예산을 지원한다.",
+    "options": [
+      {
+        "label": "지지",
+        "explain": "중간 지대다."
+      },
+      {
+        "label": "반대",
+        "explain": "권리 우려다."
+      }
+    ]
+  },
+  "dc-assault-ban": {
+    "title": "돌격 무기 금지",
+    "body": "활동가들이 돌격 무기 금지를 요구한다.",
+    "options": [
+      {
+        "label": "추진",
+        "explain": "대담하다."
+      },
+      {
+        "label": "대신 연령 제한 지지",
+        "explain": "범위가 더 좁다."
+      }
+    ]
+  },
+  "dc-death-penalty": {
+    "title": "연방 사형",
+    "body": "법무부 장관이 테러 사건에서 사형을 구형할지 묻는다.",
+    "options": [
+      {
+        "label": "사형 구형",
+        "explain": "정의다."
+      },
+      {
+        "label": "종신형 구형",
+        "explain": "원칙이다."
+      }
+    ]
+  },
+  "dc-police-reform": {
+    "title": "경찰 개혁안",
+    "body": "경찰 개혁 법안이 목 조르기를 금지하고 훈련 예산을 지원한다.",
+    "options": [
+      {
+        "label": "지지",
+        "explain": "개혁이다."
+      },
+      {
+        "label": "훈련 예산만 지지",
+        "explain": "경찰 지지 입장이다."
+      }
+    ]
+  },
+  "dc-bail": {
+    "title": "보석 개혁 역풍",
+    "body": "범죄 급증의 원인으로 보석 개혁이 지목되고 있다.",
+    "options": [
+      {
+        "label": "더 엄격한 보석 규정 지지",
+        "explain": "안전이다."
+      },
+      {
+        "label": "개혁 옹호",
+        "explain": "공정성이다."
+      }
+    ]
+  },
+  "dc-clemency": {
+    "title": "마약 사범 대규모 감형",
+    "body": "지지자들이 비폭력 마약 사범 2,000명의 감형을 요청한다.",
+    "options": [
+      {
+        "label": "감형 허용",
+        "explain": "두 번째 기회다."
+      },
+      {
+        "label": "개별 심사",
+        "explain": "신중하다."
+      }
+    ]
+  },
+  "dc-voting-rights": {
+    "title": "투표권 법안",
+    "body": "투표권 법안이 연방 사전 승인 제도를 복원한다.",
+    "options": [
+      {
+        "label": "적극 추진",
+        "explain": "민주주의다."
+      },
+      {
+        "label": "유권자 신분증 타협안 지지",
+        "explain": "초당적이다."
+      }
+    ]
+  },
+  "dc-dc-statehood": {
+    "title": "워싱턴 D.C. 주 승격",
+    "body": "활동가들이 컬럼비아 특별구의 주 승격을 추진한다.",
+    "options": [
+      {
+        "label": "지지",
+        "explain": "대표성이다."
+      },
+      {
+        "label": "반대",
+        "explain": "헌법상 우려다."
+      }
+    ]
+  },
+  "dc-court-term-limits": {
+    "title": "대법원 임기 제한",
+    "body": "개혁 지지자들이 대법관 임기를 18년으로 제한하자고 제안한다.",
+    "options": [
+      {
+        "label": "지지",
+        "explain": "개혁이다."
+      },
+      {
+        "label": "반대",
+        "explain": "독립성이다."
+      }
+    ]
+  },
+  "dc-court-ethics": {
+    "title": "대법원 윤리 강령",
+    "body": "대법관들이 신고하지 않은 선물을 받았다는 보도에 분노가 일고 있다.",
+    "options": [
+      {
+        "label": "구속력 있는 강령 촉구",
+        "explain": "책임성이다."
+      },
+      {
+        "label": "권력 분립 존중",
+        "explain": "자제한다."
+      }
+    ]
+  },
+  "dc-court-defy": {
+    "title": "정책에 불리한 판결",
+    "body": "대법원이 당신의 대표 정책 하나를 위헌으로 판단했다.",
+    "options": [
+      {
+        "label": "따르고 다시 설계",
+        "explain": "법치다."
+      },
+      {
+        "label": "판결 공격",
+        "explain": "지지층을 결집한다."
+      }
+    ]
+  },
+  "dc-ec-reform": {
+    "title": "선거인단 투표 집계 개혁",
+    "body": "한 법안이 의회가 선거인단 투표를 집계하는 방식을 명확히 한다.",
+    "options": [
+      {
+        "label": "동참",
+        "explain": "안정성이다."
+      },
+      {
+        "label": "관여하지 않기",
+        "explain": "우선순위가 아니다."
+      }
+    ]
+  },
+  "dc-filibuster-carveout": {
+    "title": "필리버스터 예외",
+    "body": "지도부가 한 법안에 대해 필리버스터 예외를 두자고 한다.",
+    "options": [
+      {
+        "label": "예외 지지",
+        "explain": "성과다."
+      },
+      {
+        "label": "반대",
+        "explain": "선례다."
+      }
+    ]
+  },
+  "dc-recess-appoint": {
+    "title": "휴회 중 임명",
+    "body": "상원이 당신의 지명자들을 묶어 두고 있다.",
+    "options": [
+      {
+        "label": "휴회 중 임명 위협",
+        "explain": "강경하게 나간다."
+      },
+      {
+        "label": "일괄 협상",
+        "explain": "타협이다."
+      }
+    ]
+  },
+  "dc-emergency-powers": {
+    "title": "국가 비상사태 선포",
+    "body": "참모들이 예산을 전용하기 위해 비상사태 선포를 제안한다.",
+    "options": [
+      {
+        "label": "선포",
+        "explain": "행정권이다."
+      },
+      {
+        "label": "의회에 요청",
+        "explain": "권력 분립이다."
+      }
+    ]
+  },
+  "dc-war-powers": {
+    "title": "전쟁 권한 표결",
+    "body": "의회가 당신의 군사 작전을 제한하는 표결을 원한다.",
+    "options": [
+      {
+        "label": "승인 요청",
+        "explain": "헌법적이다."
+      },
+      {
+        "label": "총사령관 권한 주장",
+        "explain": "단독 결정이다."
+      }
+    ]
+  },
+  "dc-census": {
+    "title": "인구조사 시민권 문항",
+    "body": "지지자들이 인구조사에 시민권 문항을 넣자고 한다.",
+    "options": [
+      {
+        "label": "추가",
+        "explain": "지지층의 요구다."
+      },
+      {
+        "label": "넣지 않기",
+        "explain": "정확성이다."
+      }
+    ]
+  },
+  "dc-moderation": {
+    "title": "소셜 미디어 콘텐츠 관리",
+    "body": "플랫폼들이 콘텐츠 관리를 두고 압박을 받고 있다.",
+    "options": [
+      {
+        "label": "투명성 규정 추진",
+        "explain": "중간 경로다."
+      },
+      {
+        "label": "허위 정보 삭제 압박",
+        "explain": "위험하다."
+      },
+      {
+        "label": "관여하지 않기",
+        "explain": "표현의 자유다."
+      }
+    ]
+  },
+  "dc-kids-phones": {
+    "title": "학교 내 휴대전화",
+    "body": "학부모들이 교실에서 휴대전화를 못 쓰게 하는 전국적 움직임을 원한다.",
+    "options": [
+      {
+        "label": "전국 캠페인 지지",
+        "explain": "인기가 있다."
+      },
+      {
+        "label": "학교에 맡기기",
+        "explain": "지역 결정이다."
+      }
+    ]
+  },
+  "dc-deepfake": {
+    "title": "선거 딥페이크",
+    "body": "한 후보의 가짜 영상이 급속히 퍼지고 있다.",
+    "options": [
+      {
+        "label": "딥페이크 공개 의무법 지지",
+        "explain": "선거를 보호한다."
+      },
+      {
+        "label": "플랫폼에 맡기기",
+        "explain": "가벼운 규제다."
+      }
+    ]
+  },
+  "dc-privacy": {
+    "title": "전국 개인정보 보호법",
+    "body": "연방 데이터 개인정보 보호법이 초당적 지지를 받고 있다.",
+    "options": [
+      {
+        "label": "적극 추진",
+        "explain": "소비자다."
+      },
+      {
+        "label": "주가 주도하게 두기",
+        "explain": "제각각인 규정이다."
+      }
+    ]
+  },
+  "dc-net-neutrality": {
+    "title": "망 중립성",
+    "body": "규제 당국이 망 중립성을 복원할 수 있다.",
+    "options": [
+      {
+        "label": "복원",
+        "explain": "열린 인터넷이다."
+      },
+      {
+        "label": "그대로 두기",
+        "explain": "시장이다."
+      }
+    ]
+  },
+  "dc-chips-plant": {
+    "title": "반도체 공장 지연",
+    "body": "대표 반도체 공장이 일정보다 늦어지고 있다.",
+    "options": [
+      {
+        "label": "보조금 추가",
+        "explain": "완공한다."
+      },
+      {
+        "label": "단호하게 대응",
+        "explain": "책임을 묻는다."
+      }
+    ]
+  },
+  "dc-ev-mandate": {
+    "title": "전기차 규정",
+    "body": "자동차 업체들이 배출가스 목표를 늦춰 달라고 한다.",
+    "options": [
+      {
+        "label": "목표 늦추기",
+        "explain": "산업이다."
+      },
+      {
+        "label": "유지",
+        "explain": "기후다."
+      }
+    ]
+  },
+  "dc-nuclear-plant": {
+    "title": "원자력 발전소 재가동",
+    "body": "폐쇄된 원자력 발전소를 연방 대출로 다시 가동할 수 있다.",
+    "options": [
+      {
+        "label": "대출 승인",
+        "explain": "청정 전력이다."
+      },
+      {
+        "label": "거절",
+        "explain": "비용이다."
+      }
+    ]
+  },
+  "dc-pipeline": {
+    "title": "국경 간 송유관",
+    "body": "캐나다에서 들어오는 송유관에 연방 허가가 필요하다.",
+    "options": [
+      {
+        "label": "승인",
+        "explain": "에너지다."
+      },
+      {
+        "label": "거부",
+        "explain": "기후다."
+      }
+    ]
+  },
+  "dc-arctic-drill": {
+    "title": "북극 시추",
+    "body": "석유 회사들이 북극 보호구역의 채굴권을 원한다.",
+    "options": [
+      {
+        "label": "채굴권 승인",
+        "explain": "에너지다."
+      },
+      {
+        "label": "보호구역 보호",
+        "explain": "자연 보전이다."
+      }
+    ]
+  },
+  "dc-national-monument": {
+    "title": "새 국가 기념물",
+    "body": "원주민 부족들이 신성한 땅을 국가 기념물로 보호해 달라고 요청한다.",
+    "options": [
+      {
+        "label": "지정",
+        "explain": "자연 보전이다."
+      },
+      {
+        "label": "거절",
+        "explain": "지역 반대다."
+      }
+    ]
+  },
+  "dc-high-speed-rail": {
+    "title": "고속철도",
+    "body": "고속철도 노선이 예산을 초과했다.",
+    "options": [
+      {
+        "label": "예산 지원 유지",
+        "explain": "비전이다."
+      },
+      {
+        "label": "손실 정리",
+        "explain": "신중함이다."
+      }
+    ]
+  },
+  "dc-ufo": {
+    "title": "미확인 비행 현상",
+    "body": "조종사들이 정체불명의 물체를 보고했고, 의회는 정보 공개를 원한다.",
+    "options": [
+      {
+        "label": "보고서 기밀 해제",
+        "explain": "투명성이다."
+      },
+      {
+        "label": "기밀 유지",
+        "explain": "안보다."
+      }
+    ]
+  },
+  "dc-nato-article5": {
+    "title": "5조 훈련",
+    "body": "동맹국들이 나토 5조를 재확인해 달라고 요청한다.",
+    "options": [
+      {
+        "label": "강하게 재확인",
+        "explain": "동맹이다."
+      },
+      {
+        "label": "국방비 지출을 조건으로",
+        "explain": "협상 카드다."
+      }
+    ]
+  },
+  "dc-ukraine-peace": {
+    "title": "평화 회담 제안",
+    "body": "한 중립국이 유럽 평화 회담 개최를 제안한다.",
+    "options": [
+      {
+        "label": "회담 지지",
+        "explain": "외교다."
+      },
+      {
+        "label": "동맹국 조건 고수",
+        "explain": "단호하다."
+      }
+    ]
+  },
+  "dc-israel-aid": {
+    "title": "군사 원조 조건",
+    "body": "의원들이 중동 동맹국에 대한 군사 원조에 조건을 달자고 한다.",
+    "options": [
+      {
+        "label": "조건 추가",
+        "explain": "협상 카드다."
+      },
+      {
+        "label": "무조건 원조 유지",
+        "explain": "충성이다."
+      }
+    ]
+  },
+  "dc-saudi-deal": {
+    "title": "방위 협정 제안",
+    "body": "한 걸프 국가가 미국과의 방위 협정을 대가로 이스라엘과의 관계 정상화를 제안한다.",
+    "options": [
+      {
+        "label": "협정 추진",
+        "explain": "역사적이다."
+      },
+      {
+        "label": "거절",
+        "explain": "약속을 피한다."
+      }
+    ]
+  },
+  "dc-taiwan-arms": {
+    "title": "대만 무기 판매",
+    "body": "대만에 대한 대규모 무기 패키지가 준비되었다.",
+    "options": [
+      {
+        "label": "승인",
+        "explain": "억지력이다."
+      },
+      {
+        "label": "연기",
+        "explain": "베이징과의 협상이다."
+      }
+    ]
+  },
+  "dc-china-summit": {
+    "title": "중국 지도자와의 정상회담",
+    "body": "베이징이 무역과 펜타닐을 논의할 정상회담을 제안한다.",
+    "options": [
+      {
+        "label": "수락",
+        "explain": "관여다."
+      },
+      {
+        "label": "전제 조건 제시",
+        "explain": "협상 카드다."
+      }
+    ]
+  },
+  "dc-russia-sanctions": {
+    "title": "동결된 러시아 자산",
+    "body": "동맹국들이 재건을 위해 동결된 러시아 자산을 압류하자고 한다.",
+    "options": [
+      {
+        "label": "압류 지지",
+        "explain": "대가를 치르게 한다."
+      },
+      {
+        "label": "이자만 사용",
+        "explain": "법적 신중함이다."
+      }
+    ]
+  },
+  "dc-g7-climate": {
+    "title": "G7 기후 재원",
+    "body": "G7이 기후 재원 공약을 원한다.",
+    "options": [
+      {
+        "label": "100억 달러 공약",
+        "explain": "리더십이다."
+      },
+      {
+        "label": "민간 재원만 공약",
+        "explain": "비용이 적다."
+      }
+    ]
+  },
+  "dc-un-vote": {
+    "title": "유엔 안전보장이사회 결의",
+    "body": "휴전 결의안이 표결에 부쳐진다.",
+    "options": [
+      {
+        "label": "찬성",
+        "explain": "평화다."
+      },
+      {
+        "label": "거부권 행사",
+        "explain": "동맹이 먼저다."
+      },
+      {
+        "label": "기권",
+        "explain": "중간 경로다."
+      }
+    ]
+  },
+  "dc-greenland": {
+    "title": "그린란드 투자",
+    "body": "참모들이 그린란드에 대한 대규모 미국 투자 추진을 원한다.",
+    "options": [
+      {
+        "label": "협력 제안",
+        "explain": "북극 전략이다."
+      },
+      {
+        "label": "매입 언급",
+        "explain": "도발적이다."
+      }
+    ]
+  },
+  "dc-cuba": {
+    "title": "쿠바 정책",
+    "body": "쿠바계 미국인 단체와 농업 주들이 쿠바 정책을 두고 의견이 엇갈린다.",
+    "options": [
+      {
+        "label": "제재 완화",
+        "explain": "관여다."
+      },
+      {
+        "label": "제재 강화",
+        "explain": "압박이다."
+      }
+    ]
+  },
+  "dc-venezuela": {
+    "title": "베네수엘라 석유 면허",
+    "body": "석유 회사들이 베네수엘라 석유를 생산할 면허를 원한다.",
+    "options": [
+      {
+        "label": "면허 발급",
+        "explain": "가격 인하다."
+      },
+      {
+        "label": "제재 유지",
+        "explain": "민주주의다."
+      }
+    ]
+  },
+  "dc-haiti": {
+    "title": "아이티 치안 임무",
+    "body": "유엔이 지원하는 아이티 임무에 자금이 필요하다.",
+    "options": [
+      {
+        "label": "자금 지원",
+        "explain": "안정이다."
+      },
+      {
+        "label": "거절",
+        "explain": "우리의 싸움이 아니다."
+      }
+    ]
+  },
+  "dc-asylum-cap": {
+    "title": "망명 신청 상한",
+    "body": "국경 당국이 하루 망명 신청 건수에 상한을 두자고 한다.",
+    "options": [
+      {
+        "label": "상한 부과",
+        "explain": "질서다."
+      },
+      {
+        "label": "이민 판사 충원",
+        "explain": "절차다."
+      }
+    ]
+  },
+  "dc-h1b": {
+    "title": "숙련 노동자 비자",
+    "body": "기술 기업들이 숙련 노동자 비자를 늘려 달라고 한다.",
+    "options": [
+      {
+        "label": "비자 확대",
+        "explain": "혁신이다."
+      },
+      {
+        "label": "현행 유지",
+        "explain": "임금을 보호한다."
+      }
+    ]
+  },
+  "dc-daca": {
+    "title": "청년 이민자 보호 판결",
+    "body": "한 법원 판결이 청년 이민자 보호 조치를 위협하고 있다.",
+    "options": [
+      {
+        "label": "입법 추진",
+        "explain": "영구적 해결이다."
+      },
+      {
+        "label": "항소 결과 대기",
+        "explain": "기다린다."
+      }
+    ]
+  },
+  "dc-deport": {
+    "title": "추방 우선순위",
+    "body": "국토안보부가 추방을 범죄자에 집중할지 묻는다.",
+    "options": [
+      {
+        "label": "범죄자에 집중",
+        "explain": "표적 집행이다."
+      },
+      {
+        "label": "단속 확대",
+        "explain": "강경하다."
+      }
+    ]
+  },
+  "dc-flag-burning": {
+    "title": "성조기 소각 시위",
+    "body": "시위대가 연방 건물 밖에서 성조기를 불태웠다.",
+    "options": [
+      {
+        "label": "규탄하되 표현의 자유 옹호",
+        "explain": "균형 잡혔다."
+      },
+      {
+        "label": "헌법 개정 촉구",
+        "explain": "문화 전쟁이다."
+      }
+    ]
+  },
+  "dc-school-prayer": {
+    "title": "학교 기도 사건",
+    "body": "한 코치가 경기장에서 기도했다는 이유로 정직 처분을 받았다.",
+    "options": [
+      {
+        "label": "종교의 자유 옹호",
+        "explain": "신앙심 깊은 유권자다."
+      },
+      {
+        "label": "관여하지 않기",
+        "explain": "지역 문제다."
+      }
+    ]
+  },
+  "dc-trans-sports": {
+    "title": "학교 스포츠 정책",
+    "body": "학교 스포츠 참가 자격을 둘러싼 격렬한 논쟁이 워싱턴까지 번졌다.",
+    "options": [
+      {
+        "label": "주에 맡기기",
+        "explain": "연방주의다."
+      },
+      {
+        "label": "연방 지침 발표",
+        "explain": "입장을 밝힌다."
+      }
+    ]
+  },
+  "dc-book-bans": {
+    "title": "학교 도서관 갈등",
+    "body": "학부모와 사서들이 도서 퇴출을 두고 맞서고 있다.",
+    "options": [
+      {
+        "label": "사서 옹호",
+        "explain": "표현의 자유다."
+      },
+      {
+        "label": "학부모 검토 지지",
+        "explain": "학부모가 먼저다."
+      }
+    ]
+  },
+  "dc-college-costs": {
+    "title": "대학 등록금",
+    "body": "등록금이 또 올랐다.",
+    "options": [
+      {
+        "label": "커뮤니티 칼리지 무상화",
+        "explain": "대담하다."
+      },
+      {
+        "label": "대출 이자 상한",
+        "explain": "표적 지원이다."
+      }
+    ]
+  },
+  "dc-apprentices": {
+    "title": "도제 제도 확대",
+    "body": "기업과 노조가 도제 제도 확대를 지지한다.",
+    "options": [
+      {
+        "label": "예산 지원",
+        "explain": "기술이다."
+      },
+      {
+        "label": "세액공제만",
+        "explain": "비용이 적다."
+      }
+    ]
+  },
+  "dc-hunger": {
+    "title": "학교 급식",
+    "body": "지지자들이 모든 아이에게 무상 학교 급식을 제공하자고 한다.",
+    "options": [
+      {
+        "label": "보편 급식 지지",
+        "explain": "아이들이 먼저다."
+      },
+      {
+        "label": "소득 기준 적용",
+        "explain": "표적 지원이다."
+      }
+    ]
+  },
+  "dc-opioid-settlement": {
+    "title": "오피오이드 합의금",
+    "body": "주들이 합의금을 제각각 쓰고 있다.",
+    "options": [
+      {
+        "label": "연방 지침 발표",
+        "explain": "책임성이다."
+      },
+      {
+        "label": "주가 결정하게 두기",
+        "explain": "유연성이다."
+      }
+    ]
+  },
+  "dc-veterans-toxic": {
+    "title": "재향군인 유해 물질 노출",
+    "body": "한 법안이 유해 물질에 노출된 재향군인에 대한 치료를 확대한다.",
+    "options": [
+      {
+        "label": "지지",
+        "explain": "의무다."
+      },
+      {
+        "label": "재원 마련 요구",
+        "explain": "재정이다."
+      }
+    ]
+  },
+  "dc-farm-bill": {
+    "title": "농업법 시한",
+    "body": "농업법이 곧 만료된다.",
+    "options": [
+      {
+        "label": "연장 추진",
+        "explain": "안정성이다."
+      },
+      {
+        "label": "개혁 관철",
+        "explain": "변화다."
+      }
+    ]
+  },
+  "rp-caucus": {
+    "title": "코커스 가입",
+    "body": "초당파 문제 해결 코커스나 소속 정당의 이념 코커스에 가입할 수 있다.",
+    "options": [
+      {
+        "label": "문제 해결 코커스",
+        "explain": "초당파 이미지다."
+      },
+      {
+        "label": "이념 코커스",
+        "explain": "지지층 신뢰다."
+      }
+    ]
+  },
+  "rp-earmark": {
+    "title": "지역 사업 예산",
+    "body": "지역구를 위한 지정 예산을 요청할 수 있다.",
+    "options": [
+      {
+        "label": "새 교량 요청",
+        "explain": "지역에 예산을 가져온다."
+      },
+      {
+        "label": "지정 예산 거부",
+        "explain": "원칙이다."
+      }
+    ]
+  },
+  "rp-townhall": {
+    "title": "전화 타운홀 미팅",
+    "body": "참모진이 지역구민 2만 명과 전화 타운홀 미팅을 열 수 있다.",
+    "options": [
+      {
+        "label": "개최",
+        "explain": "접근하기 쉽다."
+      },
+      {
+        "label": "건너뛰기",
+        "explain": "바쁘다."
+      }
+    ]
+  },
+  "rp-redistrict": {
+    "title": "선거구 재조정 위협",
+    "body": "주의회가 당신의 선거구를 다시 그릴 수 있다.",
+    "options": [
+      {
+        "label": "주의원 설득",
+        "explain": "자기 보호다."
+      },
+      {
+        "label": "더 험난한 선거구 대비",
+        "explain": "받아들인다."
+      }
+    ]
+  },
+  "rp-vote-shutdown": {
+    "title": "셧다운 임시 예산 표결",
+    "body": "지도부가 임시 예산안에 당신의 표를 원한다.",
+    "options": [
+      {
+        "label": "찬성",
+        "explain": "정부를 계속 운영한다."
+      },
+      {
+        "label": "반대",
+        "explain": "삭감을 위해 버틴다."
+      }
+    ]
+  },
+  "rp-committee-hearing": {
+    "title": "화제가 될 청문회",
+    "body": "위원회 청문회에서 한 최고경영자를 몰아붙일 수 있다.",
+    "options": [
+      {
+        "label": "몰아붙이기",
+        "explain": "화제가 되는 순간이다."
+      },
+      {
+        "label": "정책 질문",
+        "explain": "진지하다."
+      }
+    ]
+  },
+  "rp-speaker": {
+    "title": "하원의장 선출",
+    "body": "여당이 누가 하원의장이 될지를 두고 갈라져 있다.",
+    "options": [
+      {
+        "label": "선두 주자 지지",
+        "explain": "팀플레이어다."
+      },
+      {
+        "label": "도전자 지지",
+        "explain": "판을 흔든다."
+      }
+    ]
+  },
+  "rp-primary": {
+    "title": "예비선거 도전자",
+    "body": "자금력이 풍부한 도전자가 당신의 진영 쪽에서 공격하고 있다.",
+    "options": [
+      {
+        "label": "지지층 쪽으로 이동",
+        "explain": "살아남는다."
+      },
+      {
+        "label": "성과로 승부",
+        "explain": "흔들리지 않는다."
+      }
+    ]
+  },
+  "sn-hold": {
+    "title": "지명자에 대한 보류",
+    "body": "보류 조치로 행정부 지명자를 막을 수 있다.",
+    "options": [
+      {
+        "label": "보류 조치",
+        "explain": "협상 카드다."
+      },
+      {
+        "label": "통과시키기",
+        "explain": "예우다."
+      }
+    ]
+  },
+  "sn-filibuster-speech": {
+    "title": "발언 필리버스터",
+    "body": "한 법안에 맞서 몇 시간 동안 발언권을 지킬 수 있다.",
+    "options": [
+      {
+        "label": "12시간 발언",
+        "explain": "전국적 인지도다."
+      },
+      {
+        "label": "조용히 반대 투표",
+        "explain": "눈에 띄지 않게 한다."
+      }
+    ]
+  },
+  "sn-confirm": {
+    "title": "내각 인준 표결",
+    "body": "논란이 많은 내각 지명자에게 당신의 표가 필요하다.",
+    "options": [
+      {
+        "label": "인준 찬성",
+        "explain": "대통령 재량 존중이다."
+      },
+      {
+        "label": "반대",
+        "explain": "원칙이다."
+      }
+    ]
+  },
+  "sn-scotus-vote": {
+    "title": "대법관 인준",
+    "body": "당신은 대법관 지명자의 향방을 가를 캐스팅보트다.",
+    "options": [
+      {
+        "label": "인준",
+        "explain": "자격이 있다."
+      },
+      {
+        "label": "거부",
+        "explain": "이념이다."
+      }
+    ]
+  },
+  "sn-foreign-trip": {
+    "title": "해외 의회 대표단",
+    "body": "나토 동맹국을 방문하는 대표단을 이끌 수 있다.",
+    "options": [
+      {
+        "label": "방문 주도",
+        "explain": "외교 역량이다."
+      },
+      {
+        "label": "국내에 머물기",
+        "explain": "지역구민이다."
+      }
+    ]
+  },
+  "sn-gang": {
+    "title": "초당파 모임",
+    "body": "양당 상원의원들이 초당파 실무 그룹에 초대한다.",
+    "options": [
+      {
+        "label": "참여",
+        "explain": "협상가다."
+      },
+      {
+        "label": "거절",
+        "explain": "당이 먼저다."
+      }
+    ]
+  },
+  "sn-sunday": {
+    "title": "일요일 시사 프로그램",
+    "body": "다섯 개 일요일 시사 프로그램이 모두 이번 주말 출연을 원한다.",
+    "options": [
+      {
+        "label": "다섯 곳 모두 출연",
+        "explain": "전국적 인지도다."
+      },
+      {
+        "label": "한 곳 선택",
+        "explain": "집중한다."
+      }
+    ]
+  },
+  "sn-blue-slip": {
+    "title": "출신 주 연방 판사 지명자",
+    "body": "당신 주 출신의 연방지방법원 판사 지명자에게 당신의 동의서가 필요하다.",
+    "options": [
+      {
+        "label": "동의서 제출",
+        "explain": "협력이다."
+      },
+      {
+        "label": "보류",
+        "explain": "저지한다."
+      }
+    ]
+  },
+  "gv-veto": {
+    "title": "주 예산 거부권",
+    "body": "주의회가 선심성 사업이 담긴 예산을 보냈다.",
+    "options": [
+      {
+        "label": "선심성 사업 항목별 거부",
+        "explain": "재정 긴축파다."
+      },
+      {
+        "label": "서명",
+        "explain": "싸움을 피한다."
+      }
+    ]
+  },
+  "gv-tax-relief": {
+    "title": "주 세금 환급",
+    "body": "주에 흑자가 났다.",
+    "options": [
+      {
+        "label": "환급 수표 발송",
+        "explain": "인기가 있다."
+      },
+      {
+        "label": "도로와 학교에 투자",
+        "explain": "투자다."
+      }
+    ]
+  },
+  "gv-prison": {
+    "title": "교도소 과밀",
+    "body": "주 교도소가 수용 능력의 140%에 이르렀다.",
+    "options": [
+      {
+        "label": "새 교도소 건설",
+        "explain": "수용 능력이다."
+      },
+      {
+        "label": "가석방 확대",
+        "explain": "개혁이다."
+      }
+    ]
+  },
+  "gv-business": {
+    "title": "공장 유치",
+    "body": "한 자동차 회사가 당신 주와 이웃 주 사이에서 고민하고 있다.",
+    "options": [
+      {
+        "label": "대규모 인센티브 제안",
+        "explain": "일자리를 따낸다."
+      },
+      {
+        "label": "표준 인센티브 제안",
+        "explain": "신중하다."
+      }
+    ]
+  },
+  "gv-pardon": {
+    "title": "감형 청원",
+    "body": "사형수가 새로운 증거를 들어 감형을 요청한다.",
+    "options": [
+      {
+        "label": "집행 유예",
+        "explain": "신중하다."
+      },
+      {
+        "label": "거부",
+        "explain": "법원이 결정하게 한다."
+      }
+    ]
+  },
+  "gv-schools": {
+    "title": "학교 예산 소송",
+    "body": "주 대법원이 학교 예산이 위헌이라고 판단했다.",
+    "options": [
+      {
+        "label": "새 예산으로 이행",
+        "explain": "법치다."
+      },
+      {
+        "label": "항소",
+        "explain": "맞서 싸운다."
+      }
+    ]
+  },
+  "gv-sanctuary": {
+    "title": "연방 이민 단속 요청",
+    "body": "연방 요원들이 이민 단속에 주 경찰의 협조를 원한다.",
+    "options": [
+      {
+        "label": "협조",
+        "explain": "법 집행이다."
+      },
+      {
+        "label": "거부",
+        "explain": "주의 자율성이다."
+      }
+    ]
+  },
+  "gv-medicaid-exp": {
+    "title": "메디케이드 확대",
+    "body": "지지자들이 당신 주의 메디케이드 확대를 원한다.",
+    "options": [
+      {
+        "label": "확대",
+        "explain": "보장 범위다."
+      },
+      {
+        "label": "거절",
+        "explain": "비용이다."
+      }
+    ]
+  },
+  "gv-roads": {
+    "title": "도로를 위한 휘발유세",
+    "body": "도로가 망가지고 있고, 휘발유세를 올리면 고칠 수 있다.",
+    "options": [
+      {
+        "label": "휘발유세 인상",
+        "explain": "도로를 고친다."
+      },
+      {
+        "label": "대신 차입",
+        "explain": "새 세금은 없다."
+      }
+    ]
+  },
+  "gv-guard-border": {
+    "title": "국경으로 가는 주방위군",
+    "body": "다른 주지사들이 주방위군을 국경으로 보내고 있다.",
+    "options": [
+      {
+        "label": "병력 파견",
+        "explain": "연대다."
+      },
+      {
+        "label": "거절",
+        "explain": "주 안의 우선 과제다."
+      }
+    ]
+  },
+  "cp-ad-buy": {
+    "title": "광고 전략",
+    "body": "광고팀이 광고의 분위기를 정하고 싶어 한다.",
+    "options": [
+      {
+        "label": "긍정적인 인물 소개 광고",
+        "explain": "호감도다."
+      },
+      {
+        "label": "비교 광고",
+        "explain": "상대를 규정한다."
+      }
+    ]
+  },
+  "cp-vp-vet": {
+    "title": "러닝메이트 검증",
+    "body": "검증팀이 당신이 가장 선호하는 러닝메이트에게서 문제를 발견했다.",
+    "options": [
+      {
+        "label": "다른 사람 선택",
+        "explain": "안전하다."
+      },
+      {
+        "label": "그래도 선택",
+        "explain": "대담하다."
+      }
+    ]
+  },
+  "cp-swing-tour": {
+    "title": "경합주 버스 유세",
+    "body": "러스트 벨트를 도는 일주일간의 버스 유세가 제안되었다.",
+    "options": [
+      {
+        "label": "진행",
+        "explain": "밀착 정치다."
+      },
+      {
+        "label": "대신 대규모 집회",
+        "explain": "규모다."
+      }
+    ]
+  },
+  "cp-endorse-gov": {
+    "title": "주지사 지지 선언",
+    "body": "인기 있는 경합주 주지사가 당신을 지지하겠다고 한다.",
+    "options": [
+      {
+        "label": "합동 집회로 수락",
+        "explain": "힘을 얻는다."
+      },
+      {
+        "label": "조용히 수락",
+        "explain": "눈에 띄지 않게 한다."
+      }
+    ]
+  },
+  "cp-convention": {
+    "title": "전당대회 연설 주제",
+    "body": "전당대회 연설에 주제가 필요하다.",
+    "options": [
+      {
+        "label": "단합과 희망",
+        "explain": "폭넓은 호소력이다."
+      },
+      {
+        "label": "일하는 가정을 위한 싸움",
+        "explain": "포퓰리즘이다."
+      }
+    ]
+  },
+  "cp-debate-zinger": {
+    "title": "토론 한 방",
+    "body": "토론 코치가 결정적인 한마디를 써 왔다.",
+    "options": [
+      {
+        "label": "사용",
+        "explain": "화제가 된다."
+      },
+      {
+        "label": "대통령답게 행동",
+        "explain": "진지하다."
+      }
+    ]
+  },
+  "cp-early-vote": {
+    "title": "사전 투표 독려",
+    "body": "현장 조직 책임자가 사전 투표에 돈을 쏟아붓자고 한다.",
+    "options": [
+      {
+        "label": "대거 투자",
+        "explain": "표를 미리 확보한다."
+      },
+      {
+        "label": "선거일에 집중",
+        "explain": "전통적이다."
+      }
+    ]
+  },
+  "cp-oppo": {
+    "title": "상대 후보 조사",
+    "body": "참모진이 상대 후보에 대해 타격은 크지만 확인되지 않은 자료를 갖고 있다.",
+    "options": [
+      {
+        "label": "유출",
+        "explain": "강경하게 간다."
+      },
+      {
+        "label": "묻어 두기",
+        "explain": "깨끗한 선거다."
+      }
+    ]
+  },
+  "cp-small-donors": {
+    "title": "소액 후원 급증",
+    "body": "화제가 된 순간 이후 소액 후원이 쏟아지고 있다.",
+    "options": [
+      {
+        "label": "지금 광고에 사용",
+        "explain": "탄력을 받는다."
+      },
+      {
+        "label": "가을까지 아껴 두기",
+        "explain": "절제다."
+      }
+    ]
+  },
+  "cp-concede": {
+    "title": "예비선거 경쟁자 사퇴",
+    "body": "경쟁자가 사퇴했고 당신을 지지할 수도 있다.",
+    "options": [
+      {
+        "label": "역할 제안",
+        "explain": "단합이다."
+      },
+      {
+        "label": "감사 인사만",
+        "explain": "독립성이다."
+      }
+    ]
+  }
+}
