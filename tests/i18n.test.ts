@@ -1075,8 +1075,8 @@ describe('i18n: Japanese scenario bodies, sc-001 to sc-170', () => {
   it('all 170 scenarios are covered with 100% Japanese bodies and zero fallback to English, and English stays unchanged', () => {
     expect(remaining.length).toBe(0);
     expect(scenarios.filter((s) => !scenarioBodyOverlayIds('ja').includes(s.id))).toEqual([]);
-    // Korean scenario bodies start at Phase 3 step 35 (sc-001 to sc-027); the Korean coverage is checked in the Korean block below.
-    expect(scenarioBodyOverlayIds('ko').length).toBe(27);
+    // Korean scenario bodies start at Phase 3 step 35 (sc-001 to sc-061 after step 36); the Korean coverage is checked in the Korean block below.
+    expect(scenarioBodyOverlayIds('ko').length).toBe(61);
     for (const def of scenarios) {
       const loc = localizeScenario(def, 'ja');
       expect(loc.background).toBe(allChunks[def.id].background);
@@ -1119,16 +1119,20 @@ describe('i18n: Japanese scenario bodies, sc-001 to sc-170', () => {
 import koTaiwanChina from '../src/i18n/locales/ko/content/scenarios/taiwan-china.json';
 import koIranMideast from '../src/i18n/locales/ko/content/scenarios/iran-mideast.json';
 import koRussiaEurope from '../src/i18n/locales/ko/content/scenarios/russia-europe.json';
+import koGlobalConflicts from '../src/i18n/locales/ko/content/scenarios/global-conflicts.json';
+import koAlliesBetrayal from '../src/i18n/locales/ko/content/scenarios/allies-betrayal.json';
 
-describe('i18n: Korean scenario bodies, sc-001 to sc-027', () => {
+describe('i18n: Korean scenario bodies, sc-001 to sc-061', () => {
   Engine.ensureScenariosRegistered();
   const scenarios = Engine.getAllScenarios();
   const chunks: Record<string, Record<string, AnyRec>> = {
     'taiwan-china': koTaiwanChina as Record<string, AnyRec>,
     'iran-mideast': koIranMideast as Record<string, AnyRec>,
     'russia-europe': koRussiaEurope as Record<string, AnyRec>,
+    'global-conflicts': koGlobalConflicts as Record<string, AnyRec>,
+    'allies-betrayal': koAlliesBetrayal as Record<string, AnyRec>,
   };
-  const coveredCategories = ['taiwan_china', 'iran_mideast', 'russia_europe'];
+  const coveredCategories = ['taiwan_china', 'iran_mideast', 'russia_europe', 'global_conflicts', 'allies_betrayal'];
   const covered = scenarios.filter((s) => coveredCategories.includes(s.category));
   const remaining = scenarios.filter((s) => !coveredCategories.includes(s.category));
   const allChunks = Object.assign({}, ...Object.values(chunks)) as Record<string, AnyRec>;
@@ -1137,18 +1141,22 @@ describe('i18n: Korean scenario bodies, sc-001 to sc-027', () => {
   const hasKorean = (s: string) => /[\uac00-\ud7a3]/.test(s);
   const bodyFields = ['background', 'whyDeveloped', 'intelBriefing', 'intelUncertainty', 'intelRecommendation'];
 
-  it('chunk files hold exactly the 8 Taiwan & China, 9 Iran & Middle East and 10 Russia & Eastern Europe scenarios (sc-001 to sc-027)', () => {
+  it('chunk files hold exactly the 8 Taiwan & China, 9 Iran & Middle East, 10 Russia & Eastern Europe, 17 Global Conflicts and 17 Allies & Betrayal scenarios (sc-001 to sc-061)', () => {
     expect(Object.keys(chunks['taiwan-china']).sort()).toEqual(scenarios.filter((s) => s.category === 'taiwan_china').map((s) => s.id).sort());
     expect(Object.keys(chunks['iran-mideast']).sort()).toEqual(scenarios.filter((s) => s.category === 'iran_mideast').map((s) => s.id).sort());
     expect(Object.keys(chunks['russia-europe']).sort()).toEqual(scenarios.filter((s) => s.category === 'russia_europe').map((s) => s.id).sort());
     expect(Object.keys(chunks['taiwan-china']).length).toBe(8);
     expect(Object.keys(chunks['iran-mideast']).length).toBe(9);
     expect(Object.keys(chunks['russia-europe']).length).toBe(10);
-    expect(covered.length).toBe(27);
-    expect(remaining.length).toBe(143);
+    expect(Object.keys(chunks['global-conflicts']).sort()).toEqual(scenarios.filter((s) => s.category === 'global_conflicts').map((s) => s.id).sort());
+    expect(Object.keys(chunks['allies-betrayal']).sort()).toEqual(scenarios.filter((s) => s.category === 'allies_betrayal').map((s) => s.id).sort());
+    expect(Object.keys(chunks['global-conflicts']).length).toBe(17);
+    expect(Object.keys(chunks['allies-betrayal']).length).toBe(17);
+    expect(covered.length).toBe(61);
+    expect(remaining.length).toBe(109);
     expect(scenarios.length).toBe(170);
-    expect(covered.map((s) => s.id.slice(0, 6)).sort()).toEqual(Array.from({ length: 27 }, (_, i) => 'sc-' + String(i + 1).padStart(3, '0')));
-    expect(Object.keys(allChunks).length).toBe(27);
+    expect(covered.map((s) => s.id.slice(0, 6)).sort()).toEqual(Array.from({ length: 61 }, (_, i) => 'sc-' + String(i + 1).padStart(3, '0')));
+    expect(Object.keys(allChunks).length).toBe(61);
     expect(scenarioBodyOverlayIds('ko').sort()).toEqual(covered.map((s) => s.id).sort());
   });
 
@@ -1213,16 +1221,16 @@ describe('i18n: Korean scenario bodies, sc-001 to sc-027', () => {
       for (const tx of texts) if (braceTokens(tx) !== '') bad.push(def.id + '.unexpected-placeholder');
     }
     expect(bad).toEqual([]);
-    const text = JSON.stringify([koTaiwanChina, koIranMideast, koRussiaEurope]);
+    const text = JSON.stringify([koTaiwanChina, koIranMideast, koRussiaEurope, koGlobalConflicts, koAlliesBetrayal]);
     expect(text).not.toMatch(AI_WORDS);
     expect(text).not.toMatch(FAITH);
     expect(text).not.toMatch(/\bAI\b/);
     expect(text).not.toMatch(/챗봇|채팅봇|인공지능|artificial intelligence|chatbot|modern life|catholic|faith|church|bible|jesus|god\b/i);
   });
 
-  it('the remaining 143 Korean scenarios fall back to English bodies, and English stays unchanged', () => {
-    expect(remaining.length).toBe(143);
-    expect(scenarios.filter((s) => !scenarioBodyOverlayIds('ko').includes(s.id)).length).toBe(143);
+  it('the remaining 109 Korean scenarios fall back to English bodies, and English stays unchanged', () => {
+    expect(remaining.length).toBe(109);
+    expect(scenarios.filter((s) => !scenarioBodyOverlayIds('ko').includes(s.id)).length).toBe(109);
     for (const def of scenarios) {
       const en = localizeScenario(def, 'en');
       expect(en.background).toBe(def.background);
