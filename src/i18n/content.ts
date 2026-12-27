@@ -50,6 +50,8 @@ import deScenAlliesBetrayal from './locales/de/content/scenarios/allies-betrayal
 import deScenDomesticPolitics from './locales/de/content/scenarios/domestic-politics.json';
 import deScenEconomicCrisis from './locales/de/content/scenarios/economic-crisis.json';
 import deScenTechCyber from './locales/de/content/scenarios/tech-cyber.json';
+import deScenNaturalDisaster from './locales/de/content/scenarios/natural-disaster.json';
+import deScenDiplomaticOpportunity from './locales/de/content/scenarios/diplomatic-opportunity.json';
 
 export type ContentBucket = 'events' | 'scenarios' | 'bills' | 'orders' | 'achievements' | 'catalog';
 export type ContentOverlay = Record<string, unknown>;
@@ -343,7 +345,7 @@ function mergeChunks(...chunks: unknown[]): Record<string, ScenarioBodyOverlay> 
 
 const SCENARIO_BODIES: Record<Locale, Record<string, ScenarioBodyOverlay>> = {
   en: mergeChunks(enScenarios),
-  de: mergeChunks(deScenarios, deScenTaiwanChina, deScenIranMideast, deScenRussiaEurope, deScenGlobalConflicts, deScenAlliesBetrayal, deScenDomesticPolitics, deScenEconomicCrisis, deScenTechCyber),
+  de: mergeChunks(deScenarios, deScenTaiwanChina, deScenIranMideast, deScenRussiaEurope, deScenGlobalConflicts, deScenAlliesBetrayal, deScenDomesticPolitics, deScenEconomicCrisis, deScenTechCyber, deScenNaturalDisaster, deScenDiplomaticOpportunity),
   ja: mergeChunks(jaScenarios),
   ko: mergeChunks(koScenarios),
 };

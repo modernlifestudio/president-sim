@@ -1,0 +1,350 @@
+{
+  "sc-131-historic-peace-agreement": {
+    "background": "Nach monatelanger stiller Diplomatie über Hinterkanäle haben zwei langjährige regionale Gegner den Präsidenten der Vereinigten Staaten förmlich eingeladen, einen Gipfel nach dem Vorbild von Camp David auszurichten, um einen historischen umfassenden Friedensvertrag abzuschließen. Kriegsmüdigkeit, gemeinsame wirtschaftliche Ambitionen und Respekt vor der diplomatischen Glaubwürdigkeit Amerikas öffneten ein seltenes Fenster für eine dauerhafte Einigung. Ein Erfolg würde eine unruhige Region verwandeln und einen generationenprägenden außenpolitischen Triumph festigen; ein Scheitern birgt ein mäßiges Prestigerisiko. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Kriegsmüdigkeit, gemeinsame wirtschaftliche Ambitionen und Respekt vor der diplomatischen Glaubwürdigkeit Amerikas öffneten ein seltenes Fenster für eine dauerhafte Einigung.",
+    "intelBriefing": "Unterhändler des Außenministeriums berichten, dass beide Staatschefs politische Deckung für zentrale Kompromisse haben, wenn Washington Sicherheitsgarantien und Anreize für den wirtschaftlichen Wiederaufbau bietet.",
+    "intelUncertainty": "Hardliner-Fraktionen in beiden Hauptstädten könnten in letzter Minute als Störenfriede auftreten, wenn sich die Gespräche zu lange hinziehen.",
+    "intelRecommendation": "Das Außenministerium empfiehlt nachdrücklich, den Gipfel persönlich auszurichten, mit einem ausgewogenen Paket aus Überprüfung, Handel und Sicherheitsgarantien.",
+    "options": [
+      {
+        "label": "Einen hochriskanten Friedensgipfel nach dem Vorbild von Camp David persönlich ausrichten, mit überparteilichen wirtschaftlichen Garantien und Überprüfungsgarantien",
+        "benefits": "Bringt ein wegweisendes Friedensabkommen, stärkt die globale Stabilität und verschafft historisches präsidentielles Ansehen.",
+        "risks": "Setzt persönliches Ansehen ein und erfordert eine bescheidene mehrjährige Wiederaufbauhilfe."
+      },
+      {
+        "label": "Zunächst einen schrittweisen vorläufigen Rahmen für Normalisierung und Handel vermitteln und heikle endgültige Grenzen der zweiten Stufe überlassen",
+        "benefits": "Sichert rasche wirtschaftliche Friedensdividenden bei geringerem Risiko eines dramatischen Scheiterns des Gipfels.",
+        "risks": "Bleibt hinter einem endgültigen Vertrag zurück und lässt Störenfrieden Raum, sich neu zu formieren."
+      },
+      {
+        "label": "Beide Seiten hart dazu drängen, neben dem Frieden einen ehrgeizigen Pakt zur regionalen Sicherheit und Energieintegration zu unterzeichnen",
+        "benefits": "Schafft eine tiefe strukturelle gegenseitige Abhängigkeit, die einen künftigen Krieg nahezu undenkbar macht.",
+        "risks": "Eine Überfrachtung des Gipfels könnte die Gespräche über Nebenklauseln ins Stocken bringen."
+      },
+      {
+        "label": "Die Verhandlungen dem Außenminister übertragen, statt direkt präsidentielles Ansehen einzusetzen",
+        "benefits": "Schützt das Oval Office, falls regionale Störenfriede die Gespräche zum Scheitern bringen.",
+        "risks": "Ohne persönliche Beteiligung des Präsidenten könnten beide ausländischen Staatschefs letzte Zugeständnisse zurückhalten."
+      }
+    ]
+  },
+  "sc-132-new-international-trade-alliance": {
+    "background": "Eine Koalition großer demokratischer Handelsnationen hat die Vereinigten Staaten eingeladen, eine weitreichende Freihandels- und Lieferkettenallianz der nächsten Generation zu tragen, die digitalen Handel, saubere Fertigung und kritische Mineralien umfasst. Verbündete Hauptstädte wollen berechenbare Handelsregeln mit hohen Standards, die die Abhängigkeit von erpresserischen Lieferketten rivalisierender Staaten verringern. Ein Beitritt legt globale Handelsstandards nach amerikanischen Bedingungen fest und steigert die Exporte, auch wenn protektionistische Interessengruppen im Inland Schutzmaßnahmen für Arbeitnehmer fordern werden. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Verbündete Hauptstädte wollen berechenbare Handelsregeln mit hohen Standards, die die Abhängigkeit von erpresserischen Lieferketten rivalisierender Staaten verringern.",
+    "intelBriefing": "Die Handelsbeauftragte schätzt, dass der Pakt das Exportwachstum der USA steigern und die Verbraucherpreise senken würde, während er Verbündete enger an die Technologiestandards der USA bindet.",
+    "intelUncertainty": "Die Ratifizierung im Kongress erfordert einen sorgfältigen Aufbau einer Koalition unter Abgeordneten aus Industriestaaten.",
+    "intelRecommendation": "Die Handelsbeauftragte und das Handelsministerium raten, als Gründungsarchitekt beizutreten und zugleich durchsetzbare Schutzvorschriften für Arbeit, Umwelt und inländische Wertschöpfung auszuhandeln.",
+    "options": [
+      {
+        "label": "Als gründender Anker mit starken, durchsetzbaren Kapiteln zu Arbeit, digitalem Datenschutz und Widerstandsfähigkeit der Lieferketten beitreten",
+        "benefits": "Steigert das Wachstum der USA, senkt die Preise und festigt die wirtschaftliche Führungsrolle der Verbündeten.",
+        "risks": "Erfordert den Einsatz politischen Kapitals im Kongress, um skeptische inländische Gewerkschaften zu beruhigen."
+      },
+      {
+        "label": "Auf einen engeren Handelspakt für kritische Mineralien und Halbleiter ohne breite Zollsenkungen drängen",
+        "benefits": "Sichert strategische Lieferketten und schützt zugleich empfindliche inländische Fertigungssektoren.",
+        "risks": "Verbündete könnten den engeren Umfang als weniger ambitioniert ansehen und anderswo Nebenabkommen suchen."
+      },
+      {
+        "label": "Asymmetrische Zugeständnisse beim Marktzugang zugunsten der US-Landwirtschaft und der Autoindustrie als Preis für den amerikanischen Beitritt verlangen",
+        "benefits": "Kommt bei Wählern in Exportstaaten gut an, falls die Partner nachgeben.",
+        "risks": "Könnte Verbündete verprellen und sie dazu bringen, den Handelsblock ohne Washington zu gründen."
+      },
+      {
+        "label": "Die Mitgliedschaft ablehnen, um sich ganz auf die inländische Industriepolitik und bilaterale Abkommen zu konzentrieren",
+        "benefits": "Vermeidet jede innenpolitische Auseinandersetzung über die Ratifizierung eines Handelsabkommens.",
+        "risks": "Überlässt die globale Regelsetzung rivalisierenden Blöcken."
+      }
+    ]
+  },
+  "sc-133-united-nations-leadership-opportunity": {
+    "background": "Eine breite, regionenübergreifende Koalition von Mitgliedstaaten hat die Vereinigten Staaten eingeladen, einen hochrangigen Rat der Vereinten Nationen für Reform und globale Entwicklung zu leiten, der Friedenssicherung, humanitäre Hilfe und Krisenprävention modernisieren soll. Die Frustration über die multilaterale Blockade schuf eine seltene Dynamik für eine praktische institutionelle Modernisierung unter Führung einer glaubwürdigen Macht. Die Übernahme der Führung verstärkt den diplomatischen Einfluss Amerikas weltweit, auch wenn multilaterale Verpflichtungen stetige Finanzierung und Geduld erfordern. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Die Frustration über die multilaterale Blockade schuf eine seltene Dynamik für eine praktische institutionelle Modernisierung unter Führung einer glaubwürdigen Macht.",
+    "intelBriefing": "Das Außenministerium berichtet von starker Unterstützung durch europäische, afrikanische und lateinamerikanische Delegationen, die greifbare Reformen der Rechenschaftspflicht anstreben.",
+    "intelUncertainty": "Rivalisierende Mitglieder des Sicherheitsrats könnten versuchen, strukturelle Veränderungen zu verlangsamen, wenn sie eine übermäßig westliche Agenda wahrnehmen.",
+    "intelRecommendation": "Das Außenministerium empfiehlt, die Führung mit einer pragmatischen Agenda anzunehmen, die Korruptionsbekämpfung, rasche Katastrophenhilfe und eine breitere Vertretung des Globalen Südens betont.",
+    "options": [
+      {
+        "label": "Die Führung annehmen und sich für praktische Transparenz der UN, rasche humanitäre Hilfe und die Vertretung des Globalen Südens einsetzen",
+        "benefits": "Wertet das diplomatische Ansehen der USA sowohl bei Entwicklungsländern als auch bei Verbündeten auf.",
+        "risks": "Erfordert eine bescheidene diplomatische Finanzierung und zieht gelegentliche Kritik von Isolationisten auf sich."
+      },
+      {
+        "label": "Den Vorsitz nutzen, um die Beiträge der USA an die UN strikt an messbare Maßstäbe für Effizienz und Menschenrechte zu knüpfen",
+        "benefits": "Gewinnt innenpolitisch überparteiliche Unterstützung für fiskalische Rechenschaftspflicht.",
+        "risks": "Könnte Reibungen mit empfindlichen Mitgliedstaaten erzeugen."
+      },
+      {
+        "label": "Ein ehrgeiziges globales Frühwarnnetz zur Krisenprävention vorschlagen, das von großen Volkswirtschaften gemeinsam finanziert wird",
+        "benefits": "Verringert künftige regionale Kriege und Flüchtlingsschocks, bevor sie ausbrechen.",
+        "risks": "Eine komplexe diplomatische Verhandlung zwischen konkurrierenden regionalen Blöcken."
+      },
+      {
+        "label": "Den förmlichen Vorsitz ablehnen und nur als gewöhnlicher Beobachter des Sicherheitsrats teilnehmen",
+        "benefits": "Spart diplomatische Kapazitäten für bilaterale Prioritäten.",
+        "risks": "Überlässt eine einflussreiche globale Führungsplattform strategischen Rivalen."
+      }
+    ]
+  },
+  "sc-134-global-defense-partnership": {
+    "background": "Wichtige Verbündete im Indopazifik und in Europa haben eine wegweisende Globale Verteidigungspartnerschaft vorgeschlagen, die gemeinsame maritime Überwachung, gemeinsame Munitionsproduktion und interoperable Raketenabwehr über Einsatzräume hinweg bündelt. Gemeinsame Herausforderungen der Abschreckung überzeugten demokratische Verbündete, von zersplitterten regionalen Pakten zu integrierter rüstungsindustrieller Zusammenarbeit überzugehen. Eine vertiefte gemeinsame Produktion stärkt die Abschreckung und senkt die Stückkosten der US-Verteidigung, auch wenn Gegner sie als Eindämmung anprangern werden. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Gemeinsame Herausforderungen der Abschreckung überzeugten demokratische Verbündete, von zersplitterten regionalen Pakten zu integrierter rüstungsindustrieller Zusammenarbeit überzugehen.",
+    "intelBriefing": "Die Beschaffungschefs des Pentagons schätzen, dass die gemeinsame Munitionsfertigung die Steigerungsfähigkeit der Verbündeten innerhalb von drei Jahren verdoppeln würde.",
+    "intelUncertainty": "Rivalisierende Hauptstädte werden auf die Ankündigung wahrscheinlich mit diplomatischen Protesten und Seemanövern reagieren.",
+    "intelRecommendation": "Das Verteidigungsministerium und das Außenministerium befürworten nachdrücklich die Unterzeichnung der Partnerschaft und betonen zugleich ihren strikt defensiven Abschreckungsauftrag.",
+    "options": [
+      {
+        "label": "Die vollständige Globale Verteidigungspartnerschaft mit gemeinsamer Munitionsproduktion und gemeinsamem maritimem Lagebild unterzeichnen",
+        "benefits": "Stärkt die Einsatzbereitschaft der Verbündeten dramatisch, verringert die Last der USA und fördert die Verteidigungsexporte der USA.",
+        "risks": "Erhöht die diplomatischen Spannungen mit strategischen Rivalen."
+      },
+      {
+        "label": "Den Pakt auf defensive Cyberabwehr, Nachrichtenaustausch und logistische Interoperabilität ausrichten, um Rivalen nicht zu provozieren",
+        "benefits": "Baut echte Sicherheitszusammenarbeit auf und hält zugleich die geopolitische Temperatur niedriger.",
+        "risks": "Versäumt größere Effizienzgewinne bei der gemeinsamen Waffenfertigung."
+      },
+      {
+        "label": "Darauf bestehen, dass Verbündete sich als Bedingung für die Weitergabe von US-Technologie zu verbindlichen Untergrenzen der Verteidigungsausgaben von 2,5 Prozent verpflichten",
+        "benefits": "Sichert eine stärkere Lastenteilung der Verbündeten und bringt innenpolitisches Lob ein.",
+        "risks": "Verlangsamt die Ratifizierung in Partnerparlamenten mit knappen Haushalten."
+      },
+      {
+        "label": "Bestehende bilaterale Bündnisse beibehalten, ohne eine neue Struktur über Einsatzräume hinweg zu schaffen",
+        "benefits": "Vermeidet es, rivalisierende Mächte zu verärgern oder Sicherheitsverpflichtungen auszuweiten.",
+        "risks": "Lässt die Verteidigungsindustrien der Verbündeten zersplittert und weniger vorbereitet."
+      }
+    ]
+  },
+  "sc-135-rival-country-requests-assistance": {
+    "background": "Nach einer verheerenden Katastrophe im eigenen Land und einem industriellen Notfall hat die Führung eines großen geopolitischen Rivalen über einen dringenden privaten Hinterkanal um spezialisierte amerikanische technische und humanitäre Hilfe gebeten. Das Ausmaß der Krise überstieg die lokalen Reaktionskapazitäten und ließ die Führung des Rivalen verzweifelt auf rasche ausländische Fachkenntnis angewiesen sein. Großzügige Hilfe kann jahrzehntelange Feindschaft auflösen und Leben retten, während innenpolitische Falken im Gegenzug politische Zugeständnisse fordern könnten. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Das Ausmaß der Krise überstieg die lokalen Reaktionskapazitäten und ließ die Führung des Rivalen verzweifelt auf rasche ausländische Fachkenntnis angewiesen sein.",
+    "intelBriefing": "USAID und das Verteidigungsministerium bestätigen, dass amerikanische Katastrophenteams und medizinische Luftbrücken innerhalb von 48 Stunden entsandt werden können, ohne sensible Militärtechnik zu gefährden.",
+    "intelUncertainty": "Analysten der CIA weisen darauf hin, dass Hardliner des Rivalen die amerikanische Hilfe im Inland weiterhin herunterspielen könnten, sobald der Notfall vorüber ist.",
+    "intelRecommendation": "Das Außenministerium empfiehlt, rasche, sichtbare humanitäre Hilfe ohne demütigende Vorbedingungen zu leisten und einen stillen Kanal für eine breitere Deeskalation zu öffnen.",
+    "options": [
+      {
+        "label": "Sofortige, bedingungslose humanitäre und technische Hilfe entsenden und zugleich stille bilaterale Gespräche zur Deeskalation eröffnen",
+        "benefits": "Rettet Leben, gewinnt außergewöhnliche weltweite Bewunderung und schafft eine echte diplomatische Entspannung.",
+        "risks": "Zieht Skepsis innenpolitischer Falken auf sich, die Hilfe für einen Gegner infrage stellen."
+      },
+      {
+        "label": "Großzügige humanitäre Hilfe leisten, geknüpft an überprüfbare Freilassungen von Gefangenen oder Zurückhaltung bei einem regionalen Waffenstillstand",
+        "benefits": "Verbindet Mitgefühl mit greifbaren diplomatischen Gewinnen für amerikanische Interessen.",
+        "risks": "Eine stolze Führung des Rivalen könnte bedingte Hilfe ablehnen, wodurch sich die Gelegenheit verliert."
+      },
+      {
+        "label": "Amerikanische Hilfe über das Rote Kreuz und verbündete Partner leiten, um Personal der USA zu schützen und den politischen Druck zu verringern",
+        "benefits": "Leistet wirksame Hilfe diskret und mit geringerer innenpolitischer Kontroverse.",
+        "risks": "Bringt weniger dramatischen diplomatischen Nutzen als ein direkter Austausch zwischen den USA und dem Rivalen."
+      },
+      {
+        "label": "Die Katastrophen-Nothilfe mit einem kühnen Vorschlag für dauerhafte gemeinsame Katastrophenhilfe und Krisen-Hotlines verbinden",
+        "benefits": "Verankert langfristige Krisenkommunikation institutionell und senkt das künftige Kriegsrisiko.",
+        "risks": "Erfordert sorgfältige diplomatische Nacharbeit, nachdem der unmittelbare Notfall abgeklungen ist."
+      }
+    ]
+  },
+  "sc-136-historic-diplomatic-reconciliation": {
+    "background": "Nach einem pragmatischen Führungswechsel hat ein lange entfremdeter Gegner förmlich vorgeschlagen, volle diplomatische Botschaften wiederherzustellen, den kommerziellen Flugverkehr wieder aufzunehmen und mit Washington eine umfassende große Einigung auszuhandeln. Ein Generationswechsel und schwere wirtschaftliche Stagnation überzeugten die neuen Pragmatiker des Rivalen, dass die Normalisierung mit den Vereinigten Staaten ihr bester Weg nach vorn ist. Einen Moment wie Nixons Reise nach China zu nutzen, könnte die regionale Stabilität und den Handel verwandeln, doch ein zu schnelles Vorgehen birgt das Risiko innenpolitischen Gegenwinds, falls der Partner zurückfällt. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Ein Generationswechsel und schwere wirtschaftliche Stagnation überzeugten die neuen Pragmatiker des Rivalen, dass die Normalisierung mit den Vereinigten Staaten ihr bester Weg nach vorn ist.",
+    "intelBriefing": "Das Außenministerium bestätigt, dass das Angebot von glaubwürdigen Persönlichkeiten innerhalb der ausländischen Regierung getragen wird, die bereit sind, überprüfbare vertrauensbildende Schritte anzubieten.",
+    "intelUncertainty": "Hardliner in den Sicherheitsapparaten der ausländischen Hauptstadt könnten die Normalisierung weiterhin zu sabotieren versuchen, wenn sie keinen frühen wirtschaftlichen Nutzen sehen.",
+    "intelRecommendation": "Das Außenministerium empfiehlt einen strukturierten Fahrplan zur Normalisierung Schritt für Schritt, der Sanktionserleichterungen an überprüfte politische und sicherheitspolitische Maßstäbe knüpft.",
+    "options": [
+      {
+        "label": "Die historische Öffnung annehmen und einen überprüften Fahrplan zur schrittweisen Normalisierung und Wiedereröffnung der Botschaften starten",
+        "benefits": "Verwandelt einen verfestigten Gegner in einen kooperativen Partner und gestaltet die regionale Geopolitik neu.",
+        "risks": "Zieht scharfen Widerstand innenpolitischer Hardliner auf sich, die an der Aufrichtigkeit des Rivalen zweifeln."
+      },
+      {
+        "label": "Einen dramatischen Besuch des Präsidenten unternehmen, um die vollständige diplomatische Wiederherstellung und die bilaterale Handelsöffnung sofort zu besiegeln",
+        "benefits": "Fesselt die Vorstellungskraft der Welt und sichert eine unumkehrbare diplomatische Dynamik.",
+        "risks": "Hohe politische Angriffsfläche, falls ausländische Hardliner später Verpflichtungen verletzen."
+      },
+      {
+        "label": "Auf einseitigen vorab zu leistenden Zugeständnissen bei Sicherheit und Menschenrechten bestehen, bevor förmliche Gespräche eröffnet werden",
+        "benefits": "Schützt vor vorzeitigen Sanktionszugeständnissen und stellt innenpolitische Kritiker zufrieden.",
+        "risks": "Könnte dazu führen, dass sich das historische Fenster wieder schließt."
+      },
+      {
+        "label": "Stillschweigend Konsulargespräche auf niedriger Ebene eröffnen und bestehende Sanktionen mehrere Jahre lang aufrechterhalten",
+        "benefits": "Prüft die Aufrichtigkeit sicher und mit minimalem politischem Risiko.",
+        "risks": "Das langsame Tempo könnte ausländischen Reformern die Ergebnisse vorenthalten, die sie brauchen, um an der Macht zu bleiben."
+      }
+    ]
+  },
+  "sc-137-global-climate-agreement": {
+    "background": "Vor einem wegweisenden internationalen Klimagipfel haben große Industrie- und Schwellenländer ihre Bereitschaft signalisiert, einen ehrgeizigen, durchsetzbaren Pakt zu sauberer Energie und Emissionen zu unterzeichnen – wenn die Vereinigten Staaten die Führung übernehmen. Sinkende Kosten sauberer Technologien und zunehmende Schäden durch Extremwetter brachten große Volkswirtschaften hinter praktischen Zielen zur Dekarbonisierung zusammen. Amerikanische Führung kann die globalen Exporte sauberer Technologien und den Umweltschutz beschleunigen, auch wenn Staaten mit fossiler Förderung einen fairen wirtschaftlichen Übergang fordern. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Sinkende Kosten sauberer Technologien und zunehmende Schäden durch Extremwetter brachten große Volkswirtschaften hinter praktischen Zielen zur Dekarbonisierung zusammen.",
+    "intelBriefing": "Das Energieministerium und das Außenministerium bestätigen, dass Durchbrüche bei sauberen Stromnetzen und der Kernenergie ehrgeizige Ziele erreichbar machen, ohne die Industrieproduktion der USA zu lähmen.",
+    "intelUncertainty": "Die Ratifizierung eines Vertrags im Senat bleibt knapp, sodass ein Rahmen aus Anreizen für saubere Technologien von Exekutive und Kongress dauerhafter sein könnte.",
+    "intelRecommendation": "Das Energieministerium und das Außenministerium raten, einen technologiegetriebenen Klimapakt anzuführen, der Innovation bei sauberer Energie, Netzexporte und Unterstützung für Beschäftigte der Energiewirtschaft beim Übergang betont.",
+    "options": [
+      {
+        "label": "Ein ehrgeiziges, innovationsgetriebenes globales Klimaabkommen anführen, das Exporte sauberer Technologien mit Fonds für den Übergang von Beschäftigten verbindet",
+        "benefits": "Wertet die globale Stellung der USA auf, verbessert langfristig die Umweltgesundheit und schafft Arbeitsplätze in der sauberen Energie.",
+        "risks": "Erfordert Ausgaben des Bundes für saubere Technologien und zieht Widerstand traditioneller Brennstofflobbys auf sich."
+      },
+      {
+        "label": "Sich für einen pragmatischen Pakt mit großen Emittenten zu sauberer Kernenergie, Methanreduktion und Modernisierung der Stromnetze einsetzen",
+        "benefits": "Gewinnt breitere überparteiliche Unterstützung im Inland und senkt zugleich die tatsächlichen Emissionen erheblich.",
+        "risks": "Umweltschützer mit puristischen Positionen könnten einwenden, dass die Ziele nicht weit genug gehen."
+      },
+      {
+        "label": "Die Beteiligung der USA an strenge CO2-Grenzabgaben gegen stark umweltbelastende ausländische Wettbewerber knüpfen",
+        "benefits": "Schützt sauberere amerikanische Hersteller vor schmutzigen ausländischen Importen.",
+        "risks": "Erzeugt Reibungen mit Schwellenländern wie Indien."
+      },
+      {
+        "label": "Verbindliche internationale Klimaziele ablehnen und sich strikt auf freiwillige marktwirtschaftliche Innovation im Inland konzentrieren",
+        "benefits": "Vermeidet Regulierungskosten und parteipolitische Auseinandersetzungen im Inland.",
+        "risks": "Beschädigt die diplomatische Glaubwürdigkeit der USA bei Verbündeten und jungen Wählern."
+      }
+    ]
+  },
+  "sc-138-international-technology-partnership": {
+    "background": "Führende demokratische Wissenschaftsministerien haben eine gemeinsame Internationale Technologiepartnerschaft vorgeschlagen, die nationale Forschungslabore in Biotechnologie, sauberer Fusion, Quantenhardware und Halbleitern der nächsten Generation bündelt. Steigende Kosten für Forschung und Entwicklung überzeugten Verbündete, dass die Bündelung wissenschaftlicher Talente und von Patentsystemen der schnellste Weg ist, staatlich subventionierten Rivalen voraus zu bleiben. Eine enge Forschungszusammenarbeit kann einen generationenprägenden Produktivitätsschub auslösen, sofern der Schutz geistigen Eigentums und die Sicherheitsüberprüfung standhalten. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Steigende Kosten für Forschung und Entwicklung überzeugten Verbündete, dass die Bündelung wissenschaftlicher Talente und von Patentsystemen der schnellste Weg ist, staatlich subventionierten Rivalen voraus zu bleiben.",
+    "intelBriefing": "Die NSF und das Handelsministerium berichten, dass US-Universitäten und Technologieunternehmen gemeinsame klinische Studien, Testanlagen für die Fusion und Visa für Fachkräfte nachdrücklich unterstützen.",
+    "intelUncertainty": "Beamte des Verteidigungsministeriums warnen, dass klare Schutzvorschriften der Exportkontrolle nötig sind, damit gemeinsame Durchbrüche nicht an Gegner gelangen.",
+    "intelRecommendation": "Die Wissenschaftsverwaltung und das Handelsministerium empfehlen, die Partnerschaft mit starken Schutzmaßnahmen für geistiges Eigentum und beschleunigtem Austausch verbündeter Forscher zu unterzeichnen.",
+    "options": [
+      {
+        "label": "Die vollständige Internationale Technologiepartnerschaft mit gemeinsam genutzten Testanlagen nationaler Labore und starken Schutzmaßnahmen für geistiges Eigentum starten",
+        "benefits": "Beschleunigt wissenschaftliche Durchbrüche, steigert das langfristige BIP-Wachstum und vertieft die Beziehungen zu Verbündeten.",
+        "risks": "Erfordert eine mehrjährige Mitfinanzierung von Forschung und Entwicklung durch den Bund."
+      },
+      {
+        "label": "Die Partnerschaft darauf ausrichten, saubere Fusion und biomedizinische Heilverfahren über öffentlich-private Konsortien zur Marktreife zu bringen",
+        "benefits": "Maximiert den greifbaren alltäglichen Nutzen für Energiekosten und öffentliche Gesundheit.",
+        "risks": "Lässt eine engere Abdeckung in der grundlegenden Informatik und Materialwissenschaft."
+      },
+      {
+        "label": "Eine strenge, von den USA geleitete Sicherheitsüberprüfung und Klauseln zur inländischen Fertigung für alle gemeinsam finanzierten Entdeckungen verlangen",
+        "benefits": "Gewährleistet, dass amerikanische Fabriken die kommerzielle Produktion erhalten.",
+        "risks": "Einige Verbündete stoßen sich an der kommerziellen Dominanz der USA."
+      },
+      {
+        "label": "Große bundesstaatliche Forschung und Entwicklung strikt national halten, statt Labore international zu bündeln",
+        "benefits": "Vereinfacht die Verwaltung geistigen Eigentums und der Sicherheit.",
+        "risks": "Versäumt erhebliche Kostenteilung und wissenschaftliche Talente der Verbündeten."
+      }
+    ]
+  },
+  "sc-139-major-international-investment": {
+    "background": "Ein Konsortium verbündeter Staatsfonds und Industrieführer hat ein Direktinvestitionspaket über 180 Mrd. $ in amerikanische Fertigungswerke, Häfen, Energienetze und Hightech-Logistikkorridore angeboten. Starke amerikanische Produktivität und tiefe Kapitalmärkte zogen globales Kapital an, das langfristige industrielle Renditen sucht. Die Investition verspricht Zehntausende gut bezahlte Arbeitsplätze im Inland, doch die Prüfung der nationalen Sicherheit durch CFIUS und lokale Empfindlichkeiten hinsichtlich des Eigentums müssen sorgfältig gehandhabt werden. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Starke amerikanische Produktivität und tiefe Kapitalmärkte zogen globales Kapital an, das langfristige industrielle Renditen sucht.",
+    "intelBriefing": "Das Finanzministerium und das Handelsministerium bestätigen, dass die meisten vorgeschlagenen Projekte in nicht sensibler sauberer Fertigung, Häfen und Industrieparks in umkämpften Bundesstaaten liegen.",
+    "intelUncertainty": "Abgeordnete werden jede ausländische Minderheitsbeteiligung an kritischen Energie- oder Telekommunikationskorridoren genau prüfen.",
+    "intelRecommendation": "Das Finanzministerium rät, das Paket enthusiastisch unter transparenten Schutzvorschriften von CFIUS willkommen zu heißen, die die strategische Kontrolle in amerikanischer Hand halten.",
+    "options": [
+      {
+        "label": "Das gesamte Investitionspaket mit beschleunigten Genehmigungen und transparenten Schutzvorschriften von CFIUS zur nationalen Sicherheit willkommen heißen",
+        "benefits": "Löst einen großen Boom bei Arbeitsplätzen und Fabriken im Inland aus und hält zugleich strategische Vermögenswerte sicher.",
+        "risks": "Gelegentliche populistische Skepsis gegenüber ausländischem Staatskapital."
+      },
+      {
+        "label": "Die Investition gezielt in unterversorgte Industriestaaten des Kernlands lenken, mit Regeln für gemeinsame US-Miteigentümerschaft",
+        "benefits": "Maximiert die innenpolitische und regionale wirtschaftliche Wirkung.",
+        "risks": "Zusätzliche Standortbedingungen verringern das insgesamt zugesagte Kapital leicht."
+      },
+      {
+        "label": "Energie- und Hafenanlagen strikt ausschließen und nur Werke der Konsumgüterfertigung genehmigen",
+        "benefits": "Beseitigt jede Kontroverse um die nationale Sicherheit.",
+        "risks": "Halbiert den gesamten Investitionszufluss ungefähr."
+      },
+      {
+        "label": "Das gesamte Angebot einer ausgedehnten mehrjährigen Prüfung durch den Kongress unterziehen",
+        "benefits": "Bietet maximale politische Vorsicht.",
+        "risks": "Investoren könnten Kapital nach Europa oder Asien umlenken, während Washington berät."
+      }
+    ]
+  },
+  "sc-140-new-space-exploration-alliance": {
+    "background": "Die NASA und verbündete Raumfahrtagenturen haben einen ehrgeizigen Plan für eine dauerhafte internationale Mondforschungsbasis und eine gemeinsame Architektur für den Marsflug vorgestellt und das Weiße Haus eingeladen, die amerikanische Führung zuzusagen. Wiederverwendbare kommerzielle Raketen senkten die Startkosten dramatisch und machten eine dauerhafte Besiedlung des tiefen Weltraums erstmals finanziell realistisch. Die Menschheit an ihre nächste Grenze zu führen, inspiriert die Bürger, befeuert Innovationen in der Luft- und Raumfahrt und setzt friedliche Normen im Weltraum, während Haushaltssparer die Kosten infrage stellen. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Wiederverwendbare kommerzielle Raketen senkten die Startkosten dramatisch und machten eine dauerhafte Besiedlung des tiefen Weltraums erstmals finanziell realistisch.",
+    "intelBriefing": "Die NASA bestätigt, dass kommerzielle Startpartner und Beiträge der Verbündeten nahezu die Hälfte der gesamten Missionskosten tragen werden.",
+    "intelUncertainty": "Rivalisierende Raumfahrtprogramme beschleunigen parallele Mondpläne, sodass friedliche Regeln für die Nutzung von Mondressourcen zunehmend dringlich werden.",
+    "intelRecommendation": "Die NASA und das Außenministerium empfehlen, die Allianz mit starken kommerziellen Partnerschaften und offenen friedlichen Weltraumabkommen nach dem Vorbild von Artemis zu verankern.",
+    "options": [
+      {
+        "label": "Die volle Führung der USA für die internationale Mondbasis und den Fahrplan zum Mars zusagen, getragen von kommerziellen Startpartnern",
+        "benefits": "Inspiriert die Nation, steigert die Exporte der US-Luft- und Raumfahrt und festigt friedliche Normen im Weltraum.",
+        "risks": "Erfordert dauerhafte mehrjährige Mittelbewilligungen für die NASA."
+      },
+      {
+        "label": "Die Allianz zunächst auf robotische Mondinfrastruktur, orbitale Klimasensoren und gemeinsame Asteroidenabwehr ausrichten",
+        "benefits": "Bringt hohen wissenschaftlichen und praktischen Nutzen bei geringeren Kosten für die Steuerzahler.",
+        "risks": "Weniger dramatische öffentliche Begeisterung als bemannte Meilensteine im tiefen Weltraum."
+      },
+      {
+        "label": "Einen von Amerika geführten kommerziellen Mondstützpunkt priorisieren, an dem Verbündete als zahlende Juniorpartner teilnehmen",
+        "benefits": "Stellt sicher, dass amerikanische Luft- und Raumfahrtunternehmen die maximale kommerzielle Führungsrolle erlangen.",
+        "risks": "Einige internationale Partner könnten ihre finanziellen Beiträge zurückfahren."
+      },
+      {
+        "label": "Große neue Verpflichtungen im tiefen Weltraum zurückstellen, um Mittel strikt auf innenpolitische Prioritäten zu konzentrieren",
+        "benefits": "Spart kurzfristige Ausgaben des Bundes.",
+        "risks": "Überlässt die Führung im tiefen Weltraum und die Normsetzung rivalisierenden Mächten."
+      }
+    ]
+  },
+  "sc-141-global-humanitarian-leadership": {
+    "background": "Nach verheerenden Wirbelstürmen in Folge und Vertreibungen in der Entwicklungswelt haben internationale Hilfsorganisationen die Vereinigten Staaten aufgefordert, eine rasche globale Luftbrücke und einen Wiederaufbaupakt anzuführen. Nur die militärische Luftbrücke, die Hospitalschiffe und die Logistiknetze Amerikas können verwüstete Küstenregionen innerhalb weniger Tage erreichen. Entschlossenes humanitäres Handeln rettet Zehntausende Leben und gewinnt beispielloses weltweites Wohlwollen bei bescheidenen Haushaltskosten. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Nur die militärische Luftbrücke, die Hospitalschiffe und die Logistiknetze Amerikas können verwüstete Küstenregionen innerhalb weniger Tage erreichen.",
+    "intelBriefing": "Das Mobility Command des Pentagons und USAID bestätigen, dass C-17-Transporter, Wasseraufbereitungsanlagen und Feldlazarette bereitstehen und auf Befehl des Präsidenten starten können.",
+    "intelUncertainty": "Schäden an örtlichen Häfen erfordern in den ersten zwei Wochen die Anlieferung per Hubschrauber vom Schiff an Land.",
+    "intelRecommendation": "Das Außenministerium und das Verteidigungsministerium empfehlen nachdrücklich, eine sofortige, von den USA geführte Hilfsmission der Verbündeten zu starten, verbunden mit entsprechenden Beiträgen wohlhabender Partner.",
+    "options": [
+      {
+        "label": "US-Hospitalschiffe, militärische Luftbrücken und Teams von USAID sofort entsenden und zugleich entsprechende Zusagen der Verbündeten mobilisieren",
+        "benefits": "Rettet unzählige Leben und zeigt Amerika weltweit von seiner besten Seite.",
+        "risks": "Bescheidene kurzfristige Ausgaben für Logistik und Hilfe."
+      },
+      {
+        "label": "Soforthilfe mit einem Fonds für den Wiederaufbau klimaresistenter Infrastruktur verbinden, der von regionalen Banken mitfinanziert wird",
+        "benefits": "Hinterlässt katastrophengefährdete Regionen deutlich stärker und weniger abhängig von wiederholter Nothilfe.",
+        "risks": "Eine höhere mehrjährige Verpflichtung, die die Zustimmung des Kongresses erfordert."
+      },
+      {
+        "label": "Ausschließlich militärische Transportflugzeuge der USA bereitstellen und wohlhabende europäische Partner und Partner am Golf bitten, die Hilfsgüter zu finanzieren",
+        "benefits": "Leistet eine lebenswichtige Luftbrücke und hält die Kosten für die US-Steuerzahler minimal.",
+        "risks": "Geringere diplomatische Wirkung als eine Führung über das gesamte Spektrum."
+      },
+      {
+        "label": "Eine bescheidene übliche Geldspende über Hilfsorganisationen der UN leisten, ohne Mittel der USA zu entsenden",
+        "benefits": "Hält militärische Transportmittel im eigenen Land.",
+        "risks": "Versäumt eine große Gelegenheit, Leben zu retten und die globale Führungsrolle Amerikas aufzuwerten."
+      }
+    ]
+  },
+  "sc-142-new-global-currency-proposal": {
+    "background": "Finanzminister großer G20-Volkswirtschaften sind zusammengekommen, um eine modernisierte internationale Abrechnungs- und Reservearchitektur vorzuschlagen – und laden Washington ein, schnellere und kostengünstigere globale Finanzwege mitzugestalten, statt zuzusehen, wie rivalisierende Blöcke das System zersplittern. Langsame überkommene Korrespondenzbankgeschäfte und geopolitische Reibungen veranlassten Zentralbanken, interoperable digitale Abrechnungsstandards zu prüfen. Die neue Architektur mitzugestalten, hält die Finanzregeln der USA und den Dollar im Zentrum des Welthandels; sie zu ignorieren, birgt das Risiko langfristiger Zersplitterung. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Langsame überkommene Korrespondenzbankgeschäfte und geopolitische Reibungen veranlassten Zentralbanken, interoperable digitale Abrechnungsstandards zu prüfen.",
+    "intelBriefing": "Mitarbeiter des Finanzministeriums und der Federal Reserve bestätigen, dass ein interoperabler, am Dollar verankerter Abrechnungsrahmen die globalen Kosten für Überweisungen und Handel drastisch senken kann.",
+    "intelUncertainty": "Rivalisierende Staaten wollen ein größeres Stimmgewicht in jeder neuen multilateralen Liquiditätsfazilität.",
+    "intelRecommendation": "Das Finanzministerium empfiehlt, sich konstruktiv einzubringen, um offene, transparente und mit dem Dollar kompatible globale Abrechnungsstandards mitzugestalten.",
+    "options": [
+      {
+        "label": "Einen modernisierten Rahmen der G20 für Sofortabrechnung gemeinsam anführen, verankert in transparenten Regeln und starker Interoperabilität mit dem US-Dollar",
+        "benefits": "Wahrt die finanzielle Führungsrolle Amerikas, senkt zugleich die globalen Handelskosten und fördert das Wachstum.",
+        "risks": "Erfordert einen differenzierten Kompromiss mit den G20-Partnern über das Mitspracherecht bei der Steuerung."
+      },
+      {
+        "label": "Sich für ein offenes digitales Clearingsystem einsetzen, das zunächst die G7 umfasst und den Goldstandard setzt, bevor eine breitere Mitgliedschaft eingeladen wird",
+        "benefits": "Sichert von vornherein demokratische Datenschutz-, Geldwäschebekämpfungs- und Marktstandards.",
+        "risks": "Schwellenländer könnten ein Modell, das zunächst die G7 umfasst, als exklusiv ansehen."
+      },
+      {
+        "label": "Jeden neuen multilateralen Reserverahmen ablehnen und darauf bestehen, dass alle globalen Abrechnungen auf bestehenden Dollarsystemen bleiben",
+        "benefits": "Spricht strikte geldpolitische Traditionalisten an.",
+        "risks": "Ermutigt rivalisierende Nationen, parallele Clearingsysteme außerhalb des Dollars aufzubauen."
+      },
+      {
+        "label": "Technische Beobachter in die Arbeitsgruppe der G20 entsenden, ohne Änderungen der US-Politik zuzusagen",
+        "benefits": "Hält Optionen offen und beobachtet zugleich ausländische Vorschläge.",
+        "risks": "Verzichtet auf den Einfluss des ersten Schritts bei globalen Finanzstandards."
+      }
+    ]
+  }
+}

@@ -1,0 +1,524 @@
+{
+  "sc-113-supervolcano-eruption": {
+    "background": "Ein gewaltiger Vulkanausbruch hat eine Aschewolke in der Stratosphäre über kontinentale Luftkorridore geschleudert, den internationalen Luftverkehr lahmgelegt, westliche Ackerflächen bedeckt und für die nächsten zwei Ernten eine messbare globale Abkühlung angedroht. Monatelange, sich beschleunigende seismische Schwarmbeben gipfelten in einem seltenen explosiven Ereignis im Ausmaß einer Caldera. Die zivile Luftfahrt, die Atemwegsgesundheit, die landwirtschaftliche Produktion und die globale Lebensmittelversorgung erfordern eine beispiellose bundesweite und internationale Mobilisierung. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Monatelange, sich beschleunigende seismische Schwarmbeben gipfelten in einem seltenen explosiven Ereignis im Ausmaß einer Caldera.",
+    "intelBriefing": "USGS und FEMA bestätigen Aschefallzonen in sechs Bundesstaaten, während Modelle der NOAA eine weltweite Abdunklung der Sonne für 12 bis 24 Monate zeigen.",
+    "intelUncertainty": "Vulkanologen können weitere explosive Schübe in den kommenden Wochen nicht ausschließen.",
+    "intelRecommendation": "FEMA, das Landwirtschaftsministerium und das Außenministerium raten zu sofortiger Katastrophenmobilisierung, zur Abstimmung strategischer Getreidereserven und zu einem internationalen Pakt für Luftfahrt und Ernährungssicherheit.",
+    "options": [
+      {
+        "label": "Die vollständige bundesweite Notfallmobilisierung aktivieren, N95-Masken und Filterhilfe per Luftbrücke liefern und eine globale Koalition für Lebensmittelreserven anführen",
+        "benefits": "Rettet Leben, stabilisiert die Stimmung im Inland und koordiniert die internationale Widerstandsfähigkeit der Landwirtschaft.",
+        "risks": "Verursacht enorme bundesweite Notfallausgaben und logistische Belastungen."
+      },
+      {
+        "label": "Den Defense Production Act für landwirtschaftliche Gewächshäuser, Bahnlogistik und Notstromfilterung in Anspruch nehmen",
+        "benefits": "Schützt die inländische Lebensmittelversorgung und kritische Versorgungsbetriebe vor lang anhaltenden Störungen durch Asche.",
+        "risks": "Erfordert eine energische bundesstaatliche Steuerung der Privatwirtschaft und hohe defizitwirksame Ausgaben."
+      },
+      {
+        "label": "Strenge inländische Bevorratung priorisieren und die Getreideexporte der USA begrenzen, bis die Auswirkungen auf die Ernten bekannt sind",
+        "benefits": "Schützt die Lebensmittelregale in Amerika sofort.",
+        "risks": "Löst internationale Lebensmittelpanik und scharfe diplomatische Verwerfungen aus."
+      },
+      {
+        "label": "Die Hilfe vor allem über die Gouverneure der Bundesstaaten und bestehende Katastrophenkonten der FEMA koordinieren",
+        "benefits": "Wahrt die üblichen Haushaltsverfahren.",
+        "risks": "Überfordert die Kapazitäten der Bundesstaaten bei einer beispiellosen kontinentalen Katastrophe rasch."
+      }
+    ]
+  },
+  "sc-114-catastrophic-earthquake": {
+    "background": "Ein Erdbeben der Stärke 8,1 hat einen dicht besiedelten Küstenballungsraum getroffen, Autobahnbrücken zum Einsturz gebracht, Wasserleitungen aufgerissen, wichtige Häfen außer Betrieb gesetzt und Hunderttausende obdachlos gemacht. Eine lange blockierte große tektonische Verwerfung brach während des morgendlichen Berufsverkehrs ohne Vorwarnung auf. Schnelle Suche und Rettung, die Triage in Krankenhäusern und Notunterkünfte in den ersten 72 Stunden werden über die Zahl der Opfer und das Tempo des wirtschaftlichen Wiederaufbaus entscheiden. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Eine lange blockierte große tektonische Verwerfung brach während des morgendlichen Berufsverkehrs ohne Vorwarnung auf.",
+    "intelBriefing": "FEMA und das Nordkommando entsenden sofort städtische Such- und Rettungseinheiten, während Japan und Kanada spezialisierte Katastrophenteams angeboten haben.",
+    "intelUncertainty": "Ingenieure warnen, dass starke Nachbeben teilweise beschädigte Brücken, Dämme und ältere Wohnblocks gefährden.",
+    "intelRecommendation": "FEMA und das Verteidigungsministerium empfehlen eine sofortige Erklärung zum schweren Katastrophenfall, militärische Luftbrücken und Hospitalschiffe sowie die Annahme verbündeter Rettungsteams.",
+    "options": [
+      {
+        "label": "Militärische Luftbrücken, Hospitalschiffe und den vollen Einsatz der FEMA entsenden und zugleich verbündete Such- und Rettungsteams willkommen heißen",
+        "benefits": "Maximiert die Zahl der geretteten Leben und zeigt mitfühlende, entschlossene nationale Führung.",
+        "risks": "Erhebliche Ausgaben für den Notfallwiederaufbau."
+      },
+      {
+        "label": "Soforthilfe mit einem mehrjährigen Wiederaufbaupaket für Erdbebensicherheit verbinden, das Häfen und Verkehrswege widerstandsfähiger neu errichtet",
+        "benefits": "Macht aus der Tragödie eine langfristige Modernisierung der Infrastruktur und schafft regionale Arbeitsplätze.",
+        "risks": "Erfordert umfangreiche überparteiliche Mittelbewilligungen des Kongresses."
+      },
+      {
+        "label": "Bundesingenieure direkt mit der Wiedereröffnung regionaler Häfen und Autobahnen betrauen, um den nationalen Handel zu beschleunigen",
+        "benefits": "Stellt Frachtkorridore rasch wieder her und beruhigt die Märkte der Lieferketten.",
+        "risks": "Erzeugt Reibungen mit den Gouverneuren über die Kontrolle des lokalen Wiederaufbaus."
+      },
+      {
+        "label": "Sich auf die üblichen anteiligen Zuschüsse der FEMA verlassen und die Einsatzleitung den Katastrophenschutzdirektoren der Bundesstaaten überlassen",
+        "benefits": "Hält das Engagement des Bundes in den üblichen rechtlichen Bahnen.",
+        "risks": "Wahrgenommene Langsamkeit während einer katastrophalen städtischen Katastrophe hat verheerende politische Kosten."
+      }
+    ]
+  },
+  "sc-115-category-5-hurricane": {
+    "background": "Ein sich verstärkender Hurrikan der Kategorie 5 mit katastrophaler Sturmflut steuert auf große Bevölkerungszentren, Energieraffinerien und Exportterminals an der Golfküste zu und zwingt Millionen zur Evakuierung. Ungewöhnlich warme Meeresgewässer befeuerten eine rasche Intensivierung nur 36 Stunden vor dem Landgang. Koordinierte Evakuierung, Wiederherstellung der Stromversorgung und Schutz der Raffinerien sind entscheidend, um Leben zu retten und einen nationalen Treibstoffschock zu verhindern. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Ungewöhnlich warme Meeresgewässer befeuerten eine rasche Intensivierung nur 36 Stunden vor dem Landgang.",
+    "intelBriefing": "Die Zugbahnen des National Hurricane Center zeigen einen direkten Einschlag nahe dicht besiedelter Küstenstädte und von rund 25 Prozent der Raffineriekapazität der USA.",
+    "intelUncertainty": "Ein letztes Ausscheren der Zugbahn um dreißig Meilen könnte die Schäden durch die Sturmflut dramatisch zwischen zwei großen Ballungsräumen verschieben.",
+    "intelRecommendation": "FEMA und das Energieministerium raten, bundesweite Rettungskräfte vorab zu stationieren, Vorschriften für den Treibstofftransport vor dem Landgang auszusetzen und die Finanzierung von Notunterkünften zu unterstützen.",
+    "options": [
+      {
+        "label": "Rettungszentren von FEMA, Küstenwache und Nationalgarde vorab stationieren und Notfallvorschriften für den Treibstofftransport aussetzen",
+        "benefits": "Minimiert Opferzahlen und verhindert Benzinknappheit im Südosten nach dem Sturm.",
+        "risks": "Hohe Mobilisierungskosten, falls der Sturm im letzten Moment die Zugbahn ändert."
+      },
+      {
+        "label": "Katastrophenhilfe mit einem Fonds für Küstenschutzbarrieren und den Wiederaufbau gehärteter Stromnetze verbinden",
+        "benefits": "Schützt gefährdete Küstenstädte vor künftigen Extremstürmen.",
+        "risks": "Erfordert hohe Mittelbewilligungen und löst Debatten über eine Reform der Hochwasserversicherung aus."
+      },
+      {
+        "label": "Vorbeugend Fässer aus der Strategischen Erdölreserve freigeben, um Treibstoffpreisspitzen durch Raffinerieausfälle zu verhindern",
+        "benefits": "Schützt amerikanische Autofahrer nach dem Landgang vor starken Preisanstiegen an der Zapfsäule.",
+        "risks": "Verringert strategische Ölpuffer, falls internationale Spannungen zunehmen."
+      },
+      {
+        "label": "Abwarten, bis Schadensbewertungen nach dem Landgang vorliegen, bevor größere bundesweite Katastrophenzusatzmittel zugesagt werden",
+        "benefits": "Vermeidet eine vorzeitige Überzuteilung von Notfallmitteln.",
+        "risks": "Lässt Küstenbewohner in den tödlichsten Stunden des Sturms im Stich gelassen zurück."
+      }
+    ]
+  },
+  "sc-116-national-flooding-disaster": {
+    "background": "Historische, wochenlange Regenfälle in großen Flussgebieten haben Deiche in neun Bundesstaaten durchbrochen, Städte überflutet, den Getreidetransport per Lastkahn gestoppt und mehr als eine halbe Million Einwohner vertrieben. Stillstehende atmosphärische Sturmsysteme entluden Rekordregen über bereits gesättigte Einzugsgebiete und alternde Hochwasserdeiche. Die Gemeinden brauchen sofortige Rettung und Wohnhilfe, während die Lähmung des Binnenschiffsverkehrs auf den Flüssen Agrarexporte bedroht. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Stillstehende atmosphärische Sturmsysteme entluden Rekordregen über bereits gesättigte Einzugsgebiete und alternde Hochwasserdeiche.",
+    "intelBriefing": "Das Pionierkorps der US-Armee warnt, dass drei große Deichabschnitte in den nächsten zehn Tagen unter akutem Druck durch den Hochwasserscheitel stehen.",
+    "intelUncertainty": "Vorhersagen zeigen, dass flussaufwärts ein weiteres starkes Regenband möglich ist, bevor das Wasser zurückgeht.",
+    "intelRecommendation": "FEMA und das Pionierkorps der US-Armee raten, die bundesweite Verstärkung der Deiche voranzutreiben, Notfall-Wohngutscheine auszugeben und Kredite für kleine Unternehmen nach Überschwemmungen zu beschleunigen.",
+    "options": [
+      {
+        "label": "Das Pionierkorps der US-Armee entsenden, Notfall-Wohngutscheine ausgeben und Katastrophenkredite beschleunigt bearbeiten",
+        "benefits": "Schützt bedrohte Orte und hilft vertriebenen Familien und Unternehmen rasch wieder auf die Beine.",
+        "risks": "Erhöht die Notfallausgaben für Katastrophen erheblich."
+      },
+      {
+        "label": "Ein umfassendes nationales Paket zur Modernisierung von Deichen, zur Wiederherstellung von Feuchtgebieten und zur Hochwasserversicherung finanzieren",
+        "benefits": "Verringert wiederholte katastrophale Hochwasserschäden in Flussgebieten über Jahrzehnte.",
+        "risks": "Ist im Voraus teuer und löst lokale Debatten über freiwillige Aufkäufe in Überschwemmungsgebieten aus."
+      },
+      {
+        "label": "Die bundesweite Umleitung von Bahn- und Lastkahnverkehr priorisieren, um Getreideexporte aus dem Mittleren Westen zu schützen, während die Bundesstaaten lokale Notunterkünfte verwalten",
+        "benefits": "Verhindert Verluste bei Agrarexporten und hält die Rohstoffpreise stabil.",
+        "risks": "Vertriebene Einwohner könnten den Eindruck gewinnen, Washington habe den Handel über die Familien gestellt."
+      },
+      {
+        "label": "Sich auf bestehende Auszahlungen des National Flood Insurance Program verlassen, ohne ein Notfall-Zusatzgesetz",
+        "benefits": "Lässt das Defizit des Bundes unverändert.",
+        "risks": "Nicht versicherte Familien auf dem Land stehen vor dem Ruin, und es folgt heftiger öffentlicher Gegenwind."
+      }
+    ]
+  },
+  "sc-117-extreme-heat-emergency": {
+    "background": "Eine quälende, dreiwöchige Hitzeglocke hat Temperaturrekorde im Südwesten, in den Plains und im Süden gebrochen, die Notaufnahmen der Krankenhäuser überlastet und regionale Stromnetze an den Rand von Blackouts gebracht. Eine anhaltende atmosphärische Hochdruckblockade hielt extreme Temperaturen über rasch wachsenden städtischen Korridoren fest. Ältere Einwohner, Beschäftigte im Freien und belastete Stromversorger stehen vor lebensbedrohlichen Bedingungen, wenn Kühlzentren und Netzreserven versagen. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Eine anhaltende atmosphärische Hochdruckblockade hielt extreme Temperaturen über rasch wachsenden städtischen Korridoren fest.",
+    "intelBriefing": "Das Gesundheitsministerium und das Energieministerium berichten von stark steigenden Krankenhauseinweisungen wegen Hitzschlags und von Spitzenlasten der Klimaanlagen, die in vier Bundesstaaten die Sicherheitsmargen des Netzes überschreiten.",
+    "intelUncertainty": "Meteorologen prognostizieren, dass die Hitzeglocke ohne Entlastung weitere zwei Wochen anhalten könnte.",
+    "intelRecommendation": "Das Gesundheitsministerium und das Energieministerium empfehlen Notfallzuschüsse für Kühlung aus LIHEAP, mobile Notstromversorgung für Krankenhäuser und bundesweite Hitzeschutzstandards.",
+    "options": [
+      {
+        "label": "Bundesweite Notfallzuschüsse für Kühlung freigeben, mobile Generatoren in Krankenhäuser entsenden und bundesweite Kühlzentren öffnen",
+        "benefits": "Rettet gefährdete Leben sofort und verhindert lokale Ausfälle von Krankenhäusern.",
+        "risks": "Erhöht die Notfallausgaben und belastet die Budgets für regionale Netzreserven."
+      },
+      {
+        "label": "Netzspeicher mit Batterien, städtische Beschattungsinitiativen und bundesweite Hitzeschutzregeln für Beschäftigte im Freien beschleunigen",
+        "benefits": "Schafft dauerhafte Widerstandsfähigkeit gegen künftige Hitzewellen.",
+        "risks": "Zieht Widerstand der Arbeitgeber gegen Auflagen zur Arbeitssicherheit auf sich."
+      },
+      {
+        "label": "Vorübergehende Ausnahmen von Emissionsvorschriften genehmigen, damit Spitzenlastkraftwerke mit voller Leistung laufen können, um Blackouts zu vermeiden",
+        "benefits": "Hält Klimaanlagen an den Nachmittagsspitzen zuverlässig in Betrieb.",
+        "risks": "Verärgert Umweltgruppen wegen Abstrichen bei der Luftqualität."
+      },
+      {
+        "label": "Bundesweite Gesundheitswarnungen herausgeben und Kühlung sowie die Reaktion der Versorger den örtlichen Städten überlassen",
+        "benefits": "Vermeidet Bundesausgaben und regulatorische Auseinandersetzungen.",
+        "risks": "Steigende Todeszahlen und rollierende Spannungseinbrüche beschädigen das Vertrauen der Öffentlichkeit."
+      }
+    ]
+  },
+  "sc-118-severe-drought": {
+    "background": "Eine historische, mehrjährige Megadürre in den westlichen Bundesstaaten und den Plains hat große Stauseen auf Warnstufen für den Mindestwasserstand gesenkt, Ernten stark verringert, die Wasserkraftleistung gekürzt und erbitterte Streitigkeiten um Wasserrechte ausgelöst. Aufeinanderfolgende trockene Winter und erschöpfte Schneedecken leerten Grundwasserleiter und Flussgebiete schneller, als regionale Abkommen es vorsahen. Der Zusammenbruch der Landwirtschaft, steigende Lebensmittelpreise und Rechtsstreitigkeiten zwischen Bundesstaaten über die Zuteilung von Flusswasser erfordern entschlossene Führung des Bundes. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Aufeinanderfolgende trockene Winter und erschöpfte Schneedecken leerten Grundwasserleiter und Flussgebiete schneller, als regionale Abkommen es vorsahen.",
+    "intelBriefing": "Das Innenministerium und das Landwirtschaftsministerium bestätigen, dass große westliche Stauseen unter 25 Prozent ihrer Kapazität liegen und sowohl die Bewässerung als auch die kommunale Wasserversorgung gefährden.",
+    "intelUncertainty": "Klimamodelle geben keine Gewähr, dass sich die winterliche Schneedecke in diesem Jahr durch starke Schneefälle erholt.",
+    "intelRecommendation": "Das Innenministerium und das Landwirtschaftsministerium raten, ein kompensiertes zwischenstaatliches Abkommen zur Wassereinsparung zu vermitteln, gestützt durch Zuschüsse für Entsalzung und Tropfbewässerung.",
+    "options": [
+      {
+        "label": "Ein kompensiertes zwischenstaatliches Flussabkommen vermitteln, das moderne Bewässerung, Wasserwiederverwendung und landwirtschaftliche Einsparung finanziert",
+        "benefits": "Stabilisiert die Stauseestände kooperativ und vermeidet zerstörerische Klagen zwischen Bundesstaaten.",
+        "risks": "Erfordert erhebliche Anreize des Bundes und schmerzhafte Verringerungen der landwirtschaftlichen Anbauflächen."
+      },
+      {
+        "label": "Die bundesstaatliche Befugnis zur Wassererschließung nutzen, um sofort verbindliche zwischenstaatliche Kürzungen der Stauseen anzuordnen",
+        "benefits": "Verhindert einen Ausfall der Wasserkraft durch Erreichen des Mindestwasserstands, bevor es zu spät ist.",
+        "risks": "Löst heftige Klagen zwischen Bundesstaaten und dem Bund sowie Zorn in den Farmgemeinden des Westens aus."
+      },
+      {
+        "label": "Massiv in Entsalzung an den Küsten, Grundwasseranreicherung und Forschung zu dürreresistenten Nutzpflanzen investieren",
+        "benefits": "Erweitert das langfristige Wasserangebot und die landwirtschaftliche Innovation.",
+        "risks": "Hohe Investitionskosten, und es dauert mehrere Jahre, bis die Anlagen voll in Betrieb gehen."
+      },
+      {
+        "label": "Übliche Katastrophenauszahlungen der Ernteversicherung leisten und die Anrainerstaaten der Flussgebiete die Wasserkürzungen selbst aushandeln lassen",
+        "benefits": "Vermeidet eine Verstrickung des Weißen Hauses in die erbitterte Wasserpolitik des Westens.",
+        "risks": "Die Erschöpfung der Stauseen bedroht innerhalb von Monaten Städte und Lebensmittelpreise."
+      }
+    ]
+  },
+  "sc-119-major-wildfire-crisis": {
+    "background": "Dutzende schnell voranschreitende Megabrände, angetrieben von trockenen Winden, verbrennen Millionen Hektar in den westlichen Bundesstaaten, zerstören ganze Orte, hüllen große Städte in gesundheitsschädlichen Rauch und gefährden regionale Stromleitungen. Langanhaltende Dürre, überwucherter Waldbrennstoff und durch starken Wind verursachte elektrische Zündungen entfachten gleichzeitige Brände. Die Feuerwehrleute sind an mehreren Fronten überlastet, während gesundheitsschädliche Luftqualität Schulen, Flüge und Krankenhäuser Hunderte Meilen entfernt beeinträchtigt. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Langanhaltende Dürre, überwucherter Waldbrennstoff und durch starken Wind verursachte elektrische Zündungen entfachten gleichzeitige Brände.",
+    "intelBriefing": "Die US-Forstbehörde und FEMA bestätigen, dass Löschflugzeuge maximal ausgelastet sind, und Kanada hat Löschflugzeuge im Rahmen der gegenseitigen Hilfe angeboten.",
+    "intelUncertainty": "Vorhersagen trockener Gewitter in den nächsten 72 Stunden könnten neue Fronten entfachen, bevor die Eindämmungslinien halten.",
+    "intelRecommendation": "Das Innenministerium und das Verteidigungsministerium raten, militärische Löschflugzeuge vom Typ C-130 zu mobilisieren, kanadische gegenseitige Hilfe anzunehmen und ganzjährige Waldausdünnung zu finanzieren.",
+    "options": [
+      {
+        "label": "Militärische Löschflugzeuge mobilisieren, kanadische gegenseitige Hilfe annehmen und die Hilfe von FEMA bei Rauch und Unterbringung verstärken",
+        "benefits": "Beschleunigt die Eindämmung, rettet Orte und beruhigt von Rauch erstickte Ballungsräume.",
+        "risks": "Erhöht die operativen Notfallausgaben."
+      },
+      {
+        "label": "Eine umfassende nationale Initiative zur Modernisierung der Waldbewirtschaftung, zur Verlegung von Stromleitungen unter die Erde und zur Bezahlung der Feuerwehrleute starten",
+        "benefits": "Geht sowohl die Ursachen durch Brennstofflast als auch durch Zündungen der Versorger künftiger Megabrände an.",
+        "risks": "Kostet Dutzende Milliarden und zieht gegensätzliche Kritik von der Holzindustrie und von Naturschutzverbänden auf sich."
+      },
+      {
+        "label": "Strenge bundesweite Haftungsregeln für Versorger und Notfallschließungen öffentlicher Flächen bei Warnungen vor extremer Brandgefahr durchsetzen",
+        "benefits": "Verringert Zündungen durch Menschen und Stromleitungen sofort.",
+        "risks": "Frustriert ländliche Freizeitbetriebe und die Stromkunden."
+      },
+      {
+        "label": "Die Reaktion im Rahmen der üblichen Budgets der US-Forstbehörde und der gegenseitigen Hilfe der staatlichen Feuerwehren halten",
+        "benefits": "Wahrt fiskalische Zurückhaltung.",
+        "risks": "Verlangsamt die Eindämmung aus der Luft, während verheerende Bilder brennender Orte das Fernsehen beherrschen."
+      }
+    ]
+  },
+  "sc-120-global-food-crisis": {
+    "background": "Gleichzeitige Ernteausfälle in drei großen Kornkammern der Welt haben die Weltmarktpreise für Weizen, Reis und Mais in die Höhe getrieben, Dutzende Millionen Menschen in Entwicklungsländern an den Rand einer Hungersnot gebracht und im Ausland Lebensmittelunruhen ausgelöst. Gleichzeitig auftretende Dürre, Hochwasserschäden und Störungen bei Düngemitteln trafen die globalen Exportbestände bei ihrem geringsten Puffer seit Jahrzehnten. Globale Instabilität der Lebensmittelversorgung schürt Massenmigration, den Zusammenbruch von Regierungen und Inflation bei Lebensmitteln im Inland, sofern große Exporteure sich nicht abstimmen. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Gleichzeitig auftretende Dürre, Hochwasserschäden und Störungen bei Düngemitteln trafen die globalen Exportbestände bei ihrem geringsten Puffer seit Jahrzehnten.",
+    "intelBriefing": "USAID und das Landwirtschaftsministerium berichten, dass amerikanische Getreidesilos exportierbare Überschüsse halten, obwohl großzügige Lieferungen die inländischen Lebensmittelpreise leicht erhöhen könnten.",
+    "intelUncertainty": "UN-Organisationen warnen, dass ohne sofortige Hilfszusagen eine Hungersnot innerhalb von neunzig Tagen mehrere Partnerregierungen destabilisieren könnte.",
+    "intelRecommendation": "Das Außenministerium und das Landwirtschaftsministerium empfehlen, eine internationale Zusage für Lebensmittelkorridore anzuführen, die globalen Exportmärkte offen zu halten und gezielte Lebensmittelhilfen der USA auszuweiten.",
+    "options": [
+      {
+        "label": "Eine globale humanitäre Koalition für Getreidehilfe anführen und zugleich den offenen Agrarhandel und gezielte inländische Lebensmittelhilfen beibehalten",
+        "benefits": "Verhindert Hungersnöte im Ausland, festigt die moralische Führungsrolle Amerikas und stabilisiert fragile Partnerstaaten.",
+        "risks": "Erhebliche Ausgaben für Auslandshilfe und ein mäßiger Preisdruck im Inland."
+      },
+      {
+        "label": "Amerikanische Landwirte dazu anreizen, die doppelte Bestellung in Notfällen und den Anbau ertragreicher Sorten für die weltweite Versorgung auszuweiten",
+        "benefits": "Steigert das Einkommen der US-Landwirtschaft und erhöht zugleich das tatsächliche Lebensmittelangebot weltweit.",
+        "risks": "Braucht eine volle Anbausaison, um akute globale Engpässe zu lindern."
+      },
+      {
+        "label": "Die Abschirmung der inländischen Lebensmittelpreise mit Exportbeschränkungen priorisieren, bis sich die Inflation bei Lebensmitteln in den USA abkühlt",
+        "benefits": "Schützt amerikanische Verbraucher an der Kasse rasch.",
+        "risks": "Verschärft den Hunger weltweit und treibt Massenfluchtbewegungen an die Grenzen verbündeter Staaten."
+      },
+      {
+        "label": "Die übliche Grundfinanzierung von USAID leisten und die globalen Rohstoffmärkte das Angebot neu ausgleichen lassen",
+        "benefits": "Vermeidet größere neue Haushaltsverpflichtungen.",
+        "risks": "Reicht nicht aus, um destabilisierende Lebensmittelunruhen in Afrika und im Nahen Osten zu verhindern."
+      }
+    ]
+  },
+  "sc-121-freshwater-emergency": {
+    "background": "Eine Kombination aus erschöpften Grundwasserleitern, giftigen Industrieabwässern und versagenden kommunalen Kläranlagen hat vier große amerikanische Ballungsräume in eine Lage schwerer Trinkwasserrationierung und Abkochgebote gebracht. Jahrzehnte aufgeschobener Wartung von Wasserleitungen trafen mit akuter Dürre und einer Chemikalienfreisetzung flussaufwärts zusammen. Sicheres Trinkwasser ist die grundlegendste Pflicht der öffentlichen Infrastruktur; Krankenhäuser, Schulen und Familien brauchen sofort eine saubere Versorgung. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Jahrzehnte aufgeschobener Wartung von Wasserleitungen trafen mit akuter Dürre und einer Chemikalienfreisetzung flussaufwärts zusammen.",
+    "intelBriefing": "Die EPA und das Pionierkorps der US-Armee bestätigen, dass Notfall-Tankwagen und mobile Aufbereitungsanlagen den Trinkwasserbedarf innerhalb von 48 Stunden überbrücken können.",
+    "intelUncertainty": "Ingenieure schätzen, dass der dauerhafte Ersatz von Kläranlagen und Leitungen mehrjährige Investitionen erfordert.",
+    "intelRecommendation": "Die EPA und FEMA raten zu einer sofortigen Luftbrücke für sauberes Wasser und mobiler Filterung, verbunden mit einem Bundesfonds für die Infrastruktur sauberen Wassers.",
+    "options": [
+      {
+        "label": "Mobile Wasseraufbereitungsanlagen der FEMA sofort entsenden und einen Bundesfonds zur Modernisierung kommunaler Wasserleitungen starten",
+        "benefits": "Stellt sicheres Trinkwasser rasch wieder her und verhindert wiederholte kommunale Ausfälle.",
+        "risks": "Erhebliche Infrastrukturausgaben des Bundes."
+      },
+      {
+        "label": "Verschmutzende Industrieakteure energisch strafrechtlich verfolgen und strenge nationale Trinkwasserstandards festlegen",
+        "benefits": "Zeigt harte Rechenschaftspflicht und verbessert die Umweltsicherheit.",
+        "risks": "Zieht Rechtsstreitigkeiten und Widerstand von Industrieverbänden auf sich."
+      },
+      {
+        "label": "Zinsgünstige Infrastrukturanleihen des Bundes anbieten, damit Städte ihre Wassernetze rasch modernisieren können",
+        "benefits": "Verteilt die Finanzierungskosten nachhaltig und beschleunigt zugleich lokale Reparaturen.",
+        "risks": "Klamme Kommunen haben weiterhin Mühe mit der sofortigen Notfalllogistik."
+      },
+      {
+        "label": "Die Umweltbehörden der Bundesstaaten und die städtischen Versorger die Wasserrationierung und Reparaturen selbstständig steuern lassen",
+        "benefits": "Hält die Ausgaben des Bundes niedrig.",
+        "risks": "Löst schwere öffentliche Empörung aus, während Familien für Flaschenwasser Schlange stehen."
+      }
+    ]
+  },
+  "sc-122-massive-power-grid-failure": {
+    "background": "Ein kaskadierender Ausfall von Umspannwerken hat den Strom in vierzehn Bundesstaaten und Teilen Ostkanadas abgeschaltet, 65 Millionen Menschen in Dunkelheit gestürzt und Krankenhäuser und Flughäfen auf Notstrom gezwungen. Alternde Hochspannungstransformatoren versagten unter Spitzenlast und lösten automatische Schutzrelais in den verbundenen regionalen Netzen aus. Notstromaggregate von Krankenhäusern halten in der Regel 48 bis 72 Stunden Diesel vor; eine geordnete Wiederherstellung durch Schwarzstart ist ein dringendes Rennen gegen die Zeit. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Alternde Hochspannungstransformatoren versagten unter Spitzenlast und lösten automatische Schutzrelais in den verbundenen regionalen Netzen aus.",
+    "intelBriefing": "Das Energieministerium und die CISA bestätigen bislang keine Hinweise auf einen ausländischen kinetischen Angriff, obwohl spezialisierte große Leistungstransformatoren weltweit knapp sind.",
+    "intelUncertainty": "Netzbetreiber schätzen, dass die vollständige Wiederherstellung in den am stärksten betroffenen Korridoren zwischen drei Tagen und zwei Wochen dauern könnte.",
+    "intelRecommendation": "Das Energieministerium und das Verteidigungsministerium empfehlen, die bundesweite vorrangige Treibstofflogistik für Krankenhäuser zu aktivieren, mobile militärische Generatoren zu entsenden und eine strategische Transformatorenreserve zu finanzieren.",
+    "options": [
+      {
+        "label": "Militärische Generatoren und Treibstoffkonvois zu Krankenhäusern bringen und zugleich eine schrittweise Schwarzstart-Wiederherstellung der USA und Kanadas koordinieren",
+        "benefits": "Schützt während des Stromausfalls Leben und stellt die Stromversorgung sicher wieder her, ohne weitere Transformatoren zu zerstören.",
+        "risks": "Erfordert erhebliche Ausgaben für die Notfalllogistik."
+      },
+      {
+        "label": "Ein wegweisendes nationales Gesetz zur Härtung des Stromnetzes und zur Modernisierung der überregionalen Übertragung vorschlagen",
+        "benefits": "Beseitigt chronische Engpässe und schützt das Netz vor künftigen Stürmen, Cyberbedrohungen und Hitzewellen.",
+        "risks": "Ein teures mehrjähriges Vorhaben, das Debatten über Wegerechte und Genehmigungen gegenübersteht."
+      },
+      {
+        "label": "Die Bundesaufsicht anweisen, nachlässige regionale Versorger mit hohen Strafen zu belegen und verbindliche Reservemargen durchzusetzen",
+        "benefits": "Zieht private Betreiber zur Verantwortung und stärkt die künftige Versorgungssicherheit.",
+        "risks": "Erhöht die Kosten der Versorger für die Einhaltung und löst Widerstand der Unternehmen aus."
+      },
+      {
+        "label": "Regionale Netzbetreiber die Wiederherstellung privat koordinieren lassen, ohne Notfallanweisungen des Weißen Hauses",
+        "benefits": "Vermeidet eine Politisierung der technischen Elektrotechnik.",
+        "risks": "Treibstoffknappheit in Krankenhäusern und Wasserwerken könnte Panik auslösen."
+      }
+    ]
+  },
+  "sc-123-nuclear-power-station-accident": {
+    "background": "Eine Fehlfunktion des Kühlsystems in einem alternden inländischen Kernkraftwerk hat einen Notfall mit teilweiser Kernschmelze ausgelöst, eine vorsorgliche Evakuierung im Umkreis von 20 Meilen erzwungen und landesweite Sorge um die Strahlensicherheit geweckt. Dieselbetriebene Reservekühlpumpen fielen nach einer schweren Sturmflut und einer Ventilblockade im Sicherheitsbehälterkreislauf aus. Transparente öffentliche Kommunikation, rasche technische Eindämmung und eine sichere Evakuierung werden sowohl über die öffentliche Gesundheit als auch über die Zukunft der amerikanischen Kernenergie entscheiden. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Dieselbetriebene Reservekühlpumpen fielen nach einer schweren Sturmflut und einer Ventilblockade im Sicherheitsbehälterkreislauf aus.",
+    "intelBriefing": "Die NRC und das Energieministerium bestätigen, dass die primäre Sicherheitshülle intakt bleibt und bislang nur Spuren kontrolliert abgeblasen wurden; internationale Reaktorspezialisten bieten Unterstützung an.",
+    "intelUncertainty": "Ingenieure benötigen 48 Stunden stetiger Hilfskühlung, um die kalte Abschaltung ohne weitere Freisetzung zu gewährleisten.",
+    "intelRecommendation": "Die NRC, FEMA und das Gesundheitsministerium raten zu sofortiger transparenter Unterstützung der Evakuierung, zur Verteilung von Kaliumiodid und zu unabhängiger technischer Beobachtung durch die IAEO.",
+    "options": [
+      {
+        "label": "Die vollständige vorsorgliche Evakuierung unterstützen, unabhängige Strahlungsmesswerte in Echtzeit veröffentlichen und Sicherheitsbeobachter der IAEO einladen",
+        "benefits": "Schützt die öffentliche Gesundheit, dämpft Panik durch radikale Transparenz und beruhigt Nachbarländer.",
+        "risks": "Die Störungen durch die Evakuierung sind kostspielig und schüren politischen Druck gegen die Kernenergie."
+      },
+      {
+        "label": "Nukleare Notfallteams des Energieministeriums entsenden und eine sofortige landesweite Sicherheitsprüfung aller älteren Reaktoren anordnen",
+        "benefits": "Stellt das Vertrauen in die Sicherheit der gesamten Flotte wieder her und verhindert gleichartige Schwachstellen.",
+        "risks": "Vorübergehende Abschaltungen zur Prüfung der Reaktoren verknappen die regionale Stromversorgung."
+      },
+      {
+        "label": "Ein vorübergehendes Moratorium für neue Genehmigungen von Kernkraftwerken verhängen und die betroffenen Regionen auf alternative Stromquellen umstellen",
+        "benefits": "Kommt verängstigten Gemeinden entgegen, die strenge Vorsorgemaßnahmen fordern.",
+        "risks": "Wirft die Ziele für saubere Grundlastenergie zurück und erhöht langfristig die Stromkosten."
+      },
+      {
+        "label": "Öffentliche Warnungen minimieren, um Panik auf den Autobahnen zu verhindern, während Ingenieure vor Ort still arbeiten",
+        "benefits": "Vermeidet sofortige Staus bei der Evakuierung.",
+        "risks": "Ein katastrophaler Einbruch des öffentlichen Vertrauens, falls die Strahlungswerte unerwartet steigen."
+      }
+    ]
+  },
+  "sc-124-international-nuclear-accident": {
+    "background": "Ein schwerer Ausfall der Reaktorkühlung in einer Atomanlage eines Nachbarlandes hat eine messbare Strahlenwolke freigesetzt, die von Höhenwinden auf US-Grenzgemeinden und gemeinsame Wassereinzugsgebiete zugetragen wird. Ein Erdbeben und ein Ausfall des Stromnetzes beeinträchtigten die Notkühlung des Reaktors am ausländischen Standort. Grenzüberschreitende Strahlungsüberwachung, landwirtschaftliche Tests und rasche technische Hilfe für die Nachbarregierung sind unerlässlich, um sowohl das Gesundheitsrisiko als auch die Panik einzudämmen. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Ein Erdbeben und ein Ausfall des Stromnetzes beeinträchtigten die Notkühlung des Reaktors am ausländischen Standort.",
+    "intelBriefing": "Die EPA und die NOAA bestätigen, dass die Strahlungswerte, die die Grenze der USA überschreiten, deutlich unter den Schwellen akuter Gefahr bleiben, obwohl Tests von Milch und Erzeugnissen geboten sind.",
+    "intelUncertainty": "Die örtlichen Behörden jenseits der Grenze haben Mühe, die Abklingbecken ohne spezialisierte Kühlpumpen zu stabilisieren.",
+    "intelRecommendation": "Das Energieministerium, das Außenministerium und die EPA raten, amerikanische Nuklearingenieurteams über die Grenze zu entsenden und zugleich transparente inländische Luft- und Lebensmitteltests zu starten.",
+    "options": [
+      {
+        "label": "Amerikanische Nuklearingenieurteams und Kühlausrüstung eilig zum Nachbarn entsenden und zugleich die Überwachung an der US-Grenze in Echtzeit veröffentlichen",
+        "benefits": "Beseitigt die eigentliche Gefahr am schnellsten, stärkt die nachbarschaftliche Solidarität und beruhigt amerikanische Grenzbewohner.",
+        "risks": "Setzt technische Teams der USA gefährlichen Bedingungen am Standort aus und verursacht zusätzliche Notfallkosten."
+      },
+      {
+        "label": "Strenge vorsorgliche Lebensmittelkontrollen an der Grenze und vorübergehende Einfuhrstopps für Agrarprodukte einführen",
+        "benefits": "Beruhigt besorgte inländische Verbraucher hinsichtlich der Sicherheit von Lebensmitteln.",
+        "risks": "Belastet den bilateralen Handel und frustriert die Nachbarregierung während einer Krise."
+      },
+      {
+        "label": "Eine internationale Konferenz der IAEO zu Sicherheit und Entschädigung anführen, um regionale Nuklearstandards dauerhaft zu verbessern",
+        "benefits": "Verbessert die grenzüberschreitende Sicherheitstransparenz für Jahrzehnte.",
+        "risks": "Der diplomatische Prozess verläuft im Vergleich zur unmittelbaren öffentlichen Besorgnis langsam."
+      },
+      {
+        "label": "Sich auf die übliche Hintergrundüberwachung der EPA verlassen und sich zur inneren Krise des Nachbarn nicht äußern",
+        "benefits": "Vermeidet diplomatische Peinlichkeiten.",
+        "risks": "Schürt durch Gerüchte getriebene Panik in den Grenzstaaten."
+      }
+    ]
+  },
+  "sc-125-asteroid-threat": {
+    "background": "Das planetare Verteidigungsnetz der NASA und internationale Observatorien haben einen 180 Meter großen erdnahen Asteroiden auf einer Einschlagbahn mit hoher Wahrscheinlichkeit innerhalb von vier Jahren bestätigt – groß genug, um einen ganzen Ballungsraum oder ein Küstenbecken zu verwüsten. Das dunkle, der Sonne entgegenkommende Objekt entging der frühen optischen Erfassung, bis Bahnberechnungen seinen Einschlagskorridor eingrenzten. Die erste echte Bewährungsprobe der planetaren Verteidigung der Menschheit verlangt ruhige Transparenz, sofortige weltweite wissenschaftliche Einigkeit und entschlossene Finanzierung der Ablenkung. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Das dunkle, der Sonne entgegenkommende Objekt entging der frühen optischen Erfassung, bis Bahnberechnungen seinen Einschlagskorridor eingrenzten.",
+    "intelBriefing": "Ingenieure von NASA und ESA bestätigen, dass eine koordinierte Mission mit mehreren Raumfahrzeugen als kinetischem Impaktor eine hohe Wahrscheinlichkeit hat, den Asteroiden sicher vom Kurs abzubringen, wenn sie innerhalb von 14 Monaten startet.",
+    "intelUncertainty": "Astronomen benötigen noch sechs Monate Radarverfolgung, um die genaue innere Dichte des Asteroiden zu bestätigen und festzustellen, ob er aus festem Gestein oder aus einem Geröllhaufen besteht.",
+    "intelRecommendation": "Die NASA und das Außenministerium raten zu vollständiger öffentlicher Transparenz, verbunden mit einem beispiellosen globalen Konsortium zur planetaren Verteidigung, das Trägerraketen der USA, Europas, Japans und Chinas bündelt.",
+    "options": [
+      {
+        "label": "Die Erkenntnisse transparent bekannt geben und eine historische globale Koalition zur Ablenkung im Rahmen der planetaren Verteidigung anführen, die die weltweite Startkapazität bündelt",
+        "benefits": "Vereint die Menschheit hinter bewährter kinetischer Ablenkungstechnik und bringt dauerhafte weltweite Dankbarkeit ein.",
+        "risks": "Erfordert erhebliche Notfallmittel für die Raumfahrt und eine heikle Zusammenarbeit mit geopolitischen Rivalen."
+      },
+      {
+        "label": "Ein beschleunigtes einseitiges US-Sofortprogramm mit mehreren Missionen zur Ablenkung durch kinetische Impaktoren und Gravitationsschlepper finanzieren",
+        "benefits": "Vermeidet diplomatische Verzögerungen und stellt die konkurrenzlose amerikanische Luft- und Raumfahrtfähigkeit zur Schau.",
+        "risks": "Hohe fiskalische Kosten, und es versäumt die Chance auf eine geteilte globale Last und Ersatzraketen."
+      },
+      {
+        "label": "Die Ablenkungspläne mit einer genehmigten nuklearen Abstandskontingenz verbinden, falls kinetische Impaktoren nicht ausreichen",
+        "benefits": "Bietet eine letzte Option mit hoher Energie als Reserve.",
+        "risks": "Löst eine heftige internationale Debatte über nukleare Weltraumverträge aus."
+      },
+      {
+        "label": "Die vollständigen Angaben zur Bahnwahrscheinlichkeit zurückhalten, bis die Radarverfolgung das genaue Einschlagsrisiko bestätigt",
+        "benefits": "Verzögert eine sofortige Panik an den Märkten und in der Öffentlichkeit.",
+        "risks": "Falls ausländische Observatorien die Angaben durchsickern lassen, zerstört dies das weltweite Vertrauen und vergeudet kostbare Monate des Startfensters."
+      }
+    ]
+  },
+  "sc-126-solar-storm": {
+    "background": "Das Zentrum für Weltraumwettervorhersage der NOAA hat eine seltene Warnung vor einem extremen geomagnetischen Sturm ausgegeben: Ein gewaltiger koronaler Massenauswurf rast mit 18 Stunden Vorwarnzeit auf die Erde zu und bedroht Hochspannungstransformatoren, Satelliten und den Polarluftverkehr. Eine überaktive Sonnenfleckengruppe setzte eine Eruption der X-Klasse frei, die direkt auf das Magnetfeld der Erde ausgerichtet war. Vorausschauende Schritte zum Schutz des Stromnetzes in den nächsten 18 Stunden können monatelange Ausfälle durch durchgebrannte Transformatoren verhindern, obwohl vorbeugende Abschaltungen von Stromleitungen kurzfristige Störungen mit sich bringen. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Eine überaktive Sonnenfleckengruppe setzte eine Eruption der X-Klasse frei, die direkt auf das Magnetfeld der Erde ausgerichtet war.",
+    "intelBriefing": "Das Energieministerium und die Space Force bestätigen, dass Versorger große Transformatoren schützen können, indem sie gefährdete Leitungen sicher entlasten, bevor die geomagnetischen Spitzenströme eintreffen.",
+    "intelUncertainty": "Weltraumwetterprognostiker können die genaue magnetische Ausrichtung der Plasmawolke erst bestimmen, wenn sie Sensoren im tiefen Weltraum eine Stunde vor dem Eintreffen passiert.",
+    "intelRecommendation": "Das Energieministerium, die Luftfahrtbehörde FAA und die NOAA raten zu verbindlichen vorbeugenden Spannungsabsenkungen bei den Versorgern, zur Umleitung von Polarflügen und dazu, Satelliten in den Sicherheitsmodus zu versetzen.",
+    "options": [
+      {
+        "label": "Vorbeugende Lastabschaltungen im Netz, Sicherheitsprotokolle für Satelliten und die Umleitung von Polarflügen gemeinsam mit kanadischen und europäischen Partnern anordnen",
+        "benefits": "Verhindert katastrophale dauerhafte Ausfälle durchgebrannter Transformatoren und spart Milliarden an Infrastruktur.",
+        "risks": "Verursacht kurze geplante rollierende Stromausfälle, die die Öffentlichkeit verärgern, falls sich der Sturm als milder erweist."
+      },
+      {
+        "label": "Versorger und Fluggesellschaften eindringlich warnen und zugleich ruhige öffentliche Hinweise zur Vorbereitung auf 48-stündige Kommunikationsausfälle herausgeben",
+        "benefits": "Bereitet Bürger und Betreiber vor, ohne weitreichende verbindliche Stromabschaltungen anzuordnen.",
+        "risks": "Einige regionale Versorger zögern möglicherweise, rechtzeitig Last abzuwerfen, um alternde Transformatoren zu schützen."
+      },
+      {
+        "label": "Die Faraday-Abschirmung von Militär, Kernkraftwerken und Krankenhäusern priorisieren und die kommerziellen Stromnetze online lassen",
+        "benefits": "Schützt lebenswichtige Anlagen der nationalen Sicherheit und vermeidet vorbeugende wirtschaftliche Ausfallzeiten.",
+        "risks": "Setzt zivile Hochspannungstransformatoren einem schweren Risiko des Durchbrennens aus."
+      },
+      {
+        "label": "Auf die letzten Satellitenmessungen eine Stunde vorher warten, bevor Notfallanweisungen für das Stromnetz ergehen",
+        "benefits": "Vermeidet Störungen durch Fehlalarme.",
+        "risks": "Lässt den Versorgern viel zu wenig Zeit, gefährdete Transformatoren sicher zu isolieren."
+      }
+    ]
+  },
+  "sc-127-global-pandemic": {
+    "background": "Ein neuartiger Atemwegserreger mit rascher Übertragung von Mensch zu Mensch hat sich innerhalb weniger Wochen über vier Kontinente ausgebreitet, internationale Intensivstationen gefüllt und die ersten bestätigten Ausbrüche in amerikanischen Einreisestädten ausgelöst. Die hohe weltweite Vernetzung des Flugverkehrs trug das sich rasch verändernde Virus über Grenzen, bevor eine frühe klinische Untersuchung es erkannte. Die Abwägung zwischen rascher biomedizinischer Mobilisierung, Kapazitäten der Krankenhäuser für den Ansturm, wirtschaftlicher Kontinuität und öffentlichem Vertrauen wird die gesamte Präsidentschaft prägen. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Die hohe weltweite Vernetzung des Flugverkehrs trug das sich rasch verändernde Virus über Grenzen, bevor eine frühe klinische Untersuchung es erkannte.",
+    "intelBriefing": "CDC und NIH verfügen bereits über Genomsequenzen und berichten, dass Schnelltests und mögliche antivirale Mittel innerhalb weniger Wochen ausgeweitet werden können, wenn sie finanziert werden.",
+    "intelUncertainty": "Epidemiologen ermitteln noch die genauen Fallsterblichkeitsraten und ob die vorhandenen Krankenhausvorräte einen Wintergipfel überstehen.",
+    "intelRecommendation": "Das Gesundheitsministerium und der Nationale Wirtschaftsrat raten zu sofortiger Produktion von Schnelltests, Mitteln für den Ansturm auf Krankenhäuser, globalen Partnerschaften zur Impfstoffentwicklung und transparenten, wissenschaftlich geleiteten Unterrichtungen.",
+    "options": [
+      {
+        "label": "Ein beschleunigtes inländisches und verbündetes Programm für Impfstoffe und antivirale Mittel starten, Krankenhausvorräte aufstocken und Schnelltests finanzieren",
+        "benefits": "Rettet Leben durch biomedizinische Innovation und hält zugleich das gesellschaftliche Leben reibungsloser aufrecht.",
+        "risks": "Enorme vorab fällige Notfallausgaben für das Gesundheitswesen."
+      },
+      {
+        "label": "Internationale Reisekontrollen, die gemeinsame Nutzung von Lieferketten und transparente tägliche Gesundheitsunterrichtungen mit den Gouverneuren koordinieren",
+        "benefits": "Schafft überparteiliches Vertrauen zwischen Bundesstaaten und Bund und verlangsamt frühe Übertragungsspitzen.",
+        "risks": "Kontrollen allein können die Verbreitung in der Bevölkerung ohne einen großen klinischen Ausbau nicht stoppen."
+      },
+      {
+        "label": "Sofort strenge landesweite Ausgangssperren und weitreichende Grenzschließungen verhängen, um die Übertragung zu unterdrücken",
+        "benefits": "Flacht akute Spitzen in den Krankenhäusern kurzfristig deutlich ab.",
+        "risks": "Löst einen schweren wirtschaftlichen Einbruch, Schließungen kleiner Unternehmen und heftigen öffentlichen Gegenwind aus."
+      },
+      {
+        "label": "Die Gefahr herunterspielen, um Unternehmen offen zu halten, und alle Schritte des öffentlichen Gesundheitsschutzes den einzelnen Bundesstaaten überlassen",
+        "benefits": "Vermeidet einen sofortigen Marktschock.",
+        "risks": "Überfordert die Krankenhäuser rasch und zerstört das öffentliche Vertrauen, während die Opferzahlen steigen."
+      }
+    ]
+  },
+  "sc-128-antibiotic-resistance-emergency": {
+    "background": "Ein panresistenter Bakterienstamm, der gegen Reserveantibiotika in Krankenhäusern immun ist, ist in großen Traumazentren aufgetreten, hat die Verschiebung geplanter Operationen erzwungen und weltweit Gesundheitsbehörden alarmiert. Jahrzehntelanger übermäßiger Einsatz von Antibiotika im Gesundheitswesen und in der Tierhaltung verband sich mit schwachen Anreizen der Pharmaindustrie für die Entdeckung neuer Antibiotika. Routineoperationen, Chemotherapien und leichte Verletzungen werden lebensbedrohlich, wenn die moderne Medizin wirksame antimikrobielle Mittel verliert. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Jahrzehntelanger übermäßiger Einsatz von Antibiotika im Gesundheitswesen und in der Tierhaltung verband sich mit schwachen Anreizen der Pharmaindustrie für die Entdeckung neuer Antibiotika.",
+    "intelBriefing": "CDC und FDA bestätigen, dass strenge Infektionskontrolle in Krankenhäusern die Ausbreitung verlangsamt, während mehrere vielversprechende neuartige antimikrobielle Wirkstoffe in privaten Laboren mangels Finanzierung feststecken.",
+    "intelUncertainty": "Epidemiologen verfolgen, wie weit der resistente Stamm über große Krankenhäuser hinaus in kommunale Praxen gelangt ist.",
+    "intelRecommendation": "Das Gesundheitsministerium empfiehlt Notfallprämien als Anreiz für neuartige Antibiotika, Zuschüsse für den verantwortungsvollen Einsatz in Krankenhäusern und globale Standards für Antibiotika in der Tierhaltung.",
+    "options": [
+      {
+        "label": "Einen großen Bundesfonds mit Abonnementprämien für neuartige Antibiotika schaffen und zugleich die Infektionskontrolle in Krankenhäusern verstärken",
+        "benefits": "Durchbricht den gescheiterten Antibiotikamarkt dauerhaft und rettet Tausende chirurgische Patienten.",
+        "risks": "Kostet Dutzende Milliarden und zieht eine Prüfung der Zahlungen an die Pharmaindustrie auf sich."
+      },
+      {
+        "label": "Einen internationalen Pakt zum verantwortungsvollen Umgang mit antimikrobiellen Mitteln anführen, der den nicht therapeutischen übermäßigen Einsatz in der Landwirtschaft eindämmt",
+        "benefits": "Geht die grundlegende globale Ursache der Resistenz kooperativ an.",
+        "risks": "Sieht sich Lobbywiderstand industrieller Tierhalter gegenüber."
+      },
+      {
+        "label": "Sofort strenge bundesweite Prüfungen der Antibiotikaverschreibung in Krankenhäusern und in der Landwirtschaft anordnen",
+        "benefits": "Verlangsamt die weitere Resistenzentwicklung rasch.",
+        "risks": "Erzeugt regulatorische Reibungen mit ländlichen Kliniken und Bauernverbänden."
+      },
+      {
+        "label": "Das Handeln des Bundes auf freiwillige Krankenhausrichtlinien der CDC beschränken",
+        "benefits": "Vermeidet regulatorische Auseinandersetzungen und Haushaltskosten.",
+        "risks": "Lässt resistente Infektionen in amerikanischen Krankenhäusern endemisch werden."
+      }
+    ]
+  },
+  "sc-129-global-water-conflict": {
+    "background": "Die Befüllung riesiger Staudämme flussaufwärts während einer historischen regionalen Dürre hat eine heftige geopolitische Konfrontation zwischen Anrainerstaaten ausgelöst; Truppen sammeln sich nahe umstrittener Flussgebiete, und es drohen Militärschläge. Rasches Bevölkerungswachstum, schrumpfende Gletscherschmelze und einseitiger Dammbau prallten ohne verbindliche Verträge zur Wasserteilung aufeinander. Ein Wasserkrieg in einer dicht besiedelten strategischen Region würde Massenvertreibung, Störungen der globalen Schifffahrt und eine mögliche Verstrickung von Großmächten auslösen. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Rasches Bevölkerungswachstum, schrumpfende Gletscherschmelze und einseitiger Dammbau prallten ohne verbindliche Verträge zur Wasserteilung aufeinander.",
+    "intelBriefing": "Das Außenministerium und die CIA bestätigen, dass beide Hauptstädte unter starkem innenpolitischem Druck von Landwirten und Nationalisten stehen, doch keine von beiden einen ruinösen konventionellen Krieg will.",
+    "intelUncertainty": "Nachrichtendienstliche Analysten sind sich nicht sicher, ob Waffenlieferanten aus Drittstaaten die Politik am Abgrund stillschweigend ermutigen.",
+    "intelRecommendation": "Das Außenministerium empfiehlt, eine hochrangige amerikanische Vermittlung anzubieten, gestützt durch Entsalzung der Weltbank, effizientere Bewässerung und satellitengestützte hydrologische Überwachung.",
+    "options": [
+      {
+        "label": "Eine Vermittlung des Weißen Hauses anbieten, gestützt durch Finanzierung von Entsalzung, Zuschüsse für moderne Bewässerung und gemeinsame Satellitendaten über die Flüsse",
+        "benefits": "Schafft einen gesichtswahrenden technischen Gewinn für beide Seiten, der einen Krieg abwendet und die Diplomatie der USA aufwertet.",
+        "risks": "Erfordert eine bescheidene Finanzierung internationaler Entwicklung und geduldige Pendeldiplomatie."
+      },
+      {
+        "label": "Einen Rahmen des UN-Sicherheitsrats zur Wassersicherheit mitsponsern, der verbindliche Regeln für den Durchfluss in Dürrejahren festlegt",
+        "benefits": "Schafft multilaterale Rechtsnormen für umstrittene Flussgebiete weltweit.",
+        "risks": "Wirkt langsamer, um den unmittelbaren Truppenaufmarsch vor Ort zu entschärfen."
+      },
+      {
+        "label": "Den Oberliegerstaat mit gezielten Finanzierungsstopps unter Druck setzen, bis er die einseitige Befüllung der Dämme einstellt",
+        "benefits": "Beruhigt Partner flussabwärts, die akute Ernteverluste erleiden.",
+        "risks": "Entfremdet den Oberliegerstaat und treibt ihn in die Arme rivalisierender Schutzmächte."
+      },
+      {
+        "label": "Den Flussstreit als rein regionale Angelegenheit behandeln und auf eine amerikanische Vermittlung verzichten",
+        "benefits": "Hält die USA aus einem unlösbaren bilateralen Streit heraus.",
+        "risks": "Birgt die Gefahr eines regionalen Krieges und nachfolgender Flüchtlingskrisen."
+      }
+    ]
+  },
+  "sc-130-agricultural-disease-outbreak": {
+    "background": "Ein sich schnell ausbreitender viraler Ausbruch bei Nutztieren und eine Getreidefäule haben wichtige Agrarkreise im Mittleren Westen getroffen, sofortige ausländische Verbote für US-Agrarexporte ausgelöst und starke Preissprünge bei Fleisch und Getreide angedroht. Dicht befahrene landwirtschaftliche Transportwege trugen einen aggressiven mutierten Erreger über Bundesstaatsgrenzen, bevor Quarantänevorschriften griffen. Entschlossene Eindämmung und eine faire Entschädigung der Landwirte sind unerlässlich, damit der Ausbruch die ländliche Wirtschaft und die Lebensmittelpreise nicht verwüstet. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Dicht befahrene landwirtschaftliche Transportwege trugen einen aggressiven mutierten Erreger über Bundesstaatsgrenzen, bevor Quarantänevorschriften griffen.",
+    "intelBriefing": "Das Landwirtschaftsministerium bestätigt, dass der Erreger kein unmittelbares Infektionsrisiko für Menschen birgt und dass gezielte regionale Quarantänen, verbunden mit rascher Herdenimpfung, die Ausbreitung innerhalb weniger Wochen stoppen können.",
+    "intelUncertainty": "Große ausländische Abnehmer in Asien und Europa könnten Vergeltungsverbote für Einfuhren länger aufrechterhalten, als die Wissenschaft es rechtfertigt, sofern Washington nicht verhandelt.",
+    "intelRecommendation": "Das Landwirtschaftsministerium rät zu rascher Quarantäneentschädigung für betroffene Betriebe, beschleunigter Produktion tierärztlicher Impfstoffe und wissenschaftlich begründeten Handelsgesprächen mit Exportpartnern.",
+    "options": [
+      {
+        "label": "Wissenschaftlich begründete regionale Quarantänen mit vollständigen Entschädigungszahlungen an Landwirte und beschleunigt zugelassenen landwirtschaftlichen Impfstoffen durchsetzen",
+        "benefits": "Dämmt den Ausbruch rasch ein und schützt zugleich ländliche Lebensgrundlagen und die Lebensmittelversorgung.",
+        "risks": "Erfordert Notfallmittel des Landwirtschaftsministeriums für Entschädigungen."
+      },
+      {
+        "label": "Handelsgesandte des Landwirtschaftsministeriums entsenden, um transparente Labordaten zu teilen und Exportkorridore für nicht betroffene US-Bundesstaaten offen zu halten",
+        "benefits": "Verhindert pauschale landesweite Exportverbote, die das Einkommen der Landwirtschaft vernichten.",
+        "risks": "Erfordert strenge inländische Rückverfolgbarkeitsregeln, gegen die sich einige Erzeuger wehren."
+      },
+      {
+        "label": "Weitreichende landesweite Transportstopps für Nutztiere anordnen, bis dreißig Tage lang keine neuen Fälle auftreten",
+        "benefits": "Maximiert das Tempo der biologischen Ausrottung.",
+        "risks": "Verursacht sofortige Engpässe an den Fleischtheken und eine starke Lebensmittelinflation."
+      },
+      {
+        "label": "Die Entscheidungen zur Eindämmung den Landwirtschaftsbeauftragten der Bundesstaaten und freiwilligen Tests der Erzeuger überlassen",
+        "benefits": "Minimiert bundesstaatliche Störungen des landwirtschaftlichen Transports.",
+        "risks": "Lässt den Erreger sich landesweit ausbreiten und löst einen breiteren Lebensmittelmangel aus."
+      }
+    ]
+  }
+}
