@@ -76,10 +76,10 @@ describe('Build 6: IAP readiness', () => {
     expect(E.ALL_PRODUCT_IDS).toEqual(['com.modernlifestudio.presidentsim.fullunlock', 'com.modernlifestudio.presidentsim.scenario.greenland', 'com.modernlifestudio.presidentsim.scenario.debtcrisis', 'com.modernlifestudio.presidentsim.scenario.pacificflashpoint', 'com.modernlifestudio.presidentsim.scenarios.bundle']);
   });
   it('live StoreKit prices win; clean single-currency fallbacks fill gaps; the bundle costs less than three packs', () => {
-    const live = { 'com.modernlifestudio.presidentsim.scenario.greenland': '£1.99' };
-    expect(E.priceFor(live, 'com.modernlifestudio.presidentsim.scenario.greenland')).toBe('£1.99');
-    expect(E.priceFor({ 'com.modernlifestudio.presidentsim.scenario.debtcrisis': null }, 'com.modernlifestudio.presidentsim.scenario.debtcrisis')).toBe('$1.99');
-    expect(E.priceFor({ 'com.modernlifestudio.presidentsim.scenarios.bundle': '  ' }, 'com.modernlifestudio.presidentsim.scenarios.bundle')).toBe('$3.99');
+    const live = { 'com.modernlifestudio.presidentsim.scenario.greenland': '£0.99' };
+    expect(E.priceFor(live, 'com.modernlifestudio.presidentsim.scenario.greenland')).toBe('£0.99');
+    expect(E.priceFor({ 'com.modernlifestudio.presidentsim.scenario.debtcrisis': null }, 'com.modernlifestudio.presidentsim.scenario.debtcrisis')).toBe('$0.99');
+    expect(E.priceFor({ 'com.modernlifestudio.presidentsim.scenarios.bundle': '  ' }, 'com.modernlifestudio.presidentsim.scenarios.bundle')).toBe('$1.99');
     for (const id of E.ALL_PRODUCT_IDS.slice(1)) expect(E.FALLBACK_PRICES[id]).toMatch(/^\$\d+\.\d{2}$/);
     const n = (v: string) => Number(v.slice(1)); expect(n(E.FALLBACK_PRICES['com.modernlifestudio.presidentsim.scenarios.bundle'])).toBeLessThan(3 * n(E.FALLBACK_PRICES['com.modernlifestudio.presidentsim.scenario.greenland']));
     expect(E.FALLBACK_PRICES[E.FULL_UNLOCK_PRODUCT_ID]).toBeUndefined();
