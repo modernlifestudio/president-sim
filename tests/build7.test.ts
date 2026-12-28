@@ -12,7 +12,7 @@ describe('Build 7: submission readiness', () => {
   it('build number is at least 7, iPhone is portrait-only and iPad supports all orientations', () => { const a = JSON.parse(fs.readFileSync('app.json', 'utf8')).expo; expect(Number(a.ios.buildNumber)).toBeGreaterThanOrEqual(7); expect(a.ios.supportsTablet).toBe(true); expect(a.ios.infoPlist.UISupportedInterfaceOrientations).toEqual(['UIInterfaceOrientationPortrait']); expect(a.ios.infoPlist['UISupportedInterfaceOrientations~ipad']).toHaveLength(4); expect(a.ios.infoPlist.ITSAppUsesNonExemptEncryption).toBe(false); });
   it('rate link has a real App Store ID', () => { expect(E.SUPPORT.appStoreId).toBe('6846552727'); });
   it('no generated name collides with a real national politician surname', () => { const src = fs.readFileSync('src/engine/data/static.ts', 'utf8'); for (const n of ['Vance', 'Trump', 'Biden', 'Harris', 'Obama', 'Pelosi', 'Schumer', 'McConnell', 'Newsom', 'DeSantis']) expect(src.includes("'" + n + "'")).toBe(false); });
-  it('bundle fallback is cheaper than three singles', () => { expect(E.priceFor({}, 'com.modernlifestudio.presidentsim.scenarios.bundle')).toBe('$3.99'); });
+  it('bundle fallback is cheaper than three singles', () => { expect(E.priceFor({}, 'com.modernlifestudio.presidentsim.scenarios.bundle')).toBe('$1.99'); });
 });
 describe('Build 8: President Sim privacy policy', () => {
   it('every in-app privacy link points to the President Sim policy, and terms are unchanged', () => {

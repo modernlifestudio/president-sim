@@ -17,11 +17,11 @@
     "reference_name": "Scenario - Operation Arctic Dawn",
     "display_name": "Operation Arctic Dawn",
     "description": "Scenario: win Greenland by treaty or referendum",
-    "price_us": "$1.99",
-    "price_uk": "£1.99",
+    "price_us": "$0.99",
+    "price_uk": "£0.99",
     "family_sharing": true,
     "note": "Create.",
-    "price_status": "Set by Tom on 13 Dec 2026. No launch price."
+    "price_status": "Set by Tom on 28 Dec 2026. No launch price."
   },
   {
     "product_id": "com.modernlifestudio.presidentsim.scenario.debtcrisis",
@@ -29,11 +29,11 @@
     "reference_name": "Scenario - Dollar on the Brink",
     "display_name": "Dollar on the Brink",
     "description": "Scenario: defend the dollar after a failed auction",
-    "price_us": "$1.99",
-    "price_uk": "£1.99",
+    "price_us": "$0.99",
+    "price_uk": "£0.99",
     "family_sharing": true,
     "note": "Create.",
-    "price_status": "Set by Tom on 13 Dec 2026. No launch price."
+    "price_status": "Set by Tom on 28 Dec 2026. No launch price."
   },
   {
     "product_id": "com.modernlifestudio.presidentsim.scenario.pacificflashpoint",
@@ -41,11 +41,11 @@
     "reference_name": "Scenario - Red Horizon",
     "display_name": "Red Horizon",
     "description": "Scenario: break a Pacific blockade, hold your allies",
-    "price_us": "$1.99",
-    "price_uk": "£1.99",
+    "price_us": "$0.99",
+    "price_uk": "£0.99",
     "family_sharing": true,
     "note": "Create.",
-    "price_status": "Set by Tom on 13 Dec 2026. No launch price."
+    "price_status": "Set by Tom on 28 Dec 2026. No launch price."
   },
   {
     "product_id": "com.modernlifestudio.presidentsim.scenarios.bundle",
@@ -53,10 +53,10 @@
     "reference_name": "Scenario Bundle - All Three",
     "display_name": "All Three Scenarios",
     "description": "Arctic Dawn, Dollar on the Brink and Red Horizon",
-    "price_us": "$3.99",
-    "price_uk": "£3.99",
+    "price_us": "$1.99",
+    "price_uk": "£1.99",
     "family_sharing": true,
     "note": "Create. Unlocks all three packs in code (packsFromProducts).",
-    "price_status": "Set by Tom on 13 Dec 2026. No launch price."
+    "price_status": "Set by Tom on 28 Dec 2026. No launch price."
   }
 ]

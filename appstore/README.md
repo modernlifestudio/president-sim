@@ -22,12 +22,12 @@ Prepared 13 Dec 2026 (UK time). Nothing here has been entered in App Store Conne
 | Product ID | Reference name | Display name | Description (≤55) | US | UK |
 |---|---|---|---|---|---|
 | com.modernlifestudio.presidentsim.fullunlock | Full Game Unlock | Full Game | Full term, re-election, Career Climb and Hardcore | $1.99 | £1.99 |
-| com.modernlifestudio.presidentsim.scenario.greenland | Scenario - Operation Arctic Dawn | Operation Arctic Dawn | Scenario: win Greenland by treaty or referendum | $1.99 | £1.99 |
-| com.modernlifestudio.presidentsim.scenario.debtcrisis | Scenario - Dollar on the Brink | Dollar on the Brink | Scenario: defend the dollar after a failed auction | $1.99 | £1.99 |
-| com.modernlifestudio.presidentsim.scenario.pacificflashpoint | Scenario - Red Horizon | Red Horizon | Scenario: break a Pacific blockade, hold your allies | $1.99 | £1.99 |
-| com.modernlifestudio.presidentsim.scenarios.bundle | Scenario Bundle - All Three | All Three Scenarios | Arctic Dawn, Dollar on the Brink and Red Horizon | $3.99 | £3.99 |
+| com.modernlifestudio.presidentsim.scenario.greenland | Scenario - Operation Arctic Dawn | Operation Arctic Dawn | Scenario: win Greenland by treaty or referendum | $0.99 | £0.99 |
+| com.modernlifestudio.presidentsim.scenario.debtcrisis | Scenario - Dollar on the Brink | Dollar on the Brink | Scenario: defend the dollar after a failed auction | $0.99 | £0.99 |
+| com.modernlifestudio.presidentsim.scenario.pacificflashpoint | Scenario - Red Horizon | Red Horizon | Scenario: break a Pacific blockade, hold your allies | $0.99 | £0.99 |
+| com.modernlifestudio.presidentsim.scenarios.bundle | Scenario Bundle - All Three | All Three Scenarios | Arctic Dawn, Dollar on the Brink and Red Horizon | $1.99 | £1.99 |
 
-Prices set by Tom on 13 Dec 2026: Full Game $1.99/£1.99, each scenario $1.99/£1.99, bundle $3.99/£3.99. No 14-day launch price.
+Full Game price set by Tom on 13 Dec 2026: $1.99/£1.99. Scenario prices set by Tom on 28 Dec 2026: each scenario $0.99/£0.99, bundle $1.99/£1.99. No 14-day launch price.
 
 ## Submission audit (App Review Guidelines)
 | Area | Result |

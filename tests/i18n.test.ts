@@ -164,12 +164,12 @@ describe('i18n: formatting', () => {
     expect(formatPercent(45, 0, 'ja')).toBe('45%');
   });
   it('fallback pack prices are locale formatted, live StoreKit prices pass through', () => {
-    const fb = { a: '$1.99', b: '$3.99' };
-    const pf = () => '$1.99';
-    expect(localizedPackPrice({}, 'a', fb, pf)).toBe('$1.99');
+    const fb = { a: '$0.99', b: '$1.99' };
+    const pf = () => '$0.99';
+    expect(localizedPackPrice({}, 'a', fb, pf)).toBe('$0.99');
     expect(localizedPackPrice({ a: '¥300' }, 'a', fb, pf)).toBe('¥300');
     setLocalePreference('de');
-    expect(localizedPackPrice({}, 'b', fb, pf)).toMatch(/3,99/);
+    expect(localizedPackPrice({}, 'b', fb, pf)).toMatch(/1,99/);
   });
 });
 

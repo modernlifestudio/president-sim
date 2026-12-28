@@ -61,7 +61,7 @@ export function plural(key: Parameters<typeof t>[0], count: number, params?: Rec
 
 /**
  * Pack price label for the UI. Uses the App Store localised price when StoreKit returned one; otherwise formats the
- * USD fallback amount with the active locale's conventions instead of the hard-coded "$1.99" string.
+ * USD fallback amount with the active locale's conventions instead of the hard-coded "$0.99" string.
  */
 export function localizedPackPrice(prices: Record<string, string | null | undefined>, productId: string, fallbackPrices: Record<string, string>, priceFor: (p: Record<string, string | null | undefined>, id: string) => string): string {
   const live = prices[productId];
