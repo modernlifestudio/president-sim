@@ -26,11 +26,29 @@ export type AnalyticsEventName =
   | 'review_prompt_shown'
   | 'notification_prompt_shown'
   | 'notification_permission_result'
-  | 'deep_link_open';
+  | 'deep_link_open'
+  // Onboarding funnel (v1.0.2), each recorded once per install.
+  | 'setup_started'
+  | 'oath_taken'
+  | 'first_decision'
+  | 'month_1_completed'
+  | 'month_3_completed'
+  | 'paywall_seen'
+  | 'guide_started'
+  | 'guide_completed'
+  | 'guide_skipped';
 
 export const ANALYTICS_EVENTS: AnalyticsEventName[] = [
   'first_open', 'onboarding_complete', 'paywall_view', 'purchase', 'share_tap', 'review_prompt_shown',
   'notification_prompt_shown', 'notification_permission_result', 'deep_link_open',
+  'setup_started', 'oath_taken', 'first_decision', 'month_1_completed', 'month_3_completed', 'paywall_seen',
+  'guide_started', 'guide_completed', 'guide_skipped',
+];
+
+/** Funnel steps are counted once per install so the local funnel stays clean. */
+export const ONCE_EVENTS: readonly AnalyticsEventName[] = [
+  'setup_started', 'oath_taken', 'first_decision', 'month_1_completed', 'month_3_completed', 'paywall_seen',
+  'guide_started', 'guide_completed', 'guide_skipped',
 ];
 
 export const ANALYTICS_CAP = 500;
@@ -140,6 +158,7 @@ function record(g: GrowthState, name: AnalyticsEventName, now: number, props?: A
 }
 
 export function track(g: GrowthState, name: AnalyticsEventName, now: number, props?: AnalyticsProps): GrowthState {
+  if (ONCE_EVENTS.includes(name) && g.events.some((e) => e.name === name)) return g;
   const n = { ...g, events: [...g.events] };
   record(n, name, now, props);
   return n;

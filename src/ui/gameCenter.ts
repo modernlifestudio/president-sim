@@ -95,6 +95,36 @@ export async function authenticateGameCenter(): Promise<boolean> {
   }
 }
 
+/** True only if the player is already signed in. Never presents the sign-in sheet. */
+export function isGameCenterSignedIn(): boolean {
+  const n = getNative();
+  if (!n) return false;
+  try {
+    return n.isAuthenticated();
+  } catch {
+    return false;
+  }
+}
+
+let achievementAuthTried = false;
+
+/**
+ * Deferred sign-in: called on the first achievement unlock. Tries at most once per app run
+ * (the caller also persists the attempt), and never throws, so a decline or offline state is silent.
+ */
+export async function authenticateGameCenterForAchievement(): Promise<boolean> {
+  const n = getNative();
+  if (!n) return false;
+  try {
+    if (n.isAuthenticated()) return true;
+    if (achievementAuthTried) return false;
+    achievementAuthTried = true;
+    return await n.authenticate();
+  } catch {
+    return false;
+  }
+}
+
 export function setGameCenterAccessPoint(visible: boolean): void {
   const n = getNative();
   if (!n) return;
