@@ -149,9 +149,9 @@ export default function App() {
     let active = true;
     const refresh = () => { void loadStorefront().then((code) => { if (active) setStorefront(code); }).catch(() => { if (active) setStorefront(null); }); };
     refresh();
-    const sub = AppState.addEventListener('change', (st) => { if (st === 'active') refresh(); });
-    return () => { active = false; sub.remove(); };
-  }, []); const cloud = useMemo(() => getCloud(), []);
+    return () => { active = false; };
+  }, []);
+  const cloud = useMemo(() => getCloud(), []);
   useEffect(() => { E.loadPromptState(asyncStorageAdapter).then((s) => { session.current.loaded = true; promptRef.current = s; setPromptState(s); });
     E.loadSettings(asyncStorageAdapter).then(setSettings); void loadLocalePreference(asyncStorageAdapter); store.prices?.(E.ALL_PRODUCT_IDS).then(setPrices).catch(() => {}); if (isGameCenterSignedIn()) setGameCenterAccessPoint(true); }, [store]);
   useEffect(() => { setGameCenterAccessPoint(screen === 'title' && !overlay && !sheet); }, [screen, overlay, sheet]);
