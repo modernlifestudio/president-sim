@@ -1,0 +1,8 @@
+{
+  "_comment": "Single place for Debate Night event unlock windows. Times are UTC (ending in Z). Placeholder dates until the real dates are announced: each window starts at 00:00 Eastern Time on the speech or debate day and ends at 23:59 Eastern Time the next day (endUtc is exclusive, 00:00 ET two days after eventDay). eventDay is the Eastern Time date used by event links such as event/debate-2028-03-06. To change a window, edit only startUtc and endUtc (and eventDay if the date moves).",
+  "events": [
+    { "id": "state-of-the-union-2027", "eventDay": "2027-02-02", "startUtc": "2027-02-02T05:00:00Z", "endUtc": "2027-02-04T05:00:00Z" },
+    { "id": "primary-debate-2028", "eventDay": "2028-03-06", "startUtc": "2028-03-06T05:00:00Z", "endUtc": "2028-03-08T05:00:00Z" },
+    { "id": "presidential-debate-2028", "eventDay": "2028-10-09", "startUtc": "2028-10-09T04:00:00Z", "endUtc": "2028-10-11T04:00:00Z" }
+  ]
+}

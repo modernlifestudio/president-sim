@@ -1,4 +1,5 @@
 import data from '../content/debateNight.json';
+import schedule from '../content/debateEventSchedule.json';
 import type { StorageAdapter } from './save';
 
 export const DEBATE_NIGHT_LEADERBOARD_ID = 'presidentsim_debate_night_daily';
@@ -10,6 +11,8 @@ export interface DebateEvent {
   id: string;
   kind: string;
   provisional?: boolean;
+  /** Eastern Time date of the speech or debate (yyyy-mm-dd), used by event/debate-<date> links. */
+  eventDay: string;
   startUtc: string;
   endUtc: string;
   leaderboardId: string;
@@ -52,7 +55,26 @@ export function validateDebateEvents(events: DebateEvent[]): DebateEvent[] {
   return events;
 }
 
-export const DEBATE_EVENTS: DebateEvent[] = validateDebateEvents(data.events);
+export interface DebateEventWindow { id: string; eventDay: string; startUtc: string; endUtc: string }
+
+/** Applies the UTC unlock windows from the single schedule config to the event content. */
+export function applyEventSchedule<T extends { id: string }>(events: T[], windows: DebateEventWindow[]): (T & DebateEventWindow)[] {
+  const byId = new Map<string, DebateEventWindow>();
+  for (const w of windows) {
+    if (byId.has(w.id)) throw new Error('Duplicate event window');
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(w.eventDay) || !Number.isFinite(Date.parse(w.eventDay + 'T00:00:00Z'))) throw new Error('Invalid event day');
+    utc(w.startUtc); utc(w.endUtc);
+    byId.set(w.id, w);
+  }
+  return events.map((e) => {
+    const w = byId.get(e.id);
+    if (!w) throw new Error('Missing event window for ' + e.id);
+    return { ...e, eventDay: w.eventDay, startUtc: w.startUtc, endUtc: w.endUtc };
+  });
+}
+
+export const DEBATE_EVENT_SCHEDULE: DebateEventWindow[] = schedule.events;
+export const DEBATE_EVENTS: DebateEvent[] = validateDebateEvents(applyEventSchedule(data.events, DEBATE_EVENT_SCHEDULE));
 export const debateDay = (now: number): string => new Date(now).toISOString().slice(0, 10);
 export function debateStatus(e: DebateEvent, now: number): DebateStatus {
   if (now < Date.parse(e.startUtc)) return 'upcoming';
@@ -70,21 +92,60 @@ export function countdown(e: DebateEvent, now: number): { d: number; h: number; 
   return { d: Math.floor(total / 1440), h: Math.floor((total % 1440) / 60), m: total % 60 };
 }
 
-export function debateLink(id: string): string { return 'presidentsim://event/' + encodeURIComponent(id); }
+export const EVENT_LINK_SCHEME = 'com.modernlifestudio.presidentsim';
+export const DEBATE_HUB_ID = 'debate-night-hub';
+
+/** In-app event link: event/state-of-the-union, or event/debate-<eventDay> for debates. */
+export function debateLink(id: string, events: DebateEvent[] = DEBATE_EVENTS): string {
+  const e = events.find((x) => x.id === id);
+  const target = !e ? 'debate-night' : e.kind === 'state-of-the-union' ? 'state-of-the-union' : 'debate-' + e.eventDay;
+  return EVENT_LINK_SCHEME + '://event/' + target;
+}
+
+export interface DebateLinkTarget { id: string }
+
 /** Returns null for unrelated links and an empty id for malformed event links. */
-export function parseDebateLink(url: string | null | undefined): { id: string } | null {
+export function parseDebateLink(url: string | null | undefined): DebateLinkTarget | null {
   if (!url) return null;
-  const m = /^(presidentsim|com\.modernlifestudio\.presidentsim):\/\/(?:\/)?event(?:[/?#](.*))?$/i.exec(url.trim());
-  if (!m) return null;
-  let rest = url.trim().replace(/^(presidentsim|com\.modernlifestudio\.presidentsim):\/\//i, '');
+  const trimmed = url.trim();
+  if (!/^(presidentsim|com\.modernlifestudio\.presidentsim):\/\/(?:\/)?event(?:[/?#].*)?$/i.test(trimmed)) return null;
+  let rest = trimmed.replace(/^(presidentsim|com\.modernlifestudio\.presidentsim):\/\//i, '');
   rest = rest.replace(/^\/+/, '').split(/[?#]/)[0];
   const parts = rest.split('/');
   if (parts.length === 3 && parts[2] === '') parts.pop();
   if (parts.length !== 2 || parts[0].toLowerCase() !== 'event') return { id: '' };
   try {
-    const id = decodeURIComponent(parts[1]);
+    const id = decodeURIComponent(parts[1]).toLowerCase();
     return { id: /^[a-z0-9-]{1,80}$/.test(id) ? id : '' };
   } catch { return { id: '' }; }
+}
+
+/**
+ * Maps a parsed event link to an event id, or to the Debate Night hub when nothing matches.
+ * event/state-of-the-union opens the current State of the Union set (live, otherwise the next
+ * upcoming one, otherwise the most recent). event/debate-yyyy-mm-dd opens the debate on that
+ * Eastern Time date. Older links that carry a content id still open that event.
+ */
+export function resolveDebateLink(target: DebateLinkTarget | string, now: number, events: DebateEvent[] = DEBATE_EVENTS): string {
+  const id = (typeof target === 'string' ? target : target.id).toLowerCase();
+  if (!id) return DEBATE_HUB_ID;
+  const byStart = (a: DebateEvent, b: DebateEvent) => Date.parse(a.startUtc) - Date.parse(b.startUtc);
+  if (id === 'state-of-the-union' || id.startsWith('state-of-the-union-')) {
+    const exact = events.find((e) => e.id === id);
+    if (exact) return exact.id;
+    if (id !== 'state-of-the-union') return DEBATE_HUB_ID;
+    const sotu = events.filter((e) => e.kind === 'state-of-the-union').sort(byStart);
+    if (!sotu.length) return DEBATE_HUB_ID;
+    return (sotu.find((e) => debateStatus(e, now) === 'live')
+      ?? sotu.find((e) => debateStatus(e, now) === 'upcoming')
+      ?? sotu[sotu.length - 1]).id;
+  }
+  const dated = /^debate-(\d{4}-\d{2}-\d{2})$/.exec(id);
+  if (dated) {
+    const matches = events.filter((e) => e.kind !== 'state-of-the-union' && e.eventDay === dated[1]).sort(byStart);
+    return (matches.find((e) => debateStatus(e, now) === 'live') ?? matches[0])?.id ?? DEBATE_HUB_ID;
+  }
+  return events.some((e) => e.id === id) ? id : DEBATE_HUB_ID;
 }
 
 export interface DebateRun { eventId: string; day: string; choices: number[]; reported: boolean }
