@@ -35,10 +35,10 @@ export const SCENARIOS: Record<GameSettings['scenario'], { title: string; blurb:
 };
 export const MODES: Record<GameSettings['mode'], string> = { career: 'Career Mode', presidential: 'Presidential Mode', campaign: 'Election Campaign Mode', crisis: 'Crisis Mode', historical: 'Historical Scenario Mode', sandbox: 'Sandbox Mode', customParty: 'Custom Party Mode', hardcore: 'Hardcore Realism Mode' };
 export const HISTORICAL: Record<string, { title: string; apply: (g: GameState) => void }> = {
-  depression: { title: 'Great Depression-style collapse (fictionalised)', apply: (g) => { g.economy.unemployment = 14; g.economy.gdpGrowth = -4; g.economy.stockIndex = 2500; g.economy.consumerConf = 60; g.economy.cycle = -2.5; } },
-  stagflation: { title: '1970s-style stagflation (fictionalised)', apply: (g) => { g.economy.inflation = 9; g.economy.expectedInflation = 7; g.economy.energyPrice = 140; g.economy.unemployment = 7; } },
-  crash2008: { title: '2008-style financial crash (fictionalised)', apply: (g) => { g.economy.gdpGrowth = -3; g.economy.unemployment = 8; g.economy.stockIndex = 3500; g.economy.cycle = -2; g.scheduled.push({ eventId: 'cr-bank-1', turn: 0 }); } },
-  standoff: { title: '1962-style superpower standoff (fictionalised)', apply: (g) => { g.stability = 35; const r = g.foreign.find((f) => f.id === 'russia'); if (r) r.relation = -85; } },
+  depression: { title: 'Great Depression-style collapse (fictionalized)', apply: (g) => { g.economy.unemployment = 14; g.economy.gdpGrowth = -4; g.economy.stockIndex = 2500; g.economy.consumerConf = 60; g.economy.cycle = -2.5; } },
+  stagflation: { title: '1970s-style stagflation (fictionalized)', apply: (g) => { g.economy.inflation = 9; g.economy.expectedInflation = 7; g.economy.energyPrice = 140; g.economy.unemployment = 7; } },
+  crash2008: { title: '2008-style financial crash (fictionalized)', apply: (g) => { g.economy.gdpGrowth = -3; g.economy.unemployment = 8; g.economy.stockIndex = 3500; g.economy.cycle = -2; g.scheduled.push({ eventId: 'cr-bank-1', turn: 0 }); } },
+  standoff: { title: '1962-style superpower standoff (fictionalized)', apply: (g) => { g.stability = 35; const r = g.foreign.find((f) => f.id === 'russia'); if (r) r.relation = -85; } },
 };
 export function blankIdeology(v: number): Ideology { const r = {} as Ideology; for (const i of ISSUES) r[i] = v; return r; }
 export function partyOf(g: GameState) { return g.settings.party === 'C' && g.settings.customParty ? g.settings.customParty : PARTIES[g.settings.party as Exclude<PartyId, 'C'>]; }

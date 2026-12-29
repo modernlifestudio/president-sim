@@ -567,7 +567,7 @@ const SPECS: CompactScenario[] = [
     intlImpact: 'Extreme',
     domImpact: 'Extreme',
     actors: ['eu', 'uk', 'china', 'india', 'canada'],
-    premise: 'Public health laboratories on two continents have flagged an unexplained, fast-acting biological pathogen with unusual genomic markers that does not match any catalogued natural virus or bacteria.',
+    premise: 'Public health laboratories on two continents have flagged an unexplained, fast-acting biological pathogen with unusual genomic markers that does not match any cataloged natural virus or bacteria.',
     why: 'Whether the agent emerged from a remote ecological reservoir or a laboratory biosafety failure remains under urgent investigation.',
     stakes: 'Decisive early containment, transparent global scientific sharing, and calm public communication can stop a terrifying unknown from becoming a global catastrophe.',
     intelKnown: 'CDC, NIH, and Fort Detrick confirm the pathogen responds to strict clinical isolation, and rapid genomic sequencing is already underway with allied labs.',

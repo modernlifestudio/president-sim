@@ -502,7 +502,7 @@ const SPECS: CompactScenario[] = [
       {
         label: 'Convene an urgent NATO-Russia deconfliction meeting alongside EU cable repair funds',
         benefits: 'Lowers miscalculation risks while addressing tangible infrastructure damage.',
-        risks: 'Baltic leaders warn dialogue without troops invites further grey-zone coercion.',
+        risks: 'Baltic leaders warn dialogue without troops invites further gray-zone coercion.',
         stance: 'diplomatic',
         escalationDelta: -1,
         extraEffects: [metaEff({ intlReputation: 4, allianceCohesion: 2 })],

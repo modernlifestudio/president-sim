@@ -158,7 +158,7 @@ const SPECS: CompactScenario[] = [
     premise: 'Following a sweeping legislative vote in Taipei, Taiwan’s leadership has announced a formal constitutional declaration of sovereign independence, ending decades of strategic ambiguity.',
     why: 'Domestic political realignment in Taipei and frustration over international exclusion pushed lawmakers past Beijing’s stated red line.',
     stakes: 'Beijing has placed its Eastern Theater Command on highest alert, and every word from the White House podium could either deter invasion or trigger it.',
-    intelKnown: 'Chinese rocket forces and air wings have cancelled leave and begun dispersing aircraft to hardened coastal shelters.',
+    intelKnown: 'Chinese rocket forces and air wings have canceled leave and begun dispersing aircraft to hardened coastal shelters.',
     intelUncertain: 'CIA analysts are split on whether Beijing will strike within days or test whether Washington endorses Taipei’s move first.',
     intelRec: 'State recommends urging immediate restraint on both sides while quietly warning Beijing against military force.',
     baseConf: 68,
