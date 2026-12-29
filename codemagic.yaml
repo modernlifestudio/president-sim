@@ -1,4 +1,4 @@
-# Codemagic free-plan build for President Sim 1.5.0 (19) (Expo SDK 52 / React Native 0.76).
+# Codemagic free-plan build for President Sim 1.6.0 (20) (Expo SDK 52 / React Native 0.76).
 # Manual builds only. Uploads to App Store Connect for internal TestFlight; never submits to App Review.
 # Signing follows Catholic Prayer Life: the Apple Distribution certificate G928MYN9NG comes from
 # Codemagic Code signing identities (hkc_dist_certificate); the App Store profile
@@ -6,7 +6,7 @@
 # ci/codemagic_signing.py checks it, or downloads it from App Store Connect with "HKC ASC Key" if absent.
 workflows:
   ios-appstore:
-    name: President Sim iOS 1.5.0 (19) - Internal TestFlight
+    name: President Sim iOS 1.6.0 (20) - Internal TestFlight
     instance_type: mac_mini_m2
     max_build_duration: 40
     integrations:
@@ -36,7 +36,7 @@ workflows:
           xcodebuild -version
           node --version
           npm ci --no-audit --no-fund
-          node -e 'const a=require("./app.json").expo; if (a.version !== "1.5.0" || a.ios.buildNumber !== "19" || a.ios.bundleIdentifier !== "com.modernlifestudio.presidentsim") { console.error("Unexpected version, build number or bundle ID in app.json"); process.exit(1); } console.log(a.name, a.version, "(" + a.ios.buildNumber + ")", a.ios.bundleIdentifier)'
+          node -e 'const a=require("./app.json").expo; if (a.version !== "1.6.0" || a.ios.buildNumber !== "20" || a.ios.bundleIdentifier !== "com.modernlifestudio.presidentsim") { console.error("Unexpected version, build number or bundle ID in app.json"); process.exit(1); } console.log(a.name, a.version, "(" + a.ios.buildNumber + ")", a.ios.bundleIdentifier)'
       - name: Expo prebuild (iOS)
         script: |
           #!/bin/bash

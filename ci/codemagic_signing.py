@@ -35,8 +35,8 @@ CERT_SHA256 = "6c2926bdf7d1597f3fa93a0dc9d0805b46596c491bceab11511be3596bb11659"
 # ---- per-app settings ----
 APP_NAME = "President Sim"
 BUNDLE = "com.modernlifestudio.presidentsim"
-VERSION = "1.5.0"
-BUILD = "19"
+VERSION = "1.6.0"
+BUILD = "20"
 PROFILE_NAME = "GHA President Sim AppStore GameCenter"
 PROFILE_UUID = "85433254-79dc-4ff0-8e4e-d3afc2fa91ce"
 REQUIRED_ENTITLEMENTS = ["com.apple.developer.game-center","com.apple.developer.ubiquity-kvstore-identifier"]
