@@ -44,9 +44,35 @@ export function DebateNightBanner({ onOpen }: { onOpen: (id: string) => void }) 
 const sharedChain = { current: Promise.resolve() as Promise<void> };
 
 export function DebateNightScreen({ id, onClose, onShare }: { id: string; onClose: () => void; onShare: () => void }) {
+  const [chosen, setChosen] = useState<string | null>(null);
+  const current = chosen ?? id;
+  if (!D.DEBATE_EVENTS.some((x) => x.id === current)) {
+    return <DebateNightHub onChoose={setChosen} onClose={onClose} />;
+  }
+  return <DebateNightEvent key={current} id={current} onClose={onClose} onShare={onShare} />;
+}
+
+/** Lists every Debate Night event; shown when an event link does not match an event. */
+function DebateNightHub({ onChoose, onClose }: { onChoose: (id: string) => void; onClose: () => void }) {
   useLocale();
   const now = useNow();
-  const e = D.DEBATE_EVENTS.find((x) => x.id === id);
+  const events = [...D.DEBATE_EVENTS].sort((a, b) => Date.parse(a.startUtc) - Date.parse(b.startUtc));
+  return (<ScrollView contentContainerStyle={{ padding: 20, paddingBottom: 50 }} testID="debate-night-hub">
+    <Btn small kind="quiet" label={nt('close')} onPress={onClose} testID="debate-night-close" />
+    <Caps c={K.brass} mt={18}>{nt('label')} · {nt('free')}</Caps>
+    {events.map((e) => (<Card key={e.id} mt={14}>
+      <T s={21} serif b>{nt(e.titleKey)}</T>
+      <T s={13} c={K.sub} mt={4}>{timeText(e, now)}</T>
+      <Btn small kind="ghost" testID={'debate-night-hub-' + e.id} label={nt('open')} onPress={() => onChoose(e.id)} />
+    </Card>))}
+    <T s={12} c={K.sub} mt={12}>{nt('fictional')}</T>
+  </ScrollView>);
+}
+
+function DebateNightEvent({ id, onClose, onShare }: { id: string; onClose: () => void; onShare: () => void }) {
+  useLocale();
+  const now = useNow();
+  const e = D.DEBATE_EVENTS.find((x) => x.id === id)!;
   const [save, setSave] = useState<D.DebateSave | null>(null);
   const ref = useRef<D.DebateSave | null>(null);
   const chain = sharedChain;

@@ -31,7 +31,7 @@ import { EndingsScreen, useEndingsCollection } from './src/ui/screens/endings';
 import { vt } from './src/i18n/voters';
 import { syncEndingAchievements } from './src/ui/gameCenter';
 import { ENDINGS as ENDING_DEFS } from './src/engine/endings';
-import { parseDebateLink } from './src/engine/debateNight';
+import { parseDebateLink, resolveDebateLink } from './src/engine/debateNight';
 import { isChallengeLink } from './src/engine/headToHead';
 import { enableDailyCrisisReminder, disableDailyCrisisReminder, rescheduleDailyCrisisReminder } from './src/ui/native';
 import { syncDailyCrisisGameCenter } from './src/ui/gameCenter';
@@ -257,7 +257,8 @@ export default function App() {
       setOverlay(null); setSheet(null); setPeek(null); setUpgrade(null);
       multiplayerRef.current = false; setMultiplayer(null);
       limitedEventRef.current = true;
-      setLimitedEvent({ id: limited.id, key: Date.now() });
+      // event/state-of-the-union and event/debate-<date>; unmatched links open the Debate Night hub.
+      setLimitedEvent({ id: resolveDebateLink(limited, Date.now()), key: Date.now() });
       setGameCenterAccessPoint(false);
       return;
     }
