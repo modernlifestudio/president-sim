@@ -239,7 +239,7 @@ def game_center_plan(existing=()):
         for vendor in wanted:
             row = by_id.get(vendor)
             if not row:
-                blockers.append(f"Game Center {vendor} has not been created by IOS Optimisation")
+                blockers.append(f"Game Center {vendor} has not been created")
                 continue
             if row["attributes"].get("archived"):
                 blockers.append(f"Game Center {vendor} is archived")

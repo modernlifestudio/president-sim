@@ -349,26 +349,33 @@ def latest(versions):
 
 def snapshot(detail):
     """Full read of every Game Center item, version, localization and image."""
-    out = {}
+    jobs = []
     for kind in ("gameCenterLeaderboards", "gameCenterAchievements"):
-        t = types(kind)
         for row in listing(f"/gameCenterDetails/{detail}/{kind}?limit=200"):
-            vendor = row["attributes"]["vendorIdentifier"]
-            entry = {"id": row["id"], "attributes": row["attributes"], "versions": {}}
-            for v in listing(f"/v2/{kind}/{row['id']}/versions?limit=200"):
-                locs = {}
-                for l in listing(f"/v2/{t['versions']}/{v['id']}/localizations?limit=200"):
-                    img = one(f"/v2/{t['locs']}/{l['id']}/image")
-                    ia = (img or {}).get("attributes") or {}
-                    locs[l["attributes"]["locale"]] = {
-                        "id": l["id"], "attributes": l["attributes"],
-                        "image": None if not img else {"id": img["id"], "state": asset_state(img),
-                                                       "checksum": ia.get("sourceFileChecksum"),
-                                                       "size": [(ia.get("imageAsset") or {}).get("width"), (ia.get("imageAsset") or {}).get("height")]},
-                    }
-                entry["versions"][v["id"]] = {"attributes": v["attributes"], "locs": locs}
-            out[vendor] = entry
-    return out
+            jobs.append((kind, row))
+
+    def read_item(job):
+        kind, row = job
+        t = types(kind)
+        vendor = row["attributes"]["vendorIdentifier"]
+        entry = {"id": row["id"], "attributes": row["attributes"], "versions": {}}
+        for v in listing(f"/v2/{kind}/{row['id']}/versions?limit=200"):
+            locs = {}
+            for l in listing(f"/v2/{t['versions']}/{v['id']}/localizations?limit=200"):
+                img = one(f"/v2/{t['locs']}/{l['id']}/image")
+                ia = (img or {}).get("attributes") or {}
+                locs[l["attributes"]["locale"]] = {
+                    "id": l["id"], "attributes": l["attributes"],
+                    "image": None if not img else {"id": img["id"], "state": asset_state(img),
+                                                   "checksum": ia.get("sourceFileChecksum"),
+                                                   "size": [(ia.get("imageAsset") or {}).get("width"), (ia.get("imageAsset") or {}).get("height")]},
+                }
+            entry["versions"][v["id"]] = {"attributes": v["attributes"], "locs": locs}
+        return vendor, entry
+
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        return dict(pool.map(read_item, jobs))
 
 
 def main():
