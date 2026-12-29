@@ -626,7 +626,7 @@
   "meta.path_p1_p2": "Path: {{p1}}{{p2}}",
   "meta.play_this_scenario": "Play this scenario",
   "meta.president_sim_is_a_work_of": "President Sim is a work of fiction for entertainment. Characters, politicians and events are fictional or simplified. It is not political, legal or financial advice, and is not affiliated with any government, party or official.",
-  "meta.president_sim_is_made_by_modern": "President Sim is made by Modern Life Studio. We do not collect, sell or share personal data. There are no accounts, no ads and no third-party analytics or tracking.",
+  "meta.president_sim_is_made_by_modern": "President Sim is made by Modern Life Studio. We do not sell personal data. We collect an email address only if you choose to sign up for optional email updates. There are no accounts, no ads and no third-party analytics or tracking.",
   "meta.press_media": "Press & Media",
   "meta.preview": "PREVIEW",
   "meta.public_approval": "Public approval",
@@ -788,5 +788,6 @@
   "email.subscribed": "Subscribed",
   "email.subscribed_message": "You're signed up for President Sim email updates.",
   "email.unsubscribe": "You can unsubscribe using the link in any email.",
-  "email.reload": "Reload email settings"
+  "email.reload": "Reload email settings",
+  "privacy.email_updates": "Optional email updates: If you sign up, Substack processes your email address to send you President Sim news and updates. Your address is not stored on your device; the app only remembers whether you subscribed or dismissed the offer. You can unsubscribe at any time using the link in any email. Email updates are not used for tracking."
 }

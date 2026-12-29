@@ -626,7 +626,7 @@
   "meta.path_p1_p2": "ルート：{{p1}}{{p2}}",
   "meta.play_this_scenario": "このシナリオをプレイ",
   "meta.president_sim_is_a_work_of": "President Simは娯楽のためのフィクションです。登場する人物、政治家、出来事は架空であるか簡略化されています。政治・法律・金融上の助言ではなく、いかなる政府、政党、公職者とも関係ありません。",
-  "meta.president_sim_is_made_by_modern": "President SimはModern Life Studioが制作しています。個人データを収集、販売、共有することはありません。アカウント、広告、第三者による分析やトラッキングはありません。",
+  "meta.president_sim_is_made_by_modern": "President SimはModern Life Studioが制作しています。個人データを販売することはありません。任意のメール配信に登録した場合にのみ、メールアドレスを収集します。アカウント、広告、第三者による分析やトラッキングはありません。",
   "meta.press_media": "報道・メディア",
   "meta.preview": "プレビュー",
   "meta.public_approval": "国民の支持率",
@@ -788,5 +788,6 @@
   "email.subscribed": "登録済み",
   "email.subscribed_message": "President Simのメール配信に登録されています。",
   "email.unsubscribe": "各メール内のリンクから配信を停止できます。",
-  "email.reload": "メール設定を再読み込み"
+  "email.reload": "メール設定を再読み込み",
+  "privacy.email_updates": "任意のメール配信：登録すると、Substackがメールアドレスを処理し、President Simのニュースや更新情報を送信します。メールアドレスは端末に保存されず、アプリは登録済みかどうか、または案内を閉じたかどうかのみを記憶します。各メール内のリンクからいつでも配信を停止できます。メール配信はトラッキングには使用されません。"
 }

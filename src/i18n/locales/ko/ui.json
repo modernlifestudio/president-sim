@@ -626,7 +626,7 @@
   "meta.path_p1_p2": "경로: {{p1}}{{p2}}",
   "meta.play_this_scenario": "이 시나리오 플레이",
   "meta.president_sim_is_a_work_of": "President Sim은 오락을 위한 허구입니다. 인물, 정치인, 사건은 가상이거나 단순화되었습니다. 정치적, 법적, 재정적 조언이 아니며, 어떤 정부, 정당, 공직자와도 관련이 없습니다.",
-  "meta.president_sim_is_made_by_modern": "President Sim은 Modern Life Studio가 제작합니다. 개인 데이터를 수집, 판매, 공유하지 않습니다. 계정, 광고, 제3자 분석이나 추적이 없습니다.",
+  "meta.president_sim_is_made_by_modern": "President Sim은 Modern Life Studio가 제작합니다. 개인 데이터를 판매하지 않습니다. 선택 사항인 이메일 업데이트를 신청한 경우에만 이메일 주소를 수집합니다. 계정, 광고, 제3자 분석이나 추적이 없습니다.",
   "meta.press_media": "언론 및 미디어",
   "meta.preview": "미리보기",
   "meta.public_approval": "국민 지지율",
@@ -788,5 +788,6 @@
   "email.subscribed": "구독 중",
   "email.subscribed_message": "President Sim 이메일 업데이트를 구독 중입니다.",
   "email.unsubscribe": "모든 이메일에 있는 링크를 통해 구독을 취소할 수 있습니다.",
-  "email.reload": "이메일 설정 다시 불러오기"
+  "email.reload": "이메일 설정 다시 불러오기",
+  "privacy.email_updates": "선택 사항인 이메일 업데이트: 신청하면 Substack이 이메일 주소를 처리하여 President Sim 소식과 업데이트를 보냅니다. 이메일 주소는 기기에 저장되지 않으며, 앱은 구독 여부 또는 안내를 닫았는지 여부만 기억합니다. 모든 이메일에 있는 링크를 통해 언제든지 구독을 취소할 수 있습니다. 이메일 업데이트는 추적에 사용되지 않습니다."
 }

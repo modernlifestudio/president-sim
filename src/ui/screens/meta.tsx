@@ -118,7 +118,7 @@ export function SettingsPanel(p: SettingsProps) {
   </>;
 }
 export const LEGAL: Record<'privacy' | 'terms', { title: string; body: (string | (() => string))[] }>  = {
-  privacy: { title: 'app.privacy_policy', body: ['meta.president_sim_is_made_by_modern', 'meta.your_saves_settings_and_achievements_are', 'meta.purchases_are_processed_by_apple_we', 'meta.optional_daily_reminders_are_local_notifications', () => t('meta.questions_full_policy', { p1: E.SUPPORT.email, p2: E.SUPPORT.privacyUrl })] },
+  privacy: { title: 'app.privacy_policy', body: ['meta.president_sim_is_made_by_modern', 'meta.your_saves_settings_and_achievements_are', 'meta.purchases_are_processed_by_apple_we', 'meta.optional_daily_reminders_are_local_notifications', 'privacy.email_updates', () => t('meta.questions_full_policy', { p1: E.SUPPORT.email, p2: E.SUPPORT.privacyUrl })] },
   terms: { title: 'app.terms_of_use', body: ['meta.president_sim_is_a_work_of', 'meta.purchases_full_game_and_scenario_packs', 'meta.do_not_reverse_engineer_or_redistribute', () => t('meta.contact_full_terms', { p1: E.SUPPORT.email, p2: E.SUPPORT.termsUrl })] },
 };
 export function LegalSheet({ doc, onClose, open }: { doc: 'privacy' | 'terms'; onClose: () => void; open: (u: string) => void }) { const L = LEGAL[doc]; return <Sheet testID="legal-sheet" kicker={t('meta.legal')} title={t(L.title as UiKey)} onClose={onClose}>{L.body.map((b, i) => <T key={i} s={14} mt={i ? 10 : 0}>{typeof b === 'function' ? b() : t(b as UiKey)}</T>)}<Btn small kind="ghost" label={t('meta.open_full_version_online')} onPress={() => open(doc === 'privacy' ? E.SUPPORT.privacyUrl : E.SUPPORT.termsUrl)} /></Sheet>; }

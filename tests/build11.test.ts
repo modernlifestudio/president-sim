@@ -10,5 +10,5 @@ describe('Build 11: requirement checks match what the player sees', () => {
 });
 describe('Build 11: diplomacy shows what America gains', () => {
   it('every diplomatic action lists benefits and costs in numbers', () => { const g = inaug('D'); for (const d of Object.keys(E.DIPLOMACY) as E.DiplomacyId[]) for (const id of ['china', 'uk', 'india']) { if (!g.foreign.some((f) => f.id === id)) continue; const fx = E.diplomacyEffects(g, d, id); expect(fx.pros.length).toBeGreaterThan(0); expect(fx.cons.length).toBeGreaterThan(0); expect(fx.pros.join(' ')).toMatch(/[0-9]/); } });
-  it('ships as build 11', () => { expect(JSON.parse(fs.readFileSync('app.json', 'utf8')).expo.ios.buildNumber).toBe('13'); });
+  it('ships as build 14', () => { expect(JSON.parse(fs.readFileSync('app.json', 'utf8')).expo.ios.buildNumber).toBe('14'); });
 });

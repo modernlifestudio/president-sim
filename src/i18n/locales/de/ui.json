@@ -626,7 +626,7 @@
   "meta.path_p1_p2": "Weg: {{p1}}{{p2}}",
   "meta.play_this_scenario": "Dieses Szenario spielen",
   "meta.president_sim_is_a_work_of": "President Sim ist ein fiktives Werk zur Unterhaltung. Figuren, Politiker und Ereignisse sind fiktiv oder vereinfacht. Es ist keine politische, rechtliche oder finanzielle Beratung und steht in keiner Verbindung zu einer Regierung, Partei oder einem Amtsträger.",
-  "meta.president_sim_is_made_by_modern": "President Sim wird von Modern Life Studio entwickelt. Wir erheben, verkaufen oder teilen keine personenbezogenen Daten. Es gibt keine Konten, keine Werbung und keine Analysen oder Nachverfolgung durch Dritte.",
+  "meta.president_sim_is_made_by_modern": "President Sim wird von Modern Life Studio entwickelt. Wir verkaufen keine personenbezogenen Daten. Wir erheben nur dann eine E-Mail-Adresse, wenn Sie sich für die optionalen E-Mail-Updates anmelden. Es gibt keine Konten, keine Werbung und keine Analysen oder Nachverfolgung durch Dritte.",
   "meta.press_media": "Presse & Medien",
   "meta.preview": "VORSCHAU",
   "meta.public_approval": "Öffentliche Zustimmung",
@@ -788,5 +788,6 @@
   "email.subscribed": "Abonniert",
   "email.subscribed_message": "Sie haben die E-Mail-Updates von President Sim abonniert.",
   "email.unsubscribe": "Sie können sich über den Link in jeder E-Mail abmelden.",
-  "email.reload": "E-Mail-Einstellungen neu laden"
+  "email.reload": "E-Mail-Einstellungen neu laden",
+  "privacy.email_updates": "Optionale E-Mail-Updates: Wenn Sie sich anmelden, verarbeitet Substack Ihre E-Mail-Adresse, um Ihnen Neuigkeiten und Updates zu President Sim zu senden. Ihre Adresse wird nicht auf Ihrem Gerät gespeichert; die App merkt sich nur, ob Sie abonniert oder das Angebot ausgeblendet haben. Sie können sich jederzeit über den Link in jeder E-Mail abmelden. E-Mail-Updates werden nicht für Tracking verwendet."
 }

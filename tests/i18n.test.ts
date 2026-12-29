@@ -71,7 +71,7 @@ describe('i18n: locale dictionaries', () => {
 describe('i18n: Phase 3 UI translation coverage', () => {
   const translated: Locale[] = ['de', 'ja', 'ko'];
   const tokens = (s: string) => [...s.matchAll(/\{\{\s*([A-Za-z0-9_]+)\s*\}\}/g)].map((m) => m[0]).sort();
-  it('the English source has 790 keys', () => { expect(Object.keys(dicts.en).length).toBe(790); });
+  it('the English source has 791 keys', () => { expect(Object.keys(dicts.en).length).toBe(791); });
   it.each(translated)('%s/ui.json contains every English key, non-empty, and no extra keys', (loc) => {
     const d = dicts[loc];
     const missing = Object.keys(dicts.en).filter((k) => !(k in d));
