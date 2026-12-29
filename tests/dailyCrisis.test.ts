@@ -1,6 +1,6 @@
 import { describe, expect, it, vi } from 'vitest';
 import * as E from '../src/engine';
-
+import type { DailyMode, DailyCrisisState, StreakOutcome } from '../src/engine';
 
 import type { StorageAdapter } from '../src/engine/save';
 const D = E;
@@ -16,7 +16,7 @@ const memStore = (): StorageAdapter => {
   };
 };
 
-function path(date: string, mode: D.DailyMode = 'standard', best = true): string[] {
+function path(date: string, mode: DailyMode = 'standard', best = true): string[] {
   const choices: string[] = [];
   for (let s = D.dailyStep(date, mode, choices); s; s = D.dailyStep(date, mode, choices)) {
     const options = [...s.options].sort((a, b) => best ? b.quality - a.quality : a.quality - b.quality);
@@ -27,11 +27,11 @@ function path(date: string, mode: D.DailyMode = 'standard', best = true): string
   return choices;
 }
 
-function play(s: D.DailyCrisisState, date: string, mode: D.DailyMode = 'standard'): D.StreakOutcome {
+function play(s: DailyCrisisState, date: string, mode: DailyMode = 'standard'): StreakOutcome {
   return D.recordDailyRun(s, date, mode, path(date, mode), date);
 }
 
-function playDays(dates: string[]): D.DailyCrisisState {
+function playDays(dates: string[]): DailyCrisisState {
   return dates.reduce((s, d) => play(s, d).state, D.emptyDailyState());
 }
 
