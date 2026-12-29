@@ -1,0 +1,222 @@
+#!/usr/bin/env python3
+"""Configure and verify manual App Store signing for the Codemagic build.
+
+Same approach as Catholic Prayer Life ci/codemagic_signing.py:
+- the Apple Distribution certificate G928MYN9NG is installed by Codemagic from
+  Code signing identities (reference hkc_dist_certificate);
+- the App Store provisioning profile is checked (team, bundle, App Store type,
+  expiry, certificate) and installed into both provisioning profile folders;
+- after the build the IPA is checked: signature, bundle, version, build number,
+  distribution signing, certificate G928MYN9NG and required entitlements.
+
+Unlike Prayer Life, the profile is downloaded from App Store Connect with the
+API key that the "HKC ASC Key" integration injects (APP_STORE_CONNECT_*), so no
+profile has to be uploaded to Codemagic. Only read-only API calls are made;
+nothing is created or changed in the Apple developer account.
+"""
+import base64
+import datetime
+import hashlib
+import json
+import os
+import plistlib
+import subprocess
+import sys
+import tempfile
+import time
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+TEAM = "S9T6GF59C6"
+# SHA-256 of the existing Apple Distribution certificate G928MYN9NG.
+CERT_SHA256 = "6c2926bdf7d1597f3fa93a0dc9d0805b46596c491bceab11511be3596bb11659"
+
+# ---- per-app settings ----
+APP_NAME = "President Sim"
+BUNDLE = "com.modernlifestudio.presidentsim"
+VERSION = "1.0.3"
+BUILD = "14"
+PROFILE_NAME = "GHA President Sim AppStore GameCenter"
+PROFILE_UUID = "85433254-79dc-4ff0-8e4e-d3afc2fa91ce"
+REQUIRED_ENTITLEMENTS = ["com.apple.developer.game-center","com.apple.developer.ubiquity-kvstore-identifier"]
+URL_SCHEME = "com.modernlifestudio.presidentsim"
+# -------------------------
+
+PROFILE_DIRS = [
+    Path.home() / "Library/MobileDevice/Provisioning Profiles",
+    Path.home() / "Library/Developer/Xcode/UserData/Provisioning Profiles",
+]
+
+
+def decode(data):
+    start = data.find(b"<?xml")
+    end = data.find(b"</plist>", start)
+    if start < 0 or end < 0:
+        raise SystemExit("Could not decode provisioning profile")
+    return plistlib.loads(data[start:end + 8])
+
+
+def check_profile(data):
+    p = decode(data)
+    assert p.get("UUID", "").lower() == PROFILE_UUID, "unexpected profile UUID"
+    assert p["Name"] == PROFILE_NAME, "unexpected profile name"
+    assert p["TeamIdentifier"] == [TEAM], "unexpected team"
+    e = p["Entitlements"]
+    assert e["application-identifier"] == f"{TEAM}.{BUNDLE}", "unexpected bundle"
+    assert not e.get("get-task-allow", False), "not a distribution profile"
+    assert "ProvisionedDevices" not in p and not p.get("ProvisionsAllDevices", False), "not an App Store profile"
+    assert p["ExpirationDate"] > datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None), "profile expired"
+    certs = [hashlib.sha256(c).hexdigest() for c in p.get("DeveloperCertificates", [])]
+    assert CERT_SHA256 in certs, "profile does not include certificate G928MYN9NG"
+    for key in REQUIRED_ENTITLEMENTS:
+        assert key in e, f"profile lacks entitlement {key}"
+    return p
+
+
+def b64url(b):
+    return base64.urlsafe_b64encode(b).rstrip(b"=").decode()
+
+
+def asc_token():
+    key = os.environ.get("APP_STORE_CONNECT_PRIVATE_KEY", "")
+    kid = os.environ.get("APP_STORE_CONNECT_KEY_IDENTIFIER", "")
+    iss = os.environ.get("APP_STORE_CONNECT_ISSUER_ID", "")
+    if not (key and kid and iss):
+        raise SystemExit("App Store Connect API credentials missing: the workflow needs integrations.app_store_connect")
+    if "\\n" in key and "\n" not in key:
+        key = key.replace("\\n", "\n")
+    now = int(time.time())
+    head = b64url(json.dumps({"alg": "ES256", "kid": kid, "typ": "JWT"}).encode())
+    body = b64url(json.dumps({"iss": iss, "iat": now, "exp": now + 600, "aud": "appstoreconnect-v1"}).encode())
+    signing_input = f"{head}.{body}".encode()
+    with tempfile.NamedTemporaryFile("w", suffix=".p8") as kf:
+        kf.write(key.strip() + "\n")
+        kf.flush()
+        der = subprocess.run(["openssl", "dgst", "-sha256", "-sign", kf.name], input=signing_input,
+                             capture_output=True, check=True).stdout
+    # DER ECDSA signature -> raw R||S (64 bytes) for JWS ES256.
+    assert der[0] == 0x30
+    i = 2 if der[1] < 0x80 else 3
+    assert der[i] == 0x02
+    lr = der[i + 1]
+    r = der[i + 2:i + 2 + lr]
+    j = i + 2 + lr
+    assert der[j] == 0x02
+    ls = der[j + 1]
+    s = der[j + 2:j + 2 + ls]
+    raw = r.lstrip(b"\x00").rjust(32, b"\x00") + s.lstrip(b"\x00").rjust(32, b"\x00")
+    return f"{head}.{body}.{b64url(raw)}"
+
+
+def asc_get(path, token):
+    req = urllib.request.Request("https://api.appstoreconnect.apple.com" + path,
+                                 headers={"Authorization": "Bearer " + token})
+    with urllib.request.urlopen(req, timeout=60) as resp:
+        return json.loads(resp.read())
+
+
+def download_profile():
+    token = asc_token()
+    q = urllib.parse.urlencode({"filter[name]": PROFILE_NAME, "limit": "50"})
+    data = asc_get("/v1/profiles?" + q, token).get("data", [])
+    matches = [p for p in data if p["attributes"].get("uuid", "").lower() == PROFILE_UUID]
+    if len(matches) != 1:
+        raise SystemExit(f"Expected profile {PROFILE_NAME} ({PROFILE_UUID}) not found in App Store Connect")
+    a = matches[0]["attributes"]
+    if a.get("profileState") != "ACTIVE":
+        raise SystemExit(f"Profile {PROFILE_NAME} is {a.get('profileState')}")
+    return base64.b64decode(a["profileContent"])
+
+
+def installed_profile():
+    """Return the expected profile if Codemagic already installed it, else None."""
+    cands = [f for d in PROFILE_DIRS if d.is_dir() for f in d.glob("*.mobileprovision")]
+    cands += [Path(v) for k, v in os.environ.items() if k.startswith("CM_PROVISIONING_PROFILE") and v and Path(v).is_file()]
+    for f in cands:
+        try:
+            if decode(f.read_bytes()).get("UUID", "").lower() == PROFILE_UUID:
+                return f.read_bytes()
+        except Exception:
+            continue
+    return None
+
+
+def check_certificate_installed():
+    pems = subprocess.run(["security", "find-certificate", "-a", "-p", "-c", "Apple Distribution"],
+                          capture_output=True, text=True).stdout
+    found = False
+    for block in pems.split("-----END CERTIFICATE-----"):
+        if "-----BEGIN CERTIFICATE-----" not in block:
+            continue
+        der = base64.b64decode(block.split("-----BEGIN CERTIFICATE-----")[1].replace("\n", "").strip())
+        if hashlib.sha256(der).hexdigest() == CERT_SHA256:
+            found = True
+    ids = subprocess.run(["security", "find-identity", "-v", "-p", "codesigning"], capture_output=True, text=True).stdout
+    names = [line.split('"')[1] for line in ids.splitlines() if '"' in line]
+    print("Code signing identities in keychain:", ", ".join(names) or "none")
+    if not found:
+        raise SystemExit("Distribution certificate G928MYN9NG is not installed; check the ios_signing certificate reference hkc_dist_certificate")
+    print("Distribution certificate G928MYN9NG is installed")
+
+
+def configure():
+    check_certificate_installed()
+    data = installed_profile()
+    source = "Codemagic code signing identities"
+    if data is None:
+        data = download_profile()
+        source = "App Store Connect API"
+    check_profile(data)
+    for d in PROFILE_DIRS:
+        d.mkdir(parents=True, exist_ok=True)
+        (d / (PROFILE_UUID + ".mobileprovision")).write_bytes(data)
+    print(f"Profile {PROFILE_NAME} ({PROFILE_UUID}) installed from {source}")
+    opts = plistlib.loads(Path("ci/ExportOptions.plist").read_bytes())
+    assert opts["provisioningProfiles"] == {BUNDLE: PROFILE_NAME}, "ci/ExportOptions.plist profile mismatch"
+    opts["testFlightInternalTestingOnly"] = True
+    (Path.home() / "export_options.plist").write_bytes(plistlib.dumps(opts))
+    print("Export options written (App Store, manual signing, TestFlight internal testing only)")
+
+
+def verify(check):
+    check = Path(check)
+    apps = list((check / "Payload").glob("*.app"))
+    assert len(apps) == 1, "expected exactly one app in IPA"
+    app = apps[0]
+    subprocess.run(["codesign", "--verify", "--deep", "--strict", str(app)], check=True)
+    info_path = app / "Info.plist"
+    info = plistlib.loads(info_path.read_bytes())
+    assert info.get("CFBundleIdentifier") == BUNDLE, "wrong bundle identifier"
+    assert info.get("CFBundleShortVersionString") == VERSION, "wrong version"
+    assert str(info.get("CFBundleVersion")) == BUILD, "wrong build number"
+    assert info.get("ITSAppUsesNonExemptEncryption") is False, "ITSAppUsesNonExemptEncryption is not false"
+    check_profile((app / "embedded.mobileprovision").read_bytes())
+
+    ent = subprocess.run(["codesign", "-d", "--entitlements", "-", "--xml", str(app)], capture_output=True, check=True).stdout
+    e = plistlib.loads(ent)
+    assert e.get("application-identifier") == f"{TEAM}.{BUNDLE}", "wrong application-identifier"
+    assert e.get("com.apple.developer.team-identifier") == TEAM, "wrong team identifier"
+    assert e.get("get-task-allow", False) is False, "debuggable build"
+    for key in REQUIRED_ENTITLEMENTS:
+        assert key in e, f"signed app lacks entitlement {key}"
+
+    with tempfile.TemporaryDirectory() as tmp:
+        prefix = Path(tmp) / "cert"
+        subprocess.run(["codesign", "-d", "--extract-certificates=" + str(prefix), str(app)], check=True, capture_output=True)
+        leaf = Path(str(prefix) + "0").read_bytes()
+        assert hashlib.sha256(leaf).hexdigest() == CERT_SHA256, "signed with an unexpected certificate"
+
+    schemes = [s for u in info.get("CFBundleURLTypes", []) for s in u.get("CFBundleURLSchemes", [])]
+    assert URL_SCHEME in schemes, f"URL scheme {URL_SCHEME} missing"
+    assert (app / "main.jsbundle").is_file(), "main.jsbundle missing"
+    print(f"Verified {BUNDLE} {VERSION} ({BUILD}), signed with G928MYN9NG, profile {PROFILE_NAME}")
+
+
+if __name__ == "__main__":
+    if sys.argv[1:] == ["configure"]:
+        configure()
+    elif len(sys.argv) == 3 and sys.argv[1] == "verify":
+        verify(sys.argv[2])
+    else:
+        raise SystemExit("Usage: codemagic_signing.py configure | verify EXTRACTED_IPA")
