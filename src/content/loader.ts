@@ -23,6 +23,7 @@ import { EV3H } from './events3h.txt';
 import { EV3I } from './events3i.txt';
 import { EV10 } from './events10.txt';
 import { PRESIDENCY_EVENTS } from './presidency.txt';
+import { dynastyEvents } from './dynastyEvents';
 const EVENTS: EvT[] = [...V1, ...CRISES2, ...CHAINS2, ...CRISES3, ...CHAINS3, ...parsePipe(EV2A), ...parsePipe(EV2B), ...parsePipe(EV2C), ...parsePipe(EV2D), ...parsePipe(EV3A), ...parsePipe(EV3B), ...parsePipe(EV3C), ...parsePipe(EV3D), ...parsePipe(EV3E), ...parsePipe(EV3F), ...parsePipe(EV3G), ...parsePipe(EV3H), ...parsePipe(EV3I), ...parsePipe(PRESIDENCY_EVENTS), ...parsePipe(EV10)];
 const BILLS = [...B1, ...BILLS2]; const EOS = [...E1, ...EOS2];
 export const STAT_KEYS: StatKey[] = ['approval','capital','funds','gdpGrowth','inflation','unemployment','deficitBn','consumerConf','businessConf','stockIndex','energyPrice','stability','cyber','intel','partyUnity','integrity','scandal','media','congressRel','housingAfford','manufacturing'];
@@ -59,6 +60,7 @@ export function loadContent(): ContentDB {
     const ev: GameEvent = { id, category: cat as EventCategory, source: source as EventSource, title, body, offices: offs, weight: id.startsWith('pv-') ? 0 : id.startsWith('fp-') ? 1 : cat === 'inbox' ? 3 : cat === 'decision' ? 2 : 1, options: options.map(([label, explain, eff, nextId, delay], i) => ({ label, explain, effects: parseEffects(eff, id + '#' + i, issues), next: nextId, delay })), crisis: cat === 'crisis' ? id.split('-').slice(0, 2).join('-') : undefined };
     events[id] = ev; list.push(ev);
   }
+  for (const ev of dynastyEvents()) { if (events[ev.id]) issues.push({ where: ev.id, msg: 'duplicate event id' }); events[ev.id] = ev; list.push(ev); }
   for (const e of list) for (const o of e.options) if (o.next && !events[o.next]) issues.push({ where: e.id, msg: 'broken link to ' + o.next });
   const bills: BillTemplate[] = BILLS.map(([id, title, issue, position, costBn, revenueBn, reconciliation, eff]) => { if (!ISSUES.includes(issue as Issue)) issues.push({ where: id, msg: 'bad issue' }); return { id, title, issue: issue as Issue, position, costBn, revenueBn, reconciliation, effects: parseEffects(eff, id, issues) }; });
   const eos: EoTemplate[] = EOS.map(([id, title, issue, position, eff, strength]) => { if (!ISSUES.includes(issue as Issue)) issues.push({ where: id, msg: 'bad issue' }); return { id, title, issue: issue as Issue, position, effects: parseEffects(eff, id, issues), strength }; });

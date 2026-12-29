@@ -7,6 +7,7 @@ import { nationalEnvironment, statePoll, GROUNDWORK_CAP } from './elections';
 import { STATES, STATE_BY_CODE } from './data/states';
 import { next, clamp } from './rng';
 import { addHeadline } from './retention';
+import { recordLegacyRetirement } from './dynasty';
 import { PRES_FIRST, PRES_LAST } from './presidency';
 
 export const FUNDS_CAP = 100;
@@ -139,7 +140,7 @@ export function billSuggestions(g: GameState, n = 4) {
 setLawHook((g, t) => { const aff = billGroupAffinity(t, g.settings.party); for (const [k, v] of Object.entries(aff)) grp(g, k as GroupId, (v ?? 0) * 0.7); const c = b4(g).campaign; c.momentum = clamp(c.momentum + 0.3, 0, 10); b4(g).wins.push({ label: t.title, turn: g.turn }); });
 
 /* ---------------- 22nd Amendment: successor continuation ---------------- */
-export function transitionDue(g: GameState) { return g.office === 'president' && !g.gameOver && !canSeekReelection(g) && g.year % 4 === 0 && g.month <= 10; }
+export function transitionDue(g: GameState) { if (g.dynasty?.interactive && g.settings.fullGameUnlocked && (g.dynasty.pending || g.dynasty.closed || g.dynasty.terms.length >= 3)) return false; return g.office === 'president' && !g.gameOver && !canSeekReelection(g) && g.year % 4 === 0 && g.month <= 10; }
 function rname(g: GameState, used: Set<string>) { for (let i = 0; i < 20; i++) { const n = PRES_FIRST[Math.floor(next(g.rng) * PRES_FIRST.length)] + ' ' + PRES_LAST[Math.floor(next(g.rng) * PRES_LAST.length)]; if (!used.has(n)) { used.add(n); return n; } } return 'Jordan Ellis'; }
 export function successorCandidates(g: GameState): Successor[] {
   const used = new Set<string>([g.settings.playerName]); const vpP = g.people.find((p) => p.id === g.cabinet['Vice President']); const vp = vpP?.name ?? rname(g, used); used.add(vp);
@@ -155,7 +156,7 @@ export function endorseSuccessor(g: GameState, id: Successor['id']): { ok: boole
   const t = ensureTransition(g) ?? b4(g).transition; if (!t) return { ok: false, text: 'No transition is underway.' }; const c = t.candidates.find((x) => x.id === id); if (!c) return { ok: false, text: 'Unknown candidate.' };
   t.chosen = c; t.seen = true; log(g, 'You endorsed ' + c.title + ' ' + c.name + ' to succeed you.'); addHeadline(g, 'election', 'PRESIDENT ENDORSES ' + c.name.toUpperCase() + ' AS SUCCESSOR'); return { ok: true, text: 'You endorsed ' + c.name + '. Win the November election to keep governing.' };
 }
-export function retireToLibrary(g: GameState): { ok: boolean; text: string } { g.gameOver = true; g.endReason = 'Retired to the Presidential Library after two terms'; const s = b4(g); const cur = s.presidents[s.presidents.length - 1]; if (cur) cur.to = g.year; log(g, 'You chose to retire to your Presidential Library.'); return { ok: true, text: 'Your presidency is complete. Your library awaits.' }; }
+export function retireToLibrary(g: GameState): { ok: boolean; text: string } { g.gameOver = true; g.endReason = 'Retired to the Presidential Library after two terms'; const s = b4(g); const cur = s.presidents[s.presidents.length - 1]; if (cur) cur.to = g.year; log(g, 'You chose to retire to your Presidential Library.'); recordLegacyRetirement(g); return { ok: true, text: 'Your presidency is complete. Your library awaits.' }; }
 export function successorEdge(g: GameState) { const t = b4(g).transition; return t?.chosen ? t.chosen.edge : 0; }
 /** Called on Inauguration Day when your endorsed successor won: the nation carries on with a new President. */
 export function swearInSuccessor(g: GameState) {

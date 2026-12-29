@@ -14,6 +14,7 @@ import { evaluateAchievements } from './achievements';
 import { surprise, addHeadline } from './retention';
 import { stepBuild3, b3 } from './build3';
 import { ensureScenariosRegistered } from './scenarios/library';
+import { beginDynastyTurn, dynastyInauguration, endDynastyTurn, recordLegacyDecision, resolveDynastyEvent, noteAutomaticSuccessor } from './dynasty';
 import { stepScenarioExpansion } from './scenarios/engine';
 ensureScenariosRegistered();
 export const SAVE_VERSION = 2;
@@ -91,7 +92,9 @@ export function eventFor(id: string) { return loadContent().events[id]; }
 /** Resolve an inbox event with option index. */
 export function choose(g: GameState, eventId: string, idx: number): boolean {
   const i = g.inbox.findIndex((p) => p.eventId === eventId); if (i < 0) return false; const ev = eventFor(eventId); const opt = ev?.options[idx]; if (!ev || !opt) return false;
-  g.inbox.splice(i, 1); applyEffects(g, opt.effects); log(g, ev.title + ': ' + opt.label);
+  g.inbox.splice(i, 1); applyEffects(g, opt.effects); resolveDynastyEvent(g, eventId, idx); log(g, ev.title + ': ' + opt.label);
+  const impact = opt.effects.reduce((a, e) => a + Math.abs(e.v), 0);
+  recordLegacyDecision(g, { kind: 'event', eventId, title: ev.title, choice: opt.label, weight: Math.min(12, 1 + impact / 3) + (ev.category === 'crisis' ? 4 : 0) + (eventId.startsWith('lg-') ? 3 : 0) });
   const rng = rngOf(g);
   if (ev.source === 'Cabinet' || ev.source === 'Chief of Staff') { const ids = Object.values(g.cabinet).filter(Boolean) as string[]; const p = person(g, pick(rng, ids)); if (p) remember(p, g.turn, ev.title + ': ' + opt.label, idx === 0 ? 0.1 : -0.05); }
   if (ev.source === 'Media') { const j = g.people.find((p) => p.kind === 'journalist'); if (j) remember(j, g.turn, opt.label, opt.effects.some((e) => e.s === 'media' && e.v > 0) ? 0.2 : -0.2); }
@@ -120,6 +123,7 @@ export function proposeBill(g: GameState, templateId: string): Bill | null {
 }
 export function draftCustomBill(g: GameState, title: string, issue: Bill['issue'], position: number, costBn: number): Bill | null { if (!canLegislate(g) || g.capital < 3) return null; g.capital -= 3; const b = mkBill(g, title, issue, clamp(position, -1, 1), costBn, 0); b.effects = [{ s: 'approval', v: 1 }]; g.bills.push(b); return b; }
 function enact(g: GameState, b: Bill) {
+  recordLegacyDecision(g, { kind: 'law', title: b.title, choice: '', weight: b.sponsor === 'player' ? 8 : 4 });
   b.stage = b.stage === 'vetoed' ? 'overridden' : 'law'; g.laws.push(b.title); g.stats.lawsPassed++; applyEffects(g, b.effects); g.budget.other += (b.costBn - b.revenueBn) * 0.5;
   if (b.sponsor === 'player') g.playerIdeology[b.issue] = clamp(g.playerIdeology[b.issue] * 0.9 + b.position * 0.1, -1, 1);
   if (b.sponsor !== 'player' && chance(rngOf(g), 0.4)) g.cases.push({ id: 'case-' + b.id, subject: b.title, position: b.position, strength: 0.7, filedTurn: g.turn, resolveTurn: g.turn + 6, kind: 'law', refId: b.id });
@@ -127,12 +131,12 @@ function enact(g: GameState, b: Bill) {
 }
 export function signBill(g: GameState, id: string): boolean { const b = g.bills.find((x) => x.id === id && x.stage === 'desk'); if (!b) return false; enact(g, b); return true; }
 export function vetoBill(g: GameState, id: string): boolean {
-  const b = g.bills.find((x) => x.id === id && x.stage === 'desk'); if (!b || g.office !== 'president') return false; b.stage = 'vetoed'; g.stats.vetoes++; log(g, 'Vetoed: ' + b.title);
+  const b = g.bills.find((x) => x.id === id && x.stage === 'desk'); if (!b || g.office !== 'president') return false; b.stage = 'vetoed'; g.stats.vetoes++; log(g, 'Vetoed: ' + b.title); recordLegacyDecision(g, { kind: 'veto', title: b.title, choice: '', weight: 5 });
   if (overrideVeto(g, b, rngOf(g))) { g.stats.overrides++; g.approval -= 2; enact(g, b); log(g, 'Congress overrode your veto of ' + b.title + ' (2/3 in both chambers).'); } return true;
 }
 export function issueEO(g: GameState, id: string): boolean {
   if (g.office !== 'president' || g.capital < 1) return false; const t = loadContent().eos.find((e) => e.id === id); if (!t || g.executiveOrders.some((e) => e.id === id && e.active)) return false;
-  g.capital -= 1; g.executiveOrders.push({ id, title: t.title, position: t.position, turn: g.turn, active: true }); applyEffects(g, t.effects); g.stats.eos++; log(g, 'Executive order signed: ' + t.title);
+  g.capital -= 1; g.executiveOrders.push({ id, title: t.title, position: t.position, turn: g.turn, active: true }); applyEffects(g, t.effects); g.stats.eos++; log(g, 'Executive order signed: ' + t.title); recordLegacyDecision(g, { kind: 'order', title: t.title, choice: '', weight: 4 });
   if (chance(rngOf(g), 0.3 + Math.abs(t.position) * 0.5)) g.cases.push({ id: 'case-' + id + '-' + g.turn, subject: t.title, position: t.position, strength: t.strength, filedTurn: g.turn, resolveTurn: g.turn + int(rngOf(g), 3, 6), kind: 'eo', refId: id });
   return true;
 }
@@ -151,7 +155,7 @@ export function diplomacy(g: GameState, id: string, action: 'visit' | 'sanction'
   if (action === 'sanction') { f.sanctions = !f.sanctions; f.relation = clamp(f.relation + (f.sanctions ? -15 : 8), -100, 100); f.tradeBn *= f.sanctions ? 0.8 : 1.1; }
   if (action === 'trade') { if (f.relation < 20) return false; f.tradeBn *= 1.08; g.economy.shock += 0.1; f.relation += 3; }
   if (action === 'aid') { f.stability = clamp(f.stability + 6, 0, 100); f.relation += 4; g.budget.other += 5; }
-  if (lead) remember(lead, g.turn, action, action === 'sanction' ? -0.5 : 0.3); log(g, 'Diplomacy with ' + f.name + ': ' + action); return true;
+  if (lead) remember(lead, g.turn, action, action === 'sanction' ? -0.5 : 0.3); log(g, 'Diplomacy with ' + f.name + ': ' + action); recordLegacyDecision(g, { kind: 'diplomacy', title: f.name, choice: action, weight: 2 }); return true;
 }
 export function campaignIn(g: GameState, code: string): boolean { if (Math.round(g.funds * 10) < 10 || !g.states[code]) return false; g.funds = Math.max(0, g.funds - (1)); g.states[code].campaign += 1.5; return true; }
 export function fundraise(g: GameState) { g.funds = clamp(g.funds + 2 + g.factions.find((f) => f.id === 'donors')!.support / 50, 0, 60); g.approval -= 0.5; }
@@ -236,7 +240,7 @@ function impeachmentCheck(g: GameState) {
 }
 /** Advance one month. */
 export function advanceTurn(g: GameState): void {
-  if (g.gameOver) return; const rng = rngOf(g); const h = hardness(g); const db = loadContent();
+  if (g.gameOver) return; const dynastyStart = beginDynastyTurn(g); if (!dynastyStart) return; const rng = rngOf(g); const h = hardness(g); const db = loadContent();
   const before = { approval: g.approval, capital: g.capital, funds: g.funds, gdpGrowth: g.economy.gdpGrowth, inflation: g.economy.inflation, unemployment: g.economy.unemployment };
   for (const p of [...g.inbox]) if (g.turn - p.arrivedTurn >= 2) { const ev = db.events[p.eventId]; if (ev) { choose(g, p.eventId, ev.options.length - 1); g.approval -= 0.3; } else g.inbox = g.inbox.filter((x) => x !== p); }
   g.turn++; g.month++; if (g.month > 12) { g.month = 1; g.year++; }
@@ -267,7 +271,8 @@ export function advanceTurn(g: GameState): void {
   if (g.office === 'nominee' && (g.month === 9 || g.month === 10)) g.inbox.push({ eventId: 'ev-camp-debate', arrivedTurn: g.turn });
   if (g.month === 11 && g.year % 2 === 0) runElections(g);
   if (g.month === 1 && g.year % 4 === 1) { const ext = g as GameState & { presElect?: boolean; leaving?: string };
-    const sx = g as GameState & { successorElect?: boolean }; if (sx.successorElect && g.office === 'president') { sx.successorElect = false; ext.leaving = undefined; swearInSuccessor(g); }
+    const sx = g as GameState & { successorElect?: boolean }; if (dynastyInauguration(g, dynastyStart)) { /* Legacy mode: the player chooses how to continue. */ }
+    else if (sx.successorElect && g.office === 'president') { sx.successorElect = false; ext.leaving = undefined; const chosen = b4(g).transition?.chosen; swearInSuccessor(g); noteAutomaticSuccessor(g, chosen?.id === 'vp' ? 'vp' : 'heir'); }
     else if (ext.presElect) { ext.presElect = false; setOffice(g, 'president'); g.termsWonPresident++; if (g.promotion) g.promotion.chapter = careerChapter(g); g.approval = Math.max(g.approval, 52); g.cabinet = {}; buildCabinet(g, rng, partyCentre(g.settings.party)); log(g, 'You took the oath of office as President of the United States.'); }
     else if (ext.leaving) { g.gameOver = g.settings.mode !== 'sandbox'; g.endReason = ext.leaving; ext.leaving = undefined; setOffice(g, 'retired'); if (!g.gameOver) setOffice(g, 'citizen'); }
   }
@@ -289,6 +294,7 @@ export function advanceTurn(g: GameState): void {
   if (g.settings.mode === 'presidential' && g.office !== 'president' && g.monthsAsPresident > 0) { g.gameOver = true; g.endReason = g.endReason || 'Presidency over'; }
   if (g.office === 'citizen' && g.elections.filter((x) => !x.won).length >= 4 && g.settings.mode !== 'sandbox') { g.gameOver = true; g.endReason = 'Career ended after repeated defeats'; }
   surprise(g, rng);
+  endDynastyTurn(g, dynastyStart);
   const after = { approval: g.approval, capital: g.capital, funds: g.funds, gdpGrowth: g.economy.gdpGrowth, inflation: g.economy.inflation, unemployment: g.economy.unemployment };
   g.lastDeltas = Object.fromEntries(Object.entries(after).map(([k, v]) => [k, Math.round((v - before[k as keyof typeof before]) * 10) / 10]));
   if (g.scandal >= 60 && (g.headlines?.[0]?.kind !== 'scandal')) addHeadline(g, 'scandal', 'SCANDAL: Washington is consumed by questions about the ' + (g.office === 'president' ? 'White House' : 'campaign') + '.');

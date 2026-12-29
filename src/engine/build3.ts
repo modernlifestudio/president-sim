@@ -1,3 +1,4 @@
+import { recordLegacyDecision } from './dynasty';
 import type { GameState, Effect, Bill, Legislator, StatKey, ForeignActor } from './types';
 import { applyEffects, log, hardness } from './core';
 import { partyCentre, control } from './congress';
@@ -635,7 +636,7 @@ export function signOrder(g: GameState, id: string): { ok: boolean; text: string
   g.capital -= ins.capitalCost; g.executiveOrders.push({ id, title: ins.title, position: ins.position, turn: g.turn, active: true }); g.stats.eos++; fx(g, ins.effects, ins.title); s.orders.signedTurns.push(g.turn); if (s.orders.signedTurns.length > 30) s.orders.signedTurns.shift();
   if (ins.fatigueExtra > 0) { s.orders.fatigue++; g.congressRel = clamp(g.congressRel - ins.fatigueExtra * 2, -50, 50); g.approval = clamp(g.approval - ins.fatigueExtra * 0.5, 5, 95); noteDriver(g, 'approval', 'Executive overreach', -ins.fatigueExtra * 0.5); }
   if (next(g.rng) < ins.liveJudicialRisk / 100) g.cases.push({ id: 'case-' + id + '-' + g.turn, subject: ins.title, position: ins.position, strength: clamp(ins.strength - ins.fatigueExtra * 0.08, 0.05, 1), filedTurn: g.turn, resolveTurn: g.turn + 3 + Math.floor(next(g.rng) * 4), kind: 'eo', refId: id });
-  log(g, 'Executive order signed: ' + ins.title); return { ok: true, text: 'Signed: ' + ins.title };
+  log(g, 'Executive order signed: ' + ins.title); recordLegacyDecision(g, { kind: 'order', title: ins.title, choice: '', weight: 4 }); return { ok: true, text: 'Signed: ' + ins.title };
 }
 export function revokeOrder(g: GameState, id: string) { const eo = g.executiveOrders.find((e) => e.id === id && e.active); if (!eo) return false; eo.active = false; log(g, 'Revoked executive order: ' + eo.title); return true; }
 
