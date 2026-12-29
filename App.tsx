@@ -21,6 +21,8 @@ import { ActiveScenariosDesk, ScenarioOverlay, ScenarioReportOverlay, WorldIntel
 import { authenticateGameCenterForAchievement, isGameCenterSignedIn, openGameCenterDashboard, setGameCenterAccessPoint, syncGameCenter } from './src/ui/gameCenter';
 import * as OB from './src/ui/onboarding';
 import { DailyCrisisScreen, DailyGoalCard } from './src/ui/screens/dailyCrisis';
+import { DynastyScreen } from './src/ui/screens/dynasty';
+import { dt } from './src/i18n/dynasty';
 import { enableDailyCrisisReminder, disableDailyCrisisReminder, rescheduleDailyCrisisReminder } from './src/ui/native';
 import { syncDailyCrisisGameCenter } from './src/ui/gameCenter';
 import { EmailUpdatesCard, EmailUpdatesSettings, emailUpdates, useEmailUpdates } from './src/ui/EmailUpdates';
@@ -106,6 +108,8 @@ export default function App() {
   const [growthReady, setGrowthReady] = useState(false); const [slotsReady, setSlotsReady] = useState(false); const [offerOpen, setOfferOpen] = useState(false); const [notifDenied, setNotifDenied] = useState(false);
   const [guide, setGuide] = useState<OB.GuideState>(OB.defaultGuide()); const guideRef = useRef<OB.GuideState>(OB.defaultGuide()); const [guideReady, setGuideReady] = useState(false); const guideStartedSent = useRef(false);
   const [dailyOpen, setDailyOpen] = useState(false);
+  const [legacyOpen, setLegacyOpen] = useState(false);
+  const legacyOpenRef = useRef(false); legacyOpenRef.current = legacyOpen;
   const [customizeOpen, setCustomizeOpen] = useState(false); const [moreScenariosOpen, setMoreScenariosOpen] = useState(false);
   const updateGuide = (fn: (x: OB.GuideState) => OB.GuideState) => { const n = fn(guideRef.current); if (n === guideRef.current) return; guideRef.current = n; setGuide(n); OB.saveGuide(asyncStorageAdapter, n); };
   const pendingLink = useRef<string | null>(null); const linkArrived = useRef(false); const offerCounted = useRef(false);
@@ -176,7 +180,7 @@ export default function App() {
     const cur = growthRef.current; const s = gRef.current;
     const purchasingNow = overlayRef.current?.kind === 'paywall' || !!peekRef.current;
     const onboarding = !s;
-    const offerDue = !!cur && GR.shouldOfferNotifications(cur, { now: Date.now(), onboarding, busy: dailyOpenRef.current || !!overlayRef.current || !!sheetRef.current || !!banner, purchasing: purchasingNow, onDesk: tabRef.current === 'desk' });
+    const offerDue = !!cur && GR.shouldOfferNotifications(cur, { now: Date.now(), onboarding, busy: dailyOpenRef.current || legacyOpenRef.current || !!overlayRef.current || !!sheetRef.current || !!banner, purchasing: purchasingNow, onDesk: tabRef.current === 'desk' });
     return { cur, s, purchasingNow, onboarding, offerDue };
   };
   const overlayRef = useRef(overlay); overlayRef.current = overlay;
@@ -221,7 +225,7 @@ export default function App() {
     const loc = setTimeout(() => {
       const { cur, s, purchasingNow, onboarding, offerDue } = growthCtx();
       if (!cur || !s || offerOpen) return;
-      if (!GR.canRequestReview(cur, { now: Date.now(), onboarding, purchasing: purchasingNow || !!upgrade, busy: dailyOpenRef.current || !!overlayRef.current || !!sheetRef.current || !!upgrade, crisis: GR.reviewCrisisBlock(s), notificationOfferDue: offerDue })) return;
+      if (!GR.canRequestReview(cur, { now: Date.now(), onboarding, purchasing: purchasingNow || !!upgrade, busy: dailyOpenRef.current || legacyOpenRef.current || !!overlayRef.current || !!sheetRef.current || !!upgrade, crisis: GR.reviewCrisisBlock(s), notificationOfferDue: offerDue })) return;
       updateGrowth((x) => GR.recordReviewRequest(x, Date.now()));
       setTimeout(() => { requestReview().catch(() => undefined); }, 600);
     }, 1800);
@@ -233,7 +237,7 @@ export default function App() {
     const r = GR.parseDeepLink(url);
     updateGrowth((x) => GR.track(x, 'deep_link_open', Date.now(), { route: GR.routeName(r) }));
     if (r.route === 'home') return;
-    const closeAll = () => { dailyOpenRef.current = false; setDailyOpen(false); setOverlay(null); setSheet(null); setPeek(null); setUpgrade(null); setMorePage(null); };
+    const closeAll = () => { dailyOpenRef.current = false; setDailyOpen(false); setLegacyOpen(false); setOverlay(null); setSheet(null); setPeek(null); setUpgrade(null); setMorePage(null); };
     if (r.route === 'setup') { closeAll(); if (!gRef.current) { trackGrowth('setup_started'); setScreen('setup'); } else { setTab('desk'); } return; }
     let s = gRef.current;
     if (!s) {
@@ -312,7 +316,7 @@ export default function App() {
   const doRestore = async () => { const r = await E.restorePurchases(store, asyncStorageAdapter); setEnt(r.ent); if (gRef.current) E.applyEntitlements(gRef.current, r.ent); toast(r.result === 'restored' ? t('app.purchase_restored') : r.result === 'unavailable' ? t('app.the_app_store_is_not_available') : r.result === 'nothing-to-restore' ? t('app.no_previous_purchase_found_for_this') : t('app.restore_failed')); };
   const exportSave = async () => { if (!g) return; try { const uri = (FileSystem.documentDirectory ?? '') + 'president-save-' + g.year + '.json'; await FileSystem.writeAsStringAsync(uri, E.serialize(g)); if (await Sharing.isAvailableAsync()) await Sharing.shareAsync(uri, { mimeType: 'application/json' }); else toast(t('app.saved_to', { p1: uri })); } catch { toast(t('app.export_failed')); } };
   const importSave = async () => { try { const r = await DocumentPicker.getDocumentAsync({ type: ['application/json', '*/*'], copyToCacheDirectory: true }); if (r.canceled || !r.assets?.length) return; setG(E.deserialize(await FileSystem.readAsStringAsync(r.assets[0].uri))); setTab('desk'); toast(t('app.save_imported')); } catch (e) { toast(t('app.import_failed', { p1: ((e as Error)?.message ?? '') })); } };
-  const advance = () => { const s = gRef.current; if (!s) return; if (s.gameOver) { setTab('desk'); return; } E.applyEntitlements(s, ent); if (E.freeLimitReached(s)) { openPaywall(); return; } const rep = E.nextMonth(s); if (s.office === 'president' && s.monthsAsPresident >= 1) trackGrowth('month_1_completed'); if (s.office === 'president' && s.monthsAsPresident >= 3) trackGrowth('month_3_completed'); flushAchievements(); syncGameCenter(s).catch(() => undefined); E.saveSlot(asyncStorageAdapter, 'autosave', s); if (rep.election) { setOverlay({ kind: 'election', n: rep.election }); FX.success(); } else if (E.transitionDue(s) && !E.ensureTransition(s)?.seen) { setTab('desk'); setSheet({ kind: 'transition' }); } else { setTab('desk'); const top = rep.deltas.find((d) => d.key === 'approval'); toast(E.hud(s).dateLabel + (top ? ((top.delta > 0) ? t('app.approval', { p1: top.delta }) : t('app.approval_2', { p1: top.delta })) : '') + (s.inbox.length ? t('app.on_your_desk', { p1: s.inbox.length }) : '')); } bump(); };
+  const advance = () => { const s = gRef.current; if (!s) return; if (E.legacyPending(s)) { openLegacy(); return; } if (s.gameOver) { setTab('desk'); return; } E.applyEntitlements(s, ent); if (E.freeLimitReached(s)) { openPaywall(); return; } const legacyBefore = s.dynasty?.terms.length ?? 0; E.enableLegacyMode(s); const rep = E.nextMonth(s); const legacyEnded = (s.dynasty?.terms.length ?? 0) > legacyBefore; if (legacyEnded && (ent.fullUnlock || s.gameOver)) setLegacyOpen(true); if (s.office === 'president' && s.monthsAsPresident >= 1) trackGrowth('month_1_completed'); if (s.office === 'president' && s.monthsAsPresident >= 3) trackGrowth('month_3_completed'); flushAchievements(); syncGameCenter(s).catch(() => undefined); E.saveSlot(asyncStorageAdapter, 'autosave', s); if (rep.election) { setOverlay({ kind: 'election', n: rep.election }); FX.success(); } else if (E.transitionDue(s) && !E.ensureTransition(s)?.seen) { setTab('desk'); setSheet({ kind: 'transition' }); } else { setTab('desk'); const top = rep.deltas.find((d) => d.key === 'approval'); toast(E.hud(s).dateLabel + (top ? ((top.delta > 0) ? t('app.approval', { p1: top.delta }) : t('app.approval_2', { p1: top.delta })) : '') + (s.inbox.length ? t('app.on_your_desk', { p1: s.inbox.length }) : '')); } bump(); };
   const startPresidency = (useDefaults = false) => { if (useDefaults) { setProfile(E.defaultProfile()); setParty('D'); setHome('PA'); setDiff('accessible'); setScenarioPick(null); } if (!useDefaults && E.isDifficultyLocked(ent, diff)) { openPaywall(true, t('app.hardcore_crisis_mode_is_part_of')); return; } const s = useDefaults ? E.inaugurate({ profile: E.defaultProfile(), party: 'D', homeState: 'PA', difficulty: 'accessible', seed: Math.floor(Math.random() * 1e9), fullGameUnlocked: ent.fullUnlock }) : E.inaugurate({ profile, party, homeState: home, difficulty: diff, seed: Math.floor(Math.random() * 1e9), fullGameUnlocked: ent.fullUnlock }); if (!useDefaults && scenarioPick && E.isPackUnlocked(ent, scenarioPick, { preview: SCENARIO_PREVIEW })) E.startScenarioPack(s, scenarioPick); trackGrowth('oath_taken'); setG(s); setTab('desk'); setOverlay(null); FX.success(); updateGrowth((x) => GR.markOnboardingComplete(x, Date.now())); syncGameCenter(s).catch(() => undefined); E.saveSlot(asyncStorageAdapter, 'autosave', s); };
   const P = (s: string) => (g ? E.personalize(g, s) : s);
 
@@ -331,7 +335,7 @@ export default function App() {
     <Links open={openLink} /></View>);
   const modals = <>{upgrade && !ent.fullUnlock ? <UpgradePrompt milestone={upgrade} g={g} price={fullPrice} onUnlock={() => { session.current.paywall = true; doBuy(); }} onSeeAll={() => openPaywall()} onDismiss={() => setUpgrade(null)} /> : null}
     {peek ? <ScenarioPeek id={peek} prices={prices} ownedAll={E.ALL_PACKS.every((x) => (ent.scenarioPacks ?? []).includes(x))} buy={doBuyPack} restore={doRestore} onClose={() => setPeek(null)} links={<Links open={openLink} />} /> : null}</>;
-  useEffect(() => { if (!g || dailyOpen || overlay || sheet || upgrade || peek || ent.fullUnlock) return; const loc = setTimeout(() => { if (!session.current.loaded) return; const today = E.dayKey(new Date()); const m = E.nextUpgradePrompt(gRef.current, promptRef.current, { fullUnlock: ent.fullUnlock, sessionShown: session.current.shown, paywallSeenThisSession: session.current.paywall, today }); if (m) { session.current.shown = true; setPS(E.markPromptShown(promptRef.current, m, today)); setUpgrade(m); } }, 900); return () => clearTimeout(loc); // eslint-disable-next-line react-hooks/exhaustive-deps
+  useEffect(() => { if (!g || dailyOpen || legacyOpen || overlay || sheet || upgrade || peek || ent.fullUnlock) return; const loc = setTimeout(() => { if (!session.current.loaded) return; const today = E.dayKey(new Date()); const m = E.nextUpgradePrompt(gRef.current, promptRef.current, { fullUnlock: ent.fullUnlock, sessionShown: session.current.shown, paywallSeenThisSession: session.current.paywall, today }); if (m) { session.current.shown = true; setPS(E.markPromptShown(promptRef.current, m, today)); setUpgrade(m); } }, 900); return () => clearTimeout(loc); // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [g, g?.turn, g?.stats?.lawsPassed, g?.budgetPassedYear, overlay, sheet, upgrade, peek, ent.fullUnlock, dailyOpen]);
 
   // ---------- 1.1.0 Daily Crisis ----------
@@ -478,6 +482,63 @@ export default function App() {
     </View></SafeAreaView>);
   }
 
+
+  // ---------- Legacy: presidential library, succession and dynasty history ----------
+  const openLegacy = () => {
+    const s = gRef.current; if (!s) return;
+    E.applyEntitlements(s, ent);
+    if (ent.fullUnlock) E.prepareLegacy(s);
+    setSheet(null); setOverlay(null);
+    setLegacyOpen(true); setGameCenterAccessPoint(false);
+    void E.saveSlot(asyncStorageAdapter, 'autosave', s);
+  };
+  const closeLegacy = () => { setLegacyOpen(false); };
+  const chooseLegacyInApp = (choice: E.LegacyChoice) => {
+    const s = gRef.current; if (!s) return;
+    E.applyEntitlements(s, ent);
+    const result = E.chooseLegacy(s, choice);
+    if (!result.ok) {
+      if (result.reason === 'locked') { setLegacyOpen(false); openPaywall(true, dt('locked')); }
+      return;
+    }
+    setOverlay(null); setSheet(null); setTab('desk');
+    if (choice !== 'finish') setLegacyOpen(false);
+    flushAchievements();
+    void syncGameCenter(s).catch(() => undefined);
+    E.saveSlot(asyncStorageAdapter, 'autosave', s);
+    FX.success(); bump();
+  };
+  const shareDynasty = async (text: string) => {
+    trackGrowth('share_tap', { placement: 'legacy' });
+    try { await Share.share({ title: dt('shareTitle'), message: GR.withShareLink(text + '\n' + APP_STORE_LINK, 'legacy') }); }
+    catch { toast(t('app.sharing_is_not_available_here')); }
+  };
+  const legacyCard = g && (g.dynasty?.pending || g.dynasty?.closed || (g.gameOver && g.monthsAsPresident > 0)) ? (
+    <Card bar={K.brass}>
+      <Caps c={K.brass}>{dt('title')}</Caps>
+      {g.dynasty?.pending ? <T s={15} mt={6}>{dt('pending')}</T>
+        : g.dynasty?.closed ? <T s={15} mt={6}>{dt('closed')}</T>
+        : ent.fullUnlock ? <T s={15} mt={6}>{dt('dynastyScore') + ': ' + E.dynastyScore(g)}</T>
+        : <T s={15} mt={6}>{dt('intro')}</T>}
+      <Btn small kind={g.dynasty?.pending ? 'primary' : 'ghost'} testID="open-dynasty" label={dt('open')} onPress={openLegacy} />
+    </Card>
+  ) : null;
+
+  if (legacyOpen && g) {
+    return (<SafeAreaView style={{ flex: 1, backgroundColor: K.bg }}><View testID="app-column" style={{ flex: 1, width: '100%', maxWidth: COLUMN_MAX, alignSelf: 'center' }}><StatusBar style={K.mode === 'oval' ? 'light' : 'dark'} />
+      <DynastyScreen
+        g={g}
+        unlocked={E.legacyUnlocked(ent)}
+        onChoose={chooseLegacyInApp}
+        onUnlock={() => { setLegacyOpen(false); openPaywall(true, dt('locked')); }}
+        onShare={(text) => { void shareDynasty(text); }}
+        onGameCenter={() => { void (async () => { const ok = await openGameCenterDashboard('leaderboards'); if (!ok) toast(t('daily.game_center_unavailable')); else await syncGameCenter(g); })().catch(() => toast(t('daily.game_center_unavailable'))); }}
+        onClose={closeLegacy}
+      />
+      {msg ? <Toast m={msg} /> : null}
+    </View></SafeAreaView>);
+  }
+
   // ---------- Title ----------
   if (!g && screen === 'title') { const auto = slots.find((m) => m?.slot === 'autosave'); return (<SafeAreaView style={{ flex: 1, backgroundColor: K.bg }}><View testID="app-column" style={{ flex: 1, width: '100%', maxWidth: COLUMN_MAX, alignSelf: 'center' }}><StatusBar style={K.mode === 'oval' ? 'light' : 'dark'} />
     {overlay?.kind === 'paywall' ? <ScrollView>{Paywall()}</ScrollView> : <ScrollView contentContainerStyle={{ paddingBottom: 40 }}>
@@ -552,9 +613,10 @@ export default function App() {
     <View style={{ flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center' }}><Chip label={formatHeadingLabel(localizedEventSource(ev.source))} tone="grey" />{ev.category === 'crisis' ? <Chip label={t('app.crisis')} tone="red" /> : urgent(id) ? <Chip label={t('app.decision_needed')} tone="gold" /> : <Chip label={t('app.memo')} tone="grey" />}</View>
     <T s={17} b mt={8}>{P(ev.title)}</T><T s={13} c={K.sub} mt={3} lines={2}>{s.name + ' \u00b7 ' + s.role + ' \u2014 ' + P(ev.body)}</T></View></Pressable>); };
 
-  const deskView = () => { if (g.gameOver) { const rc = E.reportCard(g); return (<><Card tint={K.gold}><Caps c={K.gold}>{t('app.presidential_legacy')}</Caps><View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 8 }}><Text maxFontSizeMultiplier={1.35} style={{ color: K.gold, fontSize: 64, fontFamily: SERIF, fontWeight: '700' }}>{rc.grade}</Text><View style={{ marginLeft: 16, flex: 1 }}><T s={20} serif b>{rc.archetype}</T><T s={14} c={K.sub} mt={4}>{t('app.history_remembers_president_as', { p1: pr.lastName, p2: rc.nickname })}</T></View></View><T s={14} c={K.sub} mt={8}>{t('app.legacy_achievements', { p1: rc.legacy, p2: rc.achievements })}</T>{rc.highlights.map((x, i) => <T key={i} s={14} mt={4}>{'\u2022 ' + x}</T>)}<T s={14} c={K.red} mt={8}>{g.endReason}</T></Card><Btn label={t('app.start_a_new_presidency')} onPress={() => { setG(null); setScreen('setup'); }} /><Btn kind="ghost" label={t('app.main_menu')} onPress={() => { setG(null); setScreen('title'); }} />{dailyCard}</>); }
+  const deskView = () => { if (g.gameOver) { const rc = E.reportCard(g); return (<>{legacyCard}<Card tint={K.gold}><Caps c={K.gold}>{t('app.presidential_legacy')}</Caps><View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 8 }}><Text maxFontSizeMultiplier={1.35} style={{ color: K.gold, fontSize: 64, fontFamily: SERIF, fontWeight: '700' }}>{rc.grade}</Text><View style={{ marginLeft: 16, flex: 1 }}><T s={20} serif b>{rc.archetype}</T><T s={14} c={K.sub} mt={4}>{t('app.history_remembers_president_as', { p1: pr.lastName, p2: rc.nickname })}</T></View></View><T s={14} c={K.sub} mt={8}>{t('app.legacy_achievements', { p1: rc.legacy, p2: rc.achievements })}</T>{rc.highlights.map((x, i) => <T key={i} s={14} mt={4}>{'\u2022 ' + x}</T>)}<T s={14} c={K.red} mt={8}>{g.endReason === 'Your political dynasty completed four linked terms' ? dt('termsLimitDone') : g.endReason === 'Retired to the Presidential Library' ? dt('retired') : g.endReason}</T></Card><Btn label={t('app.start_a_new_presidency')} onPress={() => { setG(null); setScreen('setup'); }} /><Btn kind="ghost" label={t('app.main_menu')} onPress={() => { setG(null); setScreen('title'); }} />{dailyCard}</>); }
     const cd = E.countdowns(g).slice(0, 3); const risks = E.riskWarnings(g).slice(0, 2);
     return (<>
+      {legacyCard}
       {guideCard}
       {dailyCard}
       <Caps mt={2}>{t('app.in_tray_awaiting_you', { p1: g.inbox.length })}</Caps>
@@ -594,6 +656,7 @@ export default function App() {
     <Pressable testID="open-world" accessibilityRole="button" onPress={() => setMorePage('world')}><Card bar={K.gold}><Caps c={K.gold}>{t('app.world_intelligence_scenarios', { p1: E.scenarioCount() })}</Caps><T s={18} serif b mt={2}>{E.computePresidentialLegacy(g).primaryTitle}</T><T s={13} c={K.sub} mt={2}>{t('app.style_intel_briefings_world_shifts', { p1: E.scx(g).personality.styleLabel })}</T></Card></Pressable>
     <Pressable testID="open-scenarios" accessibilityRole="button" onPress={() => setMorePage('scenarios')}><Card bar={K.accent}><Caps c={K.accent}>{t('app.new_scenario_packs')}</Caps><T s={18} serif b mt={2}>{t('app.greenland_debt_shock_pacific_flashpoint')}</T><T s={13} c={K.sub} mt={2}>{t('app.three_paid_missions_with_unique_endings')}</T></Card></Pressable>
     <Card bar={ent.fullUnlock ? K.green : K.brass}><Caps>{t('app.full_game')}</Caps><T s={15} mt={6}>{ent.fullUnlock ? t('app.unlocked_thank_you_for_supporting_the') : t('app.free_your_first_two_years_in_2', { p1: left, count: left })}</T>{!ent.fullUnlock ? <><Progress label={t('app.free_term_used')} v={g.monthsAsPresident / E.FREE_PRESIDENT_MONTHS} /><Btn testID="unlock" label={t('app.unlock_full_game')} onPress={() => openPaywall()} /></> : null}</Card>
+    {g.monthsAsPresident > 0 || g.office === 'president' ? <Btn kind="ghost" testID="more-dynasty" label={dt('history')} onPress={openLegacy} /> : null}
     <Card><Caps>{t('app.legacy_so_far')}</Caps><View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 4 }}><Text maxFontSizeMultiplier={1.35} style={{ color: K.brass, fontSize: 44, fontFamily: SERIF, fontWeight: '700' }}>{E.gradeFor(E.legacyNow(g))}</Text><View style={{ marginLeft: 14, flex: 1 }}><T s={16} serif b>{rc.archetype}</T><T s={12} c={K.sub} mt={2}>{t('app.laws_orders_achievements', { p1: g.stats.lawsPassed, p2: g.stats.eos, p3: (g.achievements ?? []).length })}</T></View></View><Btn small kind="ink" testID="share" label={t('app.share_legacy_card')} onPress={doShare} /></Card>
     <Row><Btn flex kind="ghost" testID="open-settings" label={t('app.settings')} onPress={() => setMorePage('settings')} /><Btn flex kind="ghost" label={t('app.rate_us')} onPress={doRate} /></Row>
     <Card><Caps>{t('app.saves')}</Caps><View style={{ flexDirection: 'row', gap: 6 }}>{(['slot1', 'slot2', 'slot3'] as const).map((s) => <Btn key={s} flex small kind="ghost" label={t('app.save', { p1: s.slice(-1) })} onPress={() => E.saveSlot(asyncStorageAdapter, s, g).then(() => { toast(t('app.saved_to_slot', { p1: s.slice(-1) })); syncNow(false); })} />)}</View><Row><Btn flex small kind="ghost" label={t('app.export_file')} onPress={exportSave} /><Btn flex small kind="ghost" label={t('app.import_file')} onPress={importSave} /></Row></Card>
@@ -624,7 +687,7 @@ export default function App() {
 
   const ov = overlayView(); const content = ov ?? (tab === 'desk' ? <><ScenarioBanner c={ctx} />{E.b3(g).fiscal.shutdownActive ? <ShutdownBanner c={ctx} /> : null}{E.activeWars(g).length ? <Banner tone="danger" title={t('app.at_war_active_conflicts', { p1: E.activeWars(g).length, count: E.activeWars(g).length })} text={t('app.your_generals_need_decisions_in_the')} action={t('app.open_war_room')} onPress={() => { setTab('gov'); setSeg('Situation Room'); }} /> : null}{(() => { const dl = E.budgetDeadlineMonths(g); return pres && dl !== null && dl <= 3 && !E.b3(g).fiscal.shutdownActive ? <Banner tone="warn" title={((dl === 0) ? t('app.budget_deadline_now') : t('app.budget_deadline_months', { p1: dl, count: dl }))} text={t('app.fy_funding_lapses_on_october_1', { p1: (g.year + 1) })} action={t('app.open_budget')} onPress={() => { setTab('gov'); setSeg('Budget'); }} /> : null; })()}{(() => { const loc = E.transitionDue(g) ? E.b4(g).transition : null; return loc || E.transitionDue(g) ? <Banner tone="ink" testID="transition-banner" title={loc?.chosen ? t('app.successor', { p1: formatHeadingLabel(loc.chosen.name) }) : t('app.22nd_amendment_your_final_year')} text={loc?.chosen ? t('app.win_november_to_keep_governing_as', { p1: loc.chosen.name }) : t('app.endorse_a_successor_to_keep_playing')} action={t('app.legacy_transition')} onPress={() => setSheet({ kind: 'transition' })} /> : null; })()}{deskView()}</> : tab === 'gov' ? govView() : tab === 'america' ? americaView() : tab === 'approval' ? approvalView() : moreView());
   const full = !!(overlay && overlay.kind !== 'event' && overlay.kind !== 'result' && overlay.kind !== 'scx' && overlay.kind !== 'scxReport' && ov);
-  const sheetView = () => { if (!sheet) return null; switch (sheet.kind) { case 'metric': return <MetricSheet c={ctx} k={sheet.key} />; case 'bill': return <BillSheet c={ctx} id={sheet.id} />; case 'order': return <OrderSheet c={ctx} id={sheet.id} />; case 'country': return <CountrySheet c={ctx} id={sheet.id} />; case 'negotiate': return <NegotiateSheet c={ctx} />; case 'ops': return <OpsSheet c={ctx} id={sheet.id} />; case 'scenario': return <ScenarioSheet c={ctx} />; case 'transition': return <TransitionSheet c={ctx} onRetire={() => { E.retireToLibrary(g); setSheet(null); setTab('desk'); bump(); }} />; case 'legal': return <LegalSheet doc={sheet.doc} onClose={() => setSheet(null)} open={openLink} />; } };
+  const sheetView = () => { if (!sheet) return null; switch (sheet.kind) { case 'metric': return <MetricSheet c={ctx} k={sheet.key} />; case 'bill': return <BillSheet c={ctx} id={sheet.id} />; case 'order': return <OrderSheet c={ctx} id={sheet.id} />; case 'country': return <CountrySheet c={ctx} id={sheet.id} />; case 'negotiate': return <NegotiateSheet c={ctx} />; case 'ops': return <OpsSheet c={ctx} id={sheet.id} />; case 'scenario': return <ScenarioSheet c={ctx} />; case 'transition': return <TransitionSheet c={ctx} onRetire={() => { E.applyEntitlements(g, ent); E.enableLegacyMode(g); E.retireToLibrary(g); setSheet(null); setTab('desk'); if (g.dynasty?.terms.length) openLegacy(); bump(); }} />; case 'legal': return <LegalSheet doc={sheet.doc} onClose={() => setSheet(null)} open={openLink} />; } };
   return (<SafeAreaView style={{ flex: 1, backgroundColor: K.bg }}><View testID="app-column" style={{ flex: 1, width: '100%', maxWidth: COLUMN_MAX, alignSelf: 'center' }}><StatusBar style={K.mode === 'oval' ? 'light' : 'dark'} />
     {!full ? hud : null}
     <ScrollView ref={scrollRef} style={{ flex: 1 }} contentContainerStyle={{ padding: ov ? 0 : 14, paddingBottom: 30 }}>{content}</ScrollView>
