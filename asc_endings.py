@@ -28,7 +28,7 @@ TRANSLATIONS = {
         ["広がる支持基盤", "少なくとも5つの有権者グループの支持率が60%以上の状態で、任期または章を終えましょう。", "5つ以上の有権者グループから60%以上の支持を得て、任期または章を終えました。"],
         ["더 넓은 지지 기반", "유권자 집단 다섯 곳 이상에서 지지율 60% 이상을 얻은 상태로 임기나 장을 마치세요.", "유권자 집단 다섯 곳 이상에서 지지율 60% 이상을 얻은 상태로 임기나 장을 마쳤습니다."]),
     "lawmaker": ("library",
-        ["Im Gesetz verankert", "Verabschieden Sie mindestens fünf Gesetze und mindestens zwei politische Programme, bevor eine Amtszeit oder ein Kapitel endet.", "Mindestens fünf Gesetze verabschiedet und mindestens zwei politische Programme beschlossen."],
+        ["Im Gesetz verankert", "Bringen Sie fünf Gesetze durch und beschließen Sie zwei Programme. Beenden Sie dann eine Amtszeit oder ein Kapitel.", "Mindestens fünf Gesetze verabschiedet und mindestens zwei politische Programme beschlossen."],
         ["法律に刻まれて", "法律を5件以上成立させ、政策プログラムを2つ以上導入してから、任期または章を終えましょう。", "法律を5件以上成立させ、政策プログラムを2つ以上導入して、任期または章を終えました。"],
         ["법률로 남다", "법률 다섯 개 이상을 통과시키고 정책 프로그램 두 개 이상을 채택한 뒤 임기나 장을 마치세요.", "법률 다섯 개 이상과 정책 프로그램 두 개 이상을 남기고 임기나 장을 마쳤습니다."]),
     "fiscal": ("rebuild",
@@ -40,7 +40,7 @@ TRANSLATIONS = {
         ["嵐のあとで", "危機モードをクリアするか、3件以上の危機を解決してから任期または章を終えましょう。", "幾度もの危機の中で国を導きました。"],
         ["폭풍이 지나간 뒤", "위기 모드를 완료하거나 위기 세 번 이상을 해결한 뒤 임기나 장을 마치세요.", "여러 차례의 위기 속에서 나라를 이끌었습니다."]),
     "prosperity": ("rebuild",
-        ["Jahre des Wohlstands", "Beenden Sie eine Amtszeit oder ein Kapitel mit mindestens 2,5 % Wachstum, höchstens 3 % Inflation und höchstens 4,5 % Arbeitslosigkeit.", "Amtszeit oder Kapitel mit starkem Wachstum, niedriger Inflation und niedriger Arbeitslosigkeit beendet."],
+        ["Jahre des Wohlstands", "Beenden Sie ein Kapitel mit mindestens 2,5 % Wachstum, höchstens 3 % Inflation und höchstens 4,5 % Arbeitslosigkeit.", "Amtszeit oder Kapitel mit starkem Wachstum, niedriger Inflation und niedriger Arbeitslosigkeit beendet."],
         ["繁栄の年月", "成長率2.5%以上、インフレ率3%以下、失業率4.5%以下で任期または章を終えましょう。", "力強い成長、低いインフレ率、低い失業率で任期または章を終えました。"],
         ["번영의 세월", "성장률 2.5% 이상, 물가상승률 3% 이하, 실업률 4.5% 이하로 임기나 장을 마치세요.", "높은 성장률, 낮은 물가상승률, 낮은 실업률로 임기나 장을 마쳤습니다."]),
     "renewed": ("four",
@@ -80,6 +80,8 @@ def build():
     result = []
     for key, title, description, hint, _ in pattern.findall(source):
         de, ja, ko = TRANSLATIONS[key][1:]
+        if key == "prosperity":
+            hint = "Finish a term or chapter with growth of at least 2.5%, inflation of 3% or less and unemployment of 4.5% or less."
         result.append({"id": "presidentsim_ending_" + key, "name": "Ending: " + title, "points": 5,
                        "motif": TRANSLATIONS[key][0],
                        "text": {"en-US": [title, hint, description], "de-DE": de, "ja": ja, "ko": ko}})
@@ -93,7 +95,7 @@ def build():
         raise RuntimeError("Unexpected ending achievements")
     for a in result:
         for loc, (name, before, after) in a["text"].items():
-            if not (0 < len(name) <= 100 and 0 < len(before) <= 150 and 0 < len(after) <= 150):
+            if not (0 < len(name) <= 100 and 0 < len(before) <= 120 and 0 < len(after) <= 120):
                 raise RuntimeError(f"Text too long: {a['id']} {loc}")
     return result
 
