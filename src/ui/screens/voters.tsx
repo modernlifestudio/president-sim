@@ -5,6 +5,7 @@ import * as V from '../../engine/voters';
 import { refreshPolls } from '../../engine/elections';
 import { vt as t } from '../../i18n/voters';
 import { useLocale } from '../../i18n/react';
+import { voterHistoryTitle } from '../../i18n/voterHistory';
 import { K, T, Caps, Card, Btn, Pills, Choice, Bar, Row } from '../kit';
 
 const signed = (n: number) => (n > 0 ? '+' : n < 0 ? '−' : '') + Math.abs(Math.round(n * 100) / 100).toString();
@@ -114,7 +115,7 @@ export function VotersScreen({ g, onChanged, onClose }: { g: GameState; onChange
         {s.history.length ? <>
           <Caps mt={22}>{t('Recent reactions')}</Caps>
           {s.history.slice(0, 5).map((h, i) => <Card key={h.turn + '-' + i}>
-            <T s={14} b>{h.kind === 'repeal' ? t('Ended early: {{name}}', { name: t(h.title) }) : h.kind === 'outreach' ? t('Town hall: {{name}}', { name: t(h.title) }) : t(h.title)}</T>
+            <T s={14} b>{voterHistoryTitle(g, h)}</T>
             <Reactions d={h.deltas} />
           </Card>)}
         </> : null}
