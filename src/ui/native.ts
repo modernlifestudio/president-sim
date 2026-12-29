@@ -15,3 +15,15 @@ export async function rescheduleDailyReminder(hour: number, title: string, body:
 /** Schedules without asking (permission already granted). */
 export async function scheduleDailyReminder(hour: number, title: string, body: string): Promise<boolean> { const m = mod(); if (!m) return false; try { await m.scheduleDaily(hour, 0, title, body); return true; } catch { return false; } }
 export async function openSystemSettings(): Promise<void> { const m = mod(); try { if (m?.openSystemSettings) { await m.openSystemSettings(); return; } await Linking.openSettings(); } catch { /* ignore */ } }
+
+/** Opens a secure web page in SFSafariViewController inside the iOS app. */
+export async function openInAppBrowser(url: string): Promise<boolean> {
+  try {
+    if (!/^https:\/\//i.test(url)) return false;
+    const m = mod();
+    if (m?.openInAppBrowser) return await m.openInAppBrowser(url);
+    // Web previews, or an older binary without the in-app browser.
+    await Linking.openURL(url);
+    return true;
+  } catch { return false; }
+}

@@ -20,6 +20,8 @@ import { TransitionSheet } from './src/ui/screens/election';
 import { ActiveScenariosDesk, ScenarioOverlay, ScenarioReportOverlay, WorldIntelPanel } from './src/ui/screens/scenarios';
 import { authenticateGameCenterForAchievement, isGameCenterSignedIn, openGameCenterDashboard, setGameCenterAccessPoint, syncGameCenter } from './src/ui/gameCenter';
 import * as OB from './src/ui/onboarding';
+import { EmailUpdatesCard, EmailUpdatesSettings, emailUpdates, useEmailUpdates } from './src/ui/EmailUpdates';
+import { shouldOfferEmail } from './src/ui/emailUpdates';
 import { ApprovalPanel, OpsSheet, MetricSheet, ScenarioStore, ScenarioBanner, ScenarioSheet, SettingsPanel, LegalSheet, UpgradePrompt, ScenarioPeek, ReminderOffer } from './src/ui/screens/meta';
 import { requestReview, enableDailyReminder, disableDailyReminder, nativeAvailable, notificationPermission, rescheduleDailyReminder, scheduleDailyReminder, openSystemSettings } from './src/ui/native';
 import * as GR from './src/ui/growth';
@@ -126,7 +128,7 @@ export default function App() {
   const maybeRate = async () => { const s = gRef.current; if (s && GR.reviewMilestoneReached(s)) updateGrowth((x) => GR.markReviewMilestone(x)); };
   const doContact = () => { Linking.openURL('mailto:' + E.SUPPORT.email + '?subject=' + encodeURIComponent(t('app.president_sim_support_1_0_0'))).catch(() => toast(t('app.email_us_at', { p1: E.SUPPORT.email }))); };
   const doCopy = async () => { try { const nav = (globalThis as { navigator?: { clipboard?: { writeText(loc: string): Promise<void> } } }).navigator; if (nav?.clipboard) { await nav.clipboard.writeText(E.SUPPORT.email); toast(t('app.copied', { p1: E.SUPPORT.email })); } else { await Share.share({ message: E.SUPPORT.email }); } } catch { toast(E.SUPPORT.email); } };
-  const settingsPanel = (inGame: boolean) => <><Section title={t('app.settings')} mt={4} /><SettingsPanel s={settings} set={updateSettings} diff={inGame && gRef.current ? E.DIFFICULTY_LABEL[gRef.current.settings.difficulty] : undefined} preview={SCENARIO_PREVIEW} notifDeniedNote={notifDenied ? t('app.notifications_are_off_for_president_sim_2') : null} onOpenSystemSettings={() => { openSystemSettings(); }} notifNote={nativeAvailable() ? t('app.one_local_reminder_a_day_at') : t('app.available_in_the_ios_app')} onRestore={doRestore} onReset={() => { E.deleteSlot(asyncStorageAdapter, 'autosave'); setG(null); setScreen('title'); toast(t('app.autosave_cleared')); }} onRate={doRate} onShare={inGame ? doShare : undefined} onLegal={(d) => setSheet({ kind: 'legal', doc: d })} onContact={doContact} onCopyEmail={doCopy} onGameCenter={async () => { const ok = await openGameCenterDashboard('default'); if (!ok) toast(t('app.sign_in_to_game_center_in')); }} /></>;
+  const settingsPanel = (inGame: boolean) => <><Section title={t('app.settings')} mt={4} /><SettingsPanel s={settings} set={updateSettings} diff={inGame && gRef.current ? E.DIFFICULTY_LABEL[gRef.current.settings.difficulty] : undefined} preview={SCENARIO_PREVIEW} notifDeniedNote={notifDenied ? t('app.notifications_are_off_for_president_sim_2') : null} onOpenSystemSettings={() => { openSystemSettings(); }} notifNote={nativeAvailable() ? t('app.one_local_reminder_a_day_at') : t('app.available_in_the_ios_app')} onRestore={doRestore} onReset={() => { E.deleteSlot(asyncStorageAdapter, 'autosave'); setG(null); setScreen('title'); toast(t('app.autosave_cleared')); }} onRate={doRate} onShare={inGame ? doShare : undefined} onLegal={(d) => setSheet({ kind: 'legal', doc: d })} onContact={doContact} onCopyEmail={doCopy} onGameCenter={async () => { const ok = await openGameCenterDashboard('default'); if (!ok) toast(t('app.sign_in_to_game_center_in')); }} /><EmailUpdatesSettings track={trackGrowth} /></>;
 
   useEffect(() => { (async () => {
     try {
@@ -260,6 +262,29 @@ export default function App() {
     trackGrowth('guide_started');
   }, [guideShown]);
 
+  const emailState = useEmailUpdates();
+  const emailShownSession = useRef(0);
+  const [emailNow, setEmailNow] = useState(() => Date.now());
+  useEffect(() => {
+    if (!emailState || emailState.subscribed || emailState.snoozeUntil <= Date.now()) { setEmailNow(Date.now()); return; }
+    const refresh = () => setEmailNow(Date.now());
+    refresh();
+    const timer = setTimeout(refresh, Math.min(emailState.snoozeUntil - Date.now() + 50, 2147483647));
+    const sub = AppState.addEventListener('change', (st) => { if (st === 'active') refresh(); });
+    return () => { clearTimeout(timer); sub.remove(); };
+  }, [emailState]);
+  const emailCardVisible = growthReady && !!g && tab === 'desk' && !overlay && !sheet && !upgrade && !peek && !offerOpen && !guideShown
+    && shouldOfferEmail(growth, emailState, Math.max(emailNow, Date.now()));
+  useEffect(() => {
+    if (!emailCardVisible || !growth || emailShownSession.current === growth.sessions) return;
+    emailShownSession.current = growth.sessions;
+    trackGrowth('email_signup_shown', { placement: 'card' });
+  }, [emailCardVisible, growth?.sessions]);
+  const dismissEmailCard = () => {
+    trackGrowth('email_signup_dismissed', { placement: 'card' });
+    void emailUpdates.dismiss();
+  };
+
   const openLink = (u: string) => { Linking.openURL(u).catch(() => toast(t('app.could_not_open_the_link_visit', { p1: u }))); };
   const lazyGameCenterAfterAchievement = () => { (async () => {
     if (isGameCenterSignedIn()) return;
@@ -274,7 +299,7 @@ export default function App() {
   const doRestore = async () => { const r = await E.restorePurchases(store, asyncStorageAdapter); setEnt(r.ent); if (gRef.current) E.applyEntitlements(gRef.current, r.ent); toast(r.result === 'restored' ? t('app.purchase_restored') : r.result === 'unavailable' ? t('app.the_app_store_is_not_available') : r.result === 'nothing-to-restore' ? t('app.no_previous_purchase_found_for_this') : t('app.restore_failed')); };
   const exportSave = async () => { if (!g) return; try { const uri = (FileSystem.documentDirectory ?? '') + 'president-save-' + g.year + '.json'; await FileSystem.writeAsStringAsync(uri, E.serialize(g)); if (await Sharing.isAvailableAsync()) await Sharing.shareAsync(uri, { mimeType: 'application/json' }); else toast(t('app.saved_to', { p1: uri })); } catch { toast(t('app.export_failed')); } };
   const importSave = async () => { try { const r = await DocumentPicker.getDocumentAsync({ type: ['application/json', '*/*'], copyToCacheDirectory: true }); if (r.canceled || !r.assets?.length) return; setG(E.deserialize(await FileSystem.readAsStringAsync(r.assets[0].uri))); setTab('desk'); toast(t('app.save_imported')); } catch (e) { toast(t('app.import_failed', { p1: ((e as Error)?.message ?? '') })); } };
-  const advance = () => { const s = gRef.current; if (!s) return; if (s.gameOver) { setTab('desk'); return; } E.applyEntitlements(s, ent); if (E.freeLimitReached(s)) { openPaywall(); return; } const rep = E.nextMonth(s); flushAchievements(); syncGameCenter(s).catch(() => undefined); E.saveSlot(asyncStorageAdapter, 'autosave', s); if (rep.election) { setOverlay({ kind: 'election', n: rep.election }); FX.success(); } else if (E.transitionDue(s) && !E.ensureTransition(s)?.seen) { setTab('desk'); setSheet({ kind: 'transition' }); } else { setTab('desk'); const top = rep.deltas.find((d) => d.key === 'approval'); toast(E.hud(s).dateLabel + (top ? ((top.delta > 0) ? t('app.approval', { p1: top.delta }) : t('app.approval_2', { p1: top.delta })) : '') + (s.inbox.length ? t('app.on_your_desk', { p1: s.inbox.length }) : '')); } bump(); };
+  const advance = () => { const s = gRef.current; if (!s) return; if (s.gameOver) { setTab('desk'); return; } E.applyEntitlements(s, ent); if (E.freeLimitReached(s)) { openPaywall(); return; } const rep = E.nextMonth(s); if (s.office === 'president' && s.monthsAsPresident >= 1) trackGrowth('month_1_completed'); if (s.office === 'president' && s.monthsAsPresident >= 3) trackGrowth('month_3_completed'); flushAchievements(); syncGameCenter(s).catch(() => undefined); E.saveSlot(asyncStorageAdapter, 'autosave', s); if (rep.election) { setOverlay({ kind: 'election', n: rep.election }); FX.success(); } else if (E.transitionDue(s) && !E.ensureTransition(s)?.seen) { setTab('desk'); setSheet({ kind: 'transition' }); } else { setTab('desk'); const top = rep.deltas.find((d) => d.key === 'approval'); toast(E.hud(s).dateLabel + (top ? ((top.delta > 0) ? t('app.approval', { p1: top.delta }) : t('app.approval_2', { p1: top.delta })) : '') + (s.inbox.length ? t('app.on_your_desk', { p1: s.inbox.length }) : '')); } bump(); };
   const startPresidency = (useDefaults = false) => { if (useDefaults) { setProfile(E.defaultProfile()); setParty('D'); setHome('PA'); setDiff('accessible'); setScenarioPick(null); } if (!useDefaults && E.isDifficultyLocked(ent, diff)) { openPaywall(true, t('app.hardcore_crisis_mode_is_part_of')); return; } const s = useDefaults ? E.inaugurate({ profile: E.defaultProfile(), party: 'D', homeState: 'PA', difficulty: 'accessible', seed: Math.floor(Math.random() * 1e9), fullGameUnlocked: ent.fullUnlock }) : E.inaugurate({ profile, party, homeState: home, difficulty: diff, seed: Math.floor(Math.random() * 1e9), fullGameUnlocked: ent.fullUnlock }); if (!useDefaults && scenarioPick && E.isPackUnlocked(ent, scenarioPick, { preview: SCENARIO_PREVIEW })) E.startScenarioPack(s, scenarioPick); trackGrowth('oath_taken'); setG(s); setTab('desk'); setOverlay(null); FX.success(); updateGrowth((x) => GR.markOnboardingComplete(x, Date.now())); syncGameCenter(s).catch(() => undefined); E.saveSlot(asyncStorageAdapter, 'autosave', s); };
   const P = (s: string) => (g ? E.personalize(g, s) : s);
 
@@ -379,6 +404,7 @@ export default function App() {
       <ActiveScenariosDesk g={g} onOpen={(id) => { FX.tap(); setOverlay({ kind: 'scx', id }); }} />
       {inbox.map((p) => eventCard(p.eventId))}
       {inbox.length === 0 ? <Card><T s={17} serif b>{t('app.your_desk_is_clear')}</T><T s={14} c={K.sub} mt={4}>{t('app.use_next_month_to_move_the')}</T></Card> : null}
+      {emailCardVisible ? <EmailUpdatesCard track={trackGrowth} onDismiss={dismissEmailCard} /> : null}
       {offerOpen && tab === 'desk' && !overlay && !sheet ? <ReminderOffer hour={settings.reminderHour} onAccept={acceptReminderOffer} onDismiss={dismissReminderOffer} /> : null}
       {cd.length ? <Card><Caps>{t('app.coming_up')}</Caps>{cd.map((c, i) => <View key={i} style={{ flexDirection: 'row', justifyContent: 'space-between', marginTop: 8 }}><View style={{ flex: 1, marginRight: 8 }}><T s={14} lines={1}>{c.label}</T></View><T s={14} b c={c.turns <= 1 ? K.gold : K.sub}>{c.turns <= 0 ? t('app.now') : t('app.mo', { p1: c.turns })}</T></View>)}</Card> : null}
     </>); };

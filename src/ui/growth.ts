@@ -37,13 +37,21 @@ export type AnalyticsEventName =
   | 'paywall_seen'
   | 'guide_started'
   | 'guide_completed'
-  | 'guide_skipped';
+  | 'guide_skipped'
+  // Optional email updates. The email address is never recorded.
+  | 'email_signup_shown'
+  | 'email_signup_submitted'
+  | 'email_signup_browser_opened'
+  | 'email_signup_subscribed'
+  | 'email_signup_failed'
+  | 'email_signup_dismissed';
 
 export const ANALYTICS_EVENTS: AnalyticsEventName[] = [
   'first_open', 'onboarding_complete', 'paywall_view', 'purchase', 'share_tap', 'review_prompt_shown',
   'notification_prompt_shown', 'notification_permission_result', 'deep_link_open',
   'setup_started', 'oath_taken', 'first_decision', 'month_1_completed', 'month_3_completed', 'paywall_seen',
   'guide_started', 'guide_completed', 'guide_skipped',
+  'email_signup_shown', 'email_signup_submitted', 'email_signup_browser_opened', 'email_signup_subscribed', 'email_signup_failed', 'email_signup_dismissed',
 ];
 
 /** Funnel steps are counted once per install so the local funnel stays clean. */

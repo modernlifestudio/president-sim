@@ -1,5 +1,6 @@
 import ExpoModulesCore
 import Foundation
+import SafariServices
 import StoreKit
 import UIKit
 import UserNotifications
@@ -26,6 +27,30 @@ public class BriefNativeModule: Module {
         case .authorized, .provisional, .ephemeral: promise.resolve("granted")
         case .denied: promise.resolve("denied")
         default: promise.resolve("undetermined")
+        }
+      }
+    }
+
+    AsyncFunction("openInAppBrowser") { (address: String, promise: Promise) in
+      DispatchQueue.main.async {
+        guard let url = URL(string: address), url.scheme?.lowercased() == "https" else {
+          promise.resolve(false)
+          return
+        }
+        let scenes = UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }
+        let scene = scenes.first(where: { $0.activationState == .foregroundActive }) ?? scenes.first
+        let window = scene?.windows.first(where: { $0.isKeyWindow }) ?? scene?.windows.first
+        guard var presenter = window?.rootViewController else {
+          promise.resolve(false)
+          return
+        }
+        while let presented = presenter.presentedViewController, !presented.isBeingDismissed {
+          presenter = presented
+        }
+        let browser = SFSafariViewController(url: url)
+        browser.dismissButtonStyle = .done
+        presenter.present(browser, animated: true) {
+          promise.resolve(true)
         }
       }
     }
