@@ -12,7 +12,7 @@ workflows:
     integrations:
       app_store_connect: HKC ASC Key
     environment:
-      xcode: '27.2'
+      xcode: '26.6'
       node: 24
       cocoapods: default
       ios_signing:
@@ -41,9 +41,17 @@ workflows:
         script: |
           #!/bin/bash
           set -euo pipefail
-          npx expo prebuild --platform ios --clean
-          test -d ios/PresidentSim.xcworkspace
+          npx expo prebuild --platform ios --clean --no-install
+          echo "export NODE_BINARY=$(command -v node)" > ios/.xcode.env.local
+          test -d ios/PresidentSim.xcodeproj
           echo "build $(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' ios/PresidentSim/Info.plist) ($(/usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' ios/PresidentSim/Info.plist))"
+      - name: Install pods
+        script: |
+          #!/bin/bash
+          set -euo pipefail
+          cd ios
+          pod install --repo-update
+          test -d PresidentSim.xcworkspace
       - name: Configure App Store signing
         script: |
           #!/bin/bash
@@ -51,16 +59,41 @@ workflows:
           python3 ci/codemagic_signing.py configure
           ruby ci/set_release_signing.rb
       - name: Build signed IPA
-        # Uses ~/export_options.plist written by ci/codemagic_signing.py.
-        # That file sets method to app-store, because xcode-project rejects app-store-connect.
+        # Runs xcodebuild archive and -exportArchive directly (matching Catholic Prayer Life and
+        # .github/workflows/ios-release.yml) instead of xcode-project build-ipa, which injects
+        # global CODE_SIGN_STYLE=Manual / CODE_SIGN_IDENTITY overrides across Pods targets and
+        # hides xcodebuild errors behind xcpretty.
         script: |
           #!/bin/bash
           set -euo pipefail
-          xcode-project build-ipa \
-            --workspace ios/PresidentSim.xcworkspace \
-            --scheme PresidentSim \
-            --config Release \
-            --export-options-plist "$HOME/export_options.plist"
+          mkdir -p /tmp/xcodebuild_logs build/ios/ipa
+          rm -rf "$HOME/PresidentSim.xcarchive" build/ios/ipa/*.ipa
+          if ! xcodebuild \
+            -workspace ios/PresidentSim.xcworkspace \
+            -scheme PresidentSim \
+            -configuration Release \
+            -destination 'generic/platform=iOS' \
+            -archivePath "$HOME/PresidentSim.xcarchive" \
+            COMPILER_INDEX_STORE_ENABLE=NO \
+            archive > /tmp/xcodebuild_logs/archive.log 2>&1; then
+            echo "=== ARCHIVE FAILED: matching error/warning lines ==="
+            grep -nE 'error:|warning: .*(sign|provision|actool)|Command .* failed|\*\* ARCHIVE FAILED' /tmp/xcodebuild_logs/archive.log | head -n 120 || true
+            echo "=== ARCHIVE LOG (last 300 lines) ==="
+            tail -n 300 /tmp/xcodebuild_logs/archive.log
+            exit 1
+          fi
+          tail -n 20 /tmp/xcodebuild_logs/archive.log
+          if ! xcodebuild -exportArchive \
+            -archivePath "$HOME/PresidentSim.xcarchive" \
+            -exportOptionsPlist "$HOME/export_options.plist" \
+            -exportPath build/ios/ipa > /tmp/xcodebuild_logs/export.log 2>&1; then
+            echo "=== EXPORT FAILED: matching error/warning lines ==="
+            grep -nE 'error:|Error:|warning: .*(sign|provision)|\*\* EXPORT FAILED' /tmp/xcodebuild_logs/export.log | head -n 120 || true
+            echo "=== EXPORT LOG (last 300 lines) ==="
+            tail -n 300 /tmp/xcodebuild_logs/export.log
+            exit 1
+          fi
+          tail -n 20 /tmp/xcodebuild_logs/export.log
       - name: Verify IPA
         script: |
           #!/bin/bash
@@ -73,6 +106,7 @@ workflows:
           python3 ci/codemagic_signing.py verify "$CHECK"
     artifacts:
       - build/ios/ipa/*.ipa
+      - /tmp/xcodebuild_logs/*.log
     publishing:
       app_store_connect:
         auth: integration
