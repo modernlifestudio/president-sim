@@ -26,6 +26,11 @@ import { dt } from './src/i18n/dynasty';
 import { MultiplayerScreen, type MultiplayerMode } from './src/ui/screens/multiplayer';
 import { mt } from './src/i18n/multiplayer';
 import { DebateNightBanner, DebateNightScreen } from './src/ui/screens/debateNight';
+import { VotersScreen } from './src/ui/screens/voters';
+import { EndingsScreen, useEndingsCollection } from './src/ui/screens/endings';
+import { vt } from './src/i18n/voters';
+import { syncEndingAchievements } from './src/ui/gameCenter';
+import { ENDINGS as ENDING_DEFS } from './src/engine/endings';
 import { parseDebateLink } from './src/engine/debateNight';
 import { isChallengeLink } from './src/engine/headToHead';
 import { enableDailyCrisisReminder, disableDailyCrisisReminder, rescheduleDailyCrisisReminder } from './src/ui/native';
@@ -114,6 +119,8 @@ export default function App() {
   const [guide, setGuide] = useState<OB.GuideState>(OB.defaultGuide()); const guideRef = useRef<OB.GuideState>(OB.defaultGuide()); const [guideReady, setGuideReady] = useState(false); const guideStartedSent = useRef(false);
   const [dailyOpen, setDailyOpen] = useState(false);
   const [legacyOpen, setLegacyOpen] = useState(false);
+  const [mandateOpen, setMandateOpen] = useState<null | 'voters' | 'endings'>(null);
+  const mandateOpenRef = useRef(false); mandateOpenRef.current = mandateOpen !== null;
   const [multiplayer, setMultiplayer] = useState<{ mode: MultiplayerMode; incoming?: string; key: number } | null>(null);
   const multiplayerRef = useRef(false); multiplayerRef.current = multiplayer !== null;
   const [limitedEvent, setLimitedEvent] = useState<{ id: string; key: number } | null>(null);
@@ -189,7 +196,7 @@ export default function App() {
     const cur = growthRef.current; const s = gRef.current;
     const purchasingNow = overlayRef.current?.kind === 'paywall' || !!peekRef.current;
     const onboarding = !s;
-    const offerDue = !!cur && GR.shouldOfferNotifications(cur, { now: Date.now(), onboarding, busy: limitedEventRef.current || multiplayerRef.current || dailyOpenRef.current || legacyOpenRef.current || !!overlayRef.current || !!sheetRef.current || !!banner, purchasing: purchasingNow, onDesk: tabRef.current === 'desk' });
+    const offerDue = !!cur && GR.shouldOfferNotifications(cur, { now: Date.now(), onboarding, busy: mandateOpenRef.current || limitedEventRef.current || multiplayerRef.current || dailyOpenRef.current || legacyOpenRef.current || !!overlayRef.current || !!sheetRef.current || !!banner, purchasing: purchasingNow, onDesk: tabRef.current === 'desk' });
     return { cur, s, purchasingNow, onboarding, offerDue };
   };
   const overlayRef = useRef(overlay); overlayRef.current = overlay;
@@ -234,7 +241,7 @@ export default function App() {
     const loc = setTimeout(() => {
       const { cur, s, purchasingNow, onboarding, offerDue } = growthCtx();
       if (!cur || !s || offerOpen) return;
-      if (!GR.canRequestReview(cur, { now: Date.now(), onboarding, purchasing: purchasingNow || !!upgrade, busy: limitedEventRef.current || multiplayerRef.current || dailyOpenRef.current || legacyOpenRef.current || !!overlayRef.current || !!sheetRef.current || !!upgrade, crisis: GR.reviewCrisisBlock(s), notificationOfferDue: offerDue })) return;
+      if (!GR.canRequestReview(cur, { now: Date.now(), onboarding, purchasing: purchasingNow || !!upgrade, busy: mandateOpenRef.current || limitedEventRef.current || multiplayerRef.current || dailyOpenRef.current || legacyOpenRef.current || !!overlayRef.current || !!sheetRef.current || !!upgrade, crisis: GR.reviewCrisisBlock(s), notificationOfferDue: offerDue })) return;
       updateGrowth((x) => GR.recordReviewRequest(x, Date.now()));
       setTimeout(() => { requestReview().catch(() => undefined); }, 600);
     }, 1800);
@@ -498,6 +505,67 @@ export default function App() {
   };
   const multiplayerCard = <Btn kind="ghost" testID="open-multiplayer" label={mt('hub')} onPress={openMultiplayer} />;
   const limitedEventBanner = <DebateNightBanner onOpen={(id) => { limitedEventRef.current = true; setLimitedEvent({ id, key: Date.now() }); setGameCenterAccessPoint(false); }} />;
+  const endingSeen = useRef<WeakMap<GameState, number>>(new WeakMap());
+  const endingSignature = g?.endings?.reached.map((e) => e.id + ':' + e.turn).join('|') ?? '';
+  const endingsCollection = useEndingsCollection(null);
+  const endingCount = ENDING_DEFS.filter((e) => endingsCollection[e.id]).length;
+
+  useEffect(() => {
+    void E.restoreEndingsCollection(asyncStorageAdapter).then((c) => syncEndingAchievements(c, false)).catch(() => undefined);
+  }, []);
+
+  useEffect(() => {
+    const cur = gRef.current;
+    if (!cur) return;
+    const n = cur.endings?.reached.length ?? 0;
+    const prev = endingSeen.current.get(cur);
+    endingSeen.current.set(cur, n);
+    if (!n) return;
+    void E.collectGameEndings(asyncStorageAdapter, cur).then(async (c) => {
+      const added = prev !== undefined && n > prev;
+      if (added) {
+        const last = cur.endings!.reached[n - 1];
+        const e = ENDING_DEFS.find((x) => x.id === last.id);
+        if (e) toast(vt('New ending collected: {{title}}', { title: vt(e.title) }));
+        trackGrowth('ending_reached', { ending: last.id });
+      }
+      await syncEndingAchievements(c, false);
+      if (added && !isGameCenterSignedIn()) lazyGameCenterAfterAchievement();
+    }).catch(() => undefined);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [g, endingSignature]);
+
+  const openMandate = (which: 'voters' | 'endings') => {
+    if (which === 'voters' && !gRef.current) return;
+    mandateOpenRef.current = true;
+    setMandateOpen(which);
+    setGameCenterAccessPoint(false);
+    trackGrowth('feature_open', { feature: which });
+  };
+  const closeMandate = useCallback(() => {
+    mandateOpenRef.current = false;
+    setMandateOpen(null);
+    setGameCenterAccessPoint(screen === 'title' && !overlay && !sheet);
+  }, [screen, overlay, sheet]);
+
+  if (mandateOpen) {
+    return (<SafeAreaView style={{ flex: 1, backgroundColor: K.bg }}><View testID="app-column" style={{ flex: 1, width: '100%', maxWidth: COLUMN_MAX, alignSelf: 'center' }}><StatusBar style={K.mode === 'oval' ? 'light' : 'dark'} />
+      {mandateOpen === 'voters' && g ? <VotersScreen g={g}
+        onChanged={() => { void E.saveSlot(asyncStorageAdapter, 'autosave', g); bump(); }}
+        onClose={closeMandate} />
+        : <EndingsScreen g={g} onClose={closeMandate}
+          onShare={() => trackGrowth('share_tap', { placement: 'endings' })}
+          onRetire={() => {
+            const cur = gRef.current;
+            if (!cur || !E.concludePresidency(cur)) return;
+            setOverlay(null); setSheet(null); setTab('desk');
+            void E.saveSlot(asyncStorageAdapter, 'autosave', cur);
+            bump();
+          }} />}
+      {msg ? <Toast m={msg} /> : null}
+    </View></SafeAreaView>);
+  }
+
   if (limitedEvent) {
     return (<SafeAreaView style={{ flex: 1, backgroundColor: K.bg }}><View testID="app-column" style={{ flex: 1, width: '100%', maxWidth: COLUMN_MAX, alignSelf: 'center' }}><StatusBar style={K.mode === 'oval' ? 'light' : 'dark'} />
       <DebateNightScreen key={limitedEvent.key} id={limitedEvent.id}
@@ -587,6 +655,7 @@ export default function App() {
         : g.dynasty?.closed ? <T s={15} mt={6}>{dt('closed')}</T>
         : ent.fullUnlock ? <T s={15} mt={6}>{dt('dynastyScore') + ': ' + E.dynastyScore(g)}</T>
         : <T s={15} mt={6}>{dt('intro')}</T>}
+      {g.dynasty?.pending && g.endings?.reached.length ? <Btn small kind="quiet" testID="legacy-endings" label={vt('Endings Gallery')} onPress={() => openMandate('endings')} /> : null}
       <Btn small kind={g.dynasty?.pending ? 'primary' : 'ghost'} testID="open-dynasty" label={dt('open')} onPress={openLegacy} />
     </Card>
   ) : null;
@@ -619,6 +688,7 @@ export default function App() {
         {auto ? <Btn kind="ghost" label={t('app.continue_2', { p1: auto.label, p2: auto.year })} onPress={async () => { const s = await E.loadSlot(asyncStorageAdapter, 'autosave'); if (s) { setG(s); setTab('desk'); } else toast(t('app.that_save_could_not_be_loaded')); }} /> : null}
         {slots.filter((m) => m && m.slot !== 'autosave').map((m) => m ? <Btn key={m.slot} kind="ghost" small label={t('app.load', { p1: m.slot.replace('slot', 'slot '), p2: m.label, p3: m.year })} onPress={async () => { const s = await E.loadSlot(asyncStorageAdapter, m.slot); if (s) { setG(s); setTab('desk'); } }} /> : null)}
         {limitedEventBanner}{dailyCard}{multiplayerCard}
+        <Btn kind="ghost" testID="title-endings" label={vt('Endings Gallery') + ' (' + endingCount + '/' + ENDING_DEFS.length + ')'} onPress={() => openMandate('endings')} />
         <Btn kind="quiet" label={moreWays ? t('app.hide_other_ways_to_play') : t('app.more_ways_to_play')} onPress={() => setMoreWays(!moreWays)} />
         {moreWays ? <Card bar={K.brass}><View style={{ flexDirection: 'row', alignItems: 'center' }}><T b flex>{t('app.career_climb')}</T><Chip tone={ent.fullUnlock ? 'green' : 'brass'} label={ent.fullUnlock ? t('app.unlocked') : formatHeadingLabel(E.CAREER_BADGE)} /></View><T s={13} c={K.sub} mt={4}>{t('app.start_as_an_ordinary_citizen_and')}</T><Btn kind="ghost" small testID="career-climb" label={ent.fullUnlock ? t('app.start_the_career_climb') : t('app.unlock_the_career_climb')} onPress={() => { if (E.isCareerLocked(ent)) { openPaywall(true, t('app.the_career_climb_is_part_of')); return; } updateGrowth((x) => GR.markOnboardingComplete(x, Date.now())); setG(E.newGame({ scenario: 'citizen', mode: 'career', difficulty: 'standard', party, playerName: profile.firstName + ' ' + profile.lastName, seed: Math.floor(Math.random() * 1e9), fullGameUnlocked: ent.fullUnlock })); setTab('desk'); }} /><Btn kind="ghost" small label={t('app.import_a_save_file')} onPress={importSave} />{!ent.fullUnlock ? <Btn kind="quiet" small testID="title-unlock" label={t('app.unlock_full_game')} onPress={() => openPaywall()} /> : null}</Card> : null}
         <Btn kind="quiet" label={t('app.restore_purchases')} onPress={doRestore} />
@@ -680,7 +750,7 @@ export default function App() {
     <View style={{ flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center' }}><Chip label={formatHeadingLabel(localizedEventSource(ev.source))} tone="grey" />{ev.category === 'crisis' ? <Chip label={t('app.crisis')} tone="red" /> : urgent(id) ? <Chip label={t('app.decision_needed')} tone="gold" /> : <Chip label={t('app.memo')} tone="grey" />}</View>
     <T s={17} b mt={8}>{P(ev.title)}</T><T s={13} c={K.sub} mt={3} lines={2}>{s.name + ' \u00b7 ' + s.role + ' \u2014 ' + P(ev.body)}</T></View></Pressable>); };
 
-  const deskView = () => { if (g.gameOver) { const rc = E.reportCard(g); return (<>{legacyCard}<Card tint={K.gold}><Caps c={K.gold}>{t('app.presidential_legacy')}</Caps><View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 8 }}><Text maxFontSizeMultiplier={1.35} style={{ color: K.gold, fontSize: 64, fontFamily: SERIF, fontWeight: '700' }}>{rc.grade}</Text><View style={{ marginLeft: 16, flex: 1 }}><T s={20} serif b>{rc.archetype}</T><T s={14} c={K.sub} mt={4}>{t('app.history_remembers_president_as', { p1: pr.lastName, p2: rc.nickname })}</T></View></View><T s={14} c={K.sub} mt={8}>{t('app.legacy_achievements', { p1: rc.legacy, p2: rc.achievements })}</T>{rc.highlights.map((x, i) => <T key={i} s={14} mt={4}>{'\u2022 ' + x}</T>)}<T s={14} c={K.red} mt={8}>{g.endReason === 'Your political dynasty completed four linked terms' ? dt('termsLimitDone') : g.endReason === 'Retired to the Presidential Library' ? dt('retired') : g.endReason}</T></Card><Btn label={t('app.start_a_new_presidency')} onPress={() => { setG(null); setScreen('setup'); }} /><Btn kind="ghost" label={t('app.main_menu')} onPress={() => { setG(null); setScreen('title'); }} />{limitedEventBanner}{dailyCard}{multiplayerCard}</>); }
+  const deskView = () => { if (g.gameOver) { const rc = E.reportCard(g); return (<>{legacyCard}<Card tint={K.gold}><Caps c={K.gold}>{t('app.presidential_legacy')}</Caps><View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 8 }}><Text maxFontSizeMultiplier={1.35} style={{ color: K.gold, fontSize: 64, fontFamily: SERIF, fontWeight: '700' }}>{rc.grade}</Text><View style={{ marginLeft: 16, flex: 1 }}><T s={20} serif b>{rc.archetype}</T><T s={14} c={K.sub} mt={4}>{t('app.history_remembers_president_as', { p1: pr.lastName, p2: rc.nickname })}</T></View></View><T s={14} c={K.sub} mt={8}>{t('app.legacy_achievements', { p1: rc.legacy, p2: rc.achievements })}</T>{rc.highlights.map((x, i) => <T key={i} s={14} mt={4}>{'\u2022 ' + x}</T>)}<T s={14} c={K.red} mt={8}>{g.endReason === 'Your political dynasty completed four linked terms' ? dt('termsLimitDone') : g.endReason === 'Retired to the Presidential Library' ? dt('retired') : g.endReason}</T></Card><Btn testID="end-endings" kind="ink" label={g.endings?.reached.length ? vt('Ending: {{title}}', { title: vt(ENDING_DEFS.find((e) => e.id === g.endings!.reached[g.endings!.reached.length - 1].id)!.title) }) : vt('Endings Gallery')} onPress={() => openMandate('endings')} /><Btn label={t('app.start_a_new_presidency')} onPress={() => { setG(null); setScreen('setup'); }} /><Btn kind="ghost" label={t('app.main_menu')} onPress={() => { setG(null); setScreen('title'); }} />{limitedEventBanner}{dailyCard}{multiplayerCard}</>); }
     const cd = E.countdowns(g).slice(0, 3); const risks = E.riskWarnings(g).slice(0, 2);
     return (<>
       {legacyCard}
@@ -699,6 +769,7 @@ export default function App() {
 
   const ctx: Ctx = { g, bump, toast, open: setSheet, close: () => setSheet(null), pres, briefing: () => setOverlay({ kind: 'briefing' }), onPeak: () => maybeRate() };
   const govView = () => (<>
+    <Btn small kind="ghost" testID="open-voters" label={vt('Voters and policies')} onPress={() => openMandate('voters')} />
     <Pills scroll testPrefix="seg-" opts={GOV_SEGS} v={seg} set={setSeg} label={(v) => t(({"Budget": "app.budget", "Congress": "app.congress", "Orders": "app.orders", "Situation Room": "app.situation_room", "Cabinet": "app.cabinet"} as Record<string, string>)[v] as UiKey)} />
     {E.b3(g).fiscal.shutdownActive && seg !== 'Budget' ? <ShutdownBanner c={ctx} /> : null}
     {seg === 'Budget' ? <BudgetPanel c={ctx} /> : seg === 'Congress' ? <CongressPanel c={ctx} /> : seg === 'Orders' ? <OrdersPanel c={ctx} /> : seg === 'Situation Room' ? <SituationPanel c={ctx} /> : <CabinetPanel c={ctx} />}
@@ -723,6 +794,8 @@ export default function App() {
     <Pressable testID="open-world" accessibilityRole="button" onPress={() => setMorePage('world')}><Card bar={K.gold}><Caps c={K.gold}>{t('app.world_intelligence_scenarios', { p1: E.scenarioCount() })}</Caps><T s={18} serif b mt={2}>{E.computePresidentialLegacy(g).primaryTitle}</T><T s={13} c={K.sub} mt={2}>{t('app.style_intel_briefings_world_shifts', { p1: E.scx(g).personality.styleLabel })}</T></Card></Pressable>
     <Pressable testID="open-scenarios" accessibilityRole="button" onPress={() => setMorePage('scenarios')}><Card bar={K.accent}><Caps c={K.accent}>{t('app.new_scenario_packs')}</Caps><T s={18} serif b mt={2}>{t('app.greenland_debt_shock_pacific_flashpoint')}</T><T s={13} c={K.sub} mt={2}>{t('app.three_paid_missions_with_unique_endings')}</T></Card></Pressable>
     <Card bar={ent.fullUnlock ? K.green : K.brass}><Caps>{t('app.full_game')}</Caps><T s={15} mt={6}>{ent.fullUnlock ? t('app.unlocked_thank_you_for_supporting_the') : t('app.free_your_first_two_years_in_2', { p1: left, count: left })}</T>{!ent.fullUnlock ? <><Progress label={t('app.free_term_used')} v={g.monthsAsPresident / E.FREE_PRESIDENT_MONTHS} /><Btn testID="unlock" label={t('app.unlock_full_game')} onPress={() => openPaywall()} /></> : null}</Card>
+    {g.office !== 'president' ? <Btn kind="ghost" testID="more-voters" label={vt('Voters and policies')} onPress={() => openMandate('voters')} /> : null}
+    <Btn kind="ghost" testID="more-endings" label={vt('Endings Gallery') + ' (' + endingCount + '/' + ENDING_DEFS.length + ')'} onPress={() => openMandate('endings')} />
     {g.monthsAsPresident > 0 || g.office === 'president' ? <Btn kind="ghost" testID="more-dynasty" label={dt('history')} onPress={openLegacy} /> : null}
     <Card><Caps>{t('app.legacy_so_far')}</Caps><View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 4 }}><Text maxFontSizeMultiplier={1.35} style={{ color: K.brass, fontSize: 44, fontFamily: SERIF, fontWeight: '700' }}>{E.gradeFor(E.legacyNow(g))}</Text><View style={{ marginLeft: 14, flex: 1 }}><T s={16} serif b>{rc.archetype}</T><T s={12} c={K.sub} mt={2}>{t('app.laws_orders_achievements', { p1: g.stats.lawsPassed, p2: g.stats.eos, p3: (g.achievements ?? []).length })}</T></View></View><Btn small kind="ink" testID="share" label={t('app.share_legacy_card')} onPress={doShare} /></Card>
     <Row><Btn flex kind="ghost" testID="open-settings" label={t('app.settings')} onPress={() => setMorePage('settings')} /><Btn flex kind="ghost" label={t('app.rate_us')} onPress={doRate} /></Row>

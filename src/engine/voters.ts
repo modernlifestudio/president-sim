@@ -191,6 +191,13 @@ function recordChange(g: GameState, title: string, kind: VoterChange['kind'], d:
   const s = g.voters;
   if (!s) return;
   const actual = zeros();
+  if (kind === 'law' || kind === 'veto' || kind === 'order' || kind === 'budget') {
+    // Existing decisions already change national approval. Keep each group's relative reaction
+    // while avoiding a second, uniform shift in national support.
+    const avg = VOTER_BLOCS.reduce((sum, b) => sum + b.share * d[b.id], 0);
+    d = { ...d };
+    for (const id of BLOC_IDS) d[id] = r1(d[id] - avg);
+  }
   for (const id of BLOC_IDS) {
     const before = s.approval[id];
     s.approval[id] = r1(clamp(before + d[id], 0, 100));

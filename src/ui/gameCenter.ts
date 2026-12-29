@@ -1,6 +1,7 @@
 import { Platform } from 'react-native';
 import { DYNASTY_LEADERBOARD_ID, LEGACY_ACHIEVEMENTS, dynastyScore } from '../engine/dynasty';
 import type { GameState } from '../engine/types';
+import { endingAchievementProgress, endingsFromGame, type EndingsCollection } from '../engine/endings';
 import type { GameCenterDashboardState, GameCenterNative } from '../../modules/game-center';
 
 export const GAME_CENTER_LEADERBOARD_ID = 'presidentsim_end_of_term_approval';
@@ -81,6 +82,7 @@ export function evaluateGameCenterAchievements(g: GameState): { id: string; perc
   return [
     ...GAME_CENTER_ACHIEVEMENTS.map((a) => ({ id: a.id, percent: Math.max(0, Math.min(100, a.progress(g))) })),
     ...LEGACY_ACHIEVEMENTS.filter((a) => g.dynasty?.achievements.includes(a.id)).map((a) => ({ id: a.gameCenterId, percent: 100 })),
+    ...endingAchievementProgress(endingsFromGame(g, 0)),
   ].filter((x) => x.percent > 0);
 }
 
@@ -243,4 +245,27 @@ export async function submitDebateNightScore(leaderboardId: string, score: numbe
     if (new Date(now).toISOString().slice(0, 10) !== day || now >= endUtc) return false;
     return await n.submitScore(leaderboardId, Math.max(0, Math.min(100, Math.round(score))));
   } catch { return false; }
+}
+
+/** Report endings collected across all games, retrying reports that fail. */
+export async function syncEndingAchievements(c: EndingsCollection, allowAuthentication = false): Promise<void> {
+  const n = getNative();
+  if (!n) return;
+  try {
+    const progress = endingAchievementProgress(c);
+    if (!progress.length) return;
+    if (!n.isAuthenticated()) {
+      if (!allowAuthentication || !(await authenticateGameCenterForAchievement())) return;
+    }
+    for (const item of progress) {
+      if ((reportedProgress.get(item.id) ?? 0) >= item.percent) continue;
+      reportedProgress.set(item.id, item.percent);
+      try {
+        const ok = await n.reportAchievement(item.id, item.percent);
+        if (!ok) reportedProgress.delete(item.id);
+      } catch {
+        reportedProgress.delete(item.id);
+      }
+    }
+  } catch { /* Never interrupt play. */ }
 }

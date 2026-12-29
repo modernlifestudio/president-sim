@@ -44,7 +44,9 @@ export type AnalyticsEventName =
   | 'email_signup_browser_opened'
   | 'email_signup_subscribed'
   | 'email_signup_failed'
-  | 'email_signup_dismissed';
+  | 'email_signup_dismissed'
+  | 'ending_reached'
+  | 'feature_open';
 
 export const ANALYTICS_EVENTS: AnalyticsEventName[] = [
   'first_open', 'onboarding_complete', 'paywall_view', 'purchase', 'share_tap', 'review_prompt_shown',
@@ -63,7 +65,7 @@ export const ONCE_EVENTS: readonly AnalyticsEventName[] = [
 export const ANALYTICS_CAP = 500;
 
 /** Fixed enum values only. Never free text, names or player content. */
-export interface AnalyticsProps { placement?: string; product?: string; route?: string; result?: string }
+export interface AnalyticsProps { ending?: string; feature?: string; placement?: string; product?: string; route?: string; result?: string }
 export interface AnalyticsEvent { name: AnalyticsEventName; at: number; session: number; props?: AnalyticsProps }
 
 // ---------------------------------------------------------------- state
@@ -161,7 +163,7 @@ export function touch(g: GrowthState, now: number): GrowthState { return { ...g,
 
 function record(g: GrowthState, name: AnalyticsEventName, now: number, props?: AnalyticsProps): void {
   const clean: AnalyticsProps = {};
-  if (props) for (const k of ['placement', 'product', 'route', 'result'] as const) { const v = props[k]; if (typeof v === 'string' && /^[a-z0-9_\-/]{1,40}$/i.test(v)) clean[k] = v; }
+  if (props) for (const k of ['placement', 'product', 'route', 'result', 'ending', 'feature'] as const) { const v = props[k]; if (typeof v === 'string' && /^[a-z0-9_\-/]{1,40}$/i.test(v)) clean[k] = v; }
   const e: AnalyticsEvent = Object.keys(clean).length ? { name, at: now, session: g.sessions, props: clean } : { name, at: now, session: g.sessions };
   g.events = [...g.events, e].slice(-ANALYTICS_CAP);
 }

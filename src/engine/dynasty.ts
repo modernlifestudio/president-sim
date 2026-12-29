@@ -1,4 +1,4 @@
-import { migrateEndings, recordTermEnding } from './endings';
+import { canConcludePresidency, migrateEndings, recordFinalEnding, recordTermEnding } from './endings';
 import type { GameState, ForeignActor, PartyId } from './types';
 import type { B4State } from './build4';
 import type { B3State } from './build3';
@@ -578,4 +578,18 @@ export function resolveDynastyEvent(g: GameState, eventId: string, idx: number):
 export function predecessorText(g: GameState, text: string): string {
   if (!text.includes('{PREV}')) return text;
   return text.replace(/\{PREV\}/g, g.dynasty?.predecessor ?? '');
+}
+
+/** Voluntary retirement after at least a year, available to free and full-game players. */
+export function concludePresidency(g: GameState): boolean {
+  if (!canConcludePresidency(g)) return false;
+  if (!g.endings) migrateEndings(g);
+  const d = dynasty(g);
+  if (!d.current.recorded && !d.closed && d.terms.length < MAX_DYNASTY_TERMS) {
+    g.endReason = 'Retired to the Presidential Library';
+    finishLegacyTerm(g, 'retired');
+  }
+  closeDynasty(g, 'Retired to the Presidential Library');
+  recordFinalEnding(g);
+  return true;
 }
