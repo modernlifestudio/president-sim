@@ -136,6 +136,9 @@ def prices(iid):
             if a.get("startDate") or a.get("endDate"):
                 manual["scheduled"] = True
         path = (d.get("links") or {}).get("next")
+    if not manual:
+        # Apple returns an empty schedule before any price has been set.
+        return None
     return {"base": base["id"] if base else None, "manual": manual}
 
 
