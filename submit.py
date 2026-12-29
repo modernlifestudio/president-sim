@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Submit President Sim 1.2.0 (16) to App Review with automatic release.
+"""Submit President Sim 1.3.0 (17) to App Review with automatic release.
 
 Usage:
   PYTHONPATH=/workspace python3 submit.py --dry-run
-  PYTHONPATH=/workspace python3 submit.py --submit [16 | ASC_BUILD_ID]
+  PYTHONPATH=/workspace python3 submit.py --submit [17 | ASC_BUILD_ID]
 
-Without --submit this is a read-only dry run. Refuses until 1.1.0 is READY_FOR_SALE.
+Without --submit this is a read-only dry run. Refuses until 1.2.0 is READY_FOR_SALE.
 Does not build, upload, modify territories or cancel any review submission.
 """
 import argparse
@@ -19,12 +19,12 @@ sys.path.insert(0, "/workspace")
 import asc
 import requests
 
-BASE = Path("/workspace/president-sim-1.2.0")
+BASE = Path("/workspace/president-sim-1.3.0")
 APP = "6846552727"
 BUNDLE = "com.modernlifestudio.presidentsim"
-VERSION = "1.2.0"
-BUILD = "16"
-PREVIOUS = "1.1.0"
+VERSION = "1.3.0"
+BUILD = "17"
+PREVIOUS = "1.2.0"
 PROTECTED_SUBMISSIONS = {
     "2121976c-cef6-4125-ac8b-cabf125e3d64",  # President Sim, 25 Dec 2026
     "7a1c21bc-24ca-4298-b24c-989809e3bf97",  # Prayer Life, 25 Dec 2026
@@ -35,8 +35,9 @@ API = "https://api.appstoreconnect.apple.com"
 IOSOPT_LOCALES = {"en-AU", "en-CA", "de-DE", "ja", "ko"}
 WRITABLE_LOCALES = ("en-US", "en-GB")
 URL_ATTRS = ("supportUrl", "marketingUrl", "privacyPolicyUrl", "privacyChoicesUrl", "privacyPolicyText")
-WHATS_NEW = "New Legacy mode, included with the Full Game: open a presidential library, review your key decisions, and continue as a successor for up to four linked terms. Inherit debt, alliances and scandals, build a political dynasty, and compete on Game Center."
-LEADERBOARD = "presidentsim_dynasty_score"
+WHATS_NEW = "Pass the phone and compete with 2 to 4 players in Election Night party mode, or send a friend a Head-to-Head challenge and lead the same presidential term."
+LEADERBOARD = "presidentsim_head_to_head"
+PRODUCT = "com.modernlifestudio.presidentsim.electionnight"
 ACHIEVEMENTS = [
     "presidentsim_dynasty_library",
     "presidentsim_dynasty_handover",
@@ -132,7 +133,7 @@ def write(method, path, data):
         rels = d.get("relationships") or {}
         owner = ((rels.get("reviewSubmission") or {}).get("data") or {}).get("id")
         allowed = owner in WRITABLE_IDS and len(rels) == 2 and bool(set(rels) - {"reviewSubmission"} <= {
-            "appStoreVersion", "gameCenterLeaderboardVersion", "gameCenterAchievementVersion"})
+            "appStoreVersion", "inAppPurchaseVersion", "gameCenterLeaderboardVersion", "gameCenterAchievementVersion"})
     elif method == "PATCH" and re.fullmatch(r"/reviewSubmissions/[^/]+", path):
         allowed = path.split("/")[2] in WRITABLE_IDS and attrs == {"submitted": True}
     if not allowed:
@@ -260,6 +261,63 @@ def game_center_plan(existing=()):
                 blockers.append(f"Game Center {vendor} is {state} and is not part of this review submission")
     return plan, blockers
 
+def purchase_plan(existing=()):
+    """Read the Election Night purchase and attach it to review without editing it."""
+    rows = listing(f"/apps/{APP}/inAppPurchasesV2?limit=200")
+    iap = next((x for x in rows if x["attributes"].get("productId") == PRODUCT), None)
+    if not iap:
+        return [], ["Election Night purchase has not been created"]
+    a = iap["attributes"]
+    if a.get("inAppPurchaseType") != "NON_CONSUMABLE" or a.get("familySharable"):
+        return [], ["Election Night purchase has unexpected settings"]
+    iid = iap["id"]
+    av = get(f"{API}/v2/inAppPurchases/{iid}/inAppPurchaseAvailability").get("data")
+    if not av:
+        return [], ["Election Night purchase availability is missing"]
+    ts = {x["id"] for x in listing(f"/inAppPurchaseAvailabilities/{av['id']}/availableTerritories?limit=200")}
+    blockers = []
+    if "CHN" in ts or not {"USA", "GBR"} <= ts:
+        blockers.append("Election Night purchase availability is incorrect")
+    schedule = get(f"{API}/v2/inAppPurchases/{iid}/iapPriceSchedule").get("data")
+    prices = {}
+    if schedule:
+        d = get(f"/inAppPurchasePriceSchedules/{schedule['id']}/manualPrices?include=inAppPurchasePricePoint,territory&limit=200")
+        included = {(x["type"], x["id"]): x for x in d.get("included") or []}
+        for row in d.get("data") or []:
+            rels = row.get("relationships") or {}
+            point_id = ((rels.get("inAppPurchasePricePoint") or {}).get("data") or {}).get("id")
+            territory = ((rels.get("territory") or {}).get("data") or {}).get("id")
+            point = included.get(("inAppPurchasePricePoints", point_id))
+            if point_id and not point:
+                point = get(f"/inAppPurchasePricePoints/{point_id}")["data"]
+            if point_id and not territory:
+                territory = get(f"/inAppPurchasePricePoints/{point_id}/territory")["data"]["id"]
+            if point:
+                prices[territory] = str(point["attributes"].get("customerPrice"))
+    if prices != {"USA": "0.99", "GBR": "0.99"}:
+        blockers.append("Election Night purchase prices are not $0.99 and £0.99")
+    if a.get("state") == "APPROVED":
+        print("Election Night purchase: already APPROVED")
+        return [], blockers
+
+    versions = listing(f"{API}/v2/inAppPurchases/{iid}/versions?limit=200")
+    v = max(versions, key=lambda x: (x.get("attributes") or {}).get("version") or 0) if versions else None
+    if not v:
+        return [], blockers + ["Election Night purchase has no reviewable version"]
+    state = v["attributes"].get("state")
+    present = {(key, ident) for key, _, ident in existing}
+    if ("inAppPurchaseVersion", v["id"]) in present or (
+        a.get("state") in ("READY_TO_SUBMIT", "REJECTED", "DEVELOPER_REJECTED")
+        and state in ("PREPARE_FOR_SUBMISSION", "READY_FOR_REVIEW", "REJECTED", "DEVELOPER_REJECTED")
+    ):
+        return [("inAppPurchaseVersion", "inAppPurchaseVersions", v["id"], PRODUCT)], blockers
+    return [], blockers + [f"Election Night purchase is {a.get('state')}, not ready for review"]
+
+def review_plan(existing=()):
+    plan, blockers = game_center_plan(existing)
+    purchase, purchase_blockers = purchase_plan(existing)
+    return plan + purchase, blockers + purchase_blockers
+
 def find_build(given):
     builds = listing(
         f"/builds?filter[app]={APP}&filter[version]={BUILD}"
@@ -267,30 +325,30 @@ def find_build(given):
         "&filter[preReleaseVersion.platform]=IOS&limit=20"
     )
     if len(builds) > 1:
-        raise RuntimeError("Multiple builds matched 1.2.0 (16)")
+        raise RuntimeError("Multiple builds matched 1.3.0 (17)")
     build = builds[0] if builds else None
     if build:
         pre = get(f"/builds/{build['id']}/preReleaseVersion")["data"]["attributes"]
         if pre.get("version") != VERSION or pre.get("platform") != "IOS" or build["attributes"].get("version") != BUILD:
-            raise RuntimeError("Build does not match iOS 1.2.0 (16)")
+            raise RuntimeError("Build does not match iOS 1.3.0 (17)")
         if given not in (BUILD, build["id"]):
-            raise RuntimeError("The given build is not 1.2.0 (16)")
+            raise RuntimeError("The given build is not 1.3.0 (17)")
     elif given != BUILD:
-        raise RuntimeError("The given build was not found; only 1.2.0 (16) can be submitted")
+        raise RuntimeError("The given build was not found; only 1.3.0 (17) can be submitted")
     return build
 
 def build_problem(b):
     if not b:
-        return "no build 16 for iOS 1.2.0 was found"
+        return "no build 17 for iOS 1.3.0 was found"
     a = b["attributes"]
     if a.get("processingState") != "VALID":
-        return f"build 16 is {a.get('processingState')}, not VALID"
+        return f"build 17 is {a.get('processingState')}, not VALID"
     if a.get("expired"):
-        return "build 16 has expired"
+        return "build 17 has expired"
     if a.get("buildAudienceType") not in (None, "APP_STORE_ELIGIBLE"):
-        return "build 16 is not eligible for the App Store"
+        return "build 17 is not eligible for the App Store"
     if a.get("usesNonExemptEncryption") is True:
-        return "build 16 unexpectedly uses non-exempt encryption"
+        return "build 17 unexpectedly uses non-exempt encryption"
     return None
 
 def select_info(infos, editable_only=False):
@@ -305,7 +363,7 @@ def select_info(infos, editable_only=False):
 def main():
     global DRY_RUN
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("build", nargs="?", default=BUILD, help="Build number 16 or its App Store Connect build ID")
+    parser.add_argument("build", nargs="?", default=BUILD, help="Build number 17 or its App Store Connect build ID")
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--dry-run", action="store_true", help="Read and validate only; make no changes (default)")
     mode.add_argument("--submit", action="store_true", help="Submit to App Review with automatic release")
@@ -338,7 +396,7 @@ def main():
     current = next((v for v in versions if v["attributes"]["versionString"] == VERSION), None)
     if not previous and not DRY_RUN:
         raise RuntimeError(f"Previous version {PREVIOUS} not found")
-    # For a dry run before 1.1.0 exists, show current metadata without treating it as 1.1.0.
+    # For a dry run before 1.2.0 exists, show current metadata without treating it as 1.2.0.
     source = current or previous or (versions[0] if versions else None)
     if not source:
         raise RuntimeError("No existing App Store version found")
@@ -386,7 +444,7 @@ def main():
     for loc in sorted(required_locales):
         if loc not in source_locs:
             blockers.append(f"store localization {loc} is missing")
-    plan, gc_blockers = game_center_plan(existing)
+    plan, gc_blockers = review_plan(existing)
     blockers.extend(gc_blockers)
 
     def planned(vid):
@@ -413,8 +471,9 @@ def main():
                 print(f"{loc}: skipped; managed by IOS Optimisation (keywords and What's New unchanged)")
             else:
                 print(f"{loc}: unchanged")
-        for _, _, _, vendor in plan:
-            print(f"Would include existing Game Center item {vendor} in this review.")
+        for key, _, _, vendor in plan:
+            label = "in-app purchase" if key == "inAppPurchaseVersion" else "Game Center item"
+            print(f"Would include existing {label} {vendor} in this review.")
         print(f"Would attach build {BUILD} and set releaseType AFTER_APPROVAL, then submit for review.")
         for s in open_submissions:
             label = " (protected submission; leave alone)" if s["id"] in PROTECTED_SUBMISSIONS else ""
@@ -517,7 +576,7 @@ def main():
         raise RuntimeError("Review submission is missing required items")
 
     verify()
-    final_plan, final_blockers = game_center_plan(final_items)
+    final_plan, final_blockers = review_plan(final_items)
     if final_blockers:
         raise RuntimeError("Refusing to submit: " + "; ".join(final_blockers))
     patch("reviewSubmissions", sid, {"submitted": True})
