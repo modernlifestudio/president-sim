@@ -207,7 +207,7 @@ describe('Incoming deep links', () => {
   const S = GR.DEEP_LINK_SCHEME;
   it('registers the scheme', () => {
     expect(S).toBe('com.modernlifestudio.presidentsim');
-    expect(JSON.parse(readFileSync('app.json', 'utf8')).expo.scheme).toBe(S);
+    expect(JSON.parse(readFileSync('app.json', 'utf8')).expo.scheme).toEqual([S, 'presidentsim']);
   });
   it('routes every planned screen', () => {
     for (const r of ['play', 'setup', 'desk', 'congress', 'budget', 'orders', 'situation-room', 'cabinet', 'america', 'approval', 'world', 'scenarios', 'achievements', 'unlock']) {

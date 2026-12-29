@@ -230,3 +230,17 @@ export async function submitHeadToHeadScore(score: number, interactive = false):
   } catch { return false; }
 }
 import { H2H_LEADERBOARD_ID } from '../engine/headToHead';
+
+export async function submitDebateNightScore(leaderboardId: string, score: number, interactive: boolean, day: string, endUtc: number): Promise<boolean> {
+  const n = getNative();
+  if (!n || !Number.isFinite(score)) return false;
+  try {
+    if (!n.isAuthenticated()) {
+      if (!interactive || !(await authenticateGameCenter())) return false;
+    }
+    const now = Date.now();
+    // Do not carry a score into a new daily leaderboard or past the end of its event.
+    if (new Date(now).toISOString().slice(0, 10) !== day || now >= endUtc) return false;
+    return await n.submitScore(leaderboardId, Math.max(0, Math.min(100, Math.round(score))));
+  } catch { return false; }
+}

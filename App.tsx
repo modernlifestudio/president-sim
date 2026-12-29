@@ -25,6 +25,8 @@ import { DynastyScreen } from './src/ui/screens/dynasty';
 import { dt } from './src/i18n/dynasty';
 import { MultiplayerScreen, type MultiplayerMode } from './src/ui/screens/multiplayer';
 import { mt } from './src/i18n/multiplayer';
+import { DebateNightBanner, DebateNightScreen } from './src/ui/screens/debateNight';
+import { parseDebateLink } from './src/engine/debateNight';
 import { isChallengeLink } from './src/engine/headToHead';
 import { enableDailyCrisisReminder, disableDailyCrisisReminder, rescheduleDailyCrisisReminder } from './src/ui/native';
 import { syncDailyCrisisGameCenter } from './src/ui/gameCenter';
@@ -114,6 +116,8 @@ export default function App() {
   const [legacyOpen, setLegacyOpen] = useState(false);
   const [multiplayer, setMultiplayer] = useState<{ mode: MultiplayerMode; incoming?: string; key: number } | null>(null);
   const multiplayerRef = useRef(false); multiplayerRef.current = multiplayer !== null;
+  const [limitedEvent, setLimitedEvent] = useState<{ id: string; key: number } | null>(null);
+  const limitedEventRef = useRef(false); limitedEventRef.current = limitedEvent !== null;
   const legacyOpenRef = useRef(false); legacyOpenRef.current = legacyOpen;
   const [customizeOpen, setCustomizeOpen] = useState(false); const [moreScenariosOpen, setMoreScenariosOpen] = useState(false);
   const updateGuide = (fn: (x: OB.GuideState) => OB.GuideState) => { const n = fn(guideRef.current); if (n === guideRef.current) return; guideRef.current = n; setGuide(n); OB.saveGuide(asyncStorageAdapter, n); };
@@ -185,7 +189,7 @@ export default function App() {
     const cur = growthRef.current; const s = gRef.current;
     const purchasingNow = overlayRef.current?.kind === 'paywall' || !!peekRef.current;
     const onboarding = !s;
-    const offerDue = !!cur && GR.shouldOfferNotifications(cur, { now: Date.now(), onboarding, busy: multiplayerRef.current || dailyOpenRef.current || legacyOpenRef.current || !!overlayRef.current || !!sheetRef.current || !!banner, purchasing: purchasingNow, onDesk: tabRef.current === 'desk' });
+    const offerDue = !!cur && GR.shouldOfferNotifications(cur, { now: Date.now(), onboarding, busy: limitedEventRef.current || multiplayerRef.current || dailyOpenRef.current || legacyOpenRef.current || !!overlayRef.current || !!sheetRef.current || !!banner, purchasing: purchasingNow, onDesk: tabRef.current === 'desk' });
     return { cur, s, purchasingNow, onboarding, offerDue };
   };
   const overlayRef = useRef(overlay); overlayRef.current = overlay;
@@ -230,7 +234,7 @@ export default function App() {
     const loc = setTimeout(() => {
       const { cur, s, purchasingNow, onboarding, offerDue } = growthCtx();
       if (!cur || !s || offerOpen) return;
-      if (!GR.canRequestReview(cur, { now: Date.now(), onboarding, purchasing: purchasingNow || !!upgrade, busy: multiplayerRef.current || dailyOpenRef.current || legacyOpenRef.current || !!overlayRef.current || !!sheetRef.current || !!upgrade, crisis: GR.reviewCrisisBlock(s), notificationOfferDue: offerDue })) return;
+      if (!GR.canRequestReview(cur, { now: Date.now(), onboarding, purchasing: purchasingNow || !!upgrade, busy: limitedEventRef.current || multiplayerRef.current || dailyOpenRef.current || legacyOpenRef.current || !!overlayRef.current || !!sheetRef.current || !!upgrade, crisis: GR.reviewCrisisBlock(s), notificationOfferDue: offerDue })) return;
       updateGrowth((x) => GR.recordReviewRequest(x, Date.now()));
       setTimeout(() => { requestReview().catch(() => undefined); }, 600);
     }, 1800);
@@ -239,6 +243,18 @@ export default function App() {
 
   // Incoming links, cold start and warm, applied only after saved slots are known. A link never starts, replaces or overwrites a game.
   const applyLink = async (url: string) => {
+    const limited = parseDebateLink(url);
+    if (limited) {
+      updateGrowth((x) => GR.track(x, 'deep_link_open', Date.now(), { route: 'limited-event' }));
+      dailyOpenRef.current = false; setDailyOpen(false); setLegacyOpen(false);
+      setOverlay(null); setSheet(null); setPeek(null); setUpgrade(null);
+      multiplayerRef.current = false; setMultiplayer(null);
+      limitedEventRef.current = true;
+      setLimitedEvent({ id: limited.id, key: Date.now() });
+      setGameCenterAccessPoint(false);
+      return;
+    }
+    limitedEventRef.current = false; setLimitedEvent(null);
     if (isChallengeLink(url)) {
       updateGrowth((x) => GR.track(x, 'deep_link_open', Date.now(), { route: 'head-to-head' }));
       dailyOpenRef.current = false; setDailyOpen(false); setLegacyOpen(false);
@@ -349,8 +365,8 @@ export default function App() {
     <Links open={openLink} /></View>);
   const modals = <>{upgrade && !ent.fullUnlock ? <UpgradePrompt milestone={upgrade} g={g} price={fullPrice} onUnlock={() => { session.current.paywall = true; doBuy(); }} onSeeAll={() => openPaywall()} onDismiss={() => setUpgrade(null)} /> : null}
     {peek ? <ScenarioPeek id={peek} prices={prices} ownedAll={E.ALL_PACKS.every((x) => (ent.scenarioPacks ?? []).includes(x))} buy={doBuyPack} restore={doRestore} onClose={() => setPeek(null)} links={<Links open={openLink} />} /> : null}</>;
-  useEffect(() => { if (!g || multiplayer || dailyOpen || legacyOpen || overlay || sheet || upgrade || peek || ent.fullUnlock) return; const loc = setTimeout(() => { if (!session.current.loaded) return; const today = E.dayKey(new Date()); const m = E.nextUpgradePrompt(gRef.current, promptRef.current, { fullUnlock: ent.fullUnlock, sessionShown: session.current.shown, paywallSeenThisSession: session.current.paywall, today }); if (m) { session.current.shown = true; setPS(E.markPromptShown(promptRef.current, m, today)); setUpgrade(m); } }, 900); return () => clearTimeout(loc); // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [g, g?.turn, g?.stats?.lawsPassed, g?.budgetPassedYear, overlay, sheet, upgrade, peek, ent.fullUnlock, dailyOpen]);
+  useEffect(() => { if (!g || limitedEvent || multiplayer || dailyOpen || legacyOpen || overlay || sheet || upgrade || peek || ent.fullUnlock) return; const loc = setTimeout(() => { if (!session.current.loaded) return; const today = E.dayKey(new Date()); const m = E.nextUpgradePrompt(gRef.current, promptRef.current, { fullUnlock: ent.fullUnlock, sessionShown: session.current.shown, paywallSeenThisSession: session.current.paywall, today }); if (m) { session.current.shown = true; setPS(E.markPromptShown(promptRef.current, m, today)); setUpgrade(m); } }, 900); return () => clearTimeout(loc); // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [g, g?.turn, g?.stats?.lawsPassed, g?.budgetPassedYear, overlay, sheet, upgrade, peek, ent.fullUnlock, dailyOpen, limitedEvent]);
 
   // ---------- 1.1.0 Daily Crisis ----------
   const [daily, setDaily] = useState<E.DailyCrisisState | null>(null);
@@ -481,6 +497,16 @@ export default function App() {
     void store.prices?.([E.ELECTION_NIGHT_PRODUCT_ID, E.CHALLENGE_PASS_PRODUCT_ID]).then((p) => setPrices((old) => ({ ...old, ...p }))).catch(() => undefined);
   };
   const multiplayerCard = <Btn kind="ghost" testID="open-multiplayer" label={mt('hub')} onPress={openMultiplayer} />;
+  const limitedEventBanner = <DebateNightBanner onOpen={(id) => { limitedEventRef.current = true; setLimitedEvent({ id, key: Date.now() }); setGameCenterAccessPoint(false); }} />;
+  if (limitedEvent) {
+    return (<SafeAreaView style={{ flex: 1, backgroundColor: K.bg }}><View testID="app-column" style={{ flex: 1, width: '100%', maxWidth: COLUMN_MAX, alignSelf: 'center' }}><StatusBar style={K.mode === 'oval' ? 'light' : 'dark'} />
+      <DebateNightScreen key={limitedEvent.key} id={limitedEvent.id}
+        onShare={() => trackGrowth('share_tap', { placement: 'limited-event' })}
+        onClose={() => { limitedEventRef.current = false; setLimitedEvent(null); setGameCenterAccessPoint(screen === 'title' && !overlay && !sheet); }} />
+      {msg ? <Toast m={msg} /> : null}
+    </View></SafeAreaView>);
+  }
+
   if (multiplayer) {
     return (<SafeAreaView style={{ flex: 1, backgroundColor: K.bg }}><View testID="app-column" style={{ flex: 1, width: '100%', maxWidth: COLUMN_MAX, alignSelf: 'center' }}><StatusBar style={K.mode === 'oval' ? 'light' : 'dark'} />
       <MultiplayerScreen
@@ -592,7 +618,7 @@ export default function App() {
         <T s={14} c={K.sub} center mt={8}>{t('onboarding.free_years_line')}</T>
         {auto ? <Btn kind="ghost" label={t('app.continue_2', { p1: auto.label, p2: auto.year })} onPress={async () => { const s = await E.loadSlot(asyncStorageAdapter, 'autosave'); if (s) { setG(s); setTab('desk'); } else toast(t('app.that_save_could_not_be_loaded')); }} /> : null}
         {slots.filter((m) => m && m.slot !== 'autosave').map((m) => m ? <Btn key={m.slot} kind="ghost" small label={t('app.load', { p1: m.slot.replace('slot', 'slot '), p2: m.label, p3: m.year })} onPress={async () => { const s = await E.loadSlot(asyncStorageAdapter, m.slot); if (s) { setG(s); setTab('desk'); } }} /> : null)}
-        {dailyCard}{multiplayerCard}
+        {limitedEventBanner}{dailyCard}{multiplayerCard}
         <Btn kind="quiet" label={moreWays ? t('app.hide_other_ways_to_play') : t('app.more_ways_to_play')} onPress={() => setMoreWays(!moreWays)} />
         {moreWays ? <Card bar={K.brass}><View style={{ flexDirection: 'row', alignItems: 'center' }}><T b flex>{t('app.career_climb')}</T><Chip tone={ent.fullUnlock ? 'green' : 'brass'} label={ent.fullUnlock ? t('app.unlocked') : formatHeadingLabel(E.CAREER_BADGE)} /></View><T s={13} c={K.sub} mt={4}>{t('app.start_as_an_ordinary_citizen_and')}</T><Btn kind="ghost" small testID="career-climb" label={ent.fullUnlock ? t('app.start_the_career_climb') : t('app.unlock_the_career_climb')} onPress={() => { if (E.isCareerLocked(ent)) { openPaywall(true, t('app.the_career_climb_is_part_of')); return; } updateGrowth((x) => GR.markOnboardingComplete(x, Date.now())); setG(E.newGame({ scenario: 'citizen', mode: 'career', difficulty: 'standard', party, playerName: profile.firstName + ' ' + profile.lastName, seed: Math.floor(Math.random() * 1e9), fullGameUnlocked: ent.fullUnlock })); setTab('desk'); }} /><Btn kind="ghost" small label={t('app.import_a_save_file')} onPress={importSave} />{!ent.fullUnlock ? <Btn kind="quiet" small testID="title-unlock" label={t('app.unlock_full_game')} onPress={() => openPaywall()} /> : null}</Card> : null}
         <Btn kind="quiet" label={t('app.restore_purchases')} onPress={doRestore} />
@@ -654,12 +680,12 @@ export default function App() {
     <View style={{ flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center' }}><Chip label={formatHeadingLabel(localizedEventSource(ev.source))} tone="grey" />{ev.category === 'crisis' ? <Chip label={t('app.crisis')} tone="red" /> : urgent(id) ? <Chip label={t('app.decision_needed')} tone="gold" /> : <Chip label={t('app.memo')} tone="grey" />}</View>
     <T s={17} b mt={8}>{P(ev.title)}</T><T s={13} c={K.sub} mt={3} lines={2}>{s.name + ' \u00b7 ' + s.role + ' \u2014 ' + P(ev.body)}</T></View></Pressable>); };
 
-  const deskView = () => { if (g.gameOver) { const rc = E.reportCard(g); return (<>{legacyCard}<Card tint={K.gold}><Caps c={K.gold}>{t('app.presidential_legacy')}</Caps><View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 8 }}><Text maxFontSizeMultiplier={1.35} style={{ color: K.gold, fontSize: 64, fontFamily: SERIF, fontWeight: '700' }}>{rc.grade}</Text><View style={{ marginLeft: 16, flex: 1 }}><T s={20} serif b>{rc.archetype}</T><T s={14} c={K.sub} mt={4}>{t('app.history_remembers_president_as', { p1: pr.lastName, p2: rc.nickname })}</T></View></View><T s={14} c={K.sub} mt={8}>{t('app.legacy_achievements', { p1: rc.legacy, p2: rc.achievements })}</T>{rc.highlights.map((x, i) => <T key={i} s={14} mt={4}>{'\u2022 ' + x}</T>)}<T s={14} c={K.red} mt={8}>{g.endReason === 'Your political dynasty completed four linked terms' ? dt('termsLimitDone') : g.endReason === 'Retired to the Presidential Library' ? dt('retired') : g.endReason}</T></Card><Btn label={t('app.start_a_new_presidency')} onPress={() => { setG(null); setScreen('setup'); }} /><Btn kind="ghost" label={t('app.main_menu')} onPress={() => { setG(null); setScreen('title'); }} />{dailyCard}{multiplayerCard}</>); }
+  const deskView = () => { if (g.gameOver) { const rc = E.reportCard(g); return (<>{legacyCard}<Card tint={K.gold}><Caps c={K.gold}>{t('app.presidential_legacy')}</Caps><View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 8 }}><Text maxFontSizeMultiplier={1.35} style={{ color: K.gold, fontSize: 64, fontFamily: SERIF, fontWeight: '700' }}>{rc.grade}</Text><View style={{ marginLeft: 16, flex: 1 }}><T s={20} serif b>{rc.archetype}</T><T s={14} c={K.sub} mt={4}>{t('app.history_remembers_president_as', { p1: pr.lastName, p2: rc.nickname })}</T></View></View><T s={14} c={K.sub} mt={8}>{t('app.legacy_achievements', { p1: rc.legacy, p2: rc.achievements })}</T>{rc.highlights.map((x, i) => <T key={i} s={14} mt={4}>{'\u2022 ' + x}</T>)}<T s={14} c={K.red} mt={8}>{g.endReason === 'Your political dynasty completed four linked terms' ? dt('termsLimitDone') : g.endReason === 'Retired to the Presidential Library' ? dt('retired') : g.endReason}</T></Card><Btn label={t('app.start_a_new_presidency')} onPress={() => { setG(null); setScreen('setup'); }} /><Btn kind="ghost" label={t('app.main_menu')} onPress={() => { setG(null); setScreen('title'); }} />{limitedEventBanner}{dailyCard}{multiplayerCard}</>); }
     const cd = E.countdowns(g).slice(0, 3); const risks = E.riskWarnings(g).slice(0, 2);
     return (<>
       {legacyCard}
       {guideCard}
-      {dailyCard}{multiplayerCard}
+      {limitedEventBanner}{dailyCard}{multiplayerCard}
       <Caps mt={2}>{t('app.in_tray_awaiting_you', { p1: g.inbox.length })}</Caps>
       <Pills opts={['All', 'Urgent', 'Memos'] as const} v={filter} set={setFilter} label={(v) => (v === 'All' ? t('government.all') : v === 'Urgent' ? t('app.urgent') : t('app.memos')) + ' ' + (v === 'All' ? g.inbox.length : v === 'Urgent' ? g.inbox.filter((p) => urgent(p.eventId)).length : g.inbox.filter((p) => !urgent(p.eventId)).length)} />
       {risks.map((r, i) => <View key={i} style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: r.level === 'danger' ? K.dangerBg : K.warnBg, borderRadius: 12, padding: 10, marginTop: 10 }}><Icon name="alert" size={16} color={r.level === 'danger' ? K.red : K.gold} /><Text maxFontSizeMultiplier={1.35} style={{ color: r.level === 'danger' ? K.red : K.gold, fontWeight: '700', fontSize: 13, marginLeft: 8, flex: 1 }}>{r.text}</Text></View>)}

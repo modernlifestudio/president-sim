@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "events": [
+    {
+      "id": "state-of-the-union-2027",
+      "kind": "state-of-the-union",
+      "provisional": true,
+      "startUtc": "2027-02-02T00:00:00Z",
+      "endUtc": "2027-02-09T00:00:00Z",
+      "leaderboardId": "presidentsim_debate_night_daily",
+      "titleKey": "sotu.title",
+      "introKey": "sotu.intro",
+      "crises": [
+        {
+          "id": "sotu.1",
+          "options": [
+            {
+              "key": "sotu.1.c",
+              "points": 20
+            },
+            {
+              "key": "sotu.1.d",
+              "points": 5
+            },
+            {
+              "key": "sotu.1.a",
+              "points": 33
+            }
+          ]
+        },
+        {
+          "id": "sotu.2",
+          "options": [
+            {
+              "key": "sotu.2.d",
+              "points": 4
+            },
+            {
+              "key": "sotu.2.a",
+              "points": 33
+            },
+            {
+              "key": "sotu.2.c",
+              "points": 21
+            }
+          ]
+        },
+        {
+          "id": "sotu.3",
+          "options": [
+            {
+              "key": "sotu.3.a",
+              "points": 34
+            },
+            {
+              "key": "sotu.3.c",
+              "points": 22
+            },
+            {
+              "key": "sotu.3.d",
+              "points": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "primary-debate-2028",
+      "kind": "primary-debate",
+      "provisional": true,
+      "startUtc": "2028-03-06T00:00:00Z",
+      "endUtc": "2028-03-13T00:00:00Z",
+      "leaderboardId": "presidentsim_debate_night_daily",
+      "titleKey": "primary.title",
+      "introKey": "primary.intro",
+      "crises": [
+        {
+          "id": "primary.1",
+          "options": [
+            {
+              "key": "primary.1.c",
+              "points": 20
+            },
+            {
+              "key": "primary.1.d",
+              "points": 5
+            },
+            {
+              "key": "primary.1.a",
+              "points": 33
+            }
+          ]
+        },
+        {
+          "id": "primary.2",
+          "options": [
+            {
+              "key": "primary.2.d",
+              "points": 4
+            },
+            {
+              "key": "primary.2.a",
+              "points": 33
+            },
+            {
+              "key": "primary.2.c",
+              "points": 21
+            }
+          ]
+        },
+        {
+          "id": "primary.3",
+          "options": [
+            {
+              "key": "primary.3.a",
+              "points": 34
+            },
+            {
+              "key": "primary.3.c",
+              "points": 22
+            },
+            {
+              "key": "primary.3.d",
+              "points": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "presidential-debate-2028",
+      "kind": "presidential-debate",
+      "provisional": true,
+      "startUtc": "2028-10-09T00:00:00Z",
+      "endUtc": "2028-10-16T00:00:00Z",
+      "leaderboardId": "presidentsim_debate_night_daily",
+      "titleKey": "general.title",
+      "introKey": "general.intro",
+      "crises": [
+        {
+          "id": "general.1",
+          "options": [
+            {
+              "key": "general.1.c",
+              "points": 20
+            },
+            {
+              "key": "general.1.d",
+              "points": 5
+            },
+            {
+              "key": "general.1.a",
+              "points": 33
+            }
+          ]
+        },
+        {
+          "id": "general.2",
+          "options": [
+            {
+              "key": "general.2.d",
+              "points": 4
+            },
+            {
+              "key": "general.2.a",
+              "points": 33
+            },
+            {
+              "key": "general.2.c",
+              "points": 21
+            }
+          ]
+        },
+        {
+          "id": "general.3",
+          "options": [
+            {
+              "key": "general.3.a",
+              "points": 34
+            },
+            {
+              "key": "general.3.c",
+              "points": 22
+            },
+            {
+              "key": "general.3.d",
+              "points": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
