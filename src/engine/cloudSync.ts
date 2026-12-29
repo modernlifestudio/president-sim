@@ -1,6 +1,7 @@
 import { updateLifetime } from './achievements';
 import type { StorageAdapter, SlotMeta } from './save';
-import { SLOTS } from './save';
+import { SLOTS, collectGameEndings, deserialize, updateEndingsCollection } from './save';
+import { loadLifetime } from './achievements';
 /** Cloud key-value store (iCloud NSUbiquitousKeyValueStore on iOS). Only user-generated saves, achievements and unlock state are synced. */
 export interface CloudKV { isAvailable(): Promise<boolean>; getItem(k: string): Promise<string | null>; setItem(k: string, v: string): Promise<void> }
 export const noopCloud: CloudKV = { isAvailable: async () => false, getItem: async () => null, setItem: async () => {} };
@@ -25,7 +26,7 @@ export async function syncAll(local: StorageAdapter, cloud: CloudKV, now = Date.
     if (!(await cloud.isAvailable())) return { ...rep, status: 'unavailable' };
     // achievements and entitlements first (tiny)
     const ach = await updateLifetime(local, parse<Record<string, number>>(await cloud.getItem('potus-achievements')) ?? {});
-    const achS = JSON.stringify(ach); await local.setItem('potus-achievements', achS); await cloud.setItem('potus-achievements', achS); rep.bytes += byteLen(achS);
+    const achS = JSON.stringify(ach); await cloud.setItem('potus-achievements', achS); rep.bytes += byteLen(achS);
     const ent = mergeEntitlements(parse(await local.getItem('potus-entitlements')), parse(await cloud.getItem('potus-entitlements')));
     const entS = JSON.stringify(ent); await local.setItem('potus-entitlements', entS); await cloud.setItem('potus-entitlements', entS); rep.bytes += byteLen(entS);
     // save slots, most recent first, within the iCloud budget
@@ -33,12 +34,17 @@ export async function syncAll(local: StorageAdapter, cloud: CloudKV, now = Date.
     metas.sort((a, b) => Math.max(b.l?.savedAt ?? 0, b.c?.savedAt ?? 0) - Math.max(a.l?.savedAt ?? 0, a.c?.savedAt ?? 0));
     for (const { s, l, c } of metas) {
       const side = newerSide(l, c); if (side === 'none') continue;
-      if (side === 'cloud') { const body = await cloud.getItem('potus:' + s); if (body) { await local.setItem('potus:' + s, body); await local.setItem('potus-meta:' + s, JSON.stringify(c)); rep.pulled.push(s); rep.bytes += byteLen(body); } continue; }
+      if (side === 'cloud') { const body = await cloud.getItem('potus:' + s); if (body) { await local.setItem('potus:' + s, body); await local.setItem('potus-meta:' + s, JSON.stringify(c)); rep.pulled.push(s); rep.bytes += byteLen(body); try { const pulled = deserialize(body); if (pulled.endings?.reached.length) await collectGameEndings(local, pulled); } catch { /* The save remains available. */ } } continue; }
       const body = await local.getItem('potus:' + s); if (!body) continue; const size = byteLen(body);
       if (side === 'same') { rep.bytes += size; continue; }
       if (rep.bytes + size > CLOUD_BUDGET_BYTES) { rep.skipped.push(s); continue; }
       await cloud.setItem('potus:' + s, body); await cloud.setItem('potus-meta:' + s, JSON.stringify(l)); rep.pushed.push(s); rep.bytes += size;
     }
+    if (rep.pulled.length) {
+      const latest = await loadLifetime(local);
+      if (Object.keys(latest).length > Object.keys(ach).length) await cloud.setItem('potus-achievements', JSON.stringify(latest));
+    }
+    await updateEndingsCollection(local);
     return rep;
   } catch { return { ...rep, status: 'error' }; }
 }
