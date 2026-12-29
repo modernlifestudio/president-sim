@@ -72,7 +72,10 @@ describe('Debate Night events', () => {
 
   it('resets at midnight UTC and never reports expired scores', () => {
     const s = finish(D.emptyDebateSave(), start);
-    const tomorrow = start + 86400000;
+    // Windows start at 00:00 Eastern Time, so the next midnight UTC is the daily reset.
+    const midnight = Date.parse(D.debateDay(start) + 'T00:00:00Z');
+    const tomorrow = midnight + 86400000;
+    expect(tomorrow).toBeLessThan(end);
     expect(D.canReportDebate(s, tomorrow - 1)).not.toBeNull();
     expect(D.canReportDebate(s, tomorrow)).toBeNull();
     expect(D.canReportDebate(s, end)).toBeNull();
@@ -90,9 +93,19 @@ describe('Debate Night events', () => {
     const app = JSON.parse(readFileSync('app.json', 'utf8')).expo;
     expect(app.scheme).toEqual(['com.modernlifestudio.presidentsim', 'presidentsim']);
     for (const event of D.DEBATE_EVENTS) {
-      expect(D.parseDebateLink(D.debateLink(event.id))).toEqual({ id: event.id });
-      expect(D.parseDebateLink('com.modernlifestudio.presidentsim://event/' + event.id)).toEqual({ id: event.id });
+      const link = D.debateLink(event.id);
+      expect(link.startsWith('com.modernlifestudio.presidentsim://event/')).toBe(true);
+      const parsed = D.parseDebateLink(link);
+      expect(parsed).not.toBeNull();
+      expect(D.resolveDebateLink(parsed!, Date.parse(event.startUtc))).toBe(event.id);
+      // Older links that carry the content id keep working on both schemes.
+      for (const scheme of ['presidentsim', 'com.modernlifestudio.presidentsim']) {
+        const legacy = D.parseDebateLink(scheme + '://event/' + event.id);
+        expect(legacy).toEqual({ id: event.id });
+        expect(D.resolveDebateLink(legacy!, start)).toBe(event.id);
+      }
     }
+    expect(D.debateLink(e.id)).toBe('com.modernlifestudio.presidentsim://event/state-of-the-union');
     expect(D.parseDebateLink('presidentsim:///event/' + e.id + '/?source=appstore')).toEqual({ id: e.id });
     expect(D.parseDebateLink('presidentsim://event')).toEqual({ id: '' });
     expect(D.parseDebateLink('presidentsim://event/a/b')).toEqual({ id: '' });
@@ -103,7 +116,85 @@ describe('Debate Night events', () => {
     expect(parseDeepLink('com.modernlifestudio.presidentsim://desk')).toEqual({ route: 'desk' });
     const source = readFileSync('App.tsx', 'utf8');
     expect(source).toContain('parseDebateLink(url)');
+    expect(source).toContain('resolveDebateLink(');
     expect(source.split('{limitedEventBanner}').length - 1).toBe(3);
+  });
+
+  it('routes the in-app event links to the right event and falls back to the Debate Night hub', () => {
+    const debates = D.DEBATE_EVENTS.filter((x) => x.kind !== 'state-of-the-union');
+    expect(debates.length).toBeGreaterThan(0);
+    for (const d of debates) {
+      expect(D.debateLink(d.id)).toBe('com.modernlifestudio.presidentsim://event/debate-' + d.eventDay);
+      for (const scheme of ['presidentsim', 'com.modernlifestudio.presidentsim']) {
+        const parsed = D.parseDebateLink(scheme + '://event/debate-' + d.eventDay);
+        expect(D.resolveDebateLink(parsed!, Date.parse(d.startUtc))).toBe(d.id);
+      }
+    }
+    // State of the Union: the current set, on both schemes, including a trailing slash and query.
+    expect(D.resolveDebateLink(D.parseDebateLink('presidentsim://event/state-of-the-union')!, start)).toBe(e.id);
+    expect(D.resolveDebateLink(D.parseDebateLink('com.modernlifestudio.presidentsim:///event/State-Of-The-Union/?src=event')!, start)).toBe(e.id);
+    // No match: the Debate Night hub.
+    for (const url of [
+      'com.modernlifestudio.presidentsim://event/debate-2030-01-01',
+      'presidentsim://event/debate-2028-02-30'.replace('02-30', '13-01'),
+      'com.modernlifestudio.presidentsim://event/debate-tomorrow',
+      'presidentsim://event/unknown-event',
+      'presidentsim://event',
+      'presidentsim://event/a/b',
+    ]) {
+      const parsed = D.parseDebateLink(url);
+      expect(parsed, url).not.toBeNull();
+      expect(D.resolveDebateLink(parsed!, start), url).toBe(D.DEBATE_HUB_ID);
+    }
+    expect(D.DEBATE_EVENTS.some((x) => x.id === D.DEBATE_HUB_ID)).toBe(false);
+  });
+
+  it('picks the current State of the Union set when there are several', () => {
+    const mk = (id: string, startUtc: string, endUtc: string): D.DebateEvent => ({ ...e, id, startUtc, endUtc });
+    const events = [
+      mk('state-of-the-union-2027', '2027-02-02T05:00:00Z', '2027-02-04T05:00:00Z'),
+      mk('state-of-the-union-2028', '2028-01-25T05:00:00Z', '2028-01-27T05:00:00Z'),
+    ];
+    const at = (iso: string) => D.resolveDebateLink('state-of-the-union', Date.parse(iso), events);
+    expect(at('2026-12-01T00:00:00Z')).toBe('state-of-the-union-2027'); // next upcoming
+    expect(at('2027-02-03T12:00:00Z')).toBe('state-of-the-union-2027'); // live
+    expect(at('2027-06-01T00:00:00Z')).toBe('state-of-the-union-2028'); // next upcoming
+    expect(at('2028-01-26T00:00:00Z')).toBe('state-of-the-union-2028'); // live
+    expect(at('2029-01-01T00:00:00Z')).toBe('state-of-the-union-2028'); // most recent ended
+    expect(D.resolveDebateLink('state-of-the-union', start, [])).toBe(D.DEBATE_HUB_ID);
+  });
+
+  it('drives unlock windows from the single UTC schedule config', () => {
+    const config = JSON.parse(readFileSync('src/content/debateEventSchedule.json', 'utf8'));
+    const content = JSON.parse(readFileSync('src/content/debateNight.json', 'utf8'));
+    for (const c of content.events) {
+      expect(c.startUtc).toBeUndefined();
+      expect(c.endUtc).toBeUndefined();
+    }
+    expect(config.events.map((w: { id: string }) => w.id).sort()).toEqual(D.DEBATE_EVENTS.map((x) => x.id).sort());
+    for (const w of config.events) {
+      const event = D.DEBATE_EVENTS.find((x) => x.id === w.id)!;
+      expect(event.startUtc).toBe(w.startUtc);
+      expect(event.endUtc).toBe(w.endUtc);
+      expect(event.eventDay).toBe(w.eventDay);
+      expect(w.startUtc).toMatch(/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$/);
+      expect(w.endUtc).toMatch(/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$/);
+    }
+    // Placeholder windows follow the rule: 00:00 ET on the event day until 23:59 ET the next day.
+    const eastern = (ms: number) => new Intl.DateTimeFormat('en-US', {
+      timeZone: 'America/New_York', hourCycle: 'h23', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit',
+    }).formatToParts(new Date(ms)).reduce<Record<string, string>>((o, p) => ({ ...o, [p.type]: p.value }), {});
+    for (const event of D.DEBATE_EVENTS.filter((x) => x.provisional)) {
+      const s = eastern(Date.parse(event.startUtc));
+      expect(`${s.year}-${s.month}-${s.day} ${s.hour}:${s.minute}`).toBe(event.eventDay + ' 00:00');
+      const last = eastern(Date.parse(event.endUtc) - 60000);
+      const nextDay = new Date(Date.parse(event.eventDay + 'T00:00:00Z') + 86400000).toISOString().slice(0, 10);
+      expect(`${last.year}-${last.month}-${last.day} ${last.hour}:${last.minute}`).toBe(nextDay + ' 23:59');
+    }
+    // A changed config value flows straight into the event.
+    const changed = D.applyEventSchedule(content.events, config.events.map((w: { id: string }) => ({ ...w, startUtc: '2030-01-01T05:00:00Z', endUtc: '2030-01-03T05:00:00Z' })));
+    expect(changed.every((x: { startUtc: string }) => x.startUtc === '2030-01-01T05:00:00Z')).toBe(true);
+    expect(() => D.applyEventSchedule(content.events, [])).toThrow();
   });
 
   it('provides matching neutral content in every language without a purchase', () => {
