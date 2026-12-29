@@ -51,6 +51,7 @@ workflows:
           set -euo pipefail
           cd ios
           pod install --repo-update
+          python3 ../ci/fix_fmt_consteval.py
           test -d PresidentSim.xcworkspace
       - name: Configure App Store signing
         script: |

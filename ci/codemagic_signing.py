@@ -182,7 +182,9 @@ def configure():
         opts["method"] = "app-store"
     assert opts.get("method") == "app-store", "unexpected export method for Codemagic"
     (Path.home() / "export_options.plist").write_bytes(plistlib.dumps(opts))
-    print("Export options written (App Store, manual signing, TestFlight internal testing only)")
+    written = plistlib.loads((Path.home() / "export_options.plist").read_bytes())
+    assert written.get("testFlightInternalTestingOnly") is False, "export options must not be limited to internal TestFlight"
+    print("Export options written (App Store, manual signing, not limited to internal TestFlight)")
 
 
 def verify(check):
