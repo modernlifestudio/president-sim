@@ -1,3 +1,4 @@
+import { localizedDynastyEvent } from './dynasty';
 /**
  * Content overlay loader (hooks for Phase 3).
  *
@@ -780,6 +781,7 @@ type EventLike = { id: string; title: string; body: string; options?: { label: s
 
 /** Localized copy of an inbox, crisis or decision event. */
 export function localizeEvent<T extends EventLike>(ev: T, locale: Locale = getLocale()): T {
+  if (ev.id.startsWith('lg-') && locale !== 'en') return localizedDynastyEvent(ev, locale);
   if (cacheLocale !== locale) { cache.clear(); cacheLocale = locale; }
   const key = 'event:' + ev.id;
   const hit = cache.get(key);
