@@ -69,7 +69,7 @@ export function shouldOfferReminder(g: GameState | null, s: UpgradePromptState, 
 export function scenarioPreviewFrom(v: string | undefined | null): boolean { return v === 'true'; }
 /** Fallback prices (USD) for the add-on packs, shown only when the App Store has not returned localized prices (web previews).
  *  The Full Game never shows a guessed price: without StoreKit it says the App Store shows the price before you confirm. */
-export const FALLBACK_PRICES: Record<string, string> = { 'com.modernlifestudio.presidentsim.challengepass': '$0.99', 'com.modernlifestudio.presidentsim.scenario.greenland': '$0.99', 'com.modernlifestudio.presidentsim.scenario.debtcrisis': '$0.99', 'com.modernlifestudio.presidentsim.scenario.pacificflashpoint': '$0.99', 'com.modernlifestudio.presidentsim.scenarios.bundle': '$1.99' };
+export const FALLBACK_PRICES: Record<string, string> = { 'com.modernlifestudio.presidentsim.electionnight': '$0.99', 'com.modernlifestudio.presidentsim.challengepass': '$0.99', 'com.modernlifestudio.presidentsim.scenario.greenland': '$0.99', 'com.modernlifestudio.presidentsim.scenario.debtcrisis': '$0.99', 'com.modernlifestudio.presidentsim.scenario.pacificflashpoint': '$0.99', 'com.modernlifestudio.presidentsim.scenarios.bundle': '$1.99' };
 /** Current App Store storefront (ISO 3166-1 alpha-3). Independent of the app's display language. */
 let currentStorefront: string | null = null;
 export function setFallbackStorefront(countryCode: string | null | undefined): void {
