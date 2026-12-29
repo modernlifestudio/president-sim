@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
-"""Submit President Sim 1.3.0 (17) to App Review with automatic release.
+"""Submit President Sim 1.4.0 (18) to App Review with automatic release.
 
 Usage:
   PYTHONPATH=/workspace python3 submit.py --dry-run
-  PYTHONPATH=/workspace python3 submit.py --submit [17 | ASC_BUILD_ID]
+  PYTHONPATH=/workspace python3 submit.py --submit [18 | ASC_BUILD_ID]
 
-Without --submit this is a read-only dry run. Refuses until 1.2.0 is READY_FOR_SALE.
+Without --submit this is a read-only dry run. Refuses until 1.3.0 is READY_FOR_SALE.
 Does not build, upload, modify territories or cancel any review submission.
 """
 import argparse
+from datetime import datetime, timezone
 import json
 import re
 import sys
@@ -19,13 +20,14 @@ sys.path.insert(0, "/workspace")
 import asc
 import requests
 
-BASE = Path("/workspace/president-sim-1.3.0")
+BASE = Path("/workspace/president-sim-1.4.0")
 APP = "6846552727"
 BUNDLE = "com.modernlifestudio.presidentsim"
-VERSION = "1.3.0"
-BUILD = "17"
-PREVIOUS = "1.2.0"
+VERSION = "1.4.0"
+BUILD = "18"
+PREVIOUS = "1.3.0"
 PROTECTED_SUBMISSIONS = {
+    "6853726885",  # App Store in-app event owned by IOS Optimisation
     "2121976c-cef6-4125-ac8b-cabf125e3d64",  # President Sim, 25 Dec 2026
     "7a1c21bc-24ca-4298-b24c-989809e3bf97",  # Prayer Life, 25 Dec 2026
 }
@@ -35,8 +37,8 @@ API = "https://api.appstoreconnect.apple.com"
 IOSOPT_LOCALES = {"en-AU", "en-CA", "de-DE", "ja", "ko"}
 WRITABLE_LOCALES = ("en-US", "en-GB")
 URL_ATTRS = ("supportUrl", "marketingUrl", "privacyPolicyUrl", "privacyChoicesUrl", "privacyPolicyText")
-WHATS_NEW = "Pass the phone and compete with 2 to 4 players in Election Night party mode, or send a friend a Head-to-Head challenge and lead the same presidential term."
-LEADERBOARD = "presidentsim_head_to_head"
+WHATS_NEW = "Take on free limited-time crisis sets in Debate Night, from the State of the Union to primary and presidential debates, and compare your daily score on Game Center."
+LEADERBOARD = "presidentsim_debate_night_daily"
 PRODUCT = "com.modernlifestudio.presidentsim.electionnight"
 ACHIEVEMENTS = [
     "presidentsim_dynasty_library",
@@ -232,7 +234,7 @@ def game_center_plan(existing=()):
     plan, blockers = [], []
     present = {(key, ident) for key, _, ident in existing}
     for kind, wanted, key in (
-        ("gameCenterLeaderboards", [LEADERBOARD], "gameCenterLeaderboardVersion"),
+        ("gameCenterLeaderboards", [LEADERBOARD, "presidentsim_head_to_head", "presidentsim_dynasty_score"], "gameCenterLeaderboardVersion"),
         ("gameCenterAchievements", ACHIEVEMENTS, "gameCenterAchievementVersion"),
     ):
         rows = listing(f"/gameCenterDetails/{detail['id']}/{kind}?limit=200")
@@ -245,6 +247,17 @@ def game_center_plan(existing=()):
             if row["attributes"].get("archived"):
                 blockers.append(f"Game Center {vendor} is archived")
                 continue
+            if vendor == LEADERBOARD:
+                a = row["attributes"]
+                start = a.get("recurrenceStartDate")
+                events = json.loads((Path(__file__).resolve().parent / "src/content/debateNight.json").read_text())["events"]
+                first = min(e["startUtc"] for e in events)
+                parse = lambda x: datetime.fromisoformat(x.replace("Z", "+00:00")).astimezone(timezone.utc)
+                if (a.get("recurrenceDuration") != "PT24H" or a.get("recurrenceRule") != "FREQ=DAILY;INTERVAL=1"
+                        or not start or parse(start) > parse(first)
+                        or parse(start).strftime("%H:%M:%S") != "00:00:00"):
+                    blockers.append(f"Game Center {vendor} does not have the expected daily UTC reset")
+                    continue
             vs = listing(f"{API}/v2/{kind}/{row['id']}/versions?limit=200")
             v = max(vs, key=lambda x: (x.get("attributes") or {}).get("version") or 0) if vs else None
             if not v:
@@ -325,30 +338,30 @@ def find_build(given):
         "&filter[preReleaseVersion.platform]=IOS&limit=20"
     )
     if len(builds) > 1:
-        raise RuntimeError("Multiple builds matched 1.3.0 (17)")
+        raise RuntimeError("Multiple builds matched 1.4.0 (18)")
     build = builds[0] if builds else None
     if build:
         pre = get(f"/builds/{build['id']}/preReleaseVersion")["data"]["attributes"]
         if pre.get("version") != VERSION or pre.get("platform") != "IOS" or build["attributes"].get("version") != BUILD:
-            raise RuntimeError("Build does not match iOS 1.3.0 (17)")
+            raise RuntimeError("Build does not match iOS 1.4.0 (18)")
         if given not in (BUILD, build["id"]):
-            raise RuntimeError("The given build is not 1.3.0 (17)")
+            raise RuntimeError("The given build is not 1.4.0 (18)")
     elif given != BUILD:
-        raise RuntimeError("The given build was not found; only 1.3.0 (17) can be submitted")
+        raise RuntimeError("The given build was not found; only 1.4.0 (18) can be submitted")
     return build
 
 def build_problem(b):
     if not b:
-        return "no build 17 for iOS 1.3.0 was found"
+        return "no build 18 for iOS 1.4.0 was found"
     a = b["attributes"]
     if a.get("processingState") != "VALID":
-        return f"build 17 is {a.get('processingState')}, not VALID"
+        return f"build 18 is {a.get('processingState')}, not VALID"
     if a.get("expired"):
-        return "build 17 has expired"
+        return "build 18 has expired"
     if a.get("buildAudienceType") not in (None, "APP_STORE_ELIGIBLE"):
-        return "build 17 is not eligible for the App Store"
+        return "build 18 is not eligible for the App Store"
     if a.get("usesNonExemptEncryption") is True:
-        return "build 17 unexpectedly uses non-exempt encryption"
+        return "build 18 unexpectedly uses non-exempt encryption"
     return None
 
 def select_info(infos, editable_only=False):
@@ -363,10 +376,12 @@ def select_info(infos, editable_only=False):
 def main():
     global DRY_RUN
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("build", nargs="?", default=BUILD, help="Build number 17 or its App Store Connect build ID")
+    parser.add_argument("build", nargs="?", default=BUILD, help="Build number 18 or its App Store Connect build ID")
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--dry-run", action="store_true", help="Read and validate only; make no changes (default)")
     mode.add_argument("--submit", action="store_true", help="Submit to App Review with automatic release")
+    parser.add_argument("--wait-for-previous", type=int, default=0, metavar="SECONDS",
+                        help="With --submit, wait up to this long for 1.3.0 to become live")
     parser.add_argument("--wait", type=int, default=0, metavar="SECONDS", help="Wait for Apple to finish processing the build")
     args = parser.parse_args()
     DRY_RUN = not args.submit
@@ -375,6 +390,12 @@ def main():
     if app["attributes"]["bundleId"] != BUNDLE:
         raise RuntimeError("Unexpected app bundle identifier")
     versions = versions_list()
+    if not DRY_RUN and args.wait_for_previous > 0:
+        previous_deadline = time.time() + args.wait_for_previous
+        while previous_problem(versions) and time.time() < previous_deadline:
+            print(previous_problem(versions) + "; waiting...", flush=True)
+            time.sleep(min(60, max(1, previous_deadline - time.time())))
+            versions = versions_list()
     if not DRY_RUN:
         require_problem = previous_problem(versions)
         if require_problem:
@@ -396,7 +417,7 @@ def main():
     current = next((v for v in versions if v["attributes"]["versionString"] == VERSION), None)
     if not previous and not DRY_RUN:
         raise RuntimeError(f"Previous version {PREVIOUS} not found")
-    # For a dry run before 1.2.0 exists, show current metadata without treating it as 1.2.0.
+    # For a dry run before 1.3.0 exists, show current metadata without treating it as 1.3.0.
     source = current or previous or (versions[0] if versions else None)
     if not source:
         raise RuntimeError("No existing App Store version found")
