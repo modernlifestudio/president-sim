@@ -73,7 +73,7 @@ export const DYNASTY_EVENT_DEFS: DynastyEventDef[] = [
   },
   {
     id: 'lg-vp', source: 'Party Whips', base: 'ib-whip-rebels',
-    title: 'Your former running mate's loyalists',
+    title: 'Your former running mate’s loyalists',
     body: 'Officials who served President {PREV} expect you, as the former Vice President, to carry on the same agenda.',
     options: [
       { label: 'Keep the established agenda', explain: 'Strengthen party unity and honor the previous program.', effects: [{ s: 'partyUnity', v: 5 }, { s: 'capital', v: 2 }] },
@@ -84,7 +84,7 @@ export const DYNASTY_EVENT_DEFS: DynastyEventDef[] = [
   {
     id: 'lg-heir', source: 'Party Whips', base: 'ib-whip-rebels',
     title: 'Uniting the party after the transition',
-    body: 'As the party's chosen heir to President {PREV}, you must bring rival factions together behind your presidency.',
+    body: 'As the party’s chosen heir to President {PREV}, you must bring rival factions together behind your presidency.',
     options: [
       { label: 'Give rivals a seat at the table', explain: 'Increase party unity by giving Congress more influence.', effects: [{ s: 'partyUnity', v: 5 }, { s: 'capital', v: -1 }] },
       { label: 'Campaign on a fresh start', explain: 'Win public attention for your own agenda.', effects: [{ s: 'approval', v: 3 }, { s: 'funds', v: -2 }] },
@@ -93,7 +93,7 @@ export const DYNASTY_EVENT_DEFS: DynastyEventDef[] = [
   },
   {
     id: 'lg-laws', source: 'Congress', base: 'ev-filibuster',
-    title: 'The previous administration's laws',
+    title: 'The previous administration’s laws',
     body: 'Lawmakers are reviewing the laws and executive orders left by President {PREV}. Supporters and opponents both want a decision.',
     options: [
       { label: 'Defend the inherited laws', explain: 'Build stability and reassure your party.', effects: [{ s: 'stability', v: 3 }, { s: 'partyUnity', v: 3 }] },

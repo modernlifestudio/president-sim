@@ -1,4 +1,5 @@
 import { Platform } from 'react-native';
+import { DYNASTY_LEADERBOARD_ID, LEGACY_ACHIEVEMENTS, dynastyScore } from '../engine/dynasty';
 import type { GameState } from '../engine/types';
 import type { GameCenterDashboardState, GameCenterNative } from '../../modules/game-center';
 
@@ -74,11 +75,13 @@ function getNative(): GameCenterNative | null {
 
 const reportedProgress = new Map<string, number>();
 let lastEndOfTermKey = '';
+let lastDynastyKey = '';
 
 export function evaluateGameCenterAchievements(g: GameState): { id: string; percent: number }[] {
-  return GAME_CENTER_ACHIEVEMENTS
-    .map((a) => ({ id: a.id, percent: Math.max(0, Math.min(100, a.progress(g))) }))
-    .filter((x) => x.percent > 0);
+  return [
+    ...GAME_CENTER_ACHIEVEMENTS.map((a) => ({ id: a.id, percent: Math.max(0, Math.min(100, a.progress(g))) })),
+    ...LEGACY_ACHIEVEMENTS.filter((a) => g.dynasty?.achievements.includes(a.id)).map((a) => ({ id: a.gameCenterId, percent: 100 })),
+  ].filter((x) => x.percent > 0);
 }
 
 export function isEndOfTermApprovalEligible(g: GameState): boolean {
@@ -166,6 +169,20 @@ export async function syncGameCenter(g: GameState): Promise<void> {
     if (key !== lastEndOfTermKey) {
       lastEndOfTermKey = key;
       n.submitScore(GAME_CENTER_LEADERBOARD_ID, score).catch(() => undefined);
+    }
+  }
+  if (g.settings.fullGameUnlocked && g.dynasty?.terms.length) {
+    const dynastyScoreValue = dynastyScore(g);
+    if (dynastyScoreValue > 0) {
+      const key = g.settings.seed + ':' + g.dynasty.terms.length + ':' + g.dynasty.terms[0].endTurn + ':' + dynastyScoreValue;
+      if (key !== lastDynastyKey) {
+        lastDynastyKey = key;
+        n.submitScore(DYNASTY_LEADERBOARD_ID, Math.round(dynastyScoreValue)).then((ok) => {
+          if (!ok && lastDynastyKey === key) lastDynastyKey = '';
+        }).catch(() => {
+          if (lastDynastyKey === key) lastDynastyKey = '';
+        });
+      }
     }
   }
 }

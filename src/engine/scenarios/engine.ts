@@ -3,7 +3,7 @@ import { clamp, makeRng, next, pick } from '../rng';
 import { applyEffects, log } from '../core';
 import { addHeadline } from '../retention';
 import { b3 } from '../build3';
-import { getAllScenarios, getScenario } from './registry';
+import { getAllScenarios, getScenario } from './registry'; import { recordLegacyDecision } from '../dynasty';
 import type {
   ActiveScenario,
   LeadershipTrait,
@@ -569,6 +569,7 @@ export function decideScenario(g: GameState, scenarioId: string, optionId: strin
     log(g, def.name + ' — Stage 1 decision: ' + opt.label);
   }
 
+  recordLegacyDecision(g, { kind: 'scenario', scenarioId: def.id, title: def.name, choice: opt.label, weight: 9 });
   const report: ScenarioDecisionReport = {
     scenarioId: def.id,
     scenarioName: def.name,

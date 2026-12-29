@@ -75,7 +75,7 @@ const PARTY_NAME: Record<string, string> = { D: 'Democratic', R: 'Republican', I
 /** Replaces {FIRST} {LAST} {FULL} {ADDRESS} {PARTY} {STATE} {VP} tokens. */
 export function personalize(g: GameState, text: string): string {
   const p = profileOf(g); const vp = person(g, g.cabinet['Vice President']);
-  return text.replace(/\{FIRST\}/g, p.firstName).replace(/\{LAST\}/g, p.lastName).replace(/\{LASTUP\}/g, p.lastName.toUpperCase()).replace(/\{FULL\}/g, p.firstName + ' ' + p.lastName).replace(/\{ADDRESS\}/g, salutation(g))
+  return text.replace(/\{PREV\}/g, () => g.dynasty?.predecessor ?? '').replace(/\{FIRST\}/g, p.firstName).replace(/\{LAST\}/g, p.lastName).replace(/\{LASTUP\}/g, p.lastName.toUpperCase()).replace(/\{FULL\}/g, p.firstName + ' ' + p.lastName).replace(/\{ADDRESS\}/g, salutation(g))
     .replace(/\{PARTY\}/g, PARTY_NAME[g.settings.party] ?? 'Independent').replace(/\{STATE\}/g, STATE_BY_CODE[g.settings.homeState]?.name ?? 'your home state').replace(/\{VP\}/g, vp?.name ?? 'the Vice President');
 }
 const SENDER_ROLE: Record<string, string> = { 'Chief of Staff': 'White House Chief of Staff', Cabinet: 'Secretary of Commerce', Intelligence: 'Director of National Intelligence', Congress: 'Vice President', Diplomacy: 'Secretary of State', Economy: 'Secretary of the Treasury', Emergencies: 'Secretary of Homeland Security', 'Party Whips': 'White House Chief of Staff' };

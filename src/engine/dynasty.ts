@@ -29,7 +29,7 @@ export interface LegacyTerm {
   term: number; name: string; party: PartyId; role: DynastyRole;
   fromYear: number; toYear: number; startTurn: number; endTurn: number;
   ending: LegacyEnding; libraryScore: number;
-  approval: ApprovalPoint[]; approvalStart: number; approvalAverage: number; approvalEnd: number;
+  startDebtToGdp: number; approval: ApprovalPoint[]; approvalStart: number; approvalAverage: number; approvalEnd: number;
   decisions: LegacyDecision[];
   laws: number; crises: number; peakScandal: number;
   state: InheritedState;
@@ -238,7 +238,7 @@ function finishLegacyTerm(g: GameState, ending: LegacyEnding): LegacyTerm | null
     term: d.terms.length + 1, name: c.name, party: g.settings.party, role: c.role,
     fromYear: c.fromYear, toYear: g.year, startTurn: c.startTurn, endTurn: g.turn, ending,
     libraryScore: libraryScore({ approvalAverage: avg, approvalEnd: g.approval, laws, crises, debtChange: g.economy.debtToGdp - c.startDebtToGdp, allianceStrength: state.allianceStrength, peakScandal: c.peakScandal, impeached: g.impeached, removed: ending === 'removed', months: g.turn - c.startTurn }),
-    approval, approvalStart: approval[0]?.approval ?? r1(g.approval), approvalAverage: avg, approvalEnd: r1(g.approval),
+    startDebtToGdp: c.startDebtToGdp, approval, approvalStart: approval[0]?.approval ?? r1(g.approval), approvalAverage: avg, approvalEnd: r1(g.approval),
     decisions: key, laws, crises, peakScandal: r1(c.peakScandal), state,
     pacts: clone((g as Ext).b3?.security.pacts ?? {}),
   };
@@ -317,7 +317,7 @@ export function dynastyInauguration(g: GameState, start: DynastyTurnStart): bool
 export function endDynastyTurn(g: GameState, start: DynastyTurnStart): void {
   let d = g.dynasty;
   if (!d && g.office === 'president') d = dynasty(g);
-  if (!d || d.closed) return;
+  if (!d || (d.closed && !start.recordedAtInauguration)) return;
 
   if (start.wasPresident && !start.recordedAtInauguration && !d.current.recorded) {
     appendApproval(g);
@@ -342,7 +342,7 @@ export function endDynastyTurn(g: GameState, start: DynastyTurnStart): void {
       last.state = snapshot(g, last.peakScandal);
       last.libraryScore = libraryScore({
         approvalAverage: last.approvalAverage, approvalEnd: g.approval, laws: last.laws, crises: last.crises,
-        debtChange: g.economy.debtToGdp - c.startDebtToGdp, allianceStrength: last.state.allianceStrength,
+        debtChange: g.economy.debtToGdp - last.startDebtToGdp, allianceStrength: last.state.allianceStrength,
         peakScandal: last.peakScandal, impeached: g.impeached, removed: last.ending === 'removed', months: g.turn - c.startTurn,
       });
       c.peakScandal = Math.max(c.peakScandal, g.scandal);
@@ -432,6 +432,7 @@ export function chooseLegacy(g: GameState, choice: LegacyChoice): { ok: boolean;
     d.pending = null;
     d.current = freshTerm(g, d.current.role);
     d.eventsDone = [];
+    d.inherited = null;
     return { ok: true };
   }
 
@@ -502,7 +503,7 @@ export function chooseLegacy(g: GameState, choice: LegacyChoice): { ok: boolean;
   // Replace one routine memo so inherited business is not lost behind a full inbox.
   const queue = inheritedEventQueue(g, inherited, choice);
   if (queue.length) {
-    if (g.inbox.length >= 4) g.inbox.pop();
+
     g.inbox.unshift({ eventId: queue[0], arrivedTurn: g.turn });
     g.seen[queue[0]] = g.turn;
     d.eventsDone.push(queue[0]);
