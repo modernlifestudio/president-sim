@@ -121,7 +121,7 @@ def request(method, path, data=None):
     url = path if path.startswith("http") else API + ("/v1" + path if not path.startswith("/v") else path)
     for i in range(4):
         r = requests.request(method, url, headers=asc.h(), data=json.dumps(data) if data is not None else None, timeout=60)
-        if method == "GET" and r.status_code in RETRYABLE and i < 3:
+        if method == "GET" and (r.status_code in RETRYABLE or (r.status_code == 401 and i == 0)) and i < 3:
             time.sleep(2 ** i)
             continue
         return r
