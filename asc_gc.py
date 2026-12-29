@@ -307,7 +307,7 @@ def asset_state(asset):
 
 def upload(existing, image, filename, t, lid, label):
     kind = t["images"]
-    endpoint = f"/v2/{kind}"
+    endpoint = f"/{kind}" if kind == "inAppPurchaseAppStoreReviewScreenshots" else f"/v2/{kind}"
     if existing and asset_state(existing) == "COMPLETE":
         print(f"  {label}: image already uploaded")
         return
@@ -337,7 +337,10 @@ def upload(existing, image, filename, t, lid, label):
             if attempt == 3:
                 raise RuntimeError(f"{label}: image upload failed ({code})")
             time.sleep(2 ** attempt)
-    write("PATCH", f"{endpoint}/{asset['id']}", {"data": {"type": kind, "id": asset["id"], "attributes": {"uploaded": True}}})
+    uploaded = {"uploaded": True}
+    if kind == "inAppPurchaseAppStoreReviewScreenshots":
+        uploaded["sourceFileChecksum"] = image["md5"]
+    write("PATCH", f"{endpoint}/{asset['id']}", {"data": {"type": kind, "id": asset["id"], "attributes": uploaded}})
     print(f"  {label}: image uploaded")
 
 
