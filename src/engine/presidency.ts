@@ -1,3 +1,4 @@
+import { recordPlayerDecision } from './delegation';
 import { recordPeak } from './build3';
 import type { GameState, PartyId, Difficulty, ElectionResult, StatKey } from './types';
 import { newGame, choose, eventFor, advanceTurn, computeLegacy } from './core';
@@ -108,7 +109,7 @@ export function frontPageFor(g: GameState, title: string, choice: string, deltas
 /** Choose an option on a Desk item and get the consequence report. */
 export function decide(g: GameState, eventId: string, idx: number): DecisionReport {
   const ev = eventFor(eventId); const opt = ev?.options[idx]; const before = snap(g);
-  const ok = choose(g, eventId, idx); if (!ok || !ev || !opt) return { ok: false, title: '', choice: '', deltas: [], front: null };
+  const ok = choose(g, eventId, idx); if (ok) recordPlayerDecision(g, eventId, idx); if (!ok || !ev || !opt) return { ok: false, title: '', choice: '', deltas: [], front: null };
   const deltas = diff(before, snap(g)); const front = frontPageFor(g, ev.title, opt.label, deltas);
   addHeadline(g, front.tone === 'bad' ? 'scandal' : front.tone === 'good' ? 'endorsement' : 'leak', front.headline);
   (g.headlines![0] as { paper?: string }).paper = front.paper;

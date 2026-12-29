@@ -1,6 +1,7 @@
 import { migrateEndings, recordFinalEnding } from './endings';
 import { capitalIncome, fundsIncome, stepBuild4, swearInSuccessor, afterElection, b4 } from './build4';
 import type { GameState, GameSettings, Effect, Bill, Office, PartyId, Objective, Person, Ideology } from './types';
+import { delegateCurrentInbox, deliverRoutineMail } from './delegation';
 import { ISSUES } from './types';
 import { makeRng, next, pick, gauss, clamp, chance, int, type Rng } from './rng';
 import { initialEconomy, stepEconomy, BASE_BUDGET } from './economy';
@@ -307,6 +308,8 @@ export function advanceTurn(g: GameState): void {
   const after = { approval: g.approval, capital: g.capital, funds: g.funds, gdpGrowth: g.economy.gdpGrowth, inflation: g.economy.inflation, unemployment: g.economy.unemployment };
   g.lastDeltas = Object.fromEntries(Object.entries(after).map(([k, v]) => [k, Math.round((v - before[k as keyof typeof before]) * 10) / 10]));
   if (g.scandal >= 60 && (g.headlines?.[0]?.kind !== 'scandal')) addHeadline(g, 'scandal', 'SCANDAL: Washington is consumed by questions about the ' + (g.office === 'president' ? 'White House' : 'campaign') + '.');
+  deliverRoutineMail(g);
+  delegateCurrentInbox(g);
   g.legacy = computeLegacy(g); evaluateAchievements(g);
 }
 export function computeLegacy(g: GameState): number {

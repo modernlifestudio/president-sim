@@ -26,3 +26,4 @@ export * from './dailyCrisis';
 export * from './dynasty';
 export * from './voters';
 export * from './endings';
+export * from './delegation';
