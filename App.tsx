@@ -26,7 +26,7 @@ import { dt } from './src/i18n/dynasty';
 import { MultiplayerScreen, type MultiplayerMode } from './src/ui/screens/multiplayer';
 import { mt } from './src/i18n/multiplayer';
 import { DebateNightBanner, DebateNightScreen } from './src/ui/screens/debateNight';
-import { parseDebateLink } from './src/engine/debateNight';
+import { parseDebateLink, resolveDebateLink } from './src/engine/debateNight';
 import { isChallengeLink } from './src/engine/headToHead';
 import { enableDailyCrisisReminder, disableDailyCrisisReminder, rescheduleDailyCrisisReminder } from './src/ui/native';
 import { syncDailyCrisisGameCenter } from './src/ui/gameCenter';
@@ -250,7 +250,8 @@ export default function App() {
       setOverlay(null); setSheet(null); setPeek(null); setUpgrade(null);
       multiplayerRef.current = false; setMultiplayer(null);
       limitedEventRef.current = true;
-      setLimitedEvent({ id: limited.id, key: Date.now() });
+      // event/state-of-the-union and event/debate-<date>; unmatched links open the Debate Night hub.
+      setLimitedEvent({ id: resolveDebateLink(limited, Date.now()), key: Date.now() });
       setGameCenterAccessPoint(false);
       return;
     }
