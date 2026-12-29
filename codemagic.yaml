@@ -1,0 +1,114 @@
+# Codemagic free-plan build for President Sim 1.5.0 (19) (Expo SDK 52 / React Native 0.76).
+# Manual builds only. Uploads to App Store Connect for internal TestFlight; never submits to App Review.
+# Signing follows Catholic Prayer Life: the Apple Distribution certificate G928MYN9NG comes from
+# Codemagic Code signing identities (hkc_dist_certificate); the App Store profile
+# "GHA President Sim AppStore GameCenter" is also available from Codemagic Code signing identities.
+# ci/codemagic_signing.py checks it, or downloads it from App Store Connect with "HKC ASC Key" if absent.
+workflows:
+  ios-appstore:
+    name: President Sim iOS 1.5.0 (19) - Internal TestFlight
+    instance_type: mac_mini_m2
+    max_build_duration: 40
+    integrations:
+      app_store_connect: HKC ASC Key
+    environment:
+      xcode: '26.6'
+      node: 24
+      cocoapods: default
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: com.modernlifestudio.presidentsim
+      vars:
+        TEAM_ID: S9T6GF59C6
+        BUNDLE_ID: com.modernlifestudio.presidentsim
+        CI: '1'
+        EXPO_PUBLIC_SCENARIO_PREVIEW: 'false'
+    cache:
+      cache_paths:
+        - $HOME/.npm
+        - $CM_BUILD_DIR/node_modules
+        - $HOME/Library/Caches/CocoaPods
+    scripts:
+      - name: Install JS dependencies and check version
+        script: |
+          #!/bin/bash
+          set -euo pipefail
+          xcodebuild -version
+          node --version
+          npm ci --no-audit --no-fund
+          node -e 'const a=require("./app.json").expo; if (a.version !== "1.5.0" || a.ios.buildNumber !== "19" || a.ios.bundleIdentifier !== "com.modernlifestudio.presidentsim") { console.error("Unexpected version, build number or bundle ID in app.json"); process.exit(1); } console.log(a.name, a.version, "(" + a.ios.buildNumber + ")", a.ios.bundleIdentifier)'
+      - name: Expo prebuild (iOS)
+        script: |
+          #!/bin/bash
+          set -euo pipefail
+          npx expo prebuild --platform ios --clean --no-install
+          echo "export NODE_BINARY=$(command -v node)" > ios/.xcode.env.local
+          test -d ios/PresidentSim.xcodeproj
+          echo "build $(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' ios/PresidentSim/Info.plist) ($(/usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' ios/PresidentSim/Info.plist))"
+      - name: Install pods
+        script: |
+          #!/bin/bash
+          set -euo pipefail
+          cd ios
+          pod install --repo-update
+          test -d PresidentSim.xcworkspace
+      - name: Configure App Store signing
+        script: |
+          #!/bin/bash
+          set -euo pipefail
+          python3 ci/codemagic_signing.py configure
+          ruby ci/set_release_signing.rb
+      - name: Build signed IPA
+        # Runs xcodebuild archive and -exportArchive directly (matching Catholic Prayer Life and
+        # .github/workflows/ios-release.yml) instead of xcode-project build-ipa, which injects
+        # global CODE_SIGN_STYLE=Manual / CODE_SIGN_IDENTITY overrides across Pods targets and
+        # hides xcodebuild errors behind xcpretty.
+        script: |
+          #!/bin/bash
+          set -euo pipefail
+          mkdir -p /tmp/xcodebuild_logs build/ios/ipa
+          rm -rf "$HOME/PresidentSim.xcarchive" build/ios/ipa/*.ipa
+          if ! xcodebuild \
+            -workspace ios/PresidentSim.xcworkspace \
+            -scheme PresidentSim \
+            -configuration Release \
+            -destination 'generic/platform=iOS' \
+            -archivePath "$HOME/PresidentSim.xcarchive" \
+            COMPILER_INDEX_STORE_ENABLE=NO \
+            archive > /tmp/xcodebuild_logs/archive.log 2>&1; then
+            echo "=== ARCHIVE FAILED: matching error/warning lines ==="
+            grep -nE 'error:|warning: .*(sign|provision|actool)|Command .* failed|\*\* ARCHIVE FAILED' /tmp/xcodebuild_logs/archive.log | head -n 120 || true
+            echo "=== ARCHIVE LOG (last 300 lines) ==="
+            tail -n 300 /tmp/xcodebuild_logs/archive.log
+            exit 1
+          fi
+          tail -n 20 /tmp/xcodebuild_logs/archive.log
+          if ! xcodebuild -exportArchive \
+            -archivePath "$HOME/PresidentSim.xcarchive" \
+            -exportOptionsPlist "$HOME/export_options.plist" \
+            -exportPath build/ios/ipa > /tmp/xcodebuild_logs/export.log 2>&1; then
+            echo "=== EXPORT FAILED: matching error/warning lines ==="
+            grep -nE 'error:|Error:|warning: .*(sign|provision)|\*\* EXPORT FAILED' /tmp/xcodebuild_logs/export.log | head -n 120 || true
+            echo "=== EXPORT LOG (last 300 lines) ==="
+            tail -n 300 /tmp/xcodebuild_logs/export.log
+            exit 1
+          fi
+          tail -n 20 /tmp/xcodebuild_logs/export.log
+      - name: Verify IPA
+        script: |
+          #!/bin/bash
+          set -euo pipefail
+          COUNT=$(find build/ios/ipa -maxdepth 1 -type f -name '*.ipa' | wc -l | tr -d ' ')
+          if [ "$COUNT" -ne 1 ]; then echo "Expected exactly one IPA, found $COUNT"; exit 1; fi
+          CHECK=$(mktemp -d /tmp/ipa-check.XXXXXX)
+          trap 'rm -rf "$CHECK"' EXIT
+          unzip -q build/ios/ipa/*.ipa -d "$CHECK"
+          python3 ci/codemagic_signing.py verify "$CHECK"
+    artifacts:
+      - build/ios/ipa/*.ipa
+      - /tmp/xcodebuild_logs/*.log
+    publishing:
+      app_store_connect:
+        auth: integration
+        submit_to_testflight: false
+        submit_to_app_store: false
