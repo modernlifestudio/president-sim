@@ -235,9 +235,27 @@ type AchievementText = { id: string; title: string; desc: string };
 const cache = new Map<string, unknown>();
 let cacheLocale: Locale | null = null;
 
+/**
+ * Catalog rows and the detailed inspection of the same bill or order share an id,
+ * but they are different objects: inspection adds live fields such as house, senate
+ * and liveJudicialRisk. They must not share a cache entry, or opening a sheet after
+ * the catalog has rendered returns the catalog row and the sheet crashes.
+ *
+ * Detailed inspections also carry values that change during play (passage odds,
+ * capital cost, whether the bill can be introduced). Those are localized on each
+ * call and are not stored, so a later inspection is not replaced by an earlier one.
+ */
+function cacheVariant(bucket: ContentBucket, english: unknown): 'catalog' | 'detail' {
+  if (!english || typeof english !== 'object') return 'catalog';
+  if (bucket === 'bills' && 'house' in english) return 'detail';
+  if (bucket === 'orders' && 'liveJudicialRisk' in english) return 'detail';
+  return 'catalog';
+}
+
 function cached<T>(bucket: ContentBucket, id: string, english: T, locale: Locale): T {
   if (cacheLocale !== locale) { cache.clear(); cacheLocale = locale; }
-  const key = bucket + ':' + id;
+  if (cacheVariant(bucket, english) === 'detail') return localizeContent(bucket, id, english, locale);
+  const key = bucket + ':catalog:' + id;
   const hit = cache.get(key);
   if (hit !== undefined) return hit as T;
   const value = localizeContent(bucket, id, english, locale);
