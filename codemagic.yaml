@@ -36,6 +36,7 @@ workflows:
           xcodebuild -version
           node --version
           npm ci --no-audit --no-fund
+          python3 ci/fix_expo_localization_switch.py
           node -e 'const a=require("./app.json").expo; if (a.version !== "1.0.3" || a.ios.buildNumber !== "14" || a.ios.bundleIdentifier !== "com.modernlifestudio.presidentsim") { console.error("Unexpected version, build number or bundle ID in app.json"); process.exit(1); } console.log(a.name, a.version, "(" + a.ios.buildNumber + ")", a.ios.bundleIdentifier)'
       - name: Expo prebuild (iOS)
         script: |
@@ -52,6 +53,7 @@ workflows:
           cd ios
           pod install --repo-update
           python3 ../ci/fix_fmt_consteval.py
+          python3 ../ci/fix_expo_localization_switch.py
           test -d PresidentSim.xcworkspace
       - name: Configure App Store signing
         script: |
