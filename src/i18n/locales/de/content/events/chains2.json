@@ -1,0 +1,660 @@
+{
+  "ch-vp-1": {
+    "title": "Ihr Vizepräsident möchte ein Aufgabengebiet",
+    "body": "Ihr Vizepräsident bittet darum, eine öffentlichkeitswirksame Initiative zu leiten.",
+    "options": [
+      {
+        "label": "Dem Vizepräsidenten ein großes Aufgabengebiet geben",
+        "explain": "Einen Partner stärken."
+      },
+      {
+        "label": "Den Vizepräsidenten auf repräsentative Aufgaben beschränken",
+        "explain": "Die Botschaft kontrollieren."
+      }
+    ]
+  },
+  "ch-vp-2": {
+    "title": "Der Vizepräsident stellt Sie in den Schatten",
+    "body": "Umfragen zeigen, dass Ihr Vizepräsident in wichtigen Bundesstaaten beliebter ist als Sie.",
+    "options": [
+      {
+        "label": "Es als gemeinsamen Erfolg annehmen",
+        "explain": "Selbstvertrauen."
+      },
+      {
+        "label": "Den Vizepräsidenten zurückpfeifen",
+        "explain": "Sich behaupten."
+      }
+    ]
+  },
+  "ch-vp-3": {
+    "title": "Der Vizepräsident schielt auf das höchste Amt",
+    "body": "Eingeweihte sagen, Ihr Vizepräsident baue im Stillen einen künftigen Wahlkampf auf.",
+    "options": [
+      {
+        "label": "Den Vizepräsidenten früh unterstützen",
+        "explain": "Königsmacher."
+      },
+      {
+        "label": "Neutral bleiben",
+        "explain": "Alle Optionen offenhalten."
+      }
+    ]
+  },
+  "ch-whistle-1": {
+    "title": "Ein Hinweisgeber tritt an die Öffentlichkeit",
+    "body": "Ein Behördenmitarbeiter wirft Begünstigung bei der Auftragsvergabe vor.",
+    "options": [
+      {
+        "label": "Den Hinweisgeber schützen",
+        "explain": "Integrität zuerst."
+      },
+      {
+        "label": "Die Vorwürfe diskreditieren",
+        "explain": "Die Sache abwürgen."
+      }
+    ]
+  },
+  "ch-whistle-2": {
+    "title": "Bericht des Generalinspekteurs",
+    "body": "Der Generalinspekteur bestätigt einige der Vorwürfe.",
+    "options": [
+      {
+        "label": "Die Verantwortlichen entlassen",
+        "explain": "Aufräumen."
+      },
+      {
+        "label": "Die Ergebnisse herunterspielen",
+        "explain": "Schönreden."
+      }
+    ]
+  },
+  "ch-whistle-3": {
+    "title": "Reformpaket",
+    "body": "Reformer wollen einen stärkeren Schutz für Hinweisgeber.",
+    "options": [
+      {
+        "label": "Als Richtlinie festschreiben",
+        "explain": "Bleibendes Vermächtnis."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Handlungsspielraum der Exekutive."
+      }
+    ]
+  },
+  "ch-sister-1": {
+    "title": "Eine Freundschaft nach dem Gipfel",
+    "body": "Ein ausländischer Staatschef lädt Sie nach einem Gipfel ins eigene Familienhaus ein.",
+    "options": [
+      {
+        "label": "Herzlich annehmen",
+        "explain": "Persönliche Diplomatie."
+      },
+      {
+        "label": "Förmlich bleiben",
+        "explain": "Protokoll."
+      }
+    ]
+  },
+  "ch-sister-2": {
+    "title": "Ein persönlicher Gefallen",
+    "body": "Dieser Staatschef bittet Sie, Ihre Kritik an der eigenen Menschenrechtsbilanz abzumildern.",
+    "options": [
+      {
+        "label": "Sie abmildern",
+        "explain": "Freundschaft."
+      },
+      {
+        "label": "Hart bleiben",
+        "explain": "Werte."
+      }
+    ]
+  },
+  "ch-tech-1": {
+    "title": "Ein Tech-Gründer bietet Hilfe an",
+    "body": "Ein berühmter Tech-Gründer bietet kostenlos Ingenieure an, um Regierungswebsites in Ordnung zu bringen.",
+    "options": [
+      {
+        "label": "Die Hilfe annehmen",
+        "explain": "Schnelle Erfolge."
+      },
+      {
+        "label": "Erfahrene Beamte einsetzen",
+        "explain": "Unabhängigkeit."
+      }
+    ]
+  },
+  "ch-tech-2": {
+    "title": "Bitte um Datenzugang",
+    "body": "Der Gründer möchte nun für ein neues Produkt Zugang zu Datensätzen des Bundes.",
+    "options": [
+      {
+        "label": "Begrenzten Zugang gewähren",
+        "explain": "Den Gefallen erwidern."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Datenschutz zuerst."
+      }
+    ]
+  },
+  "ch-tech-3": {
+    "title": "Der Gründer wird zum Kritiker",
+    "body": "Der Gründer greift Sie nun vor Millionen Followern an.",
+    "options": [
+      {
+        "label": "Ihn ignorieren",
+        "explain": "Darüberstehen."
+      },
+      {
+        "label": "Zurückschlagen",
+        "explain": "Fehde."
+      }
+    ]
+  },
+  "ch-town-1": {
+    "title": "Ein Bürgermeister braucht einen Zuschuss",
+    "body": "Der Bürgermeister Ihrer größten Stadt braucht Hilfe, um einen Zuschuss des Bundes für den Nahverkehr zu bekommen.",
+    "options": [
+      {
+        "label": "Sich für den Zuschuss einsetzen",
+        "explain": "Held vor Ort."
+      },
+      {
+        "label": "Neutral bleiben",
+        "explain": "Bevorzugung vermeiden."
+      }
+    ]
+  },
+  "ch-town-2": {
+    "title": "Zuschuss bewilligt",
+    "body": "Der Zuschuss wird bewilligt, und der Bürgermeister schreibt Ihnen öffentlich das Verdienst zu.",
+    "options": [
+      {
+        "label": "Eine gemeinsame Veranstaltung abhalten",
+        "explain": "Das Verdienst teilen."
+      },
+      {
+        "label": "Dem Bürgermeister das Verdienst überlassen",
+        "explain": "Großzügig."
+      }
+    ]
+  },
+  "ch-vet-1": {
+    "title": "Ein Veteran in Not",
+    "body": "Ein kriegsversehrter Veteran schreibt, dass ihm seit zwei Jahren Leistungen verweigert werden.",
+    "options": [
+      {
+        "label": "Persönlich anrufen",
+        "explain": "Menschliche Nähe."
+      },
+      {
+        "label": "An die Behörde verweisen",
+        "explain": "Dienstweg."
+      }
+    ]
+  },
+  "ch-vet-2": {
+    "title": "Die Geschichte geht viral",
+    "body": "Der Veteran lobt Sie im landesweiten Fernsehen.",
+    "options": [
+      {
+        "label": "Als Ehrengast einladen",
+        "explain": "Symbol des Wandels."
+      },
+      {
+        "label": "Es nutzen, um eine Reform der Veteranenbehörde voranzutreiben",
+        "explain": "Politik."
+      }
+    ]
+  },
+  "ch-fed-1": {
+    "title": "Amtszeit des Vorsitzenden der Federal Reserve läuft aus",
+    "body": "Die Amtszeit des Vorsitzenden der Federal Reserve endet im nächsten Jahr.",
+    "options": [
+      {
+        "label": "Den Vorsitzenden erneut nominieren",
+        "explain": "Kontinuität."
+      },
+      {
+        "label": "Einen Wechsel signalisieren",
+        "explain": "Neue Richtung."
+      }
+    ]
+  },
+  "ch-fed-2": {
+    "title": "Die Märkte begrüßen die Stabilität",
+    "body": "Die erneute Nominierung beruhigt die Anleihemärkte.",
+    "options": [
+      {
+        "label": "Die Unabhängigkeit der Federal Reserve loben",
+        "explain": "Glaubwürdigkeit."
+      },
+      {
+        "label": "Im Stillen niedrigere Zinsen anmahnen",
+        "explain": "Versuchung."
+      }
+    ]
+  },
+  "ch-book-1": {
+    "title": "Ein früherer Mitarbeiter unterschreibt einen Buchvertrag",
+    "body": "Ein entlassener Mitarbeiter schreibt Enthüllungsmemoiren.",
+    "options": [
+      {
+        "label": "Kontakt aufnehmen, um Frieden zu schließen",
+        "explain": "Den Schlag abmildern."
+      },
+      {
+        "label": "Mit rechtlichen Schritten drohen",
+        "explain": "Einschüchtern."
+      }
+    ]
+  },
+  "ch-book-2": {
+    "title": "Die Memoiren erscheinen",
+    "body": "Das Buch ist freundlicher als befürchtet, enthüllt aber private Zweifel.",
+    "options": [
+      {
+        "label": "Darüber lachen",
+        "explain": "Macht Sie menschlicher."
+      },
+      {
+        "label": "Es bestreiten",
+        "explain": "Defensiv."
+      }
+    ]
+  },
+  "ch-gov-1": {
+    "title": "Ein rivalisierender Gouverneur widersetzt sich",
+    "body": "Ein Gouverneur der anderen Partei weigert sich, ein Bundesprogramm umzusetzen.",
+    "options": [
+      {
+        "label": "Eine Ausnahmegenehmigung aushandeln",
+        "explain": "Föderalismus."
+      },
+      {
+        "label": "Den Bundesstaat verklagen",
+        "explain": "Vorrang des Bundesrechts."
+      }
+    ]
+  },
+  "ch-gov-2": {
+    "title": "Der Gouverneur wird zum Verbündeten",
+    "body": "Der Gouverneur stimmt im Gegenzug einem Pilotprogramm zu.",
+    "options": [
+      {
+        "label": "Es landesweit vorzeigen",
+        "explain": "Überparteiliches Vorbild."
+      },
+      {
+        "label": "Es unauffällig halten",
+        "explain": "Den Gouverneur politisch schützen."
+      }
+    ]
+  },
+  "ch-gov-3": {
+    "title": "Der Gouverneur kandidiert für die Präsidentschaft",
+    "body": "Ihr früherer Rivale und jetziger Verbündeter kündigt eine Präsidentschaftskandidatur an.",
+    "options": [
+      {
+        "label": "Sich wohlwollend äußern",
+        "explain": "Großmut."
+      },
+      {
+        "label": "Schweigen",
+        "explain": "Die Partei zuerst."
+      }
+    ]
+  },
+  "ch-climate-1": {
+    "title": "Junge Klimaaktivisten besetzen die Lobby",
+    "body": "Studenten besetzen die Lobby der Zentrale Ihrer Partei.",
+    "options": [
+      {
+        "label": "Sich mit ihnen treffen",
+        "explain": "Zuhören."
+      },
+      {
+        "label": "Sie entfernen lassen",
+        "explain": "Ordnung."
+      }
+    ]
+  },
+  "ch-climate-2": {
+    "title": "Sie unterstützen Ihren Plan",
+    "body": "Die Aktivisten unterstützen Ihren Klimaplan, wenn Sie ein verbindliches Ziel festlegen.",
+    "options": [
+      {
+        "label": "Ein Ziel für 2040 festlegen",
+        "explain": "Sich festlegen."
+      },
+      {
+        "label": "Eine Überprüfung versprechen",
+        "explain": "Sich absichern."
+      }
+    ]
+  },
+  "ch-kid-1": {
+    "title": "Ihr Kind im Rampenlicht",
+    "body": "Ihr erwachsenes Kind wurde auf einer ausgelassenen Party fotografiert.",
+    "options": [
+      {
+        "label": "Die Presse um Privatsphäre bitten",
+        "explain": "Die Familie zuerst."
+      },
+      {
+        "label": "Es ignorieren",
+        "explain": "Darüber hinweggehen."
+      }
+    ]
+  },
+  "ch-kid-2": {
+    "title": "Geschäfte werden hinterfragt",
+    "body": "Reporter hinterfragen die Beratungstätigkeit Ihres Kindes für ausländische Kunden.",
+    "options": [
+      {
+        "label": "Ihr Kind zum Rückzug bewegen",
+        "explain": "Zweifel ausräumen."
+      },
+      {
+        "label": "Ihr Kind verteidigen",
+        "explain": "Loyalität."
+      }
+    ]
+  },
+  "ch-farm-1": {
+    "title": "Farmer aus Iowa verlangen ein Versprechen",
+    "body": "Maisbauern wollen, dass Sie die Ethanol-Beimischungspflichten schützen.",
+    "options": [
+      {
+        "label": "Versprechen, sie zu schützen",
+        "explain": "Stimmen auf dem Land gewinnen."
+      },
+      {
+        "label": "Eine Überprüfung versprechen",
+        "explain": "Festlegungen vermeiden."
+      }
+    ]
+  },
+  "ch-farm-2": {
+    "title": "Die Abstimmung über Ethanol",
+    "body": "Eine Abstimmung über die Kürzung der Ethanol-Beimischungspflichten steht an.",
+    "options": [
+      {
+        "label": "Ihr Versprechen halten",
+        "explain": "Vertrauen."
+      },
+      {
+        "label": "Es für Klimaziele brechen",
+        "explain": "Kurswechsel."
+      }
+    ]
+  },
+  "ch-union-1": {
+    "title": "Unterstützung einer Gewerkschaft",
+    "body": "Eine große Gewerkschaft bietet ihre Unterstützung an, wenn Sie die Gewerkschaftsgründung per Unterschriftenliste befürworten.",
+    "options": [
+      {
+        "label": "Annehmen und sich festlegen",
+        "explain": "Verbündeter der Arbeitnehmer."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Wirtschaftsnah."
+      }
+    ]
+  },
+  "ch-union-2": {
+    "title": "Die Gewerkschaft fordert das Versprechen ein",
+    "body": "Die Gewerkschaft will, dass Sie das Gesetz zur Gewerkschaftsgründung jetzt vorantreiben.",
+    "options": [
+      {
+        "label": "Es mit Nachdruck vorantreiben",
+        "explain": "Wort halten."
+      },
+      {
+        "label": "Aufschieben",
+        "explain": "Schlechter Zeitpunkt."
+      }
+    ]
+  },
+  "ch-pastor-1": {
+    "title": "Ein Pastor lobt Sie",
+    "body": "Ein Pastor einer Megakirche lobt Sie von der Kanzel.",
+    "options": [
+      {
+        "label": "Sich öffentlich bedanken",
+        "explain": "Gläubige Wähler."
+      },
+      {
+        "label": "Schweigen",
+        "explain": "Abstand halten."
+      }
+    ]
+  },
+  "ch-pastor-2": {
+    "title": "Alte Predigten des Pastors tauchen wieder auf",
+    "body": "Alte Predigten mit hetzerischen Äußerungen machen die Runde.",
+    "options": [
+      {
+        "label": "Die Äußerungen verurteilen",
+        "explain": "Klare Grenze."
+      },
+      {
+        "label": "Sagen, dass Menschen sich ändern können",
+        "explain": "Nachsicht."
+      }
+    ]
+  },
+  "ch-mentee-1": {
+    "title": "Ein junger Mitarbeiter glänzt",
+    "body": "Ein Nachwuchsmitarbeiter schreibt ein brillantes Strategiepapier.",
+    "options": [
+      {
+        "label": "Den Mitarbeiter befördern",
+        "explain": "In Talente investieren."
+      },
+      {
+        "label": "Den Mitarbeiter auf seinem Posten lassen",
+        "explain": "Hierarchie."
+      }
+    ]
+  },
+  "ch-mentee-2": {
+    "title": "Der Mitarbeiter führt einen Durchbruch herbei",
+    "body": "Ihr Schützling handelt einen überparteilichen Kompromiss aus.",
+    "options": [
+      {
+        "label": "Dem Schützling öffentlich das Verdienst geben",
+        "explain": "Loyalität aufbauen."
+      },
+      {
+        "label": "Das Verdienst für sich beanspruchen",
+        "explain": "Ihre Regierung."
+      }
+    ]
+  },
+  "ch-mentee-3": {
+    "title": "Der Schützling kandidiert für den Kongress",
+    "body": "Ihr früherer Mitarbeiter kandidiert für einen freien Sitz im Repräsentantenhaus.",
+    "options": [
+      {
+        "label": "Für den Schützling Wahlkampf machen",
+        "explain": "Den eigenen Nachwuchs fördern."
+      },
+      {
+        "label": "Sich heraushalten",
+        "explain": "Neutral bleiben."
+      }
+    ]
+  },
+  "ch-china-1": {
+    "title": "Ein Überläufer nimmt Kontakt auf",
+    "body": "Ein ausländischer Wissenschaftler möchte an einer Botschaft überlaufen.",
+    "options": [
+      {
+        "label": "Asyl gewähren",
+        "explain": "Gewinn für den Geheimdienst."
+      },
+      {
+        "label": "Ihn abweisen",
+        "explain": "Eine Krise vermeiden."
+      }
+    ]
+  },
+  "ch-china-2": {
+    "title": "Die Erkenntnisse des Überläufers zahlen sich aus",
+    "body": "Der Überläufer deckt eine Hackereinheit auf, die US-Firmen ins Visier nimmt.",
+    "options": [
+      {
+        "label": "Die Hacker öffentlich anklagen",
+        "explain": "Anprangern."
+      },
+      {
+        "label": "Es still nutzen",
+        "explain": "Die Quelle schützen."
+      }
+    ]
+  },
+  "ch-rural-1": {
+    "title": "Ein ländliches Krankenhaus schließt",
+    "body": "Das einzige Krankenhaus in einem ländlichen Bezirk kündigt seine Schließung an.",
+    "options": [
+      {
+        "label": "Hilfe des Bundes versprechen",
+        "explain": "Sich festlegen."
+      },
+      {
+        "label": "Die Marktgegebenheiten erklären",
+        "explain": "Ehrlich."
+      }
+    ]
+  },
+  "ch-rural-2": {
+    "title": "Krankenhaus öffnet wieder mit Telemedizin",
+    "body": "Ein Gesundheitszuschuss für den ländlichen Raum rettet das Krankenhaus.",
+    "options": [
+      {
+        "label": "Die Wiedereröffnung besuchen",
+        "explain": "Feiern."
+      },
+      {
+        "label": "Das Programm landesweit ausweiten",
+        "explain": "Ausbauen."
+      }
+    ]
+  },
+  "ch-court-1": {
+    "title": "Ein Richter signalisiert den Rücktritt",
+    "body": "Ein Richter des Supreme Court deutet an, nach Ende der Sitzungsperiode zurückzutreten.",
+    "options": [
+      {
+        "label": "Es im Stillen fördern",
+        "explain": "Vorausplanen."
+      },
+      {
+        "label": "Sich heraushalten",
+        "explain": "Das Gericht respektieren."
+      }
+    ]
+  },
+  "ch-court-2": {
+    "title": "Rücktritt angekündigt",
+    "body": "Der Richter tritt zurück; Sie müssen einen Sitz besetzen.",
+    "options": [
+      {
+        "label": "Einen konsensfähigen Kandidaten nominieren",
+        "explain": "Reibungslose Bestätigung."
+      },
+      {
+        "label": "Einen mutigen Kandidaten nominieren",
+        "explain": "Die Basis mobilisieren."
+      }
+    ]
+  },
+  "ch-border-1": {
+    "title": "Grenzgouverneur bringt Migranten mit Bussen weg",
+    "body": "Ein Gouverneur an der Grenze bringt Migranten mit Bussen in Großstädte.",
+    "options": [
+      {
+        "label": "Koordinatoren des Bundes schicken",
+        "explain": "Die Lage steuern."
+      },
+      {
+        "label": "Die Aktion verurteilen",
+        "explain": "Rhetorik."
+      }
+    ]
+  },
+  "ch-border-2": {
+    "title": "Städte überfordert",
+    "body": "Bürgermeister aus Ihrer eigenen Partei bitten inständig um Geld.",
+    "options": [
+      {
+        "label": "Notfallmittel für Unterkünfte",
+        "explain": "Den Städten helfen."
+      },
+      {
+        "label": "Eine beschleunigte Bearbeitung von Asylanträgen vorantreiben",
+        "explain": "Schnellere Entscheidungen."
+      }
+    ]
+  },
+  "ch-automation-1": {
+    "title": "Bericht zu Automatisierung und Arbeitsplätzen",
+    "body": "Eine Kommission warnt, dass die Automatisierung Millionen Büroarbeitsplätze kosten könnte.",
+    "options": [
+      {
+        "label": "Eine Umschulungsgarantie starten",
+        "explain": "Die Beschäftigten zuerst."
+      },
+      {
+        "label": "Dem Markt vertrauen",
+        "explain": "Innovation geht vor."
+      }
+    ]
+  },
+  "ch-automation-2": {
+    "title": "Ergebnisse der Umschulung",
+    "body": "Erste Ergebnisse zeigen, dass die Umschulung in einigen Bundesstaaten wirkt.",
+    "options": [
+      {
+        "label": "Sie landesweit ausweiten",
+        "explain": "Ausbauen."
+      },
+      {
+        "label": "Es als Pilotprojekt belassen",
+        "explain": "Umsichtig."
+      }
+    ]
+  },
+  "ch-olymp-1": {
+    "title": "Planung der Olympischen Spiele in Los Angeles",
+    "body": "Die Organisatoren brauchen Unterstützung des Bundes bei der Sicherheit der Spiele.",
+    "options": [
+      {
+        "label": "Volle Unterstützung des Bundes",
+        "explain": "Nationalstolz."
+      },
+      {
+        "label": "Minimale Unterstützung",
+        "explain": "Kosten vor Ort."
+      }
+    ]
+  },
+  "ch-olymp-2": {
+    "title": "Eröffnungsfeier",
+    "body": "Sie sind eingeladen, die Spiele zu eröffnen.",
+    "options": [
+      {
+        "label": "Eine einigende Rede halten",
+        "explain": "Die Nation zusammenführen."
+      },
+      {
+        "label": "Den Vizepräsidenten schicken",
+        "explain": "Voller Terminkalender."
+      }
+    ]
+  }
+}

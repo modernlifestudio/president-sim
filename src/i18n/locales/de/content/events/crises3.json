@@ -1,0 +1,968 @@
+{
+  "cr3-blackout-1": {
+    "title": "Zusammenbruch des Stromnetzes im Osten",
+    "body": "Ein kaskadierender Ausfall hat im Osten 40 Millionen Menschen ohne Strom gelassen.",
+    "options": [
+      {
+        "label": "Bundesweiten Notstand ausrufen",
+        "explain": "Alle Kräfte mobilisieren."
+      },
+      {
+        "label": "Die Energieversorger führen lassen",
+        "explain": "Fachwissen nutzen."
+      }
+    ]
+  },
+  "cr3-blackout-2": {
+    "title": "Dritter Tag im Dunkeln",
+    "body": "Wasserpumpen fallen aus, und die Krankenhäuser geraten an ihre Grenzen.",
+    "options": [
+      {
+        "label": "Notstromaggregate des Militärs einsetzen",
+        "explain": "Leben retten."
+      },
+      {
+        "label": "Strom nach Regionen rationieren",
+        "explain": "Gerechte Verteilung."
+      }
+    ]
+  },
+  "cr3-blackout-3": {
+    "title": "Wer zahlt für das Stromnetz?",
+    "body": "Der Kongress berät über ein Gesetz zur Widerstandsfähigkeit des Stromnetzes.",
+    "options": [
+      {
+        "label": "Großer Fonds zur Netzertüchtigung",
+        "explain": "Nie wieder."
+      },
+      {
+        "label": "Nachrüstung der Versorger vorschreiben",
+        "explain": "Die Versorger zahlen."
+      }
+    ]
+  },
+  "cr3-pandemic2-1": {
+    "title": "Neuartiger Grippeerreger",
+    "body": "Die Gesundheitsbehörden bestätigen, dass ein neues Grippevirus von Mensch zu Mensch übertragen wird.",
+    "options": [
+      {
+        "label": "Reisen sofort einschränken",
+        "explain": "Eindämmen."
+      },
+      {
+        "label": "Tests massiv ausweiten",
+        "explain": "Gezielt vorgehen."
+      }
+    ]
+  },
+  "cr3-pandemic2-2": {
+    "title": "Die Krankenhäuser füllen sich",
+    "body": "Die Fallzahlen verdoppeln sich jede Woche, und die Intensivstationen füllen sich.",
+    "options": [
+      {
+        "label": "Den Defense Production Act anwenden",
+        "explain": "Schutzmaterial herstellen."
+      },
+      {
+        "label": "Die Bundesstaaten um eigene Regeln bitten",
+        "explain": "Föderalismus."
+      }
+    ]
+  },
+  "cr3-pandemic2-3": {
+    "title": "Die Impfkampagne",
+    "body": "Ein Impfstoff ist zugelassen, und die Nachfrage ist riesig.",
+    "options": [
+      {
+        "label": "Gefährdete Menschen zuerst impfen",
+        "explain": "Leben retten."
+      },
+      {
+        "label": "Massenimpfzentren für alle",
+        "explain": "Tempo."
+      }
+    ]
+  },
+  "cr3-cyberbank-1": {
+    "title": "Banken gehackt",
+    "body": "Eine Ransomware-Attacke hat die Konten bei drei großen Banken eingefroren.",
+    "options": [
+      {
+        "label": "Das Finanzministerium anweisen, für die Konten einzustehen",
+        "explain": "Die Panik beruhigen."
+      },
+      {
+        "label": "Es den Banken überlassen",
+        "explain": "Keine Rettung auf Staatskosten."
+      }
+    ]
+  },
+  "cr3-cyberbank-2": {
+    "title": "Panik an den Geldautomaten",
+    "body": "Landesweit bilden sich Schlangen an den Geldautomaten.",
+    "options": [
+      {
+        "label": "Sich an die Nation wenden",
+        "explain": "Beruhigen."
+      },
+      {
+        "label": "Die Märkte für einen Tag schließen",
+        "explain": "Notbremse."
+      }
+    ]
+  },
+  "cr3-cyberbank-3": {
+    "title": "Auf der Spur der Bankenhacker",
+    "body": "Ermittler führen den Angriff auf eine staatlich gesteuerte Gruppe zurück.",
+    "options": [
+      {
+        "label": "Zurückschlagen",
+        "explain": "Abschreckung."
+      },
+      {
+        "label": "Anklage erheben und Sanktionen verhängen",
+        "explain": "Rechtsstaat."
+      }
+    ]
+  },
+  "cr3-strait-1": {
+    "title": "Blockade in der Taiwanstraße",
+    "body": "Seestreitkräfte haben Taiwan im Rahmen einer Seeblockade eingekreist.",
+    "options": [
+      {
+        "label": "Flugzeugträger entsenden",
+        "explain": "Entschlossenheit zeigen."
+      },
+      {
+        "label": "Gespräche bei den Vereinten Nationen anstreben",
+        "explain": "Diplomatie."
+      }
+    ]
+  },
+  "cr3-strait-2": {
+    "title": "Der Schiffsverkehr kommt zum Erliegen",
+    "body": "Die weltweite Versorgung mit Computerchips stockt.",
+    "options": [
+      {
+        "label": "Geleitzüge eskortieren",
+        "explain": "Freiheit der Schifffahrt."
+      },
+      {
+        "label": "Eine Pause aushandeln",
+        "explain": "Deeskalieren."
+      }
+    ]
+  },
+  "cr3-strait-3": {
+    "title": "Die Konfrontation endet",
+    "body": "Beide Seiten suchen nach einem Ausweg.",
+    "options": [
+      {
+        "label": "Gemeinsame Erklärung zum Status quo",
+        "explain": "Stabilität."
+      },
+      {
+        "label": "Sanktionspaket",
+        "explain": "Aggression teuer machen."
+      }
+    ]
+  },
+  "cr3-drought-1": {
+    "title": "Krise am Colorado River",
+    "body": "Die Stauseen sinken unter die Entnahmegrenze, und sieben Bundesstaaten drohen Kürzungen.",
+    "options": [
+      {
+        "label": "Zuteilungen durch den Bund festlegen",
+        "explain": "Jetzt entscheiden."
+      },
+      {
+        "label": "Ein Abkommen der Bundesstaaten vermitteln",
+        "explain": "Konsens."
+      }
+    ]
+  },
+  "cr3-drought-2": {
+    "title": "Die Farmen vertrocknen",
+    "body": "Landwirte im Südwesten lassen ihre Felder brachliegen.",
+    "options": [
+      {
+        "label": "Landwirte fürs Wassersparen bezahlen",
+        "explain": "Entschädigen."
+      },
+      {
+        "label": "Die Städte bevorzugen",
+        "explain": "Die Menschen zuerst."
+      }
+    ]
+  },
+  "cr3-drought-3": {
+    "title": "Wasser auf lange Sicht",
+    "body": "Ingenieure schlagen Meerwasserentsalzung und Wiederaufbereitung vor.",
+    "options": [
+      {
+        "label": "Massive Entsalzung finanzieren",
+        "explain": "Technischer Fortschritt."
+      },
+      {
+        "label": "Wassersparen vorschreiben",
+        "explain": "Effizienz."
+      }
+    ]
+  },
+  "cr3-riot-1": {
+    "title": "Unruhen im ganzen Land",
+    "body": "Ein viral verbreitetes Video von Polizeigewalt löst in 50 Städten Proteste aus.",
+    "options": [
+      {
+        "label": "Sich an die Nation wenden und zur Ruhe aufrufen",
+        "explain": "Vereinen."
+      },
+      {
+        "label": "Bundesbeamte einsetzen",
+        "explain": "Ordnung."
+      }
+    ]
+  },
+  "cr3-riot-2": {
+    "title": "Nacht der Gewalt",
+    "body": "In mehreren Städten kommt es zu Plünderungen und Zusammenstößen.",
+    "options": [
+      {
+        "label": "Die Nationalgarde dorthin schicken, wo sie angefordert wird",
+        "explain": "Die Ordnung wiederherstellen."
+      },
+      {
+        "label": "Sich mit Anführern der Proteste treffen",
+        "explain": "Zuhören."
+      }
+    ]
+  },
+  "cr3-riot-3": {
+    "title": "Der Moment für Reformen",
+    "body": "Der Kongress berät über eine Polizeireform.",
+    "options": [
+      {
+        "label": "Ein Reformgesetz unterstützen",
+        "explain": "Wandel."
+      },
+      {
+        "label": "Präsidialerlass zu Standards",
+        "explain": "Im Alleingang handeln."
+      }
+    ]
+  },
+  "cr3-default-1": {
+    "title": "Lähmung am Markt für Staatsanleihen",
+    "body": "Auktionen von Staatsanleihen scheitern, weil die Käufer ausbleiben.",
+    "options": [
+      {
+        "label": "Sich mit der Fed abstimmen",
+        "explain": "Stabilisieren."
+      },
+      {
+        "label": "Ausgabenkürzungen ankündigen",
+        "explain": "Die Gläubiger beruhigen."
+      }
+    ]
+  },
+  "cr3-default-2": {
+    "title": "Die Zinsen schnellen hoch",
+    "body": "Die Hypothekenzinsen springen über Nacht in die Höhe.",
+    "options": [
+      {
+        "label": "Notfallkommission für die Haushaltspolitik",
+        "explain": "Glaubwürdigkeit."
+      },
+      {
+        "label": "Der Opposition die Schuld geben",
+        "explain": "Parteipolitik."
+      }
+    ]
+  },
+  "cr3-default-3": {
+    "title": "Der große Kompromiss",
+    "body": "Die Führungsspitzen beraten über eine Einigung zum Defizit.",
+    "options": [
+      {
+        "label": "Steuern und Kürzungen gemeinsam",
+        "explain": "Ausgewogenheit."
+      },
+      {
+        "label": "Nur Kürzungen",
+        "explain": "Keine Steuererhöhungen."
+      }
+    ]
+  },
+  "cr3-ebola-1": {
+    "title": "Fall von hämorrhagischem Fieber in Texas",
+    "body": "Ein Reisender in Dallas wird positiv auf ein tödliches Virus getestet.",
+    "options": [
+      {
+        "label": "Kontaktpersonen unter Quarantäne stellen",
+        "explain": "Eindämmung."
+      },
+      {
+        "label": "Einreiseverbot für betroffene Länder",
+        "explain": "Die Grenze abriegeln."
+      }
+    ]
+  },
+  "cr3-ebola-2": {
+    "title": "Zweiter Fall",
+    "body": "Eine Pflegekraft, die den Patienten behandelt hat, erkrankt.",
+    "options": [
+      {
+        "label": "Die Krisenreaktion unter Bundesführung stellen",
+        "explain": "Klare Führung."
+      },
+      {
+        "label": "Die örtlichen Gesundheitsbehörden unterstützen",
+        "explain": "Fachwissen."
+      }
+    ]
+  },
+  "cr3-ebola-3": {
+    "title": "Globale Reaktion",
+    "body": "Der Ausbruch breitet sich im Ausland aus.",
+    "options": [
+      {
+        "label": "Amerikanische Ärzteteams entsenden",
+        "explain": "Den Ausbruch an der Quelle bekämpfen."
+      },
+      {
+        "label": "Die Reaktion der WHO finanzieren",
+        "explain": "Gemeinsames Vorgehen."
+      }
+    ]
+  },
+  "cr3-coupattempt-1": {
+    "title": "Komplott gegen den Kongress",
+    "body": "Das FBI vereitelt einen bewaffneten Plan, das Parlamentsgebäude eines Bundesstaates zu stürmen.",
+    "options": [
+      {
+        "label": "Sich an die Nation wenden",
+        "explain": "Die Demokratie verteidigen."
+      },
+      {
+        "label": "Das Justizministerium die Sache still regeln lassen",
+        "explain": "Panik vermeiden."
+      }
+    ]
+  },
+  "cr3-coupattempt-2": {
+    "title": "Ein größeres Netzwerk",
+    "body": "Das Komplott führt zu einem landesweiten Milizennetzwerk.",
+    "options": [
+      {
+        "label": "Gesetz gegen Inlandsterrorismus",
+        "explain": "Neue Instrumente."
+      },
+      {
+        "label": "Die bestehenden Gesetze nutzen",
+        "explain": "Bürgerrechte."
+      }
+    ]
+  },
+  "cr3-coupattempt-3": {
+    "title": "Die Prozesse beginnen",
+    "body": "Die Verschwörer stehen vor Gericht.",
+    "options": [
+      {
+        "label": "Volle Aufarbeitung verlangen",
+        "explain": "Rechtsstaat."
+      },
+      {
+        "label": "Zur Versöhnung aufrufen",
+        "explain": "Die Lage beruhigen."
+      }
+    ]
+  },
+  "cr3-famine-1": {
+    "title": "Weltweite Weizenknappheit",
+    "body": "Ein Krieg und eine Dürre lassen die weltweiten Weizenexporte einbrechen.",
+    "options": [
+      {
+        "label": "Getreidereserven freigeben",
+        "explain": "Die Welt ernähren."
+      },
+      {
+        "label": "Die heimische Versorgung schützen",
+        "explain": "Preise im Inland."
+      }
+    ]
+  },
+  "cr3-famine-2": {
+    "title": "Hungerkrawalle im Ausland",
+    "body": "In Ländern, die auf Einfuhren angewiesen sind, brechen Unruhen aus.",
+    "options": [
+      {
+        "label": "Nahrungsmittel-Soforthilfe",
+        "explain": "Stabilität."
+      },
+      {
+        "label": "Verbündete zum Mithelfen drängen",
+        "explain": "Die Lasten teilen."
+      }
+    ]
+  },
+  "cr3-famine-3": {
+    "title": "Die Versorgung wiederaufbauen",
+    "body": "Die Exportländer planen für die nächste Saison.",
+    "options": [
+      {
+        "label": "Die Düngemittelproduktion finanzieren",
+        "explain": "Langfristig denken."
+      },
+      {
+        "label": "Die Agrarsubventionen erhöhen",
+        "explain": "Mehr anbauen."
+      }
+    ]
+  },
+  "cr3-satellite-1": {
+    "title": "GPS-Satelliten außer Gefecht",
+    "body": "Ein Angriff eines Rivalen mit einer Antisatellitenwaffe legt GPS-Satelliten lahm.",
+    "options": [
+      {
+        "label": "Reservesysteme aktivieren",
+        "explain": "Widerstandsfähigkeit."
+      },
+      {
+        "label": "Mit Vergeltung drohen",
+        "explain": "Abschreckung."
+      }
+    ]
+  },
+  "cr3-satellite-2": {
+    "title": "Chaos in der Navigation",
+    "body": "Fluggesellschaften und die Schifffahrt kommen ohne GPS kaum zurecht.",
+    "options": [
+      {
+        "label": "Nicht notwendige Flüge am Boden lassen",
+        "explain": "Sicherheit."
+      },
+      {
+        "label": "Die Störungen hinnehmen",
+        "explain": "Weiterlaufen lassen."
+      }
+    ]
+  },
+  "cr3-satellite-3": {
+    "title": "Abschreckung im Weltraum",
+    "body": "Das Pentagon schlägt eine Initiative zur Weltraumverteidigung vor.",
+    "options": [
+      {
+        "label": "Sie finanzieren",
+        "explain": "Den Weltraum schützen."
+      },
+      {
+        "label": "Einen Vertrag gegen Weltraumwaffen vorantreiben",
+        "explain": "Diplomatie."
+      }
+    ]
+  },
+  "cr3-bridge2-1": {
+    "title": "Schiff rammt große Brücke",
+    "body": "Ein Containerschiff hat eine wichtige Hafenbrücke zum Einsturz gebracht.",
+    "options": [
+      {
+        "label": "Den vollständigen Wiederaufbau durch den Bund zusagen",
+        "explain": "Tempo."
+      },
+      {
+        "label": "Die Kosten mit dem Bundesstaat teilen",
+        "explain": "Partnerschaft."
+      }
+    ]
+  },
+  "cr3-bridge2-2": {
+    "title": "Der Hafen ist geschlossen",
+    "body": "Die Schließung des Hafens stört die Lieferketten.",
+    "options": [
+      {
+        "label": "Fracht über andere Häfen umleiten",
+        "explain": "Den Verkehr am Laufen halten."
+      },
+      {
+        "label": "Notfallbaggerung",
+        "explain": "Schnell wieder öffnen."
+      }
+    ]
+  },
+  "cr3-bridge2-3": {
+    "title": "Wiederaufbau",
+    "body": "Ingenieure legen Entwürfe vor.",
+    "options": [
+      {
+        "label": "Markante Schrägseilbrücke",
+        "explain": "Wahrzeichen."
+      },
+      {
+        "label": "Schnellste funktionale Bauweise",
+        "explain": "Tempo."
+      }
+    ]
+  },
+  "cr3-heatdome-1": {
+    "title": "Hitzekuppel im pazifischen Nordwesten",
+    "body": "In Städten ohne Klimaanlagen steigen die Temperaturen auf 46 Grad.",
+    "options": [
+      {
+        "label": "Kühlzentren des Bundes öffnen",
+        "explain": "Leben retten."
+      },
+      {
+        "label": "Die örtlichen Bemühungen unterstützen",
+        "explain": "Abstimmung."
+      }
+    ]
+  },
+  "cr3-heatdome-2": {
+    "title": "Das Stromnetz gerät unter Druck",
+    "body": "Die Versorger warnen vor rollierenden Stromausfällen.",
+    "options": [
+      {
+        "label": "Eine notfallmäßige Stromteilung anordnen",
+        "explain": "Für Kühlung sorgen."
+      },
+      {
+        "label": "Zum Stromsparen aufrufen",
+        "explain": "Freiwillig."
+      }
+    ]
+  },
+  "cr3-heatdome-3": {
+    "title": "Anpassung an die Hitze",
+    "body": "Städte bitten um Hilfe bei der Anpassung.",
+    "options": [
+      {
+        "label": "Kühlung und Baumbestand finanzieren",
+        "explain": "Widerstandsfähigkeit."
+      },
+      {
+        "label": "Nur örtliche Zuschüsse",
+        "explain": "Bescheiden."
+      }
+    ]
+  },
+  "cr3-supply-1": {
+    "title": "Zusammenbruch der Lieferketten",
+    "body": "In den Häfen staut sich die Fracht, und vor den Feiertagen leeren sich die Regale.",
+    "options": [
+      {
+        "label": "Hafenbetrieb rund um die Uhr",
+        "explain": "Den Rückstau abbauen."
+      },
+      {
+        "label": "Vorschriften für den Lkw-Verkehr aussetzen",
+        "explain": "Mehr Fahrer."
+      }
+    ]
+  },
+  "cr3-supply-2": {
+    "title": "Die Preise schnellen hoch",
+    "body": "Wegen der Engpässe springt die Inflation nach oben.",
+    "options": [
+      {
+        "label": "Einige Zölle aussetzen",
+        "explain": "Entlastung."
+      },
+      {
+        "label": "Eine Arbeitsgruppe für Lieferketten einsetzen",
+        "explain": "Engpässe beheben."
+      }
+    ]
+  },
+  "cr3-supply-3": {
+    "title": "Rückverlagerung der Produktion",
+    "body": "Unternehmen erwägen, die Produktion ins Inland zu verlegen.",
+    "options": [
+      {
+        "label": "Steuergutschriften für die Rückverlagerung",
+        "explain": "Hier produzieren."
+      },
+      {
+        "label": "Abkommen zur Verlagerung zu Verbündeten",
+        "explain": "Mit Verbündeten."
+      }
+    ]
+  },
+  "cr3-election-1": {
+    "title": "Wahlsysteme kompromittiert",
+    "body": "Behörden entdecken Einbrüche in Systeme zur Wählerregistrierung.",
+    "options": [
+      {
+        "label": "Die Öffentlichkeit informieren",
+        "explain": "Transparenz."
+      },
+      {
+        "label": "Die Lücken still schließen",
+        "explain": "Panik vermeiden."
+      }
+    ]
+  },
+  "cr3-election-2": {
+    "title": "Zweifel breiten sich aus",
+    "body": "Verschwörungstheorien über die Wahl nehmen im Netz stark zu.",
+    "options": [
+      {
+        "label": "Überparteiliche Sicherheitskommission",
+        "explain": "Vertrauen."
+      },
+      {
+        "label": "Prüfung durch den Bund",
+        "explain": "Überprüfen."
+      }
+    ]
+  },
+  "cr3-election-3": {
+    "title": "Bestätigung der Wahlergebnisse",
+    "body": "Die Bundesstaaten bestätigen die Ergebnisse in angespannter Lage.",
+    "options": [
+      {
+        "label": "Die Ergebnisse verteidigen",
+        "explain": "Demokratie."
+      },
+      {
+        "label": "Zu Geduld aufrufen",
+        "explain": "Ruhe bewahren."
+      }
+    ]
+  },
+  "cr3-spill-1": {
+    "title": "Ölkatastrophe vor der Küste",
+    "body": "Nach einer Explosion auf einer Bohrinsel strömt Öl in den Golf von Mexiko.",
+    "options": [
+      {
+        "label": "Die Säuberung unter Bundesführung stellen",
+        "explain": "Verantwortung."
+      },
+      {
+        "label": "Das Unternehmen die Führung übernehmen lassen",
+        "explain": "Es ist ihr Versagen."
+      }
+    ]
+  },
+  "cr3-spill-2": {
+    "title": "Geschwärzte Strände",
+    "body": "Das Öl erreicht touristisch genutzte Strände.",
+    "options": [
+      {
+        "label": "Genehmigungen für Bohrungen vor der Küste stoppen",
+        "explain": "Eine weitere Katastrophe verhindern."
+      },
+      {
+        "label": "Einen Entschädigungsfonds verlangen",
+        "explain": "Sie zahlen lassen."
+      }
+    ]
+  },
+  "cr3-spill-3": {
+    "title": "Die Folgen der Ölkatastrophe",
+    "body": "Fischer und Küstenorte verlangen Hilfe.",
+    "options": [
+      {
+        "label": "Fonds zur Wiederherstellung",
+        "explain": "Die Küste wiederaufbauen."
+      },
+      {
+        "label": "Strengere Regeln für Bohrinseln",
+        "explain": "Vorsorge."
+      }
+    ]
+  },
+  "cr3-cartel-1": {
+    "title": "Kartell entführt Amerikaner",
+    "body": "Jenseits der Grenze entführt ein Kartell vier Amerikaner.",
+    "options": [
+      {
+        "label": "Von Mexiko entschlossenes Handeln verlangen",
+        "explain": "Diplomatischer Druck."
+      },
+      {
+        "label": "Spezialkräfte vorbereiten",
+        "explain": "Optionen bereithalten."
+      }
+    ]
+  },
+  "cr3-cartel-2": {
+    "title": "Zwei lebend gefunden",
+    "body": "Zwei Geiseln werden befreit; zwei sind tot.",
+    "options": [
+      {
+        "label": "Die Kartelle als Terrororganisationen einstufen",
+        "explain": "Neue Instrumente."
+      },
+      {
+        "label": "Gemeinsame Einsatzgruppe mit Mexiko",
+        "explain": "Zusammenarbeit."
+      }
+    ]
+  },
+  "cr3-cartel-3": {
+    "title": "Die Fentanyl-Front",
+    "body": "Der Druck wächst, den Zustrom von Fentanyl zu stoppen.",
+    "options": [
+      {
+        "label": "Großangelegte Durchleuchtung an der Grenze",
+        "explain": "Technik einsetzen."
+      },
+      {
+        "label": "Behandlung für Abhängige",
+        "explain": "Die Nachfrage senken."
+      }
+    ]
+  },
+  "cr3-shutdown2-1": {
+    "title": "Stillstand im Flugverkehr",
+    "body": "Ein langer Regierungsstillstand lässt die Fluglotsen ohne Lohn, und Flüge verspäten sich.",
+    "options": [
+      {
+        "label": "Nachgeben, um wieder zu öffnen",
+        "explain": "Die Reisenden schützen."
+      },
+      {
+        "label": "Hart bleiben",
+        "explain": "Den Kampf gewinnen."
+      }
+    ]
+  },
+  "cr3-shutdown2-2": {
+    "title": "Flughäfen im Chaos",
+    "body": "Große Drehkreuze stellen Flüge ein.",
+    "options": [
+      {
+        "label": "Kurzfristige Einigung",
+        "explain": "Jetzt wieder öffnen."
+      },
+      {
+        "label": "Notfallmittel einsetzen",
+        "explain": "Kreative Lösung."
+      }
+    ]
+  },
+  "cr3-shutdown2-3": {
+    "title": "Lehren aus der Krise",
+    "body": "Abgeordnete schlagen eine automatische Fortführung der Finanzierung vor.",
+    "options": [
+      {
+        "label": "Automatische Übergangsfinanzierung unterstützen",
+        "explain": "Nie wieder."
+      },
+      {
+        "label": "Sie ablehnen",
+        "explain": "Das Druckmittel behalten."
+      }
+    ]
+  },
+  "cr3-arctic-1": {
+    "title": "Eindringen in die Arktis",
+    "body": "Ausländische Kriegsschiffe laufen in Gewässer nahe Alaska ein.",
+    "options": [
+      {
+        "label": "Kampfjets aufsteigen lassen",
+        "explain": "Präsenz zeigen."
+      },
+      {
+        "label": "Diplomatischer Protest",
+        "explain": "Ruhe bewahren."
+      }
+    ]
+  },
+  "cr3-arctic-2": {
+    "title": "Lücke bei den Eisbrechern",
+    "body": "Die USA haben nur zwei einsatzfähige Eisbrecher.",
+    "options": [
+      {
+        "label": "Notprogramm für Eisbrecher",
+        "explain": "Präsenz in der Arktis."
+      },
+      {
+        "label": "Eisbrecher von Verbündeten leasen",
+        "explain": "Schnelle Lösung."
+      }
+    ]
+  },
+  "cr3-arctic-3": {
+    "title": "Ein Arktis-Pakt liegt auf dem Tisch",
+    "body": "Verbündete schlagen einen Arktis-Pakt vor.",
+    "options": [
+      {
+        "label": "Ihn unterzeichnen",
+        "explain": "Zusammenarbeit."
+      },
+      {
+        "label": "Im Alleingang handeln",
+        "explain": "Souveränität."
+      }
+    ]
+  },
+  "cr3-nuclearplant-1": {
+    "title": "Störfall in einem Kernkraftwerk",
+    "body": "Ein Leck im Kühlmittel eines Reaktors erzwingt eine Notabschaltung.",
+    "options": [
+      {
+        "label": "Einen Umkreis von 16 Kilometern evakuieren",
+        "explain": "Vorsicht."
+      },
+      {
+        "label": "Die Menschen in ihren Häusern bleiben lassen",
+        "explain": "Panik vermeiden."
+      }
+    ]
+  },
+  "cr3-nuclearplant-2": {
+    "title": "Strahlungsmesswerte",
+    "body": "In der Nähe wird eine geringe Strahlung festgestellt.",
+    "options": [
+      {
+        "label": "Die Evakuierung ausweiten",
+        "explain": "Sicherheit."
+      },
+      {
+        "label": "Die Messdaten offen veröffentlichen",
+        "explain": "Transparenz."
+      }
+    ]
+  },
+  "cr3-nuclearplant-3": {
+    "title": "Die Zukunft der Kernenergie",
+    "body": "Eine Debatte über die Kernenergie bricht aus.",
+    "options": [
+      {
+        "label": "Stärkere Aufsicht, aber an der Kernenergie festhalten",
+        "explain": "Sauberer Strom."
+      },
+      {
+        "label": "Den Ausstieg beschleunigen",
+        "explain": "Sicherheit."
+      }
+    ]
+  },
+  "cr3-tornado-1": {
+    "title": "Tornados fegen über die Plains",
+    "body": "Dutzende Tornados verwüsten Orte im Mittleren Westen.",
+    "options": [
+      {
+        "label": "Innerhalb von 24 Stunden vor Ort sein",
+        "explain": "Präsenz zeigen."
+      },
+      {
+        "label": "Zuerst die FEMA schicken",
+        "explain": "Die Einsatzkräfte arbeiten lassen."
+      }
+    ]
+  },
+  "cr3-tornado-2": {
+    "title": "Familien ohne Obdach",
+    "body": "Tausende Menschen haben kein Dach über dem Kopf.",
+    "options": [
+      {
+        "label": "Wohnhilfe des Bundes",
+        "explain": "Jetzt helfen."
+      },
+      {
+        "label": "Auf die Versicherungen setzen",
+        "explain": "Privatwirtschaft."
+      }
+    ]
+  },
+  "cr3-tornado-3": {
+    "title": "Wiederaufbau der Tornado-Orte",
+    "body": "Die Orte planen ihren Wiederaufbau.",
+    "options": [
+      {
+        "label": "Programm für Schutzräume",
+        "explain": "Sicherheit."
+      },
+      {
+        "label": "Übliche Hilfe",
+        "explain": "Haushaltsdisziplin."
+      }
+    ]
+  },
+  "cr3-bankrun2-1": {
+    "title": "Absturz bei Gewerbeimmobilien",
+    "body": "Zahlungsausfälle bei Bürogebäuden bedrohen Regionalbanken.",
+    "options": [
+      {
+        "label": "Stresstests und Kapitalspritzen",
+        "explain": "Stabilisieren."
+      },
+      {
+        "label": "Schwache Banken scheitern lassen",
+        "explain": "Marktdisziplin."
+      }
+    ]
+  },
+  "cr3-bankrun2-2": {
+    "title": "Ansteckung im Bankensektor",
+    "body": "Zwei Banken scheitern am selben Tag.",
+    "options": [
+      {
+        "label": "Garantien der FDIC",
+        "explain": "Die Panik stoppen."
+      },
+      {
+        "label": "Notleidende Banken fusionieren",
+        "explain": "Lösung über den Markt."
+      }
+    ]
+  },
+  "cr3-bankrun2-3": {
+    "title": "Leere Innenstädte retten",
+    "body": "In den Städten stehen die Büros leer.",
+    "options": [
+      {
+        "label": "Steuergutschriften für die Umwandlung von Büros in Wohnungen",
+        "explain": "Wohnraum schaffen."
+      },
+      {
+        "label": "Die Städte sich selbst anpassen lassen",
+        "explain": "Vor Ort entscheiden."
+      }
+    ]
+  },
+  "cr3-leak2-1": {
+    "title": "Massives Leck von Verschlusssachen",
+    "body": "Hunderte als geheim eingestufte Dokumente tauchen im Netz auf.",
+    "options": [
+      {
+        "label": "Den Urheber des Lecks jagen",
+        "explain": "Sicherheit."
+      },
+      {
+        "label": "Zuerst die Verbündeten beruhigen",
+        "explain": "Diplomatie."
+      }
+    ]
+  },
+  "cr3-leak2-2": {
+    "title": "Die Verbündeten sind außer sich",
+    "body": "Die Lecks legen offen, dass Verbündete ausspioniert wurden.",
+    "options": [
+      {
+        "label": "Sich unter vier Augen entschuldigen",
+        "explain": "Die Beziehungen reparieren."
+      },
+      {
+        "label": "Die nachrichtendienstliche Arbeit verteidigen",
+        "explain": "Keine Entschuldigung."
+      }
+    ]
+  },
+  "cr3-leak2-3": {
+    "title": "Neuordnung der Sicherheit",
+    "body": "Die Behörden schlagen strengere Zugangsregeln vor.",
+    "options": [
+      {
+        "label": "Strenge Reform der Zugangsrechte",
+        "explain": "Geheimnisse schützen."
+      },
+      {
+        "label": "Gezielte Korrekturen",
+        "explain": "Eine Lähmung vermeiden."
+      }
+    ]
+  }
+}

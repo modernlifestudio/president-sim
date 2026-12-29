@@ -1,0 +1,263 @@
+{
+  "sc-009-iran-war": {
+    "background": "Nach Raketenschlägen zwischen iranischen Streitkräften, regionalen Verbündeten und Koalitionsstützpunkten ist am Persischen Golf ein offener Krieg ausgebrochen, der den Rohölpreis auf über 140 $ pro Barrel getrieben hat. Eskalierende Angriffe über Stellvertreter, Schiffsbeschlagnahmungen und gescheiterte Atomgespräche überschritten schließlich die Schwelle zu direkten Feindseligkeiten zwischen Staaten. Die globalen Energiemärkte, die im Golf stationierten amerikanischen Truppen, die Inflation im Inland und die Stabilität mehrerer Regierungen im Nahen Osten sind unmittelbar in Gefahr. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Eskalierende Angriffe über Stellvertreter, Schiffsbeschlagnahmungen und gescheiterte Atomgespräche überschritten schließlich die Schwelle zu direkten Feindseligkeiten zwischen Staaten.",
+    "intelBriefing": "Iranische ballistische Raketen und schnelle Angriffsboote der Marine haben regionale Luftwaffenstützpunkte und Exportterminals angegriffen und erhebliche Störungen verursacht.",
+    "intelUncertainty": "Analysten können nicht bestätigen, wie umfassend regionale Miliznetzwerke im Irak, im Libanon und am Roten Meer gleichzeitig aktiviert werden.",
+    "intelRecommendation": "Das CENTCOM empfiehlt, die Raketenabwehr der Verbündeten sofort zu verstärken und zugleich dringend diplomatische Anstrengungen zu unternehmen, um einen weitergehenden Zusammenbruch der Region zu verhindern.",
+    "options": [
+      {
+        "label": "Defensive US-Luft- und Seestreitkräfte zum Schutz der Verbündeten und der Energiewege entsenden",
+        "benefits": "Schützt die Partner in der Region, begrenzt Tankerverluste und stärkt die amerikanische Abschreckung.",
+        "risks": "Setzt US-Soldaten unmittelbaren Verlusten aus, treibt die Verteidigungsausgaben in die Höhe und löst Antikriegsproteste im Inland aus."
+      },
+      {
+        "label": "Einen internationalen Notwaffenstillstand und einen humanitären Korridor anführen",
+        "benefits": "Schafft breite diplomatische Unterstützung, dämpft die weltweite Panik und stellt den Schutz der Zivilbevölkerung in den Vordergrund.",
+        "risks": "Hardliner in Teheran und in den Hauptstädten der Region könnten Waffenstillstandsaufrufe ignorieren und ihre Gewinne auf dem Schlachtfeld weiter ausbauen."
+      },
+      {
+        "label": "Maximale Finanzsanktionen verhängen und die Strategische Erdölreserve freigeben",
+        "benefits": "Schützt amerikanische Autofahrer vor sprunghaft steigenden Spritpreisen und setzt Teherans Kriegskasse unter Druck, ohne Bodentruppen zu entsenden.",
+        "risks": "Freigaben aus der Reserve bringen nur vorübergehend Entlastung, und die Verbündeten am Golf könnten die Reaktion als unzureichend ansehen."
+      },
+      {
+        "label": "Die US-Streitkräfte aus dem Konflikt heraushalten und nicht benötigtes Personal evakuieren",
+        "benefits": "Bewahrt amerikanische Truppen vor einer Verwicklung und vermeidet gewaltige Kriegsbewilligungen.",
+        "risks": "Erschüttert das Vertrauen der Bündnispartner im Nahen Osten und in Europa und lässt die Engpässe der Ölversorgung umkämpft zurück."
+      }
+    ]
+  },
+  "sc-010-iranian-nuclear-crisis": {
+    "background": "Westliche Nachrichtendienste berichten, dass Iran in gehärteten unterirdischen Kaskaden Uran bis nahe an Waffenqualität angereichert und internationale Inspektoren ausgewiesen hat. Die festgefahrene Sanktionspolitik und die Unsicherheit in der Region überzeugten die Hardliner in Teheran, dass der Status einer nuklearen Schwellenmacht ihre stärkste Garantie für das Überleben des Regimes ist. Ein iranischer Ausbruch zur Atombombe könnte einseitige Luftangriffe in der Region auslösen und ein nukleares Wettrüsten im Nahen Osten in Gang setzen. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Die festgefahrene Sanktionspolitik und die Unsicherheit in der Region überzeugten die Hardliner in Teheran, dass der Status einer nuklearen Schwellenmacht ihre stärkste Garantie für das Überleben des Regimes ist.",
+    "intelBriefing": "Umweltproben der IAEO und Aufnahmen aus der Luft bestätigen, dass in Fordo und Natanz Kaskaden moderner Zentrifugen in Betrieb sind.",
+    "intelUncertainty": "Die Dienste sind gespalten, ob Teheran die abschließende Konstruktion einer Waffe genehmigt hat oder die Drohung mit dem Ausbruch als Verhandlungshebel nutzt.",
+    "intelRecommendation": "Außen- und Verteidigungsministerium drängen auf einen zweigleisigen Ansatz, der die automatische Wiedereinsetzung von Sanktionen mit einem dringenden, überprüften Verhandlungsfenster verbindet.",
+    "options": [
+      {
+        "label": "Dringende Verhandlungen der P5+1 über ein striktes, überprüftes Einfrieren des Atomprogramms einberufen",
+        "benefits": "Bietet einen friedlichen Ausweg mit Rückendeckung der europäischen Verbündeten und vermeidet einen verheerenden Krieg in der Region.",
+        "risks": "Kritiker warnen, Teheran könnte auf Zeit spielen und die geheime Waffenentwicklung fortsetzen."
+      },
+      {
+        "label": "Die weltweiten Sanktionen im Rahmen des Rückfallmechanismus verschärfen und die Raketenabwehr in der Region verstärken",
+        "benefits": "Übt starken wirtschaftlichen Druck aus und beruhigt die Partner in der Region, ohne Präventivschläge zu führen.",
+        "risks": "Könnte Teheran erst recht darin bestärken, die nukleare Schwelle zu überschreiten."
+      },
+      {
+        "label": "Verdeckte Sabotage und Cyberangriffe auf die Anreicherungsanlagen genehmigen",
+        "benefits": "Verzögert den Zeitplan für einen Ausbruch, ohne offen einen Schusswechsel zu beginnen.",
+        "risks": "Wird dies aufgedeckt, löst es heftige iranische Vergeltung gegen US-Verbündete und Stützpunkte in der Region aus."
+      },
+      {
+        "label": "Auf langfristige diplomatische Eindämmung und erweiterte Abschreckungsgarantien setzen",
+        "benefits": "Vermeidet eine unmittelbare militärische Konfrontation und zieht zugleich klare rote Linien gegen den Einsatz von Atomwaffen.",
+        "risks": "Birgt das Risiko regionaler Weiterverbreitung, weil Nachbarmächte eigene nukleare Fähigkeiten anstreben könnten."
+      }
+    ]
+  },
+  "sc-011-strait-of-hormuz-crisis": {
+    "background": "Seeminen, Drohnenschwärme und Tankerbeschlagnahmungen haben den Handelsschiffsverkehr durch die Straße von Hormus praktisch lahmgelegt und fast ein Fünftel des weltweiten Öltransports zur See gestoppt. Die verschärfte Durchsetzung von Sanktionen und Zwischenfälle auf See in der Region veranlassten iranische Marineeinheiten, den wichtigsten Energie-Engpass der Welt als Waffe einzusetzen. Die Benzinpreise schießen in den gesamten Vereinigten Staaten in die Höhe, Verbündete in Asien und Europa stehen vor akuten Treibstoffengpässen, und die Schifffahrtsversicherer haben den Versicherungsschutz für den Golf ausgesetzt. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Die verschärfte Durchsetzung von Sanktionen und Zwischenfälle auf See in der Region veranlassten iranische Marineeinheiten, den wichtigsten Energie-Engpass der Welt als Waffe einzusetzen.",
+    "intelBriefing": "Mindestens vier Handelstanker wurden durch Minen oder Drohnen beschädigt, und Dutzende Supertanker liegen vor der Meerenge vor Anker.",
+    "intelUncertainty": "Die Militärführung kann nicht überprüfen, wie viele Grundminen noch in der schmalen Einfahrtsrinne liegen.",
+    "intelRecommendation": "Die Marine empfiehlt, eine internationale Koalition zur Minenräumung zu bilden und zugleich Notfreigaben von Energiereserven zu koordinieren.",
+    "options": [
+      {
+        "label": "Eine multinationale Marineoperation zur Minenräumung und zum Geleitschutz für Tanker anführen",
+        "benefits": "Stellt die Freiheit der Schifffahrt wieder her, beruhigt die Energiemärkte und verteilt die operative Last auf die Verbündeten.",
+        "risks": "Geleitschiffe sind ständig durch Drohnenschwärme und Minen gefährdet, was zu einem umfassenden Krieg eskalieren könnte."
+      },
+      {
+        "label": "Strategische Ölfreigaben der IEA und Nothilfen für Treibstoff im Inland koordinieren",
+        "benefits": "Mildert die Inflationslast für amerikanische Haushalte und stabilisiert rasch die Volkswirtschaften der Verbündeten.",
+        "risks": "Öffnet die Meerenge nicht tatsächlich, falls die Störungen monatelang anhalten."
+      },
+      {
+        "label": "Unter omanischer Vermittlung eine Entschärfung auf See und einen Austausch festgesetzter Tanker aushandeln",
+        "benefits": "Öffnet die Handelsschifffahrt friedlich wieder, ohne das Leben verbündeter Marinesoldaten zu gefährden.",
+        "risks": "Gegner argumentieren, Zugeständnisse bei beschlagnahmten Schiffen ermutigten zu künftiger Erpressung auf See."
+      },
+      {
+        "label": "Die Versorgung der Verbündeten über das Rote Meer und Pipeline-Korridore umleiten und das Feuer zurückhalten",
+        "benefits": "Vermeidet eine Eskalation der Kämpfe und verschafft Zeit, damit diplomatischer Druck wirken kann.",
+        "risks": "Alternative Pipelines können den vollen Durchsatz von Hormus nicht ersetzen, sodass die Treibstoffkosten hoch bleiben."
+      }
+    ]
+  },
+  "sc-012-regional-war": {
+    "background": "Mehrere Fronten sind gleichzeitig in der Levante, im Irak und am Roten Meer aufgeflammt und haben regionale Streitkräfte und nichtstaatliche Milizen in einen weitreichenden Krieg im Nahen Osten hineingezogen. Lange schwelende Grenzkonflikte, konfessionelle Rivalitäten und zusammenbrechende Waffenruhen verdichteten sich zu einer unkontrollierbaren Kettenreaktion. Millionen Zivilisten droht die Vertreibung, weltweite Flug- und Schifffahrtsrouten sind unterbrochen, und die Verbündeten bitten inständig um entschlossene amerikanische Führung. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Lange schwelende Grenzkonflikte, konfessionelle Rivalitäten und zusammenbrechende Waffenruhen verdichteten sich zu einer unkontrollierbaren Kettenreaktion.",
+    "intelBriefing": "In vier Ländern sind grenzüberschreitender Artilleriebeschuss, Drohnenangriffe und Luftangriffe im Gang, wobei die zivile Infrastruktur schwer beschädigt wird.",
+    "intelUncertainty": "Die Nachrichtendienste warnen, dass mindestens zwei benachbarte Regierungen innerlich zerbrechen könnten, wenn die Kämpfe länger als neunzig Tage andauern.",
+    "intelRecommendation": "Die Berater des Nationalen Sicherheitsrats drängen darauf, den direkten Einsatz von US-Bodentruppen zu begrenzen und zugleich eine internationale Koalition für Stabilisierung und humanitäre Hilfe zu mobilisieren.",
+    "options": [
+      {
+        "label": "Eine breite internationale Stabilisierungskoalition bilden und Luftverteidigungszonen durchsetzen",
+        "benefits": "Begrenzt ein Übergreifen auf weitere Gebiete, schützt zivile Zentren und festigt die amerikanische Führungsrolle.",
+        "risks": "Zieht die US-Streitkräfte in ein kostspieliges, zeitlich unbegrenztes Engagement in der Region."
+      },
+      {
+        "label": "Eine regionale Friedenskonferenz nach dem Vorbild von Madrid mit arabischen Partnern und der EU einberufen",
+        "benefits": "Schafft eine einheitliche diplomatische Schiene und geht die grundlegenden Sicherheitskonflikte zwischen den Hauptstädten an.",
+        "risks": "Die Kriegsparteien könnten eskalieren, um sich vor Waffenstillstandsgesprächen Vorteile zu verschaffen."
+      },
+      {
+        "label": "Nur gezielte Aufklärung, Raketenabwehr und umfangreiche humanitäre Hilfe bereitstellen",
+        "benefits": "Unterstützt wichtige Verbündete und rettet Leben, während amerikanische Bodentruppen aus den Kämpfen herausgehalten werden.",
+        "risks": "Könnte nicht ausreichen, um Gebietsgewinne zu stoppen oder die Falken im Inland zufriedenzustellen."
+      },
+      {
+        "label": "Die US-Garnisonen in der Region zurückziehen und die Regionalmächte ihr eigenes Gleichgewicht aushandeln lassen",
+        "benefits": "Minimiert amerikanische Verluste und finanzielle Risiken.",
+        "risks": "Schafft ein strategisches Vakuum, das rivalisierende Großmächte rasch zu füllen versuchen."
+      }
+    ]
+  },
+  "sc-013-saudi-iran-reconciliation": {
+    "background": "Riad und Teheran haben einen weitreichenden diplomatischen und wirtschaftlichen Aussöhnungsvertrag verkündet, Botschaften wiedereröffnet und gemeinsame Gespräche zur Golfsicherheit aufgenommen, die weitgehend ohne Washington vermittelt wurden. Beide Hauptstädte kamen zu dem Schluss, dass der langwierige Stellvertreterkrieg ihre Staatskassen auszehrte und die Energieinfrastruktur bedrohte. Der Pakt könnte die Ölmärkte im Nahen Osten beruhigen, drängt aber auch den traditionellen diplomatischen Einfluss der USA an den Rand und alarmiert Israel. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Beide Hauptstädte kamen zu dem Schluss, dass der langwierige Stellvertreterkrieg ihre Staatskassen auszehrte und die Energieinfrastruktur bedrohte.",
+    "intelBriefing": "Gemeinsame Kommuniqués skizzieren Maßnahmen zur Vermeidung von Zwischenfällen auf See, die Wiederaufnahme kommerzieller Flüge und abgestimmte Beratungen über die OPEC-Fördermengen.",
+    "intelUncertainty": "Analysten bezweifeln, ob die Annäherung regionale Milizen wirklich zügeln wird oder lediglich die Ölfelder am Golf abschirmt, während sich der Druck anderswohin verlagert.",
+    "intelRecommendation": "Das Außenministerium rät, die sinkenden Spannungen am Golf öffentlich zu begrüßen und zugleich die Sicherheitszusagen an die Verbündeten in der Region zu bekräftigen.",
+    "options": [
+      {
+        "label": "Die Annäherung begrüßen und darauf drängen, amerikanische Standards für die Sicherheit auf See im Pakt zu verankern",
+        "benefits": "Senkt das Kriegsrisiko am Golf, stabilisiert die Ölpreise und hält Washington konstruktiv eingebunden.",
+        "risks": "Falken im Kongress und israelische Politiker kritisieren das Weiße Haus dafür, Teheran zu legitimieren."
+      },
+      {
+        "label": "Die bilateralen Verteidigungs- und Technologiepakte mit Israel und den gemäßigten Golfstaaten vertiefen",
+        "benefits": "Beruhigt besorgte Verbündete und stellt sicher, dass die Sicherheitsarchitektur der USA unverzichtbar bleibt.",
+        "risks": "Könnte in Riad als Untergrabung der eigenen diplomatischen Öffnung gewertet werden."
+      },
+      {
+        "label": "Einen breiteren Gipfel zur regionalen Integration anbieten, der die Aussöhnung am Golf mit dem Handel verknüpft",
+        "benefits": "Gewinnt die diplomatische Initiative für Amerika zurück und eröffnet US-Firmen große Infrastrukturgeschäfte.",
+        "risks": "Erfordert heikle Zugeständnisse rivalisierender Hauptstädte, die öffentlich scheitern könnten."
+      },
+      {
+        "label": "Eine wachsame Haltung des Abwartens einnehmen und die bestehenden Sanktionen beibehalten",
+        "benefits": "Bewahrt den Einfluss der USA, bis Teheran nachweisbare Verhaltensänderungen zeigt.",
+        "risks": "Überlässt Peking und den Vermittlern der Region die diplomatische Initiative."
+      }
+    ]
+  },
+  "sc-014-israeli-government-crisis": {
+    "background": "Ein plötzlicher Koalitionsbruch und ein Verfassungskonflikt in Jerusalem haben massive Straßendemonstrationen ausgelöst, Ernennungen im militärischen Kommando verzögert und die regionale Diplomatie zum Stillstand gebracht. Tiefe Meinungsverschiedenheiten über die Befugnisse der Justiz, den Fortbestand der Koalition und die regionale Sicherheitsstrategie entluden sich in einer akuten Regierungskrise. Gegner könnten die politische Lähmung in Israel als Gelegenheit zur Provokation sehen, während die Wählergruppen in den USA tief gespalten sind, wie Washington reagieren sollte. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Tiefe Meinungsverschiedenheiten über die Befugnisse der Justiz, den Fortbestand der Koalition und die regionale Sicherheitsstrategie entluden sich in einer akuten Regierungskrise.",
+    "intelBriefing": "Oppositionsparteien und Koalitionspartner haben keinen Nothaushalt verabschieden können, und Reserveoffiziere haben vor einer Belastung der Einsatzbereitschaft gewarnt.",
+    "intelUncertainty": "Depeschen der Botschaft zeigen keinen Konsens darüber, ob Neuwahlen ein Kabinett der Einheit aus der Mitte oder eine tiefere Polarisierung hervorbringen werden.",
+    "intelRecommendation": "Das Außenministerium empfiehlt, die unerschütterliche Unterstützung für Israels Sicherheit zu bekräftigen und zugleich diskret auf einen demokratischen Konsens hinzuwirken.",
+    "options": [
+      {
+        "label": "Einen hochrangigen Sondergesandten entsenden, um auf einen breiten Kompromiss der nationalen Einheit hinzuwirken",
+        "benefits": "Unterstützt die institutionelle Stabilität und beruhigt die Partner in der Region, ohne öffentlich den Lehrmeister zu spielen.",
+        "risks": "Hardliner auf beiden Seiten könnten die amerikanische Einmischung in die Innenpolitik übelnehmen."
+      },
+      {
+        "label": "Einzelne Bereiche der Sicherheitszusammenarbeit öffentlich an demokratische Normen und Zurückhaltung knüpfen",
+        "benefits": "Signalisiert internationalen Verbündeten und Teilen Ihrer Wählerschaft im Inland prinzipientreue Beständigkeit.",
+        "risks": "Löst heftigen Gegenwind im Kongress aus und belastet die bilaterale Zusammenarbeit der Nachrichtendienste."
+      },
+      {
+        "label": "Die felsenfesten Verteidigungsgarantien der USA bekräftigen, um Gegner während der Krise abzuschrecken",
+        "benefits": "Verhindert, dass Iran und regionale Milizen die vorübergehende politische Lähmung ausnutzen.",
+        "risks": "Kritiker behaupten, Washington stelle während eines Verfassungsstreits einen Blankoscheck aus."
+      },
+      {
+        "label": "Öffentliche Äußerungen auf ein Minimum beschränken und die israelischen Wähler ihre Politik selbst klären lassen",
+        "benefits": "Vermeidet parteipolitische Fallen im Inland und respektiert die innenpolitische Souveränität eines Verbündeten.",
+        "risks": "Lässt Diplomaten in der Region im Unklaren über die amerikanischen Erwartungen, falls die Unruhen eskalieren."
+      }
+    ]
+  },
+  "sc-015-israel-iran-escalation": {
+    "background": "Eine Abfolge verdeckter Angriffe und direkter ballistischer Raketensalven zwischen Israel und Iran hat beide Länder an den Rand eines umfassenden Krieges gebracht; der Luftraum über der Levante ist gesperrt. Die eskalierende Vergeltung wegen gezielter Tötungen und Raketenbeschusses durch Stellvertreter zerstörte die jahrzehntelange Zurückhaltung im Schattenkrieg. Eine weitere Salve gegen Atom- oder Energieanlagen könnte einen totalen Flächenbrand in der Region entfachen und die Ölmärkte ins Chaos stürzen. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Die eskalierende Vergeltung wegen gezielter Tötungen und Raketenbeschusses durch Stellvertreter zerstörte die jahrzehntelange Zurückhaltung im Schattenkrieg.",
+    "intelBriefing": "Die gemeinsame Luftverteidigung fing die meisten anfliegenden Drohnen und Raketen ab, doch die Kampfflugzeuge beider Seiten bleiben für eine zweite Welle betankt.",
+    "intelUncertainty": "Die Nachrichtendienste können nicht bestätigen, ob Teheran nach dem Beweis seiner Reichweite innehalten oder binnen 48 Stunden eine schwerere Salve abfeuern wird.",
+    "intelRecommendation": "Verteidigungs- und Außenministerium drängen auf sofortigen Druck zwischen den Staatsführungen für einen Ausweg, abgesichert durch den Luftverteidigungsschutz der Koalition.",
+    "options": [
+      {
+        "label": "Die Abwehr anfliegender Raketen in der Region koordinieren und zugleich ein sofortiges Ende der Angriffe fordern",
+        "benefits": "Zeigt entschlossene Fähigkeiten der Verbündeten und zieht zugleich eine klare Linie gegen weitere Vergeltung.",
+        "risks": "Erfordert großes diplomatisches Kapital und birgt das Risiko, eine der beiden Hauptstädte zu verärgern, falls die Bedingungen als unausgewogen empfunden werden."
+      },
+      {
+        "label": "Israelische Vergeltungsschläge gegen iranische Raketenabschussstellungen unterstützen",
+        "benefits": "Schwächt Irans Schlagkraft und sendet ein unmissverständliches Signal an Teheran.",
+        "risks": "Löst wahrscheinlich einen umfassenden Krieg am Golf und schwere Energieschocks aus."
+      },
+      {
+        "label": "Gemeinsam mit europäischen Partnern Notfall-Sanktionen gegen die Raketenbeschaffung verhängen",
+        "benefits": "Bestraft Teherans Waffennetzwerk mit friedlichen Mitteln und wahrt zugleich die westliche Geschlossenheit.",
+        "risks": "Kann eine unmittelbar bevorstehende zweite militärische Salve allein kaum stoppen."
+      },
+      {
+        "label": "Einen sofortigen gegenseitigen Rückzug vorschlagen, verbunden mit einer regionalen Hotline zur Vermeidung von Zwischenfällen",
+        "benefits": "Geht das zugrunde liegende Risiko von Fehlkalkulationen an und erntet Lob von den Weltmärkten.",
+        "risks": "Beide Regierungen stehen innenpolitisch unter starkem Druck, Kompromisse abzulehnen."
+      }
+    ]
+  },
+  "sc-016-middle-eastern-oil-shock": {
+    "background": "Koordinierte Förderkürzungen und beschädigte Exportterminals am Golf haben dem weltweiten Angebot vier Millionen Barrel pro Tag entzogen und die Benzin- und Frachtpreise in den USA auf schmerzhafte Höhen getrieben. Sicherheitsschocks in der Region und die Haushaltsprioritäten der Förderstaaten verknappten den weltweiten Rohölmarkt schneller, als Förderer außerhalb der OPEC reagieren konnten. Die Inflation zieht bei Lebensmitteln und Fahrtkosten wieder an und bedroht das Verbrauchervertrauen und die politischen Aussichten für die Zwischenwahlen. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Sicherheitsschocks in der Region und die Haushaltsprioritäten der Förderstaaten verknappten den weltweiten Rohölmarkt schneller, als Förderer außerhalb der OPEC reagieren konnten.",
+    "intelBriefing": "Die kommerziellen Rohölvorräte in den OECD-Staaten sind auf den tiefsten Stand seit mehreren Jahren gefallen, während die Raffineriemargen in die Höhe schießen.",
+    "intelUncertainty": "Energieanalysten sind uneins, ob die Förderstaaten am Golf ihre Produktion im Stillen erhöhen werden, sobald sich die Preise stabilisieren, oder den Markt als Druckmittel knapp halten.",
+    "intelRecommendation": "Finanz- und Energieministerium empfehlen, sofortige Freigaben aus den Reserven mit diplomatischen Kontakten zu alternativen Förderländern zu verbinden.",
+    "options": [
+      {
+        "label": "Öl aus der Strategischen Erdölreserve freigeben und Genehmigungen für die heimische Energiegewinnung ausweiten",
+        "benefits": "Senkt die Spritpreise rasch und signalisiert amerikanischen Pendlern entschlossenes wirtschaftliches Handeln.",
+        "risks": "Zehrt die Notreserven auf und löst Gegenwind von Umweltschützern aus."
+      },
+      {
+        "label": "Mit Kanada, Mexiko und Partnern am Golf Notlieferungen in größerem Umfang aushandeln",
+        "benefits": "Stärkt die Energiesicherheit auf dem amerikanischen Kontinent und schafft dauerhaftes diplomatisches Wohlwollen.",
+        "risks": "Braucht mehrere Monate, bis tatsächlich mehr Öl geliefert wird, und erfordert Handelszugeständnisse."
+      },
+      {
+        "label": "Eine befristete Aussetzung der bundesstaatlichen Benzinsteuer und ein Hilfspaket für den öffentlichen Nahverkehr beschließen",
+        "benefits": "Bringt berufstätigen Familien schnelle Entlastung im Geldbeutel und hebt kurzfristig die Zustimmungswerte.",
+        "risks": "Vergrößert das Bundesdefizit und könnte die Nachfrage nach Treibstoff zusätzlich ankurbeln."
+      },
+      {
+        "label": "Die Elektrifizierung der Stromversorgung vorantreiben und die Marktpreise Anreize zum Sparen setzen lassen",
+        "benefits": "Verringert die langfristige Anfälligkeit für ausländische Ölschocks und verbessert die umweltpolitische Bilanz.",
+        "risks": "Bringt kaum sofortige Entlastung an der Zapfsäule und belastet Ihre Zustimmungswerte."
+      }
+    ]
+  },
+  "sc-017-collapse-of-middle-eastern-government": {
+    "background": "Nach wochenlangen Brotrevolten und Überläufen beim Militär ist die Regierung eines wichtigen Partners im Nahen Osten zusammengebrochen; rivalisierende Generäle und politische Fraktionen kämpfen um die Kontrolle der Hauptstadt. Die Notlage durch Staatsschulden, die Inflation bei Lebensmitteln und jahrelange brüchige Regierungsführung brachen schließlich den Sicherheitsapparat des Staates. Strategische Transitwege, der Austausch nachrichtendienstlicher Erkenntnisse zur Terrorismusbekämpfung und Millionen Zivilisten sind nun unmittelbar in Gefahr. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Die Notlage durch Staatsschulden, die Inflation bei Lebensmitteln und jahrelange brüchige Regierungsführung brachen schließlich den Sicherheitsapparat des Staates.",
+    "intelBriefing": "Das frühere Kabinett ist ins Ausland geflohen, die Reserven der Zentralbank sind eingefroren, und bewaffnete Gruppen sichern wichtige Häfen und Flugplätze.",
+    "intelUncertainty": "CIA-Außenstellen berichten von wechselnden Loyalitäten innerhalb der Armee; keine klare Persönlichkeit wäre in der Lage, binnen Wochen die Ordnung wiederherzustellen.",
+    "intelRecommendation": "Außen- und Verteidigungsministerium raten, zuerst amerikanische Staatsbürger in Sicherheit zu bringen und dann mit den Nachbarstaaten und dem IWF einen Weg zur Stabilisierung abzustimmen.",
+    "options": [
+      {
+        "label": "Einen internationalen, vom IWF gestützten Plan zur Stabilisierung und für eine Übergangsregierung koordinieren",
+        "benefits": "Geht die wirtschaftlichen Ursachen an und schafft breite Unterstützung in der Region und in Europa.",
+        "risks": "Übergangsräte zerbrechen häufig, sodass amerikanische Hilfen Korruption oder dem Scheitern ausgesetzt sind."
+      },
+      {
+        "label": "Die säkularste Militärfraktion unterstützen, um die Ordnung wiederherzustellen und die Transitwege zu schützen",
+        "benefits": "Stabilisiert rasch die Grenzen und die Zusammenarbeit bei der Terrorismusbekämpfung.",
+        "risks": "Zieht scharfe Kritik im Inland und weltweit nach sich, weil damit autoritäre Herrschaft gutgeheißen wird."
+      },
+      {
+        "label": "Die US-Botschaft rasch evakuieren und die humanitäre Hilfe an den Grenzen massiv aufstocken",
+        "benefits": "Schützt amerikanisches Personal und hilft vertriebenen Familien, ohne militärische Verwicklung.",
+        "risks": "Überlässt rivalisierenden auswärtigen Mächten die Gestaltung der Regierung nach dem Zusammenbruch."
+      },
+      {
+        "label": "Die bilaterale Sicherheitshilfe einfrieren und die Anerkennung bis zur Rückkehr der Ordnung zurückhalten",
+        "benefits": "Verhindert, dass US-Waffen oder Gelder in die Hände von Extremisten fallen.",
+        "risks": "Verringert Washingtons Einfluss in den entscheidenden ersten Wochen des Übergangs."
+      }
+    ]
+  }
+}

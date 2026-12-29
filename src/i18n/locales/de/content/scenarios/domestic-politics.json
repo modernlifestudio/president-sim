@@ -1,0 +1,553 @@
+{
+  "sc-062-government-shutdown": {
+    "background": "Parteipolitische Blockaden auf dem Capitol Hill haben den Kongress daran gehindert, vor Ablauf der Frist um Mitternacht ein Haushaltsgesetz zu verabschieden; Hunderttausende Bundesbedienstete werden freigestellt, Nationalparks und Behördendienste geschlossen. Kompromisslose Fraktionen knüpften umstrittene politische Zusatzbestimmungen an routinemäßige Haushaltsbewilligungen, während die Führung sich weigerte, über eine unveränderte Übergangsfinanzierung zu verhandeln. Jede Woche der Schließung bremst das Wirtschaftswachstum, verzögert Zahlungen an Bundesauftragnehmer und untergräbt das Vertrauen der Öffentlichkeit in die Regierungsfähigkeit Washingtons. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Kompromisslose Fraktionen knüpften umstrittene politische Zusatzbestimmungen an routinemäßige Haushaltsbewilligungen, während die Führung sich weigerte, über eine unveränderte Übergangsfinanzierung zu verhandeln.",
+    "intelBriefing": "Finanzministerium und Haushaltsbüro des Weißen Hauses berichten, dass die wesentlichen Operationen der nationalen Sicherheit, der Flugsicherung und der Sozialversicherung weiterlaufen können, obwohl die Fehlzeiten unbezahlter Beschäftigter bereits steigen.",
+    "intelUncertainty": "Die Stimmenzählungen der Führung bleiben offen, ob gemäßigte Abgeordnete in beiden Kammern für eine überparteiliche Übergangslösung ausscheren werden.",
+    "intelRecommendation": "Das Haushaltsbüro des Weißen Hauses empfiehlt, auf eine unveränderte Verlängerung der Finanzierung um 45 Tage zu drängen und zugleich Gespräche über Defizitziele über Hinterkanäle offen zu halten.",
+    "options": [
+      {
+        "label": "Einen überparteilichen Kompromiss mit moderaten Ausgabenobergrenzen aushandeln, um die Behörden sofort wieder zu öffnen",
+        "benefits": "Stellt den Betrieb des Bundes rasch wieder her und bringt Lob von gemäßigten Wählern und den Märkten.",
+        "risks": "Erzürnt Aktivisten der Parteibasis, die Zugeständnisse als Kapitulation betrachten."
+      },
+      {
+        "label": "Gegen parteipolitische Zusatzbestimmungen standhaft bleiben und eine landesweite Kampagne starten, die der Blockade durch den Kongress die Schuld gibt",
+        "benefits": "Mobilisiert die Kernanhängerschaft und verteidigt die Haushaltsprioritäten der Exekutive.",
+        "risks": "Verlängert den Stillstand, schadet den Bundesbediensteten und verunsichert die Ratingagenturen."
+      },
+      {
+        "label": "Dringende präsidentielle Anweisungen unterzeichnen, damit lebenswichtige öffentliche Dienste und Überbrückungskredite für Auftragnehmer weiterlaufen",
+        "benefits": "Mildert die unmittelbaren Störungen für Familien und Reisende, während die Gespräche weitergehen.",
+        "risks": "Lädt zu rechtlichen Anfechtungen der Ausgabenbefugnis ein und zieht die Aufmerksamkeit der Bundesgerichte auf sich."
+      },
+      {
+        "label": "Die Blockade über das Wochenende aussitzen und die Führung des Kongresses den öffentlichen Unmut tragen lassen",
+        "benefits": "Schont das politische Kapital des Weißen Hauses für die letzte Gesprächsrunde.",
+        "risks": "Lässt den Präsidenten unbeteiligt wirken, während Verspätungen an Flughäfen und Rückstände bei Behörden zunehmen."
+      }
+    ]
+  },
+  "sc-063-impeachment-proceedings": {
+    "background": "Oppositionsführer im Repräsentantenhaus haben förmlich ein Amtsenthebungsverfahren gegen die Präsidentschaft eröffnet, weitreichende Vorladungen an Mitarbeiter des Weißen Hauses verschickt und die Gesetzgebungsagenda gelähmt. Eine umstrittene Maßnahme der Exekutive, verbunden mit unerbittlicher parteipolitischer Polarisierung, überzeugte die Führung der Opposition, dass ein förmliches Amtsenthebungsverfahren politisch durchsetzbar war. Ein langwieriges Verfahren droht, die Regierung zu verschlingen, die Nation zu spalten und ausländischen Gegnern, die Washington beobachten, Schwäche zu signalisieren. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Eine umstrittene Maßnahme der Exekutive, verbunden mit unerbittlicher parteipolitischer Polarisierung, überzeugte die Führung der Opposition, dass ein förmliches Amtsenthebungsverfahren politisch durchsetzbar war.",
+    "intelBriefing": "Stimmenzählungen der Fraktionsführung deuten darauf hin, dass die Abstimmung im Repräsentantenhaus knapp ausfallen wird, während eine Verurteilung im Senat ein steiler Weg bleibt, sofern keine neuen belastenden Enthüllungen auftauchen.",
+    "intelUncertainty": "Der Rechtsberater des Weißen Hauses kann nicht bestätigen, ob ehemalige Mitarbeiter, die von den Ausschüssen vorgeladen wurden, unter Ausschluss der Öffentlichkeit aussagen werden.",
+    "intelRecommendation": "Der Rechtsberater des Weißen Hauses rät, eine disziplinierte verfassungsrechtliche Verteidigung aufzubauen und die Ministerien zugleich sichtbar auf die alltäglichen Sorgen der Bürger auszurichten.",
+    "options": [
+      {
+        "label": "Transparent mit angemessenen Dokumentenanforderungen kooperieren und die Vorwürfe in einer Fernsehansprache zurückweisen",
+        "benefits": "Versichert Wechselwählern und Verfechtern der Institutionen, dass die Regierung die verfassungsrechtliche Kontrolle respektiert.",
+        "risks": "Legt interne Beratungen offen, die Kritiker während der Anhörungen selektiv zitieren können."
+      },
+      {
+        "label": "Ein weitreichendes Privileg der Exekutive geltend machen und eine aggressive politische Gegenoffensive starten",
+        "benefits": "Schart loyale Anhänger um sich und stellt die Untersuchung als parteipolitische Vendetta dar.",
+        "risks": "Vertieft die verfassungsrechtliche Konfrontation und könnte eine breitere gerichtliche Auseinandersetzung auslösen."
+      },
+      {
+        "label": "Einen überparteilichen Gesetzgebungskompromiss über Reformen der Kontrolle anbieten, um gemäßigte Abgeordnete herauszulösen",
+        "benefits": "Untergräbt die Unterstützung für Anklagepunkte unter Abgeordneten aus umkämpften Wahlkreisen.",
+        "risks": "Erfordert die Aufgabe von Ermessensbefugnissen der Exekutive, die Ihre Berater schätzen."
+      },
+      {
+        "label": "Die Verteidigung vollständig externen Anwälten überlassen und öffentliche Auftritte auf Reisen zur Wirtschaftspolitik konzentrieren",
+        "benefits": "Lässt die Präsidentschaft beständig und über dem täglichen Ausschusstheater stehend erscheinen.",
+        "risks": "Lässt unbeantwortete Anschuldigungen wochenlang die Nachrichtensender beherrschen."
+      }
+    ]
+  },
+  "sc-064-cabinet-revolt": {
+    "background": "Drei hochrangige Kabinettsmitglieder haben sich in abgestimmten Medieninterviews öffentlich von der Politik des Weißen Hauses distanziert, die Prioritäten der Regierung kritisiert und signalisiert, dass sie umstrittene Anweisungen nicht umsetzen werden. Monatelange Zurücksetzung der Behördenleiter zugunsten eines engen inneren Kreises im Westflügel eskalierte nach einer abrupten politischen Kehrtwende. Offener Widerspruch an der Spitze der Exekutive untergräbt die Befehlsgewalt, lähmt die Umsetzung in den Behörden und ermutigt Rivalen im Kongress. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Monatelange Zurücksetzung der Behördenleiter zugunsten eines engen inneren Kreises im Westflügel eskalierte nach einer abrupten politischen Kehrtwende.",
+    "intelBriefing": "Der Stabschef berichtet, dass stellvertretende Minister in zwei Ministerien abwarten, ob der Präsident die Abweichler entlässt oder nachgibt.",
+    "intelUncertainty": "Es ist unklar, ob die rebellierenden Minister Verbündete im Senat gewonnen haben, um mögliche Nachfolger zu blockieren.",
+    "intelRecommendation": "Hohe Berater empfehlen, den Bruch innerhalb von 48 Stunden zu lösen – entweder durch einen strukturierten Politikgipfel oder durch rasche, geordnete Neubesetzungen.",
+    "options": [
+      {
+        "label": "Eine Klausurtagung des Kabinetts hinter verschlossenen Türen einberufen, um einen gemeinsamen politischen Kompromiss auszuarbeiten",
+        "benefits": "Verhindert peinliche Abgänge und signalisiert stetige Führung der Exekutive.",
+        "risks": "Könnte von Kritikern als Belohnung für öffentliche Befehlsverweigerung gelesen werden."
+      },
+      {
+        "label": "Von den abweichenden Ministern den sofortigen Rücktritt verlangen und loyale Nachfolger nominieren",
+        "benefits": "Stellt die klare Autorität des Präsidenten in der gesamten Exekutive wieder her.",
+        "risks": "Löst zermürbende Bestätigungskämpfe im Senat aus und könnte weitere Abgänge nach sich ziehen."
+      },
+      {
+        "label": "Umstrittene Politikbereiche einer gemeinsamen behördenübergreifenden Arbeitsgruppe unter Vorsitz des Vizepräsidenten übertragen",
+        "benefits": "Kühlt die Gemüter, ohne einer der beiden Fraktionen einen öffentlichkeitswirksamen Sieg zu schenken.",
+        "risks": "Verlangsamt Entscheidungen und frustriert Berufsbeamte, die klare Anweisungen erwarten."
+      },
+      {
+        "label": "Ihre öffentliche Meinungsverschiedenheit still hinnehmen und zugleich ihre frei verfügbaren Budgets beschneiden",
+        "benefits": "Vermeidet einen explosiven Nachrichtenzyklus und hält bestätigte Führungskräfte im Amt.",
+        "risks": "Ermutigt weitere Indiskretionen und schwächt den Eindruck von Disziplin im Weißen Haus."
+      }
+    ]
+  },
+  "sc-065-mass-resignation": {
+    "background": "Mehr als ein Dutzend hochrangige Amtsträger in Justiz, Außen- und Finanzministerium sind am selben Morgen zurückgetreten und haben einen gemeinsamen Brief veröffentlicht, in dem sie unüberbrückbare Differenzen über den Kurs der Regierung anführen. Eine umstrittene Anweisung trieb laufbahnorientierte Amtsträger über ihre Belastungsgrenze und löste einen koordinierten Abgang aus, der auf maximale politische Wirkung angelegt war. Plötzliche Führungsvakanzen stören wichtige Behörden, beunruhigen die Finanzmärkte und laden zu sofortigen Untersuchungen des Kongresses ein. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Eine umstrittene Anweisung trieb laufbahnorientierte Amtsträger über ihre Belastungsgrenze und löste einen koordinierten Abgang aus, der auf maximale politische Wirkung angelegt war.",
+    "intelBriefing": "Kommissarische Amtsträger übernehmen nach dem Gesetz über Vakanzen, doch wichtige ausländische Botschaften und Finanzaufseher bitten um sofortige Beruhigung.",
+    "intelUncertainty": "Die Personalabteilung des Weißen Hauses kann eine zweite Welle von Abgängen unter Amtsträgern unterhalb der Ministerebene im Laufe dieser Woche nicht ausschließen.",
+    "intelRecommendation": "Personalabteilung und Rechtsberater raten, sofort angesehene, nicht ideologische Übergangschefs zu benennen und einen direkten Kanal zur Führung des Senats zu öffnen.",
+    "options": [
+      {
+        "label": "Angesehene überparteiliche Veteranen als kommissarische Leiter ernennen und die umstrittene Anweisung zur Überprüfung aussetzen",
+        "benefits": "Stabilisiert die Behörden, beruhigt die Märkte und bremst weitere Rücktritte.",
+        "risks": "Erfordert die Rücknahme einer prägenden Initiative des Weißen Hauses."
+      },
+      {
+        "label": "Die Abgänge als bürokratischen Widerstand abtun und loyale kommissarische Nachfolger im Eilverfahren einsetzen",
+        "benefits": "Zeigt Kernanhängern Unbeugsamkeit und hält die ursprüngliche Politik in Gang.",
+        "risks": "Vertieft die institutionellen Turbulenzen und verstärkt die Rufe nach einem Eingreifen des Kongresses."
+      },
+      {
+        "label": "Eine umfassende Neuordnung der Exekutive ankündigen, die hochrangige Berufsbeamte aufwertet",
+        "benefits": "Beruhigt die Bundesbediensteten und hält wesentliche Abläufe reibungslos am Laufen.",
+        "risks": "Gibt kurzfristig einen Teil der politischen Kontrolle über die Prioritäten der Behörden ab."
+      },
+      {
+        "label": "Eine kurze Erklärung mit Dank an die scheidenden Amtsträger abgeben und die Stellen über mehrere Monate langsam besetzen",
+        "benefits": "Vermeidet reaktive Ernennungen, die an der Prüfung durch den Senat scheitern könnten.",
+        "risks": "Lässt wichtige Ministerien in einer Phase intensiver Medienaufmerksamkeit führungslos."
+      }
+    ]
+  },
+  "sc-066-corruption-scandal": {
+    "background": "Investigative Reporter haben durchgesickerte Beschaffungsunterlagen veröffentlicht, wonach hochrangige Regierungsbeamte lukrative Bundesaufträge an politisch vernetzte Firmen im Gegenzug für nicht offengelegte Gefälligkeiten vergeben haben sollen. Schwache Aufsicht über beschleunigte Notfallaufträge ermöglichte es gut vernetzten Vermittlern, die übliche wettbewerbliche Ausschreibung zu umgehen. Ungeklärte Korruptionsvorwürfe vergiften das öffentliche Vertrauen, spalten die Unterstützung im Kongress und geben Oppositionsführern eine wirkungsvolle Wahlkampfwaffe in die Hand. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Schwache Aufsicht über beschleunigte Notfallaufträge ermöglichte es gut vernetzten Vermittlern, die übliche wettbewerbliche Ausschreibung zu umgehen.",
+    "intelBriefing": "Die Generalinspekteure zweier Ministerien haben bereits Unregelmäßigkeiten bei denselben Auftragsvergaben festgestellt, die die Presse nennt.",
+    "intelUncertainty": "Der Rechtsberater des Weißen Hauses weiß noch nicht, ob die Spur bis zu politischen Mitarbeitern im Westflügel reicht oder in einer Behörde bleibt.",
+    "intelRecommendation": "Justizministerium und Rechtsberater empfehlen die sofortige Übergabe an einen unabhängigen Sonderermittler und das Einfrieren der umstrittenen Aufträge.",
+    "options": [
+      {
+        "label": "Belastete Amtsträger suspendieren, die Aufträge einfrieren und eine unabhängige Untersuchung durch den Generalinspekteur unterstützen",
+        "benefits": "Zeigt ethische Verantwortlichkeit und begrenzt den langfristigen politischen Schaden.",
+        "risks": "Garantiert monatelang unangenehme Schlagzeilen, während die Ermittler die Akten der Behörden prüfen."
+      },
+      {
+        "label": "Das Beschaffungsverfahren öffentlich verteidigen und die Berichterstattung als politisch motiviert angreifen",
+        "benefits": "Schützt Verbündete kurzfristig und vermeidet das Eingeständnis eines Verwaltungsversagens.",
+        "risks": "Birgt das Risiko eines explosiven Gegenschlags, falls spätere Indiskretionen die ursprüngliche Berichterstattung bestätigen."
+      },
+      {
+        "label": "Eine regierungsweite Prüfung der Auftragsvergabe anordnen und ein strenges neues Ethikgesetz des Bundes vorschlagen",
+        "benefits": "Verwandelt einen defensiven Skandal in einen breiteren Reformvorstoß, der unabhängige Wähler anspricht.",
+        "risks": "Verlangsamt die Vergabe von Infrastruktur- und Verteidigungsaufträgen des Bundes, während die Prüfungen laufen."
+      },
+      {
+        "label": "Routinemäßige interne Behördenprüfungen abwarten, bevor personelle Maßnahmen ergriffen werden",
+        "benefits": "Wahrt ein ordnungsgemäßes Verfahren und vermeidet voreilige Entlassungen.",
+        "risks": "Erweckt den Eindruck einer Vertuschung, während tägliche Enthüllungen die Zustimmung untergraben."
+      }
+    ]
+  },
+  "sc-067-presidential-health-crisis": {
+    "background": "Ein unerwarteter medizinischer Notfall hat den Präsidenten zu einer dringenden Untersuchung ins Walter Reed gebracht und an den Weltmärkten, in ausländischen Hauptstädten und in Washington intensive Spekulationen über die Kontinuität der Regierung ausgelöst. Ein strapaziöser Reiseplan verdeckte eine zugrunde liegende akute Erkrankung, die eine sofortige Behandlung im Krankenhaus erforderte. Jeder Anschein von Geheimhaltung oder Verwirrung über die Befehlskette könnte die Finanzmärkte verunsichern und Gegner dazu verleiten, die amerikanische Abschreckung zu testen. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Ein strapaziöser Reiseplan verdeckte eine zugrunde liegende akute Erkrankung, die eine sofortige Behandlung im Krankenhaus erforderte.",
+    "intelBriefing": "Die behandelnden Ärzte berichten, dass die Erkrankung mit einem kurzen Eingriff und einer kurzen Erholungsphase behandelbar ist, sofern Stress vermieden wird.",
+    "intelUncertainty": "Gegnerische Nachrichtendienste verfolgen die Bereitschaftsstufen des Pentagons genau, um Anzeichen von Ablenkung zu erkennen.",
+    "intelRecommendation": "Die medizinischen und juristischen Teams des Weißen Hauses raten zu voller Transparenz und einer kurzen, geordneten Machtübertragung nach dem 25. Verfassungszusatz während eines Eingriffs unter Narkose.",
+    "options": [
+      {
+        "label": "Abschnitt 3 des 25. Verfassungszusatzes vorübergehend in Anspruch nehmen und täglich vollständige medizinische Berichte veröffentlichen",
+        "benefits": "Versichert Bürgern, Märkten und Verbündeten, dass die verfassungsrechtliche Kontinuität felsenfest ist.",
+        "risks": "Lädt zu intensiver Medienaufmerksamkeit über die langfristige Belastbarkeit und die Chancen auf eine Wiederwahl ein."
+      },
+      {
+        "label": "Die volle Amtsgewalt vom Krankenzimmer aus behalten und eine kurze Fernsehansprache halten",
+        "benefits": "Zeigt persönliche Widerstandskraft und schreckt Gegner ab, die auf Zögern lauern.",
+        "risks": "Wirft verfassungsrechtliche und medizinische Fragen auf, falls die Genesung länger dauert als erwartet."
+      },
+      {
+        "label": "Öffentliche Aufgaben an den Vizepräsidenten und das Kabinett übertragen und zugleich die sichere Kontrolle über das Kommando behalten",
+        "benefits": "Bringt die medizinische Genesung mit sichtbarer Kontinuität der Exekutive in Einklang.",
+        "risks": "Könnte Spekulationen über Machtkämpfe hinter den Kulissen im Westflügel schüren."
+      },
+      {
+        "label": "Nur minimale medizinische Zusammenfassungen veröffentlichen und öffentliche Auftritte während der Genesung einschränken",
+        "benefits": "Schützt die Privatsphäre und begrenzt reißerische Berichterstattung.",
+        "risks": "Löst unkontrollierte Gerüchte, Marktschwankungen und Forderungen des Kongresses nach Offenlegung aus."
+      }
+    ]
+  },
+  "sc-068-vice-president-challenges-leadership": {
+    "background": "Der Vizepräsident hat in einer viel beachteten Grundsatzrede offen dem Weißen Haus widersprochen und begonnen, Spender und Abgeordnete für ein konkurrierendes politisches Programm zu gewinnen. Sinkende Umfragewerte und ideologische Reibungen innerhalb der Regierungskoalition überzeugten das Lager des Vizepräsidenten, sich von der Politik der Regierung zu distanzieren. Ein offener Bruch an der Spitze des Führungstandems spaltet die Partei, lähmt Stichentscheide im Senat und schwächt den Einfluss des Präsidenten gegenüber dem Kongress. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Sinkende Umfragewerte und ideologische Reibungen innerhalb der Regierungskoalition überzeugten das Lager des Vizepräsidenten, sich von der Politik der Regierung zu distanzieren.",
+    "intelBriefing": "Führende Spendensammler der Partei berichten von stillen Kontakten durch Verbündete des Vizepräsidenten, die die Unterstützung für eine alternative Führungsrichtung ausloten.",
+    "intelUncertainty": "Die Berater sind uneins, ob der Vizepräsident echte politische Zugeständnisse will oder sich für eine künftige Vorwahlkandidatur positioniert.",
+    "intelRecommendation": "Politische Berater empfehlen ein privates Gespräch unter vier Augen, um klare Grenzen wiederherzustellen, bevor sich die Spaltung zu rivalisierenden Lagern verhärtet.",
+    "options": [
+      {
+        "label": "Ein privates Treffen mit dem Vizepräsidenten abhalten, um die politischen Rollen abzustimmen und Geschlossenheit zu zeigen",
+        "benefits": "Dämmt parteiinterne Streitigkeiten ein und bewahrt die Abstimmung der Gesetzgebung im Senat.",
+        "risks": "Erfordert, Anerkennung zu teilen und die politische Wortwahl bei umstrittenen Themen anzupassen."
+      },
+      {
+        "label": "Dem Vizepräsidenten wichtige Politikbereiche entziehen und die Parteiveteranen hinter Ihrem Programm versammeln",
+        "benefits": "Zeigt unmissverständliche Kontrolle über die Exekutive.",
+        "risks": "Verwandelt eine stille Rivalität in einen offenen Bürgerkrieg innerhalb der Partei."
+      },
+      {
+        "label": "Dem Vizepräsidenten einen schwierigen, öffentlichkeitswirksamen überparteilichen Gesetzgebungsbereich übertragen",
+        "benefits": "Lenkt den Ehrgeiz auf die Ziele der Regierung und prüft zugleich seinen tatsächlichen Einfluss.",
+        "risks": "Verschafft ihm eine nationale Bühne, wenn er Erfolg hat – oder zieht das Weiße Haus mit hinab, wenn er scheitert."
+      },
+      {
+        "label": "Die Rhetorik öffentlich ignorieren und hochrangige Mitarbeiter die routinemäßigen Geschäfte im Senat koordinieren lassen",
+        "benefits": "Vermeidet, die Geschichte im nationalen Fernsehen zu verstärken.",
+        "risks": "Signalisiert Zögern und ermutigt zu weiteren öffentlichen Alleingängen."
+      }
+    ]
+  },
+  "sc-069-election-interference-allegations": {
+    "background": "Bundesnachrichtendienste haben glaubwürdige Beweise dafür gefunden, dass ein ausländischer Geheimdienst vor der Wahl verdeckte Einflussoperationen durchgeführt und die Wahlinfrastruktur von Bundesstaaten ins Visier genommen hat. Gegnerische Regime wollten die innenpolitische Polarisierung Amerikas vertiefen und Zweifel an der demokratischen Legitimität säen. Das Vertrauen der Öffentlichkeit in die Wahlergebnisse steht auf dem Spiel, während eine allzu parteiische Reaktion nach hinten losgehen und das Misstrauen schüren könnte. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Gegnerische Regime wollten die innenpolitische Polarisierung Amerikas vertiefen und Zweifel an der demokratischen Legitimität säen.",
+    "intelBriefing": "Die Cybersicherheitsbehörde CISA und das FBI bestätigen Ausspähversuche bei Wählerregistrierungsportalen und koordinierte verdeckte Medienkampagnen, obwohl keine Stimmenauszählungen verändert wurden.",
+    "intelUncertainty": "Analysten der Nachrichtendienste sind sich mäßig sicher, welche Führungsebene im Ausland die Operation genehmigt hat.",
+    "intelRecommendation": "Heimatschutzministerium und das Büro des Direktors der nationalen Nachrichtendienste empfehlen eine überparteiliche Unterrichtung der Gruppe der Acht, eine rasche Absicherung der Wahlsysteme der Bundesstaaten und eine verhältnismäßige Vergeltung.",
+    "options": [
+      {
+        "label": "Die überparteiliche Führung des Kongresses unterrichten, zentrale Erkenntnisse freigeben und Notfallmittel für die Cyberabwehr der Bundesstaaten bereitstellen",
+        "benefits": "Schafft breite Glaubwürdigkeit in der Öffentlichkeit und härtet die Wahlsysteme, bevor die Stimmen abgegeben werden.",
+        "risks": "Die Freigabe von Beweisen könnte sensible Methoden der nachrichtendienstlichen Beschaffung gefährden."
+      },
+      {
+        "label": "Umfassende Sanktionen verhängen und verdeckte Cybervergeltung gegen die verantwortlichen ausländischen Behörden genehmigen",
+        "benefits": "Schafft eine klare Abschreckung gegen ausländische Einmischung in die amerikanische Demokratie.",
+        "risks": "Verschärft die bilateralen Spannungen und könnte Vergeltungsschläge gegen US-Netzwerke provozieren."
+      },
+      {
+        "label": "Eine gemeinsame Arbeitsgruppe von Bund und Bundesstaaten zur Wahlsicherheit mit unabhängigen überparteilichen Beobachtern einrichten",
+        "benefits": "Versichert skeptischen Wählern beider Parteien, dass die Integrität der Stimmabgabe geschützt ist.",
+        "risks": "Erfordert, die heikle Zuständigkeitsverteilung zwischen Bundesstaaten und Bund bei der Wahlorganisation zu bewältigen."
+      },
+      {
+        "label": "Die Erkenntnisse der Nachrichtendienste geheim halten und eine stille diplomatische Warnung an die ausländische Hauptstadt richten",
+        "benefits": "Schützt nachrichtendienstliche Quellen und vermeidet, die Wähler unnötig zu beunruhigen.",
+        "risks": "Birgt das Risiko eines heftigen Gegenschlags, falls Einzelheiten vor dem Wahltag an die Presse gelangen."
+      }
+    ]
+  },
+  "sc-070-election-legitimacy-crisis": {
+    "background": "Hauchdünne Mehrheiten in mehreren umkämpften Bundesstaaten, technische Verzögerungen bei der Auszählung und konkurrierende Klagen haben das Land in einen erbitterten Streit über die Legitimität der Wahl gestürzt; vor den Parlamenten der Bundesstaaten versammeln sich Massenproteste. Jahrelang schwindendes Vertrauen in die Wahlinstitutionen traf auf eine ungewöhnlich knappe landesweite Abstimmung und die rasche Verbreitung von Gerüchten im Internet. Die friedliche demokratische Kontinuität, die innere Ordnung und Amerikas Stellung als stabile Verfassungsrepublik stehen auf dem Spiel. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Jahrelang schwindendes Vertrauen in die Wahlinstitutionen traf auf eine ungewöhnlich knappe landesweite Abstimmung und die rasche Verbreitung von Gerüchten im Internet.",
+    "intelBriefing": "Die Wahlleiter der Bundesstaaten berichten, dass Nachzählungen von Hand und gesetzlich vorgeschriebene Prüfungen unter überparteilicher Beobachtung laufen, die Bestätigung jedoch Tage dauern wird.",
+    "intelUncertainty": "Die Strafverfolgungsbehörden warnen, dass vereinzelte extremistische Gruppen versuchen, friedliche Demonstrationen rund um die Auszählungszentren auszunutzen.",
+    "intelRecommendation": "Justizministerium und Heimatschutzministerium raten, transparente gesetzliche Nachzählungen zu unterstützen, Wahlhelfer zu schützen und die Gerichte über jede Anfechtung entscheiden zu lassen.",
+    "options": [
+      {
+        "label": "Zu Geduld aufrufen, transparente überparteiliche Nachzählungen unterstützen und die volle Achtung gerichtlich bestätigter Ergebnisse zusagen",
+        "benefits": "Senkt die nationale Anspannung und stärkt verfassungsrechtliche Normen im In- und Ausland.",
+        "risks": "Frustriert kompromisslose Parteigänger, die ein sofortiges politisches Eingreifen fordern."
+      },
+      {
+        "label": "Bundesschutz für Wahlhelfer entsenden und jede rechtswidrige Einschüchterung entschlossen verfolgen",
+        "benefits": "Schützt die Auszählungszentren und schreckt vor gewaltsamen Störungen ab.",
+        "risks": "Könnte von Kritikern als Übergriff des Bundes in Wahlen der Bundesstaaten dargestellt werden."
+      },
+      {
+        "label": "Einen überparteilichen Rat ehemaliger Präsidenten und Gouverneure einberufen, um die Prüfungen zu beobachten und eine gemeinsame Erklärung abzugeben",
+        "benefits": "Verleiht dem Bestätigungsverfahren parteiübergreifende moralische Autorität.",
+        "risks": "Braucht Zeit zur Zusammenstellung und könnte die am stärksten polarisierten Lager nicht überzeugen."
+      },
+      {
+        "label": "Schweigen, bis jeder Bundesstaat seine Ergebnisse ohne Kommentar des Weißen Hauses bestätigt",
+        "benefits": "Vermeidet, die Exekutive in umstrittene Nachzählungen der Bundesstaaten hineinzuziehen.",
+        "risks": "Hinterlässt ein gefährliches Führungsvakuum, während die Spannungen auf den Straßen eskalieren."
+      }
+    ]
+  },
+  "sc-071-civil-unrest": {
+    "background": "Nach einer zutiefst spaltenden Entscheidung der Bundesregierung sind in Dutzenden amerikanischen Städten große Demonstrationen ausgebrochen; friedliche Märsche werden zunehmend von nächtlichen Zusammenstößen und Störungen des Geschäftslebens überschattet. Schwelende wirtschaftliche Frustration und gesellschaftliche Polarisierung entzündeten sich, nachdem eine öffentlichkeitswirksame Maßnahme des Bundes den betroffenen Gemeinschaften abrupt und ohne Rechenschaft erschien. Anhaltende Unruhen bedrohen die öffentliche Sicherheit, kleine Unternehmen und den gesellschaftlichen Zusammenhalt, während hartes Durchgreifen die Missstände vertiefen könnte. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Schwelende wirtschaftliche Frustration und gesellschaftliche Polarisierung entzündeten sich, nachdem eine öffentlichkeitswirksame Maßnahme des Bundes den betroffenen Gemeinschaften abrupt und ohne Rechenschaft erschien.",
+    "intelBriefing": "Bürgermeister und Gouverneure berichten, dass die meisten Demonstranten friedlich sind, die örtliche Polizei in mehreren Ballungsräumen jedoch überlastet ist.",
+    "intelUncertainty": "Das Heimatschutzministerium kann nicht vorhersagen, ob die Kundgebungen am Wochenende ihren Höhepunkt erreichen oder sich zu anhaltenden Besetzungen der Innenstädte ausweiten.",
+    "intelRecommendation": "Innenpolitische Berater empfehlen, sichtbare Unterstützung der örtlichen Strafverfolgung mit einem sofortigen Dialog mit den Gemeinden und einer gezielten Überprüfung der Politik zu verbinden.",
+    "options": [
+      {
+        "label": "Sich an die Nation wenden, Vertreter der Zivilgesellschaft treffen und eine beschleunigte Überprüfung der umstrittenen Politik einleiten",
+        "benefits": "Entschärft die Spannungen und zeigt Reaktionsfähigkeit, ohne die Rechtsstaatlichkeit preiszugeben.",
+        "risks": "Kritiker auf der Rechten könnten dem Weißen Haus vorwerfen, Druck von der Straße zu belohnen."
+      },
+      {
+        "label": "Die Einsatzbereitschaft der Nationalgarde mit den Gouverneuren abstimmen und strenge Ausgangssperren rund um Bundeseigentum durchsetzen",
+        "benefits": "Stellt die öffentliche Ordnung rasch wieder her und beruhigt Geschäftsinhaber und Pendler.",
+        "risks": "Birgt das Risiko dramatischer Konfrontationen im nationalen Fernsehen, die die Proteste verschärfen."
+      },
+      {
+        "label": "Ein Bundesprogramm zur Erholung kleiner Unternehmen und zur Vermittlung in den Gemeinden der betroffenen Städte auflegen",
+        "benefits": "Unterstützt die örtlichen Bürgermeister und mildert die wirtschaftlichen Schäden in schwer getroffenen Vierteln.",
+        "risks": "Erhöht die Bundesausgaben und braucht Zeit, um die zugrunde liegende politische Wut zu beruhigen."
+      },
+      {
+        "label": "Polizeieinsätze und Verhandlungen vollständig den Gouverneuren und Bürgermeistern überlassen",
+        "benefits": "Respektiert den Föderalismus und vermeidet eine direkte Verwicklung des Weißen Hauses.",
+        "risks": "Zieht parteiübergreifende Kritik wegen schwacher Führung während eines nationalen Notstands auf sich."
+      }
+    ]
+  },
+  "sc-072-national-strike": {
+    "background": "Koordinierte Gewerkschaften im Güterverkehr auf der Schiene, in Häfen, in der Logistik und im öffentlichen Nahverkehr haben einen landesweiten Streik begonnen, Lieferketten gestoppt und Pendler in wichtigen Industriegebieten festgesetzt. Monatelange festgefahrene Tarifverhandlungen über Löhne, Dienstpläne und Automatisierung am Arbeitsplatz scheiterten, nachdem die Arbeitgeber die Bedingungen einer Schlichtung abgelehnt hatten. Jeder Tag ohne Güterverkehr kostet Milliarden an entgangener Produktion, gefährdet Lebensmittel- und Treibstofflieferungen und treibt die Inflation weiter an. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Monatelange festgefahrene Tarifverhandlungen über Löhne, Dienstpläne und Automatisierung am Arbeitsplatz scheiterten, nachdem die Arbeitgeber die Bedingungen einer Schlichtung abgelehnt hatten.",
+    "intelBriefing": "Arbeits- und Verkehrsministerium berichten, dass die Rückstände in den Häfen innerhalb von fünf Tagen die Regale des Einzelhandels erreichen werden, wenn der Containerverkehr eingefroren bleibt.",
+    "intelUncertainty": "Die Stimmung unter den Gewerkschaftsmitgliedern ist unbeständig; selbst wenn die nationale Führung eine Einigung unterzeichnet, könnten örtliche Gliederungen sie ablehnen.",
+    "intelRecommendation": "Das Arbeitsministerium rät, eine präsidentielle Notschlichtungskommission mit Anreizen für beide Seiten einzusetzen, bevor gesetzliche Anordnungen zur Wiederaufnahme der Arbeit erlassen werden.",
+    "options": [
+      {
+        "label": "Eine Marathon-Schlichtung im Weißen Haus einberufen und bundesstaatliche Übergangszuschüsse anbieten, um die Lücken bei Löhnen und Automatisierung zu überbrücken",
+        "benefits": "Führt zu einer dauerhaften Einigung mit Zustimmung der Gewerkschaften und vermeidet erbitterten rechtlichen Zwang.",
+        "risks": "Kostet Bundesmittel und könnte andere Branchen ermutigen, ähnliche Zugeständnisse zu fordern."
+      },
+      {
+        "label": "Die bundesgesetzliche Befugnis zur Abkühlungsphase nutzen, um die sofortige Wiederaufnahme des kritischen Schienen- und Hafenbetriebs anzuordnen",
+        "benefits": "Öffnet die Lieferketten rasch wieder und findet starke Zustimmung bei Wirtschaftsverbänden.",
+        "risks": "Erzürnt die organisierte Arbeitnehmerschaft und könnte wilde Arbeitsniederlegungen oder breitere Unruhen auslösen."
+      },
+      {
+        "label": "Notfallausnahmen für den Lkw-Verkehr und vorübergehende militärische Logistikunterstützung für lebenswichtige Medizin- und Lebensmitteltransporte aktivieren",
+        "benefits": "Schützt Krankenhäuser und Lebensmittelregale, während die Verhandlungen laufen.",
+        "risks": "Deckt nur einen Bruchteil des landesweiten Güterverkehrs ab und beendet den Streik nicht."
+      },
+      {
+        "label": "Ein Eingreifen des Bundes ablehnen und Arbeitgeber und Gewerkschaften unter dem Druck des Marktes verhandeln lassen",
+        "benefits": "Vermeidet, in privaten Tarifverhandlungen Partei zu ergreifen.",
+        "risks": "Lässt Lieferengpässe zu einem breiteren Schock für Versand und Inflation anwachsen."
+      }
+    ]
+  },
+  "sc-073-state-federal-conflict": {
+    "background": "Eine Koalition von acht Gouverneuren hat sich förmlich geweigert, eine zentrale bundesweite Vorgabe umzusetzen, die Behörden der Bundesstaaten angewiesen, bundesweite Vollzugsbescheide zu ignorieren, und abgestimmte Klagen eingereicht. Tiefe regionale Meinungsverschiedenheiten über Regulierungsbefugnisse und Finanzierungsbedingungen eskalierten zu einer organisierten Konfrontation um die Rechte der Bundesstaaten. Können Bundesstaaten Bundesrecht selektiv außer Kraft setzen, brechen nationale Standards zusammen; reagiert Washington ungeschickt mit Vergeltung, vertieft sich die regionale Entfremdung. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Tiefe regionale Meinungsverschiedenheiten über Regulierungsbefugnisse und Finanzierungsbedingungen eskalierten zu einer organisierten Konfrontation um die Rechte der Bundesstaaten.",
+    "intelBriefing": "Anwälte des Justizministeriums halten den Vorrang des Bundesrechts bei den zentralen Gesetzen für stark, obwohl mehrere Bedingungen für Zuschüsse bei skeptischen Berufungsgerichten liegen.",
+    "intelUncertainty": "Mehrere Gouverneure umkämpfter Bundesstaaten beobachten genau, ob sie sich der Koalition anschließen oder einen Kompromiss vermitteln.",
+    "intelRecommendation": "Justizministerium und das Büro für Beziehungen zu den Bundesstaaten raten, gezielte Bundesklagen mit ausgehandelten Ausnahmen von der Umsetzung zu verbinden, um die Koalition zu spalten.",
+    "options": [
+      {
+        "label": "Maßgeschneiderte Ausnahmen für die Umsetzung in den Bundesstaaten im Gegenzug für zentrale nationale Zielvorgaben anbieten",
+        "benefits": "Löst die Konfrontation pragmatisch und löst gemäßigte Gouverneure von den Hardlinern.",
+        "risks": "Schafft uneinheitliche politische Standards zwischen den Bundesstaaten und enttäuscht nationale Interessengruppen."
+      },
+      {
+        "label": "Frei verfügbare Bundeszuschüsse zurückhalten und beschleunigte einstweilige Verfügungen bei Bundesgerichten beantragen",
+        "benefits": "Bekräftigt den Vorrang des Bundesrechts mit Nachdruck und schreckt vor Nachahmung ab.",
+        "risks": "Schadet den Einwohnern nicht konformer Bundesstaaten und schürt regionale politische Feindseligkeit."
+      },
+      {
+        "label": "Den Kongress bitten, klarere gesetzliche Standards und Anreizzuschüsse für konforme Bundesstaaten festzuschreiben",
+        "benefits": "Stellt die Autorität des Bundes auf festeren gesetzgeberischen und gerichtlichen Boden.",
+        "risks": "Erfordert knappes politisches Kapital in einem polarisierten Kongress."
+      },
+      {
+        "label": "Den Streit langsam durch die Bundesgerichte laufen lassen, ohne Vergeltung durch die Exekutive",
+        "benefits": "Vermeidet eine dramatische Eskalation und respektiert die gerichtliche Überprüfung.",
+        "risks": "Lässt die nationale Politik über Monate oder Jahre hinweg uneinheitlich durchgesetzt."
+      }
+    ]
+  },
+  "sc-074-supreme-court-blocks-major-policy": {
+    "background": "In einem Grundsatzurteil mit 6 zu 3 Stimmen hat der Supreme Court ein zentrales Vorhaben des Präsidenten aufgehoben und festgestellt, dass die Exekutive die vom Kongress per Gesetz übertragene Befugnis überschritten hat. Die Regierung stützte sich auf eine aggressive Auslegung der Regulierung, nachdem die Gesetzgebungsgespräche im Kongress ins Stocken geraten waren. Das Urteil stoppt ein zentrales Versprechen an die Wähler und prüft, ob das Weiße Haus innerhalb der verfassungsrechtlichen Grenzen konstruktiv umschwenken kann. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Die Regierung stützte sich auf eine aggressive Auslegung der Regulierung, nachdem die Gesetzgebungsgespräche im Kongress ins Stocken geraten waren.",
+    "intelBriefing": "Mitarbeiter des Solicitor General berichten, dass das Urteil engen Spielraum für eine überarbeitete Regelung auf Grundlage einer anderen gesetzlichen Befugnis oder für eine klare gesetzgeberische Korrektur lässt.",
+    "intelUncertainty": "Marktanalysten beobachten genau, ob den betroffenen Branchen eine Welle nachfolgender Klagen auf Deregulierung droht.",
+    "intelRecommendation": "Der Rechtsberater des Weißen Hauses rät, das Urteil unmissverständlich zu befolgen und zugleich einen enger gefassten gesetzlichen Ersatz sowie einen Gesetzgebungsvorstoß einzuleiten.",
+    "options": [
+      {
+        "label": "Das Urteil respektvoll annehmen und einen gezielten überparteilichen Gesetzentwurf einbringen, um die Kernziele per Gesetz umzusetzen",
+        "benefits": "Wahrt verfassungsrechtliche Normen und schafft dauerhafte rechtliche Befugnisse, wenn der Kongress handelt.",
+        "risks": "Erfordert Kompromisse beim Umfang, um Stimmen im Kongress zu gewinnen."
+      },
+      {
+        "label": "Die Begründung des Gerichts öffentlich angreifen und sofort eine mutige alternative präsidentielle Verfügung erlassen",
+        "benefits": "Mobilisiert Anhänger der Basis, die unermüdlichen Einsatz für das Programm erwarten.",
+        "risks": "Lädt zu einer raschen gerichtlichen Zurechtweisung ein und beschädigt das Vertrauen in die Institutionen."
+      },
+      {
+        "label": "Die Behörden anweisen, innerhalb der Vorgaben des Gerichts eine engere, rechtlich unangreifbare Regelung auszuarbeiten",
+        "benefits": "Rettet wichtige politische Ergebnisse, ohne einen Verfassungskonflikt zu provozieren.",
+        "risks": "Erzielt über einen längeren Regelungszeitraum eine geringere Wirkung."
+      },
+      {
+        "label": "Die Kommunikation der Regierung auf neue gesetzgeberische Prioritäten umlenken und das Thema ruhen lassen",
+        "benefits": "Schont politisches Kapital für gewinnbare Auseinandersetzungen.",
+        "risks": "Enttäuscht Kernwähler, die das gestoppte Vorhaben als prägendes Versprechen betrachteten."
+      }
+    ]
+  },
+  "sc-075-opposition-wins-control-of-congress": {
+    "background": "Eine deutliche Welle bei den Zwischenwahlen hat der Oppositionspartei die volle Kontrolle über den Kongress verschafft, die parteipolitische Gesetzgebungsagenda der Regierung sofort gestoppt und aggressive Kontrollanhörungen eingeleitet. Die Frustration der Wähler über die Lebenshaltungskosten und die Dynamik der Wahlbeteiligung bei Zwischenwahlen führten zu einer entscheidenden Verschiebung in beiden Kammern. Eine geteilte Regierung wird den Rest der Amtszeit prägen – entweder durch pragmatische überparteiliche Abkommen oder durch unerbittliche Blockade. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Die Frustration der Wähler über die Lebenshaltungskosten und die Dynamik der Wahlbeteiligung bei Zwischenwahlen führten zu einer entscheidenden Verschiebung in beiden Kammern.",
+    "intelBriefing": "Die künftigen Ausschussvorsitzenden haben bereits Untersuchungen angekündigt, daneben aber auch einige Bereiche – Infrastruktur, Handel und Verteidigung –, in denen überparteiliche Abkommen möglich bleiben.",
+    "intelUncertainty": "Die Führung der Opposition ist selbst gespalten zwischen pragmatischen Verhandlern und konfrontativen Hardlinern.",
+    "intelRecommendation": "Das Büro für Gesetzgebungsangelegenheiten rät, sofort bei zwei gemeinsamen Prioritäten die Hand auszustrecken und zugleich eine disziplinierte Vetostrategie gegen parteipolitische Gesetzentwürfe vorzubereiten.",
+    "options": [
+      {
+        "label": "Die Oppositionsführer ins Weiße Haus einladen, um eine gezielte überparteiliche Agenda auszuhandeln",
+        "benefits": "Zeigt pragmatische staatsmännische Führung und hält wesentliche Gesetzgebung in Gang.",
+        "risks": "Stößt auf Widerstand von Parteiaktivisten, die einen schärferen ideologischen Kontrast wollen."
+      },
+      {
+        "label": "Feste rote Linien für Vetos ziehen und offensiv auf präsidentielle Maßnahmen und Außenpolitik umschwenken",
+        "benefits": "Schützt die Kernpolitik der Regierung und behält die Initiative im Oval Office.",
+        "risks": "Verhärtet die Blockade im Kongress und erhöht das Risiko von Haushaltsstillständen."
+      },
+      {
+        "label": "Das Gesetzgebungsteam des Weißen Hauses umbilden und gemäßigte Abgeordnete der Opposition direkt umwerben",
+        "benefits": "Baut themenbezogene Koalitionen auf, die starre Führungsblöcke umgehen.",
+        "risks": "Erfordert anhaltende persönliche Überzeugungsarbeit und bringt schrittweise statt durchschlagende Erfolge."
+      },
+      {
+        "label": "Eine defensive Haltung einnehmen und sich darauf konzentrieren, Gesetzentwürfe der Opposition bis zur nächsten Wahl zu blockieren",
+        "benefits": "Macht die parteipolitischen Gegensätze für den kommenden Wahlkampf deutlich.",
+        "risks": "Frustriert Wähler, die der Lähmung Washingtons überdrüssig sind."
+      }
+    ]
+  },
+  "sc-076-political-assassination-attempt": {
+    "background": "Ein Einzeltäter hat versucht, einen prominenten nationalen Politiker bei einer im Fernsehen übertragenen Kundgebung zu ermorden; das Ziel wurde verwundet, und das ganze Land ist in Schock und Trauer gestürzt. Zunehmende politische Feindseligkeit und eine entscheidende Lücke in der Absperrung ermöglichten es einer bewaffneten Person, in eine Veranstaltung im Freien einzudringen. Wie der Präsident in den ersten 24 Stunden reagiert, wird die nationale Einheit, die Sicherheit von Politikern und das Vertrauen der Öffentlichkeit in den demokratischen Diskurs prägen. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Zunehmende politische Feindseligkeit und eine entscheidende Lücke in der Absperrung ermöglichten es einer bewaffneten Person, in eine Veranstaltung im Freien einzudringen.",
+    "intelBriefing": "Secret Service und FBI haben einen Verdächtigen in Gewahrsam und melden bislang keine Hinweise auf ein breiter angelegtes organisiertes Komplott, obwohl Nachahmungsdrohungen im Internet sprunghaft zunehmen.",
+    "intelUncertainty": "Die Ermittler prüfen noch Sicherheitslücken und digitale Kommunikation, um Mittäter auszuschließen.",
+    "intelRecommendation": "Heimatschutzministerium und FBI empfehlen eine sofortige einigende Ansprache an die Nation, erweiterten Schutz für Führungspersönlichkeiten beider Parteien und eine unabhängige Sicherheitsüberprüfung.",
+    "options": [
+      {
+        "label": "Eine einigende Ansprache aus dem Oval Office halten, die verwundete Führungspersönlichkeit besuchen und die überparteiliche Sicherheit ausbauen",
+        "benefits": "Senkt die nationale Anspannung und zeigt unmissverständliche moralische Führung über Parteigrenzen hinweg.",
+        "risks": "Erfordert, die parteipolitische Wahlkampfrhetorik vorübergehend zurückzunehmen."
+      },
+      {
+        "label": "Umfassende bundesweite Sicherheitsrazzien und ein entschlossenes Vorgehen gegen gewaltbereite extremistische Netzwerke anordnen",
+        "benefits": "Signalisiert Nulltoleranz gegenüber politischer Gewalt und beruhigt bedrohte Amtsträger.",
+        "risks": "Könnte Einwände wegen der Bürgerrechte hervorrufen, wenn die Maßnahmen zu weit greifen."
+      },
+      {
+        "label": "Eine unabhängige überparteiliche Kommission einsetzen, um den Secret Service und den Schutz von Veranstaltungsorten grundlegend zu reformieren",
+        "benefits": "Geht systemische Sicherheitsmängel glaubwürdig und transparent an.",
+        "risks": "Braucht Monate zur Umsetzung, während unmittelbare Wahlkampfveranstaltungen verwundbar bleiben."
+      },
+      {
+        "label": "Eine schriftliche Verurteilung abgeben und alle öffentlichen Unterrichtungen den Strafverfolgungsbehörden überlassen",
+        "benefits": "Vermeidet, eine laufende strafrechtliche Ermittlung zu politisieren.",
+        "risks": "Wirkt in einem Moment nationaler Erschütterung kalt und distanziert."
+      }
+    ]
+  },
+  "sc-077-classified-documents-scandal": {
+    "background": "Eine Sammlung streng geheimer Briefings zur nationalen Sicherheit ist außerhalb gesicherter staatlicher Verwahrung aufgetaucht und hat eine sofortige bundesweite Schadensbewertung und einen Sturm parteipolitischer Vorwürfe ausgelöst. Nachlässige Nachverfolgung von Dokumenten während eines Regierungswechsels und informelle Abläufe bei Unterrichtungen führten zu einem unsachgemäßen Umgang mit sensiblem Material. Verbündete Nachrichtendienste verlangen die Zusicherung, dass gemeinsam geteilte Geheimnisse sicher sind, während innenpolitische Gegner einen Sonderermittler fordern. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Nachlässige Nachverfolgung von Dokumenten während eines Regierungswechsels und informelle Abläufe bei Unterrichtungen führten zu einem unsachgemäßen Umgang mit sensiblem Material.",
+    "intelBriefing": "Das Nationalarchiv und das Büro des Direktors der nationalen Nachrichtendienste bestätigen, dass das Material sensible außenpolitische Einschätzungen enthält, obwohl keine Identitäten aktiver verdeckter Agenten offengelegt wurden.",
+    "intelUncertainty": "Die Ermittler haben noch nicht festgestellt, ob es sich um einen fahrlässigen Fehler oder um vorsätzliches Zurückbehalten handelte.",
+    "intelRecommendation": "Justizministerium und das Büro des Direktors der nationalen Nachrichtendienste empfehlen die sofortige vollständige Rückholung, transparente Zusammenarbeit mit einer Sonderprüfung und verschärfte Vorschriften des Weißen Hauses zur Einstufung.",
+    "options": [
+      {
+        "label": "Vollständig mit einer unabhängigen Prüfung kooperieren, sämtliches Material zurückgeben und die Regeln für den Umgang verschärfen",
+        "benefits": "Begrenzt den politischen Schaden und beruhigt verbündete Nachrichtendienste.",
+        "risks": "Hält die Untersuchung monatelang in den Schlagzeilen."
+      },
+      {
+        "label": "Die Sensibilität der Unterlagen herunterspielen und den Umfang der bundesweiten Untersuchung anfechten",
+        "benefits": "Signalisiert Loyalisten Zuversicht und wehrt parteipolitische Angriffe ab.",
+        "risks": "Untergräbt die Glaubwürdigkeit stark, falls weitere geheime Bestände gefunden werden."
+      },
+      {
+        "label": "Neben der Prüfung der Einhaltung eine umfassende Modernisierung der Freigabe von Dokumenten einleiten",
+        "benefits": "Geht die übermäßige Einstufung an und setzt zugleich strenge Schutzmaßnahmen für echte Geheimnisse durch.",
+        "risks": "Stößt auf Skepsis bei Veteranen der Nachrichtendienste, die strengere Geheimhaltung bevorzugen."
+      },
+      {
+        "label": "Alle Anfragen an das Justizministerium verweisen und auf Kommentare des Weißen Hauses verzichten",
+        "benefits": "Vermeidet widersprüchliche öffentliche Aussagen während einer laufenden Prüfung.",
+        "risks": "Überlässt es Kritikern, die tägliche Erzählung unwidersprochen zu prägen."
+      }
+    ]
+  },
+  "sc-078-whistleblower-scandal": {
+    "background": "Ein langjähriger Bundesbeamter hat eine förmliche Hinweisgebermeldung eingereicht, in der er unzulässigen politischen Druck und unterdrückte Sicherheitsbefunde in einer großen Bundesbehörde beklagt, was sofortige Anhörungen im Kongress ausgelöst hat. Interne Warnungen, die über die üblichen Kanäle vorgebracht wurden, wurden von politisch ernannten Amtsträgern beiseitegeschoben, die einen ehrgeizigen Einführungstermin einhalten wollten. Der falsche Umgang mit einem glaubwürdigen Hinweisgeber droht, einen operativen Fehler in einen Vertuschungsskandal zu verwandeln, der das öffentliche Vertrauen beschädigt. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Interne Warnungen, die über die üblichen Kanäle vorgebracht wurden, wurden von politisch ernannten Amtsträgern beiseitegeschoben, die einen ehrgeizigen Einführungstermin einhalten wollten.",
+    "intelBriefing": "Der Generalinspekteur hat die Beschwerde als dringend und glaubwürdig eingestuft, und Ausschussvorsitzende im Senat fordern die zugrunde liegenden behördlichen Vermerke an.",
+    "intelUncertainty": "Mitarbeiter des Weißen Hauses klären noch, ob hochrangige Mitarbeiter im Westflügel vorab von den unterdrückten Warnungen wussten.",
+    "intelRecommendation": "Der Rechtsberater empfiehlt, den Hinweisgeber vor jeder Vergeltung zu schützen, die zugrunde liegende Sicherheitsprüfung zu veröffentlichen und das Versäumnis der Behörde öffentlich zu korrigieren.",
+    "options": [
+      {
+        "label": "Vollen Schutz für den Hinweisgeber garantieren, die behördliche Prüfung veröffentlichen und den zugrunde liegenden Mangel beheben",
+        "benefits": "Nimmt Vertuschungsvorwürfen die Grundlage und stärkt die Integrität der Institutionen.",
+        "risks": "Erzwingt ein öffentliches Eingeständnis einer administrativen Fehleinschätzung."
+      },
+      {
+        "label": "Die Motive des Hinweisgebers öffentlich infrage stellen und die interne Weitergabe von Dokumenten einschränken",
+        "benefits": "Schützt politisch ernannte Behördenleiter vor unmittelbarer Bloßstellung.",
+        "risks": "Löst heftigen parteiübergreifenden Widerstand aus und ermutigt zu weiteren anonymen Indiskretionen."
+      },
+      {
+        "label": "Die verantwortliche Behördenleitung austauschen und einen unabhängigen Ombudsmann für die Einhaltung der Vorschriften einsetzen",
+        "benefits": "Zeigt entschlossene Verantwortlichkeit und beruhigt die Berufsbeamten.",
+        "risks": "Stört den Betrieb der Behörde während eines Führungswechsels."
+      },
+      {
+        "label": "Den Generalinspekteur eine reguläre Prüfung abschließen lassen, bevor Stellung bezogen oder die Politik geändert wird",
+        "benefits": "Folgt dem förmlichen Verfahren ohne vorschnelles Urteil.",
+        "risks": "Lässt die Anhörungen im Kongress die Schlagzeilen unwidersprochen beherrschen."
+      }
+    ]
+  },
+  "sc-079-constitutional-crisis": {
+    "background": "Ein erbitterter Streit zwischen Exekutive, Kongress und Bundesgerichten über Notstandsbefugnisse ist zu einer ausgewachsenen Verfassungskonfrontation eskaliert; rivalisierende Gewalten erteilen den Bundesbehörden widersprüchliche Anweisungen. Eskalierende Machtproben zwischen Exekutive und Legislative trafen auf ein mehrdeutiges Notstandsgesetz und ließen Beamte im Unklaren darüber, welche rechtliche Anordnung für sie bindend ist. Eine anhaltende verfassungsrechtliche Blockade untergräbt die Rechtsstaatlichkeit, erschüttert das Vertrauen der Finanzmärkte und ermutigt ausländische Autokraten, die behaupten, die Demokratie versage. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Eskalierende Machtproben zwischen Exekutive und Legislative trafen auf ein mehrdeutiges Notstandsgesetz und ließen Beamte im Unklaren darüber, welche rechtliche Anordnung für sie bindend ist.",
+    "intelBriefing": "Finanzministerium und Verteidigungsministerium berichten, dass die Berufsführung die Kontinuität aufrechterhält, die rechtliche Unsicherheit jedoch große Aufträge und diplomatische Gespräche zum Stillstand bringt.",
+    "intelUncertainty": "Rechtsgelehrte sind uneins, wie schnell der Supreme Court einen beschleunigten Eilantrag annehmen wird, um die Auseinandersetzung zu klären.",
+    "intelRecommendation": "Hohe Verfassungsberater empfehlen dringend, umstrittene Anweisungen auszusetzen und sich einem beschleunigten Urteil des Supreme Court zu unterwerfen.",
+    "options": [
+      {
+        "label": "Die umstrittene Maßnahme sofort aussetzen und sich den Führungen im Kongress anschließen, um eine beschleunigte Prüfung durch den Supreme Court zu beantragen",
+        "benefits": "Stellt die verfassungsrechtliche Ordnung wieder her, beruhigt die Märkte und bringt tiefen Respekt der Institutionen ein.",
+        "risks": "Erfordert den Rückzug von einem selbstbewussten Anspruch der Exekutive."
+      },
+      {
+        "label": "Unter Berufung auf die Befugnisse aus Artikel II voranschreiten und den Kongress herausfordern, ein überstimmendes Gesetz zu verabschieden",
+        "benefits": "Bewahrt maximalen Einfluss der Exekutive, wenn die politischen Verbündeten standhaft bleiben.",
+        "risks": "Birgt das Risiko eines schweren Bruchs der Institutionen, von Marktturbulenzen und eines Amtsenthebungsverfahrens."
+      },
+      {
+        "label": "Einen wegweisenden Pakt zwischen Legislative und Exekutive vermitteln, der die Notstandsbefugnisse für künftige Regierungen klärt",
+        "benefits": "Löst die unmittelbare Krise und hinterlässt zugleich ein dauerhaftes verfassungsrechtliches Vermächtnis.",
+        "risks": "Verlangt großes politisches Kapital und schmerzhafte Zugeständnisse auf beiden Seiten."
+      },
+      {
+        "label": "Die Behörden anweisen, neue Vollzugsmaßnahmen still einzufrieren, während Anwälte hinter verschlossenen Türen verhandeln",
+        "benefits": "Gewinnt Zeit ohne öffentlichen Rückzug.",
+        "risks": "Verlängert die Verwirrung und lädt zu unablässigen Medienspekulationen ein."
+      }
+    ]
+  },
+  "sc-080-early-election-demand": {
+    "background": "Nach einer Reihe innenpolitischer Rückschläge fordert eine breite Koalition aus oppositionellen Abgeordneten, Leitartiklern und Demonstranten den Rücktritt des Präsidenten oder eine beispiellose verfassungsrechtliche Abberufung. Abstürzende Zustimmungswerte und Regierungsmüdigkeit überzeugten Kritiker, dass die Regierung ihr öffentliches Mandat verloren hat. Ein vorzeitiges Nachgeben würde institutionelle Präzedenzfälle zerstören, doch das Ignorieren weitverbreiteter öffentlicher Entfremdung könnte den Rest der Amtszeit lähmen. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Abstürzende Zustimmungswerte und Regierungsmüdigkeit überzeugten Kritiker, dass die Regierung ihr öffentliches Mandat verloren hat.",
+    "intelBriefing": "Obwohl die Verfassung der USA keinen Mechanismus für vorgezogene nationale Wahlen vorsieht, äußern einflussreiche Mitglieder Ihrer eigenen Partei still ihre Besorgnis.",
+    "intelUncertainty": "Umfragen deuten darauf hin, dass ein erheblicher Teil der enttäuschten Wähler einen sichtbaren Neuanfang eher begrüßen würde als einen tatsächlichen Rücktritt.",
+    "intelRecommendation": "Hohe Berater empfehlen einen entschiedenen Neuanfang der Regierung – neue Gesichter im Kabinett, ein fokussiertes Programm für die alltäglichen Sorgen der Bürger und den direkten Austausch in Bürgerversammlungen.",
+    "options": [
+      {
+        "label": "Die öffentliche Frustration offen anerkennen, die Führungsspitze umbilden und einen fokussierten Plan zur Erholung vorstellen",
+        "benefits": "Stellt die Glaubwürdigkeit bei erschöpften Wählern wieder her und stabilisiert nervöse Abgeordnete der eigenen Partei.",
+        "risks": "Gesteht frühere Fehltritte ein und erfordert, loyale Berater zu opfern."
+      },
+      {
+        "label": "Rücktrittsforderungen entschieden zurückweisen und die Nation daran erinnern, dass Präsidenten feste verfassungsrechtliche Amtszeiten haben",
+        "benefits": "Verteidigt die verfassungsrechtliche Stabilität und zeigt persönliche Entschlossenheit.",
+        "risks": "Könnte realitätsfern wirken, wenn es nicht mit greifbaren Ergebnissen verbunden wird."
+      },
+      {
+        "label": "Eine landesweite Zuhörreise zusammen mit einem überparteilichen Paket gegen die Kosten der Haushalte starten",
+        "benefits": "Stellt den direkten Kontakt zu frustrierten Gemeinden außerhalb Washingtons wieder her.",
+        "risks": "Setzt den Präsidenten schwierigem, unvorbereitetem Publikum und intensiver Beobachtung durch die Presse aus."
+      },
+      {
+        "label": "Im Weißen Haus bleiben und sich still auf die routinemäßige Führung der Exekutive konzentrieren",
+        "benefits": "Vermeidet konfrontative öffentliche Auseinandersetzungen.",
+        "risks": "Lässt Rücktrittsforderungen und Abtrünnige in der Partei an Schwung gewinnen."
+      }
+    ]
+  }
+}

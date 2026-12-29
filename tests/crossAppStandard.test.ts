@@ -99,12 +99,12 @@ describe('Timed notification offer', () => {
     expect(GR.settingsEnableAction('granted')).toBe('schedule');
     expect(GR.settingsEnableAction('undetermined')).toBe('ask_system');
     expect(app).toContain('notifDeniedNote=');
-    expect(readFileSync('src/ui/screens/meta.tsx', 'utf8')).toContain('Open iOS Settings');
+    expect(readFileSync('src/ui/screens/meta.tsx', 'utf8') + readFileSync('src/i18n/locales/en/ui.json', 'utf8')).toContain('Open iOS Settings');
   });
   it('the old desk card is replaced by the timed offer, with a "Not now" button', () => {
     expect(app).not.toContain('E.shouldOfferReminder(g, promptState');
     expect(app).toContain('{offerOpen && tab === \'desk\' && !overlay && !sheet ? <ReminderOffer');
-    expect(readFileSync('src/ui/screens/meta.tsx', 'utf8')).toContain('label="Not now"');
+    expect(readFileSync('src/ui/screens/meta.tsx', 'utf8') + readFileSync('src/i18n/locales/en/ui.json', 'utf8')).toContain('Not now');
   });
   it('background rescheduling never requests permission', () => {
     const line = app.split('\n').find((l) => l.includes("AppState.addEventListener('change'"))!;
@@ -293,6 +293,8 @@ describe('Standalone isolation', () => {
         if (!PROMO.some((p) => p.test(line))) continue;
         // Strip allowed legal fragments, then re-check.
         let rest = line.replace(/President Sim is made by Modern Life Studio\./g, '').replace(/Content and design are \\u00a9 Modern Life Studio\./g, '');
+        // Translated legal lines (de/ja/ko) that name the studio as maker; allowed like the English originals.
+        for (const legal of [/President Sim wird von Modern Life Studio entwickelt\./g, /Inhalt und Gestaltung sind \\u00a9 Modern Life Studio\./g, /President SimはModern Life Studioが制作しています。/g, /\\u00a9 Modern Life Studio に帰属します。/g, /President Sim은 Modern Life Studio가 제작합니다\./g, /\\u00a9 Modern Life Studio에 있습니다\./g]) rest = rest.replace(legal, '');
         if (PROMO.some((p) => p.test(rest))) offenders.push(f + ': ' + line.trim().slice(0, 120));
       }
     }

@@ -1,0 +1,1584 @@
+{
+  "w3-cos-morning": {
+    "title": "Der Streit der Führungsriege um 7 Uhr",
+    "body": "Ihre Fach- und Politteams streiten offen darüber, ob diese Woche Gesundheit oder Arbeitsplätze im Mittelpunkt stehen sollen.",
+    "options": [
+      {
+        "label": "Mit Arbeitsplätzen beginnen",
+        "explain": "Zuerst der Küchentisch."
+      },
+      {
+        "label": "Mit Gesundheit beginnen",
+        "explain": "Priorität der Basis."
+      }
+    ]
+  },
+  "w3-cos-weekend": {
+    "title": "Bitte um ein Wochenende in Camp David",
+    "body": "Ihr Stabschef möchte ein ruhiges Wochenende in Camp David, um die Agenda neu zu ordnen.",
+    "options": [
+      {
+        "label": "Die Auszeit nehmen",
+        "explain": "Strategie vor Außenwirkung."
+      },
+      {
+        "label": "In Washington präsent bleiben",
+        "explain": "Die Außenwirkung zählt."
+      }
+    ]
+  },
+  "w3-cos-turnover": {
+    "title": "Stellvertretender Stabschef tritt zurück",
+    "body": "Ihr Stellvertreter wechselt wegen Überlastung in einen lukrativen Beraterjob.",
+    "options": [
+      {
+        "label": "Einen erfahrenen Strategen einstellen",
+        "explain": "Eine ruhige Hand."
+      },
+      {
+        "label": "Einen jungen Mitarbeiter befördern",
+        "explain": "Frische Energie."
+      }
+    ]
+  },
+  "w3-cos-memo": {
+    "title": "Durchgestochenes Übergangsmemo",
+    "body": "Ein Memo, das Ihre Kabinettsmitglieder bewertet, ist an einen Newsletter in Washington gelangt.",
+    "options": [
+      {
+        "label": "Es öffentlich weglachen",
+        "explain": "Die Sache entschärfen."
+      },
+      {
+        "label": "Den Informanten jagen",
+        "explain": "Disziplin."
+      }
+    ]
+  },
+  "w3-cos-calendar": {
+    "title": "Überfüllter Terminkalender",
+    "body": "Mitarbeiter sagen, Sie führen zu viele Gespräche und treffen zu wenige Entscheidungen.",
+    "options": [
+      {
+        "label": "Die Termine halbieren",
+        "explain": "Konzentration."
+      },
+      {
+        "label": "Die Tür offen halten",
+        "explain": "Zugang schafft Loyalität."
+      }
+    ]
+  },
+  "w3-cos-loyalty": {
+    "title": "Loyalität oder Kompetenz",
+    "body": "Ihr Stabschef will einen fähigen, aber illoyalen Kommunikationsdirektor entlassen.",
+    "options": [
+      {
+        "label": "Ihn entlassen",
+        "explain": "Disziplin in der Botschaft."
+      },
+      {
+        "label": "Ihn behalten",
+        "explain": "Talent setzt sich durch."
+      }
+    ]
+  },
+  "w3-cos-polls": {
+    "title": "Rückgang in internen Umfragen",
+    "body": "Interne Umfragen zeigen, dass Sie bei Frauen in den Vororten an Boden verlieren.",
+    "options": [
+      {
+        "label": "Eine Initiative zur Kinderbetreuung starten",
+        "explain": "Gezielte Ansprache."
+      },
+      {
+        "label": "Den Kurs halten",
+        "explain": "Umfragen nicht hinterherlaufen."
+      }
+    ]
+  },
+  "w3-cos-shakeup": {
+    "title": "Umbau im Westflügel",
+    "body": "Spender drängen nach einem schwierigen Monat auf eine drastische Neuordnung des Personals.",
+    "options": [
+      {
+        "label": "Die Führungsriege umbauen",
+        "explain": "Wandel signalisieren."
+      },
+      {
+        "label": "Zu Ihrem Team stehen",
+        "explain": "Stabilität."
+      }
+    ]
+  },
+  "w3-cos-bookdeal": {
+    "title": "Enthüllungsbuch eines früheren Mitarbeiters",
+    "body": "Ein früherer Nachwuchsmitarbeiter hat Memoiren über Ihr erstes Jahr angekündigt.",
+    "options": [
+      {
+        "label": "Es ignorieren",
+        "explain": "Ihm die Aufmerksamkeit entziehen."
+      },
+      {
+        "label": "Es Punkt für Punkt widerlegen",
+        "explain": "Die Bilanz verteidigen."
+      }
+    ]
+  },
+  "w3-cos-midterm-map": {
+    "title": "Reiseroute für die Zwischenwahlen",
+    "body": "Das politische Büro will Sie im nächsten Monat in sechs umkämpften Wahlkreisen sehen.",
+    "options": [
+      {
+        "label": "Alle sechs besuchen",
+        "explain": "Alles auf eine Karte setzen."
+      },
+      {
+        "label": "Zwei sichere Termine auswählen",
+        "explain": "Das eigene Profil schützen."
+      }
+    ]
+  },
+  "w3-oval-address": {
+    "title": "Ansprache zur Einheit zur besten Sendezeit",
+    "body": "Nach Wochen der Spaltung haben Redenschreiber eine Ansprache entworfen, die zur nationalen Einheit aufruft.",
+    "options": [
+      {
+        "label": "Sie unverändert halten",
+        "explain": "Darüberstehen."
+      },
+      {
+        "label": "Eine klare politische Forderung ergänzen",
+        "explain": "Worte in Stimmen verwandeln."
+      }
+    ]
+  },
+  "w3-oval-portrait": {
+    "title": "Neue Einrichtung des Oval Office",
+    "body": "Eine Zeitschrift möchte Ihre neue Einrichtung des Oval Office fotografieren.",
+    "options": [
+      {
+        "label": "Dem Fototermin zustimmen",
+        "explain": "Wohlwollende Berichterstattung."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Nicht oberflächlich wirken."
+      }
+    ]
+  },
+  "w3-oval-letters": {
+    "title": "Zehn Briefe pro Abend",
+    "body": "Mitarbeiter schlagen vor, dass Sie jeden Abend zehn Bürgerbriefe beantworten und einige davon öffentlich machen.",
+    "options": [
+      {
+        "label": "Es tun",
+        "explain": "Menschliche Nähe."
+      },
+      {
+        "label": "Es privat halten",
+        "explain": "Keine Inszenierung."
+      }
+    ]
+  },
+  "w3-oval-lunch": {
+    "title": "Mittagessen mit dem Minderheitsführer",
+    "body": "Der Minderheitsführer nimmt eine Einladung zu einem privaten Mittagessen an.",
+    "options": [
+      {
+        "label": "Ein echtes Zugeständnis anbieten",
+        "explain": "Vertrauen aufbauen."
+      },
+      {
+        "label": "Es beim Geselligen belassen",
+        "explain": "Keine Zusagen."
+      }
+    ]
+  },
+  "w3-oval-anniversary": {
+    "title": "Interviews zum ersten Amtsjahr",
+    "body": "Alle vier Sender wollen ein Gespräch zum ersten Jahr Ihrer Amtszeit.",
+    "options": [
+      {
+        "label": "Alle vier geben",
+        "explain": "Die Sender flächendeckend bespielen."
+      },
+      {
+        "label": "Ein langes Interview",
+        "explain": "Tiefe statt Breite."
+      }
+    ]
+  },
+  "w3-oval-tour": {
+    "title": "Führungen im Weißen Haus wieder öffnen",
+    "body": "Das Sicherheitspersonal will öffentliche Führungen nach einem Sicherheitsvorfall eingeschränkt lassen.",
+    "options": [
+      {
+        "label": "Vollständig wieder öffnen",
+        "explain": "Das Haus des Volkes."
+      },
+      {
+        "label": "Die Einschränkungen beibehalten",
+        "explain": "Sicherheit zuerst."
+      }
+    ]
+  },
+  "w3-oval-pardon-turkey": {
+    "title": "Begnadigung des Thanksgiving-Truthahns",
+    "body": "Die jährliche Truthahnbegnadigung ist morgen, und die Redenschreiber wollen einen Witz über den Kongress.",
+    "options": [
+      {
+        "label": "Den Witz erzählen",
+        "explain": "Die Stimmung auflockern."
+      },
+      {
+        "label": "Es zurückhaltend halten",
+        "explain": "Niemanden vor den Kopf stoßen."
+      }
+    ]
+  },
+  "w3-oval-portraits": {
+    "title": "Enthüllung des Porträts eines Vorgängers",
+    "body": "Sie richten die Enthüllung des Porträts eines Vorgängers aus der anderen Partei aus.",
+    "options": [
+      {
+        "label": "Ihn herzlich würdigen",
+        "explain": "Größe zeigen."
+      },
+      {
+        "label": "Die Worte kurz halten",
+        "explain": "Korrekt und kühl."
+      }
+    ]
+  },
+  "w3-cab-feud": {
+    "title": "Finanz- und Handelsministerium im Streit",
+    "body": "Ihr Finanzminister und Ihr Handelsminister widersprechen sich öffentlich bei den Zöllen.",
+    "options": [
+      {
+        "label": "Sich auf die Seite des Finanzministeriums stellen",
+        "explain": "Die Märkte zuerst."
+      },
+      {
+        "label": "Sich auf die Seite des Handelsministeriums stellen",
+        "explain": "Die Industrie schützen."
+      }
+    ]
+  },
+  "w3-cab-energy-split": {
+    "title": "Energieministerium gegen Umweltbehörde",
+    "body": "Der Energieminister will schnellere Bohrgenehmigungen; der Chef der Umweltbehörde droht mit Rücktritt.",
+    "options": [
+      {
+        "label": "Schnellere Genehmigungen unterstützen",
+        "explain": "Die Versorgung zuerst."
+      },
+      {
+        "label": "Die Umweltbehörde unterstützen",
+        "explain": "Klimazusagen."
+      }
+    ]
+  },
+  "w3-cab-defense-budget": {
+    "title": "Machtprobe um den Pentagon-Haushalt",
+    "body": "Der Verteidigungsminister verlangt eine Erhöhung um 5 Prozent; das Haushaltsbüro will die Ausgaben einfrieren.",
+    "options": [
+      {
+        "label": "Die Erhöhung gewähren",
+        "explain": "Frieden durch Stärke."
+      },
+      {
+        "label": "Einfrieren",
+        "explain": "Haushaltsdisziplin."
+      }
+    ]
+  },
+  "w3-cab-ag-indep": {
+    "title": "Steht der Justizminister dem Weißen Haus zu nahe?",
+    "body": "Kritiker sagen, Ihr Justizminister stehe dem Weißen Haus zu nahe.",
+    "options": [
+      {
+        "label": "Das Justizministerium öffentlich abschirmen",
+        "explain": "Rechtsstaatlichkeit."
+      },
+      {
+        "label": "Den Justizminister verteidigen",
+        "explain": "Loyalität."
+      }
+    ]
+  },
+  "w3-cab-state-freelance": {
+    "title": "Außenminister im Alleingang",
+    "body": "Ihr Außenminister hat einen Friedensplan ins Spiel gebracht, ohne ihn mit Ihnen abzustimmen.",
+    "options": [
+      {
+        "label": "Den Plan aufgreifen",
+        "explain": "Ihn zu Ihrem eigenen machen."
+      },
+      {
+        "label": "Ihn unter vier Augen rügen",
+        "explain": "Eine Stimme in der Außenpolitik."
+      }
+    ]
+  },
+  "w3-cab-hhs-drug": {
+    "title": "Regel zu Arzneimittelpreisen",
+    "body": "Das Gesundheitsministerium hat eine Regel fertig, die die Insulinpreise für alle Amerikaner deckeln soll.",
+    "options": [
+      {
+        "label": "Sie in Kraft setzen",
+        "explain": "Niedrigere Kosten."
+      },
+      {
+        "label": "Zur Prüfung aufschieben",
+        "explain": "Die Industrie anhören."
+      }
+    ]
+  },
+  "w3-cab-labor-strike": {
+    "title": "Arbeitsminister und der Bahnstreik",
+    "body": "Der Arbeitsminister will in einem drohenden Bahnstreik vermitteln, statt eine Einigung aufzuzwingen.",
+    "options": [
+      {
+        "label": "Ihn vermitteln lassen",
+        "explain": "Tarifverhandlungen achten."
+      },
+      {
+        "label": "Den Kongress bitten, Bedingungen festzulegen",
+        "explain": "Die Wirtschaft schützen."
+      }
+    ]
+  },
+  "w3-cab-ed-loans": {
+    "title": "Plan zur Entlastung bei Studienkrediten",
+    "body": "Der Bildungsminister schlägt einen gezielten Schuldenerlass für Beschäftigte im öffentlichen Dienst vor.",
+    "options": [
+      {
+        "label": "Die gezielte Entlastung billigen",
+        "explain": "Dienst an der Allgemeinheit belohnen."
+      },
+      {
+        "label": "Ihn auf Eis legen",
+        "explain": "Sorge um die Kosten."
+      }
+    ]
+  },
+  "w3-cab-dhs-border": {
+    "title": "Plan für den Andrang an der Grenze",
+    "body": "Das Heimatschutzministerium bittet nach einem Andrang an der Grenze um Notmittel und mehr Richter.",
+    "options": [
+      {
+        "label": "Mittel und Richter beantragen",
+        "explain": "Ordnung und Fairness."
+      },
+      {
+        "label": "Auf vorhandene Mittel setzen",
+        "explain": "Keine neuen Ausgaben."
+      }
+    ]
+  },
+  "w3-cab-transport": {
+    "title": "Mangel an Fluglotsen",
+    "body": "Der Verkehrsminister warnt vor Chaos im Sommerflugverkehr.",
+    "options": [
+      {
+        "label": "Einstellungen beschleunigen",
+        "explain": "Den Engpass beseitigen."
+      },
+      {
+        "label": "Die Fluggesellschaften bitten, Flugpläne zu kürzen",
+        "explain": "Kurzfristige Belastung."
+      }
+    ]
+  },
+  "w3-cab-va-backlog": {
+    "title": "Rückstand bei Anträgen von Veteranen",
+    "body": "Ein Bericht stellt fest, dass Veteranen neun Monate auf Entscheidungen über ihre Erwerbsminderung warten.",
+    "options": [
+      {
+        "label": "Zusätzliches Personal einsetzen, um ihn abzubauen",
+        "explain": "Den Veteranen die Treue halten."
+      },
+      {
+        "label": "Eine Überprüfung der Abläufe anordnen",
+        "explain": "Zuerst das System verbessern."
+      }
+    ]
+  },
+  "w3-cab-interior-lands": {
+    "title": "Empfehlung für ein Wüsten-Nationaldenkmal",
+    "body": "Das Innenministerium empfiehlt, ein riesiges Wüstengebiet als Nationaldenkmal zu schützen.",
+    "options": [
+      {
+        "label": "Es ausweisen",
+        "explain": "Ein Vermächtnis für den Naturschutz."
+      },
+      {
+        "label": "Abwarten",
+        "explain": "Rücksicht auf die Rancher vor Ort."
+      }
+    ]
+  },
+  "w3-cab-housing": {
+    "title": "Anreize des Wohnungsministeriums bei der Bebauungsplanung",
+    "body": "Das Wohnungsministerium will Zuschüsse an Reformen der örtlichen Bebauungsplanung knüpfen.",
+    "options": [
+      {
+        "label": "Die Zuschüsse daran knüpfen",
+        "explain": "Mehr Wohnungen bauen."
+      },
+      {
+        "label": "Die Zuschüsse ohne Bedingungen vergeben",
+        "explain": "Entscheidung vor Ort."
+      }
+    ]
+  },
+  "w3-cab-usda-farm": {
+    "title": "Hilfe für Farmer nach Vergeltungszöllen",
+    "body": "Das Landwirtschaftsministerium will Farmer entschädigen, die unter ausländischen Zöllen leiden.",
+    "options": [
+      {
+        "label": "Die Hilfe bewilligen",
+        "explain": "Zu den Farmern stehen."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Die Märkte passen sich an."
+      }
+    ]
+  },
+  "w3-cab-retreat": {
+    "title": "Klausurtagung des Kabinetts",
+    "body": "Sie könnten das gesamte Kabinett zu einer zweitägigen Strategieklausur zusammenrufen.",
+    "options": [
+      {
+        "label": "Sie abhalten",
+        "explain": "Zusammenhalt im Team."
+      },
+      {
+        "label": "Darauf verzichten",
+        "explain": "Die Zeit ist knapp."
+      }
+    ]
+  },
+  "w3-cab-gaffe": {
+    "title": "Ausrutscher eines Kabinettsmitglieds am offenen Mikrofon",
+    "body": "Ein Minister wurde am offenen Mikrofon dabei ertappt, wie er sich über eine wichtige Wählergruppe lustig machte.",
+    "options": [
+      {
+        "label": "Eine Entschuldigung verlangen",
+        "explain": "Verantwortung übernehmen."
+      },
+      {
+        "label": "Darüber hinwegsehen",
+        "explain": "Es nicht größer machen."
+      }
+    ]
+  },
+  "w3-cab-travel-jet": {
+    "title": "Rechnungen für Privatjets",
+    "body": "Ein Minister hat dem Steuerzahler Privatjets für Routinetermine in Rechnung gestellt.",
+    "options": [
+      {
+        "label": "Die Rückzahlung anordnen",
+        "explain": "Null Toleranz."
+      },
+      {
+        "label": "Seine Ausrede akzeptieren",
+        "explain": "Weitergehen."
+      }
+    ]
+  },
+  "w3-veto-threat": {
+    "title": "Vetodrohung gegen ein Ausgabengesetz",
+    "body": "Der Kongress steht kurz davor, ein Haushaltsgesetz voller zweckgebundener Projekte zu verabschieden.",
+    "options": [
+      {
+        "label": "Mit einem Veto drohen",
+        "explain": "Haushaltsdisziplin."
+      },
+      {
+        "label": "Es durchgehen lassen",
+        "explain": "Einen Streit vermeiden."
+      }
+    ]
+  },
+  "w3-veto-override": {
+    "title": "Abstimmung zur Überstimmung des Vetos steht bevor",
+    "body": "Gegen Ihr Veto zu einem verteidigungspolitischen Gesetz droht eine Überstimmung.",
+    "options": [
+      {
+        "label": "Hart dagegen mobilisieren",
+        "explain": "Das Veto verteidigen."
+      },
+      {
+        "label": "Elegant nachgeben",
+        "explain": "Die Kämpfe gezielt auswählen."
+      }
+    ]
+  },
+  "w3-veto-pocket": {
+    "title": "Frage eines Taschenvetos",
+    "body": "Der Kongress hat sich vertagt, während ein umstrittenes Gesetz auf Ihrem Schreibtisch liegt.",
+    "options": [
+      {
+        "label": "Ein Taschenveto nutzen",
+        "explain": "Still beerdigen."
+      },
+      {
+        "label": "Es mit einer Erklärung unterzeichnen",
+        "explain": "Einen Rechtsstreit vermeiden."
+      }
+    ]
+  },
+  "w3-bipart-infra": {
+    "title": "Überparteiliches Brückengesetz",
+    "body": "Eine überparteiliche Gruppe im Senat bietet ein Gesetz zur Brückensanierung an, das kleiner ausfällt als gewünscht.",
+    "options": [
+      {
+        "label": "Den Kompromiss annehmen",
+        "explain": "Fortschritt statt Perfektion."
+      },
+      {
+        "label": "Auf mehr beharren",
+        "explain": "Groß denken."
+      }
+    ]
+  },
+  "w3-bipart-crime": {
+    "title": "Überparteiliche Einigung zur Polizeiarbeit",
+    "body": "Senatoren beider Parteien haben einen schmalen Kompromiss zur Reform der Polizeiarbeit.",
+    "options": [
+      {
+        "label": "Ihn unterstützen",
+        "explain": "Gemeinsamkeiten finden."
+      },
+      {
+        "label": "Stärkere Bestimmungen verlangen",
+        "explain": "Es richtig machen."
+      }
+    ]
+  },
+  "w3-bipart-chips": {
+    "title": "Einigung zu Halbleitern",
+    "body": "Beide Parteien wollen Zuschüsse für Chipfabriken, sind sich aber über Auflagen für die Beschäftigten uneinig.",
+    "options": [
+      {
+        "label": "Ohne Auflagen zustimmen",
+        "explain": "Die Fabriken bauen lassen."
+      },
+      {
+        "label": "Auf Gewerkschaftsstandards bestehen",
+        "explain": "Gute Arbeitsplätze."
+      }
+    ]
+  },
+  "w3-bipart-dinner": {
+    "title": "Reihe überparteilicher Abendessen",
+    "body": "Ein gemäßigter Senator schlägt monatliche überparteiliche Abendessen in der Residenz vor.",
+    "options": [
+      {
+        "label": "Sie ausrichten",
+        "explain": "Beziehungen zählen."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Ihre Basis ist skeptisch."
+      }
+    ]
+  },
+  "w3-mid-prep": {
+    "title": "Botschaft für die Zwischenwahlen",
+    "body": "Strategen der Partei sind uneins, ob es bei den Zwischenwahlen um Ihre Bilanz oder um die Opposition gehen soll.",
+    "options": [
+      {
+        "label": "Mit der Bilanz antreten",
+        "explain": "Dazu stehen."
+      },
+      {
+        "label": "Eine Wahl zwischen Alternativen daraus machen",
+        "explain": "Den Gegner definieren."
+      }
+    ]
+  },
+  "w3-mid-fund": {
+    "title": "Spendentour vor den Zwischenwahlen",
+    "body": "Der Parteiausschuss will Sie vor dem November als Hauptredner bei 12 Spendenveranstaltungen.",
+    "options": [
+      {
+        "label": "Alle zwölf absolvieren",
+        "explain": "Die Wahlkampfkasse füllen."
+      },
+      {
+        "label": "Vier absolvieren",
+        "explain": "Weiter regieren."
+      }
+    ]
+  },
+  "w3-mid-retire": {
+    "title": "Rücktrittswelle im Repräsentantenhaus",
+    "body": "Mehrere Abgeordnete Ihrer Partei kündigen vor den Zwischenwahlen ihren Rückzug an.",
+    "options": [
+      {
+        "label": "Persönlich Nachfolger gewinnen",
+        "explain": "Die Sitze absichern."
+      },
+      {
+        "label": "Die Partei das regeln lassen",
+        "explain": "Darüberstehen."
+      }
+    ]
+  },
+  "w3-mid-redistrict": {
+    "title": "Klagen gegen Wahlkreiszuschnitte",
+    "body": "Gerichte prüfen neue Zuschnitte der Kongresswahlkreise in drei Bundesstaaten.",
+    "options": [
+      {
+        "label": "Unabhängige Kommissionen unterstützen",
+        "explain": "Faire Zuschnitte."
+      },
+      {
+        "label": "Sich heraushalten",
+        "explain": "Sache der Bundesstaaten."
+      }
+    ]
+  },
+  "w3-mid-aftermath": {
+    "title": "Aufarbeitung der Zwischenwahlen",
+    "body": "Ihre Partei hat an Boden verloren. Die Presse will wissen, was Sie ändern werden.",
+    "options": [
+      {
+        "label": "Auf die andere Seite zugehen",
+        "explain": "Geteilte Regierung."
+      },
+      {
+        "label": "Den Kurs verschärfen",
+        "explain": "Die Gegensätze zuspitzen."
+      }
+    ]
+  },
+  "w3-sotu-length": {
+    "title": "Entwurf der Rede zur Lage der Nation",
+    "body": "Der Entwurf der Rede dauert 90 Minuten und enthält 40 Vorschläge.",
+    "options": [
+      {
+        "label": "Sie auf 50 Minuten kürzen",
+        "explain": "Pointierter."
+      },
+      {
+        "label": "Alles beibehalten",
+        "explain": "Ehrgeiz zeigen."
+      }
+    ]
+  },
+  "w3-sotu-guest": {
+    "title": "Gäste zur Rede zur Lage der Nation",
+    "body": "Mitarbeiter schlagen vor, einen entlassenen Fabrikarbeiter und einen Kleinunternehmer einzuladen.",
+    "options": [
+      {
+        "label": "Beide einladen",
+        "explain": "Menschliche Geschichten."
+      },
+      {
+        "label": "Einen ausgezeichneten Veteranen einladen",
+        "explain": "Verbindend."
+      }
+    ]
+  },
+  "w3-sotu-heckle": {
+    "title": "Zwischenruf während der Rede",
+    "body": "Ein Mitglied des Kongresses hat Sie während der Rede zur Lage der Nation angeschrien.",
+    "options": [
+      {
+        "label": "Mit Humor reagieren",
+        "explain": "Unerschütterlich."
+      },
+      {
+        "label": "Es ignorieren",
+        "explain": "Würde."
+      }
+    ]
+  },
+  "w3-sotu-rebuttal": {
+    "title": "Erwiderung der Opposition wird viral",
+    "body": "Die Erwiderungsrede der Opposition liegt im Trend vor Ihrer Ansprache.",
+    "options": [
+      {
+        "label": "Sich darüber lustig machen",
+        "explain": "Zurückschlagen."
+      },
+      {
+        "label": "Positiv bleiben",
+        "explain": "Über den Dingen stehen."
+      }
+    ]
+  },
+  "w3-press-briefing": {
+    "title": "Zusammenstoß im Presseraum",
+    "body": "Ihr Pressesprecher ist im Live-Fernsehen mit einem Reporter aneinandergeraten.",
+    "options": [
+      {
+        "label": "Den Pressesprecher verteidigen",
+        "explain": "Hinter Ihrem Team stehen."
+      },
+      {
+        "label": "Um einen Neuanfang bitten",
+        "explain": "Die Presse respektieren."
+      }
+    ]
+  },
+  "w3-press-access": {
+    "title": "Streit um den Zugang des Pressepools",
+    "body": "Mitarbeiter wollen ein feindseliges Medium aus dem Reisepool nehmen.",
+    "options": [
+      {
+        "label": "Es dabei lassen",
+        "explain": "Freie Presse."
+      },
+      {
+        "label": "Es aus der Rotation nehmen",
+        "explain": "Fairness belohnen."
+      }
+    ]
+  },
+  "w3-press-presser": {
+    "title": "Pressekonferenz allein",
+    "body": "Seit sechs Wochen haben Sie keine offenen Fragen mehr beantwortet.",
+    "options": [
+      {
+        "label": "Eine offene Pressekonferenz geben",
+        "explain": "Selbstvertrauen."
+      },
+      {
+        "label": "Stattdessen einen wohlwollenden Podcast machen",
+        "explain": "Kontrollierter Rahmen."
+      }
+    ]
+  },
+  "w3-press-satire": {
+    "title": "Imitation in der Late-Night-Show",
+    "body": "Die Imitation eines Komikers ist zur nationalen Sensation geworden.",
+    "options": [
+      {
+        "label": "In der Sendung auftreten",
+        "explain": "Selbstironie."
+      },
+      {
+        "label": "Sie ignorieren",
+        "explain": "Nicht präsidial."
+      }
+    ]
+  },
+  "w3-press-misquote": {
+    "title": "Falsch zitiert zur Wirtschaft",
+    "body": "Ein herausgeschnittenes Zitat klingt, als hätten Sie die Sorgen um die Inflation abgetan.",
+    "options": [
+      {
+        "label": "Die vollständige Aufnahme veröffentlichen",
+        "explain": "Der Zusammenhang zählt."
+      },
+      {
+        "label": "In einer Rede klarstellen",
+        "explain": "Neu einordnen."
+      }
+    ]
+  },
+  "w3-press-local": {
+    "title": "Offensive im Lokalfernsehen",
+    "body": "Mitarbeiter schlagen Interviews mit 20 Lokalsendern statt mit den nationalen Sendern vor.",
+    "options": [
+      {
+        "label": "Die lokale Offensive machen",
+        "explain": "Echte Wähler erreichen."
+      },
+      {
+        "label": "Bei den nationalen Sendern bleiben",
+        "explain": "Größere Bühne."
+      }
+    ]
+  },
+  "w3-sec-scare": {
+    "title": "Eindringling am Zaun des Weißen Hauses",
+    "body": "Ein Eindringling gelangte auf den Nordrasen, bevor er gestoppt wurde.",
+    "options": [
+      {
+        "label": "Eine Sicherheitsüberprüfung anordnen",
+        "explain": "Den Komplex schützen."
+      },
+      {
+        "label": "Es unauffällig halten",
+        "explain": "Keine Beunruhigung auslösen."
+      }
+    ]
+  },
+  "w3-sec-travel": {
+    "title": "Bedrohung während einer Auslandsreise",
+    "body": "Der Secret Service meldet eine glaubwürdige Bedrohung an Ihrem nächsten Ziel im Ausland.",
+    "options": [
+      {
+        "label": "Den Halt absagen",
+        "explain": "Sicherheit."
+      },
+      {
+        "label": "Mit zusätzlichem Schutz weiterreisen",
+        "explain": "Sich nicht einschüchtern lassen."
+      }
+    ]
+  },
+  "w3-sec-drone": {
+    "title": "Drohnen über Militärstützpunkten",
+    "body": "Über mehreren Stützpunkten wurden nicht identifizierte Drohnen gesichtet.",
+    "options": [
+      {
+        "label": "Die Befugnis zum Abschuss erteilen",
+        "explain": "Den Luftraum verteidigen."
+      },
+      {
+        "label": "Still ermitteln",
+        "explain": "Panik vermeiden."
+      }
+    ]
+  },
+  "w3-econ-jobs-miss": {
+    "title": "Arbeitsmarktbericht enttäuscht deutlich",
+    "body": "Der monatliche Arbeitsmarktbericht fiel weit schlechter aus als erwartet.",
+    "options": [
+      {
+        "label": "Eine Tour zu Arbeitsplätzen ankündigen",
+        "explain": "Tatkraft zeigen."
+      },
+      {
+        "label": "Den langfristigen Trend betonen",
+        "explain": "Ruhe bewahren."
+      }
+    ]
+  },
+  "w3-econ-gas": {
+    "title": "Anstieg der Benzinpreise im Sommer",
+    "body": "Die Benzinpreise erreichen vor der sommerlichen Reisesaison einen Zweijahreshöchststand.",
+    "options": [
+      {
+        "label": "Die strategische Reserve freigeben",
+        "explain": "Sofortige Entlastung."
+      },
+      {
+        "label": "Eine Aussetzung der Benzinsteuer vorantreiben",
+        "explain": "Den Kongress fragen."
+      }
+    ]
+  },
+  "w3-econ-fed-chair": {
+    "title": "Erneute Nominierung des Vorsitzenden der Federal Reserve",
+    "body": "Die Amtszeit des Vorsitzenden der Federal Reserve endet; die Märkte schätzen Kontinuität.",
+    "options": [
+      {
+        "label": "Ihn erneut nominieren",
+        "explain": "Stabilität."
+      },
+      {
+        "label": "Eine eigene Person auswählen",
+        "explain": "Neue Richtung."
+      }
+    ]
+  },
+  "w3-econ-fed-criticism": {
+    "title": "Versuchung, die Federal Reserve zu kritisieren",
+    "body": "Berater drängen Sie, die Federal Reserve vor der Wahl öffentlich zu Zinssenkungen zu drängen.",
+    "options": [
+      {
+        "label": "Öffentlich Druck machen",
+        "explain": "Wachstum jetzt."
+      },
+      {
+        "label": "Die Unabhängigkeit achten",
+        "explain": "Institutionelle Gepflogenheiten."
+      }
+    ]
+  },
+  "w3-econ-bank": {
+    "title": "Wackelnde Regionalbank",
+    "body": "Die Aktie einer mittelgroßen Bank bricht ein, während Einlagen abfließen.",
+    "options": [
+      {
+        "label": "Alle Einlagen garantieren",
+        "explain": "Den Ansturm stoppen."
+      },
+      {
+        "label": "Die üblichen Regeln gelten lassen",
+        "explain": "Keine Rettungspakete."
+      }
+    ]
+  },
+  "w3-econ-cpi": {
+    "title": "Hohe Inflationszahlen",
+    "body": "Die Kerninflation ist im vergangenen Monat unerwartet gestiegen.",
+    "options": [
+      {
+        "label": "Eine Arbeitsgruppe gegen Preistreiberei ankündigen",
+        "explain": "Handeln zeigen."
+      },
+      {
+        "label": "Es der Federal Reserve überlassen",
+        "explain": "Aufgabe der Geldpolitik."
+      }
+    ]
+  },
+  "w3-econ-housing": {
+    "title": "Hypothekenzinsen erreichen 8 Prozent",
+    "body": "Erstkäufer sind ausgeschlossen, weil die Hypothekenzinsen in die Höhe schießen.",
+    "options": [
+      {
+        "label": "Eine Steuergutschrift für das erste Eigenheim vorschlagen",
+        "explain": "Käufern helfen."
+      },
+      {
+        "label": "Reformen auf der Angebotsseite vorantreiben",
+        "explain": "Mehr bauen."
+      }
+    ]
+  },
+  "w3-econ-strike-auto": {
+    "title": "Autoarbeiter treten in den Ausstand",
+    "body": "Die Gewerkschaft der Autoarbeiter bestreikt alle drei großen Hersteller.",
+    "options": [
+      {
+        "label": "Sich an die Streikposten stellen",
+        "explain": "An der Seite der Beschäftigten."
+      },
+      {
+        "label": "Auf eine rasche Einigung drängen",
+        "explain": "Neutraler Vermittler."
+      }
+    ]
+  },
+  "w3-econ-ports": {
+    "title": "Drohung mit einem Hafenstreik",
+    "body": "Hafenarbeiter drohen wegen der Automatisierung mit einem Streik an der gesamten Küste.",
+    "options": [
+      {
+        "label": "Eine Einigung über Grenzen der Automatisierung vermitteln",
+        "explain": "Arbeitsplätze schützen."
+      },
+      {
+        "label": "Das Taft-Hartley-Gesetz anwenden",
+        "explain": "Den Warenverkehr aufrechterhalten."
+      }
+    ]
+  },
+  "w3-econ-crypto": {
+    "title": "Kryptobörse friert Auszahlungen ein",
+    "body": "Eine große Kryptobörse hat Auszahlungen eingefroren.",
+    "options": [
+      {
+        "label": "Eine strenge neue Regulierung unterstützen",
+        "explain": "Anleger schützen."
+      },
+      {
+        "label": "Die Gerichte entscheiden lassen",
+        "explain": "Übergriffe vermeiden."
+      }
+    ]
+  },
+  "w3-econ-debt-limit": {
+    "title": "Frist für die Schuldenobergrenze",
+    "body": "Das Finanzministerium sagt, die Regierung erreiche in sechs Wochen die Schuldengrenze.",
+    "options": [
+      {
+        "label": "Über Ausgabenobergrenzen verhandeln",
+        "explain": "Eine Zahlungsunfähigkeit vermeiden."
+      },
+      {
+        "label": "Verhandlungen ablehnen",
+        "explain": "Anhebung ohne Bedingungen oder gar nicht."
+      }
+    ]
+  },
+  "w3-econ-shutdown": {
+    "title": "Countdown zur Regierungsschließung",
+    "body": "Am Freitag läuft die Finanzierung aus, und die Gespräche sind festgefahren.",
+    "options": [
+      {
+        "label": "Eine kurzfristige Verlängerung akzeptieren",
+        "explain": "Den Betrieb aufrechterhalten."
+      },
+      {
+        "label": "Hart bleiben",
+        "explain": "Die Auseinandersetzung gewinnen."
+      }
+    ]
+  },
+  "w3-econ-minimum": {
+    "title": "Vorstoß für einen bundesweiten Mindestlohn",
+    "body": "Verbündete aus der Arbeitnehmerschaft wollen, dass Sie einen Mindestlohn von 17 Dollar zu Ihrer obersten Priorität machen.",
+    "options": [
+      {
+        "label": "Ihn zur Priorität machen",
+        "explain": "Löhne erhöhen."
+      },
+      {
+        "label": "Eine regionale Staffelung unterstützen",
+        "explain": "Praktikabler Kompromiss."
+      }
+    ]
+  },
+  "w3-court-vacancy": {
+    "title": "Überraschender Rückzug am Obersten Gerichtshof",
+    "body": "Ein Richter kündigt seinen Rückzug zum Ende der Sitzungsperiode an.",
+    "options": [
+      {
+        "label": "Einen konsensfähigen Juristen nominieren",
+        "explain": "Reibungslose Bestätigung."
+      },
+      {
+        "label": "Eine mutige Wahl nominieren",
+        "explain": "Das Gericht prägen."
+      }
+    ]
+  },
+  "w3-court-ruling": {
+    "title": "Grundsatzurteil gegen Sie",
+    "body": "Der Oberste Gerichtshof hat eine Ihrer zentralen Verordnungen aufgehoben.",
+    "options": [
+      {
+        "label": "Das Urteil respektieren und neu entwerfen",
+        "explain": "Rechtsstaatlichkeit."
+      },
+      {
+        "label": "Die Entscheidung angreifen",
+        "explain": "Die Basis mobilisieren."
+      }
+    ]
+  },
+  "w3-court-ethics": {
+    "title": "Ethikkodex für das Gericht",
+    "body": "Abgeordnete schlagen einen verbindlichen Ethikkodex für den Obersten Gerichtshof vor.",
+    "options": [
+      {
+        "label": "Ihn unterstützen",
+        "explain": "Vertrauen wiederherstellen."
+      },
+      {
+        "label": "Neutral bleiben",
+        "explain": "Gewaltenteilung."
+      }
+    ]
+  },
+  "w3-court-expand": {
+    "title": "Rufe nach einer Erweiterung des Gerichts",
+    "body": "Aktivisten wollen, dass Sie sich für zusätzliche Richter aussprechen.",
+    "options": [
+      {
+        "label": "Eine Studienkommission einsetzen",
+        "explain": "Zeit gewinnen."
+      },
+      {
+        "label": "Es ausschließen",
+        "explain": "Die Institution schützen."
+      }
+    ]
+  },
+  "w3-court-emergency": {
+    "title": "Beschluss im Eilverfahren",
+    "body": "Das Gericht hat Ihre Einwanderungsregel im Eilverfahren blockiert.",
+    "options": [
+      {
+        "label": "Den Kongress bitten, ein Gesetz zu beschließen",
+        "explain": "Dauerhafte Lösung."
+      },
+      {
+        "label": "Eine vollständige Prüfung beantragen",
+        "explain": "Weiterkämpfen."
+      }
+    ]
+  },
+  "w3-fp-call": {
+    "title": "Anruf aus Tokio am frühen Morgen",
+    "body": "Der japanische Premierminister möchte Zusicherungen zur regionalen Sicherheit.",
+    "options": [
+      {
+        "label": "Das Bündnis bekräftigen",
+        "explain": "Verlässlicher Partner."
+      },
+      {
+        "label": "Japan bitten, mehr auszugeben",
+        "explain": "Die Lasten teilen."
+      }
+    ]
+  },
+  "w3-fp-g7": {
+    "title": "Abschlusserklärung des G7-Gipfels",
+    "body": "Die Verbündeten wollen deutliche Worte zum Klima; Ihre Mitarbeiter wollen den Handel voranstellen.",
+    "options": [
+      {
+        "label": "Beim Klima vorangehen",
+        "explain": "Globale Führung."
+      },
+      {
+        "label": "Sich auf den Handel konzentrieren",
+        "explain": "Arbeitsplätze im eigenen Land."
+      }
+    ]
+  },
+  "w3-fp-nato": {
+    "title": "Streit um die NATO-Ausgaben",
+    "body": "Mehrere NATO-Mitglieder liegen weiterhin unter dem Ausgabenziel von 2 Prozent.",
+    "options": [
+      {
+        "label": "Sie öffentlich benennen",
+        "explain": "Druck."
+      },
+      {
+        "label": "Diplomatie hinter verschlossenen Türen",
+        "explain": "Zusammenhalt des Bündnisses."
+      }
+    ]
+  },
+  "w3-fp-china-call": {
+    "title": "Telefonat mit Peking",
+    "body": "Chinas Staatschef bittet angesichts wachsender Spannungen um Taiwan um ein Telefonat.",
+    "options": [
+      {
+        "label": "Eine feste Haltung einnehmen",
+        "explain": "Abschreckung."
+      },
+      {
+        "label": "Leitplanken suchen",
+        "explain": "Fehlkalkulationen vermeiden."
+      }
+    ]
+  },
+  "w3-fp-mexico": {
+    "title": "Migrationsgipfel mit Mexiko",
+    "body": "Mexiko bietet mehr Grenzkontrollen im Austausch gegen Entwicklungshilfe an.",
+    "options": [
+      {
+        "label": "Das Angebot annehmen",
+        "explain": "Geteilte Verantwortung."
+      },
+      {
+        "label": "Zuerst mehr verlangen",
+        "explain": "Druckmittel."
+      }
+    ]
+  },
+  "w3-fp-canada": {
+    "title": "Streit mit Kanada um Bauholz",
+    "body": "Kanada droht mit Vergeltung wegen Zöllen auf Nadelschnittholz.",
+    "options": [
+      {
+        "label": "Eine Quotenregelung aushandeln",
+        "explain": "Freunde nah halten."
+      },
+      {
+        "label": "Die Zölle beibehalten",
+        "explain": "US-Sägewerke schützen."
+      }
+    ]
+  },
+  "w3-fp-india": {
+    "title": "Triebwerksgeschäft mit Neu-Delhi",
+    "body": "Indien strebt eine gemeinsame Produktion von Flugzeugtriebwerken an.",
+    "options": [
+      {
+        "label": "Die gemeinsame Produktion genehmigen",
+        "explain": "Strategischer Partner."
+      },
+      {
+        "label": "Den Technologietransfer begrenzen",
+        "explain": "Geheimnisse schützen."
+      }
+    ]
+  },
+  "w3-fp-hostage": {
+    "title": "Amerikaner im Ausland festgehalten",
+    "body": "Ein amerikanischer Journalist wurde wegen Spionagevorwürfen festgenommen.",
+    "options": [
+      {
+        "label": "Einen Gefangenenaustausch aushandeln",
+        "explain": "Ihn nach Hause holen."
+      },
+      {
+        "label": "Einen Austausch ablehnen",
+        "explain": "Geiselnahmen nicht belohnen."
+      }
+    ]
+  },
+  "w3-fp-africa": {
+    "title": "Gipfel mit afrikanischen Staatschefs",
+    "body": "Afrikanische Staatschefs wollen Investitionen, nicht nur Hilfe.",
+    "options": [
+      {
+        "label": "Eine Investitionsinitiative ankündigen",
+        "explain": "Partnerschaft."
+      },
+      {
+        "label": "Ein bescheidenes Paket anbieten",
+        "explain": "Grenzen des Haushalts."
+      }
+    ]
+  },
+  "w3-fp-latam": {
+    "title": "Boykott des Amerika-Gipfels",
+    "body": "Mehrere lateinamerikanische Staatschefs drohen, dem Gipfel fernzubleiben.",
+    "options": [
+      {
+        "label": "Alle einladen",
+        "explain": "Offen für alle."
+      },
+      {
+        "label": "Die Linie halten",
+        "explain": "Demokratische Standards."
+      }
+    ]
+  },
+  "w3-fp-uk": {
+    "title": "Handelsgespräche mit Großbritannien",
+    "body": "London möchte die Gespräche über ein bilaterales Handelsabkommen wieder aufnehmen.",
+    "options": [
+      {
+        "label": "Die Gespräche wieder aufnehmen",
+        "explain": "Besondere Beziehung."
+      },
+      {
+        "label": "Nicht jetzt",
+        "explain": "Innenpolitische Prioritäten."
+      }
+    ]
+  },
+  "w3-fp-skorea": {
+    "title": "Gespräche mit Seoul über die Kosten der Truppen",
+    "body": "Südkorea wehrt sich dagegen, mehr für die US-Truppen zu zahlen.",
+    "options": [
+      {
+        "label": "Sich rasch einigen",
+        "explain": "Zusammenhalt des Bündnisses."
+      },
+      {
+        "label": "Auf mehr beharren",
+        "explain": "Gerechter Anteil."
+      }
+    ]
+  },
+  "w3-fp-mideast": {
+    "title": "Vorstoß zur Normalisierung am Golf",
+    "body": "Ein Golfstaat steht kurz davor, die Beziehungen zu Israel zu normalisieren, wenn die USA Sicherheitsgarantien anbieten.",
+    "options": [
+      {
+        "label": "Garantien anbieten",
+        "explain": "Historisches Abkommen."
+      },
+      {
+        "label": "Sich zurückhalten",
+        "explain": "Neue Verpflichtungen vermeiden."
+      }
+    ]
+  },
+  "w3-fp-russia": {
+    "title": "Energiesanktionen gegen Russland",
+    "body": "Verbündete schlagen eine Preisobergrenze für russisches Öl vor.",
+    "options": [
+      {
+        "label": "Die Obergrenze anführen",
+        "explain": "Moskau unter Druck setzen."
+      },
+      {
+        "label": "Abwarten",
+        "explain": "Zuerst die Energiepreise."
+      }
+    ]
+  },
+  "w3-def-carrier": {
+    "title": "Anfrage zur Verlegung eines Flugzeugträgers",
+    "body": "Kommandeure wollen eine zweite Trägergruppe im Pazifik.",
+    "options": [
+      {
+        "label": "Sie entsenden",
+        "explain": "Aggression abschrecken."
+      },
+      {
+        "label": "Die derzeitige Aufstellung beibehalten",
+        "explain": "Eskalation vermeiden."
+      }
+    ]
+  },
+  "w3-def-recruit": {
+    "title": "Krise bei der Rekrutierung für das Militär",
+    "body": "Alle Teilstreitkräfte haben ihre Rekrutierungsziele verfehlt.",
+    "options": [
+      {
+        "label": "Die Antrittsprämien erhöhen",
+        "explain": "Es mit Geld lösen."
+      },
+      {
+        "label": "Eine nationale Kampagne für den Dienst starten",
+        "explain": "Zum Dienst inspirieren."
+      }
+    ]
+  },
+  "w3-def-space": {
+    "title": "Haushalt der Space Force",
+    "body": "Die Space Force will Mittel für die Verteidigung von Satelliten.",
+    "options": [
+      {
+        "label": "Sie finanzieren",
+        "explain": "Neue Grenze."
+      },
+      {
+        "label": "Ihn kürzen",
+        "explain": "Den Bodentruppen Vorrang geben."
+      }
+    ]
+  },
+  "w3-def-base": {
+    "title": "Liste zur Schließung von Stützpunkten",
+    "body": "Das Pentagon will Stützpunkte schließen, um Geld zu sparen.",
+    "options": [
+      {
+        "label": "Die Liste annehmen",
+        "explain": "Effizienz."
+      },
+      {
+        "label": "Sie auf Eis legen",
+        "explain": "Gemeinden schützen."
+      }
+    ]
+  },
+  "w3-def-nuclear": {
+    "title": "Modernisierung der Atomwaffen",
+    "body": "Das Pentagon beantragt Mittel zur Modernisierung der nuklearen Triade.",
+    "options": [
+      {
+        "label": "Sie vollständig finanzieren",
+        "explain": "Glaubwürdige Abschreckung."
+      },
+      {
+        "label": "Die neue Rakete streichen",
+        "explain": "Rüstungskontrolle."
+      }
+    ]
+  },
+  "w3-tech-automation": {
+    "title": "Kommission zu Automatisierung und Arbeitsplätzen",
+    "body": "Ökonomen warnen, dass die Automatisierung Millionen Büroarbeitsplätze verdrängen könnte.",
+    "options": [
+      {
+        "label": "Einen Umschulungsfonds einrichten",
+        "explain": "Die Beschäftigten vorbereiten."
+      },
+      {
+        "label": "Den Markt sich anpassen lassen",
+        "explain": "Keine Gewinner auswählen."
+      }
+    ]
+  },
+  "w3-tech-social": {
+    "title": "Soziale Medien und Jugendliche",
+    "body": "Ein Bericht des obersten Gesundheitsbeamten bringt soziale Medien mit Angstzuständen bei Jugendlichen in Verbindung.",
+    "options": [
+      {
+        "label": "Gesetze zur Altersprüfung unterstützen",
+        "explain": "Kinder schützen."
+      },
+      {
+        "label": "Werkzeuge für Eltern fördern",
+        "explain": "Zensur vermeiden."
+      }
+    ]
+  },
+  "w3-tech-antitrust": {
+    "title": "Kartellverfahren gegen einen Tech-Konzern",
+    "body": "Das Justizministerium will einen marktbeherrschenden Suchmaschinenkonzern verklagen.",
+    "options": [
+      {
+        "label": "Die Klage genehmigen",
+        "explain": "Wettbewerb."
+      },
+      {
+        "label": "Abwarten",
+        "explain": "Die Tech-Branche ist ein nationales Gut."
+      }
+    ]
+  },
+  "w3-tech-outage": {
+    "title": "Landesweiter Ausfall eines Cloud-Anbieters",
+    "body": "Der Ausfall eines Cloud-Anbieters hat Krankenhäuser und Fluggesellschaften lahmgelegt.",
+    "options": [
+      {
+        "label": "Standards für Ausfallsicherheit anordnen",
+        "explain": "Nie wieder."
+      },
+      {
+        "label": "Die Branche es selbst beheben lassen",
+        "explain": "Freiwilliger Ansatz."
+      }
+    ]
+  },
+  "w3-energy-grid": {
+    "title": "Gesetz zu Stromtrassen",
+    "body": "Versorger wollen, dass der Bund die Trassenführung länderübergreifender Stromleitungen bestimmen darf.",
+    "options": [
+      {
+        "label": "Die Trassenführung durch den Bund unterstützen",
+        "explain": "Modernes Netz."
+      },
+      {
+        "label": "Es den Bundesstaaten überlassen",
+        "explain": "Entscheidung vor Ort."
+      }
+    ]
+  },
+  "w3-energy-nuclear": {
+    "title": "Kreditbürgschaften für Kleinreaktoren",
+    "body": "Start-ups wollen Kreditbürgschaften für kleine modulare Reaktoren.",
+    "options": [
+      {
+        "label": "Die Bürgschaften genehmigen",
+        "explain": "Sauberer, verlässlicher Strom."
+      },
+      {
+        "label": "Auf Nachweise warten",
+        "explain": "Risikomanagement."
+      }
+    ]
+  },
+  "w3-culture-flag": {
+    "title": "Streit um das Verbrennen der Flagge",
+    "body": "Ein virales Protestvideo entfacht die Debatte über das Verbrennen der Flagge neu.",
+    "options": [
+      {
+        "label": "Die Redefreiheit verteidigen",
+        "explain": "Erster Verfassungszusatz."
+      },
+      {
+        "label": "Die Tat verurteilen",
+        "explain": "Patriotismus."
+      }
+    ]
+  },
+  "w3-culture-sports": {
+    "title": "Meistermannschaft lehnt Einladung ab",
+    "body": "Eine Meistermannschaft sagt, sie werde den Besuch im Weißen Haus auslassen.",
+    "options": [
+      {
+        "label": "Sie noch einmal freundlich einladen",
+        "explain": "Einheit."
+      },
+      {
+        "label": "Die Einladung zurückziehen",
+        "explain": "Nicht hinterherlaufen."
+      }
+    ]
+  },
+  "w3-culture-anthem": {
+    "title": "Streit um die Sängerin der Nationalhymne",
+    "body": "Politische Äußerungen einer Sängerin überschatten Ihre Veranstaltung.",
+    "options": [
+      {
+        "label": "Zu der Sängerin stehen",
+        "explain": "Redefreiheit."
+      },
+      {
+        "label": "Sich distanzieren",
+        "explain": "Ablenkung vermeiden."
+      }
+    ]
+  },
+  "w3-culture-library": {
+    "title": "Debatte über Bücherverbote",
+    "body": "Schulbezirke entfernen Hunderte Titel aus Bibliotheken.",
+    "options": [
+      {
+        "label": "Sich gegen Verbote aussprechen",
+        "explain": "Freiheit zu lesen."
+      },
+      {
+        "label": "Es zur Sache vor Ort erklären",
+        "explain": "Die Eltern entscheiden."
+      }
+    ]
+  },
+  "w3-culture-faith": {
+    "title": "Nationales Gebetsfrühstück",
+    "body": "Sie sind eingeladen, beim Nationalen Gebetsfrühstück zu sprechen.",
+    "options": [
+      {
+        "label": "Persönlich über den Glauben sprechen",
+        "explain": "Authentizität."
+      },
+      {
+        "label": "Über den Dienst an der Gemeinschaft sprechen",
+        "explain": "Breite Wirkung."
+      }
+    ]
+  },
+  "w3-emerg-heat": {
+    "title": "Tödliche Hitzewelle",
+    "body": "Eine Rekordhitzewelle belastet die Stromnetze im Südwesten.",
+    "options": [
+      {
+        "label": "Den Notstand ausrufen",
+        "explain": "Sofortige Hilfe des Bundes."
+      },
+      {
+        "label": "Die Bemühungen der Bundesstaaten unterstützen",
+        "explain": "Übergriffe vermeiden."
+      }
+    ]
+  },
+  "w3-emerg-flood": {
+    "title": "Hochwasser im Mittleren Westen",
+    "body": "Der Mississippi hat in drei Bundesstaaten die Deiche überstiegen.",
+    "options": [
+      {
+        "label": "Sofort hinreisen",
+        "explain": "Vor Ort sein."
+      },
+      {
+        "label": "Die Führung der FEMA entsenden",
+        "explain": "Die Einsatzkräfte arbeiten lassen."
+      }
+    ]
+  },
+  "w3-emerg-wildfire": {
+    "title": "Rauch von Waldbränden liegt über dem Osten",
+    "body": "Rauch kanadischer Waldbrände hat die Luft an der gesamten Ostküste gefährlich gemacht.",
+    "options": [
+      {
+        "label": "Bundesfeuerwehrleute nach Kanada schicken",
+        "explain": "Den Brand an der Quelle bekämpfen."
+      },
+      {
+        "label": "Nur Gesundheitshinweise herausgeben",
+        "explain": "Begrenzte Rolle."
+      }
+    ]
+  },
+  "w3-emerg-water": {
+    "title": "Ausfall der Wasserversorgung einer Stadt",
+    "body": "Eine Stadt im Süden hat kein sicheres Trinkwasser mehr, nachdem ein Wasserwerk ausgefallen ist.",
+    "options": [
+      {
+        "label": "Die Reparatur in Bundesregie nehmen",
+        "explain": "Dringlichkeit."
+      },
+      {
+        "label": "Den Plan des Bundesstaates finanzieren",
+        "explain": "Partnerschaft."
+      }
+    ]
+  },
+  "w3-emerg-measles": {
+    "title": "Masern breiten sich an Schulen aus",
+    "body": "Ein Masernausbruch breitet sich an Schulen in mehreren Bundesstaaten aus.",
+    "options": [
+      {
+        "label": "Eine Impfkampagne starten",
+        "explain": "Öffentliche Gesundheit."
+      },
+      {
+        "label": "Es den Bundesstaaten überlassen",
+        "explain": "Entscheidung vor Ort."
+      }
+    ]
+  }
+}

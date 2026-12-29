@@ -1,0 +1,968 @@
+{
+  "m3-ib-mail-surge": {
+    "title": "Flut von Bürgerpost",
+    "body": "In Ihrem Büro sind 20.000 Briefe zu einem einzigen Gesetzentwurf eingegangen.",
+    "options": [
+      {
+        "label": "Eine Bürgeranhörung abhalten",
+        "explain": "Die Wähler respektieren."
+      },
+      {
+        "label": "Ein Standardschreiben verschicken",
+        "explain": "Effizienz."
+      }
+    ]
+  },
+  "m3-ib-intern": {
+    "title": "Ausbau des Praktikantenprogramms",
+    "body": "Hochschulen vor Ort wollen mehr Praktikumsplätze in Ihrem Büro.",
+    "options": [
+      {
+        "label": "Es ausbauen",
+        "explain": "In die Jugend investieren."
+      },
+      {
+        "label": "Es klein halten",
+        "explain": "Kapazität."
+      }
+    ]
+  },
+  "m3-ib-sheriff": {
+    "title": "Bitte des Sheriffs",
+    "body": "Der Sheriff des Landkreises will Bundesmittel für Körperkameras.",
+    "options": [
+      {
+        "label": "Einen Zuschuss beschaffen",
+        "explain": "Rechenschaftspflicht."
+      },
+      {
+        "label": "Ihn an den Bundesstaat verweisen",
+        "explain": "Dienstweg."
+      }
+    ]
+  },
+  "m3-ib-mayor": {
+    "title": "Hilferuf eines Bürgermeisters zur Infrastruktur",
+    "body": "Ein Bürgermeister bittet inständig um Hilfe bei einer maroden Hauptwasserleitung.",
+    "options": [
+      {
+        "label": "Sich für das Projekt starkmachen",
+        "explain": "Vor Ort liefern."
+      },
+      {
+        "label": "Zu Fördermitteln beraten",
+        "explain": "Hilfe zur Selbsthilfe."
+      }
+    ]
+  },
+  "m3-ib-tribal": {
+    "title": "Treffen mit Anführern indigener Völker",
+    "body": "Anführer indigener Völker wollen Unterstützung bei Fragen der Landtreuhand.",
+    "options": [
+      {
+        "label": "Ihren Gesetzentwurf einbringen",
+        "explain": "Vertragspflichten."
+      },
+      {
+        "label": "Zusagen, die Sache zu prüfen",
+        "explain": "Vorsichtig."
+      }
+    ]
+  },
+  "m3-ib-student": {
+    "title": "Aufsatzwettbewerb für Schüler",
+    "body": "Schüler aus der Region reichen Aufsätze über die Demokratie ein.",
+    "options": [
+      {
+        "label": "Die Gewinneraufsätze im Plenum des Repräsentantenhauses vorlesen",
+        "explain": "Die Jugend feiern."
+      },
+      {
+        "label": "Urkunden verschicken",
+        "explain": "Unkompliziert."
+      }
+    ]
+  },
+  "m3-ib-church": {
+    "title": "Lebensmittelausgabe einer Kirche",
+    "body": "Die Lebensmittelausgabe einer Kirche wird von der Not überrollt.",
+    "options": [
+      {
+        "label": "Einen Tag lang mithelfen",
+        "explain": "Präsenz zeigen."
+      },
+      {
+        "label": "Sie in den sozialen Medien hervorheben",
+        "explain": "Aufmerksamkeit schaffen."
+      }
+    ]
+  },
+  "m3-ib-vets-day": {
+    "title": "Feier zum Veteranentag",
+    "body": "Sie werden gebeten, die Festrede bei der Feier zum Veteranentag zu halten.",
+    "options": [
+      {
+        "label": "Eine persönliche Rede halten",
+        "explain": "Den Dienst würdigen."
+      },
+      {
+        "label": "Sich kurz fassen",
+        "explain": "Die Veteranen sprechen lassen."
+      }
+    ]
+  },
+  "m3-ib-highway": {
+    "title": "Streit um den Ausbau einer Autobahn",
+    "body": "Die Verbreiterung einer Autobahn würde ein Wohnviertel verdrängen.",
+    "options": [
+      {
+        "label": "Die Verbreiterung ablehnen",
+        "explain": "Wohnungen schützen."
+      },
+      {
+        "label": "Sie unterstützen",
+        "explain": "Den Verkehr entlasten."
+      }
+    ]
+  },
+  "m3-ib-hospital": {
+    "title": "Fusion zweier Krankenhäuser",
+    "body": "Zwei Krankenhäuser vor Ort wollen fusionieren.",
+    "options": [
+      {
+        "label": "Preisschutz verlangen",
+        "explain": "Patienten schützen."
+      },
+      {
+        "label": "Neutral bleiben",
+        "explain": "Entscheidung privater Träger."
+      }
+    ]
+  },
+  "m3-ib-broadband": {
+    "title": "Breitband-Funkloch",
+    "body": "Ein ländlicher Teil Ihres Wahlkreises hat kein Internet.",
+    "options": [
+      {
+        "label": "Auf einen Bundeszuschuss drängen",
+        "explain": "Alle anschließen."
+      },
+      {
+        "label": "Mit einer Genossenschaft zusammenarbeiten",
+        "explain": "Lösung vor Ort."
+      }
+    ]
+  },
+  "m3-ib-wildlife": {
+    "title": "Aufnahme einer Art auf die Liste gefährdeter Arten",
+    "body": "Eine Aufnahme könnte den Holzeinschlag vor Ort einschränken.",
+    "options": [
+      {
+        "label": "Die Aufnahme unterstützen",
+        "explain": "Naturschutz."
+      },
+      {
+        "label": "Sie ablehnen",
+        "explain": "Arbeitsplätze."
+      }
+    ]
+  },
+  "m3-ib-amtrak": {
+    "title": "Streichung einer Amtrak-Verbindung",
+    "body": "Amtrak will die Verbindung in Ihren Wahlkreis streichen.",
+    "options": [
+      {
+        "label": "Gegen die Streichung kämpfen",
+        "explain": "Den Zug erhalten."
+      },
+      {
+        "label": "Sie hinnehmen",
+        "explain": "Geringe Fahrgastzahlen."
+      }
+    ]
+  },
+  "m3-ib-base": {
+    "title": "Militärstützpunkt in Ihrem Wahlkreis",
+    "body": "Das Pentagon erwägt, den Stützpunkt in Ihrem Wahlkreis auszubauen.",
+    "options": [
+      {
+        "label": "Für den Ausbau werben",
+        "explain": "Arbeitsplätze."
+      },
+      {
+        "label": "Den Dingen ihren Lauf lassen",
+        "explain": "Nach Leistung entscheiden."
+      }
+    ]
+  },
+  "m3-ib-fentanyl": {
+    "title": "Fentanyl-Tote im eigenen Wahlkreis",
+    "body": "Die Zahl der Todesfälle durch Überdosen in Ihrem Wahlkreis hat sich verdoppelt.",
+    "options": [
+      {
+        "label": "Mittel für Therapien vorantreiben",
+        "explain": "Süchtigen helfen."
+      },
+      {
+        "label": "Härtere Strafen fordern",
+        "explain": "Dealer abschrecken."
+      }
+    ]
+  },
+  "m3-ib-homeless": {
+    "title": "Obdachlosenlager",
+    "body": "Nahe einer Schule ist ein großes Zeltlager entstanden.",
+    "options": [
+      {
+        "label": "Programme nach dem Prinzip „Wohnen zuerst“ finanzieren",
+        "explain": "Mitgefühl."
+      },
+      {
+        "label": "Die Räumung unterstützen",
+        "explain": "Öffentliche Ordnung."
+      }
+    ]
+  },
+  "m3-ib-water": {
+    "title": "PFAS im Trinkwasser",
+    "body": "Tests finden Ewigkeitschemikalien im örtlichen Wasser.",
+    "options": [
+      {
+        "label": "Maßnahmen der EPA fordern",
+        "explain": "Gesundheit."
+      },
+      {
+        "label": "Örtliche Filter finanzieren",
+        "explain": "Schnelle Abhilfe."
+      }
+    ]
+  },
+  "m3-ib-strike": {
+    "title": "Streik der Pflegekräfte vor Ort",
+    "body": "Die Pflegekräfte des größten Krankenhauses legen die Arbeit nieder.",
+    "options": [
+      {
+        "label": "Sich der Streikpostenkette anschließen",
+        "explain": "An der Seite der Pflegekräfte stehen."
+      },
+      {
+        "label": "Zur Schlichtung aufrufen",
+        "explain": "Unparteiisch."
+      }
+    ]
+  },
+  "m3-ib-mine": {
+    "title": "Plan für eine neue Mine",
+    "body": "Ein Unternehmen will in der Nähe eine Lithiummine eröffnen.",
+    "options": [
+      {
+        "label": "Ihn unterstützen",
+        "explain": "Arbeitsplätze und Rohstoffe."
+      },
+      {
+        "label": "Ihn ablehnen",
+        "explain": "Das Land schützen."
+      }
+    ]
+  },
+  "m3-ib-flood-map": {
+    "title": "Neue Hochwasserkarten",
+    "body": "Die neuen Karten der FEMA erhöhen für Tausende die Versicherungskosten.",
+    "options": [
+      {
+        "label": "Gegen die Karten vorgehen",
+        "explain": "Hausbesitzer schützen."
+      },
+      {
+        "label": "Das Risiko erklären",
+        "explain": "Ehrlichkeit."
+      }
+    ]
+  },
+  "m3-sen-gang": {
+    "title": "Gespräche einer überparteilichen Senatorengruppe zur Einwanderung",
+    "body": "Senatoren beider Parteien entwerfen ein Einwanderungsgesetz.",
+    "options": [
+      {
+        "label": "An den Gesprächen teilnehmen",
+        "explain": "Das System reparieren."
+      },
+      {
+        "label": "Sich heraushalten",
+        "explain": "Zu riskant."
+      }
+    ]
+  },
+  "m3-sen-nuclear": {
+    "title": "Drohung mit der „nuklearen Option“",
+    "body": "Die Mehrheit droht, die Regeln für Nominierungen zu ändern.",
+    "options": [
+      {
+        "label": "Die Regeländerung unterstützen",
+        "explain": "Mehrheitsprinzip."
+      },
+      {
+        "label": "Sie ablehnen",
+        "explain": "Gepflogenheiten bewahren."
+      }
+    ]
+  },
+  "m3-sen-budget": {
+    "title": "Nächtlicher Abstimmungsmarathon",
+    "body": "Dem Senat steht eine nächtelange Reihe von Haushaltsänderungsanträgen bevor.",
+    "options": [
+      {
+        "label": "Einen Änderungsantrag zur Profilierung einbringen",
+        "explain": "Eine Abstimmung erzwingen."
+      },
+      {
+        "label": "Still abstimmen",
+        "explain": "Es hinter sich bringen."
+      }
+    ]
+  },
+  "m3-sen-armed": {
+    "title": "Sitz im Streitkräfteausschuss",
+    "body": "Sie können in den Streitkräfteausschuss oder in den Finanzausschuss eintreten.",
+    "options": [
+      {
+        "label": "Streitkräfteausschuss",
+        "explain": "Sicherheitskompetenz."
+      },
+      {
+        "label": "Finanzausschuss",
+        "explain": "Einfluss auf Steuern und Handel."
+      }
+    ]
+  },
+  "m3-sen-impeach": {
+    "title": "Als Geschworener im Amtsenthebungsverfahren",
+    "body": "Sie sitzen als Geschworener in einem Amtsenthebungsverfahren.",
+    "options": [
+      {
+        "label": "Für die Verurteilung stimmen",
+        "explain": "Verfassungspflicht."
+      },
+      {
+        "label": "Für den Freispruch stimmen",
+        "explain": "Unzureichende Beweislage."
+      }
+    ]
+  },
+  "m3-sen-home": {
+    "title": "Zuhörtour durch den ganzen Bundesstaat",
+    "body": "Ihre Mitarbeiter schlagen vor, in diesem Jahr jeden Landkreis zu besuchen.",
+    "options": [
+      {
+        "label": "Es tun",
+        "explain": "Den eigenen Bundesstaat kennen."
+      },
+      {
+        "label": "Sich auf die Großstädte konzentrieren",
+        "explain": "Effizienz."
+      }
+    ]
+  },
+  "m3-sen-press": {
+    "title": "Überfall durch Reporter im Senatsflur",
+    "body": "Reporter stellen Sie im Flur wegen des Skandals eines Kollegen zur Rede.",
+    "options": [
+      {
+        "label": "Den Kollegen verurteilen",
+        "explain": "Prinzip."
+      },
+      {
+        "label": "Kein Kommentar",
+        "explain": "Sich heraushalten."
+      }
+    ]
+  },
+  "m3-sen-maiden": {
+    "title": "Jungfernrede im Plenum",
+    "body": "Der Tradition nach sollte Ihre erste Rede im Plenum inhaltlich gewichtig sein.",
+    "options": [
+      {
+        "label": "Über die Staatsverschuldung sprechen",
+        "explain": "Gewicht."
+      },
+      {
+        "label": "Über die Bedürfnisse Ihres Bundesstaates sprechen",
+        "explain": "Die Heimat zuerst."
+      }
+    ]
+  },
+  "m3-rep-oversight": {
+    "title": "Untersuchung durch den Kontrollausschuss",
+    "body": "Ihr Ausschuss eröffnet eine Untersuchung gegen eine Behörde.",
+    "options": [
+      {
+        "label": "Die Befragung anführen",
+        "explain": "Im Rampenlicht."
+      },
+      {
+        "label": "Erfahrene Mitglieder führen lassen",
+        "explain": "Geduld."
+      }
+    ]
+  },
+  "m3-rep-approp": {
+    "title": "Zusatzklausel im Haushaltsgesetz",
+    "body": "Sie können eine Zusatzklausel anhängen, die eine umstrittene Vorschrift blockiert.",
+    "options": [
+      {
+        "label": "Sie anhängen",
+        "explain": "Einen politischen Streit gewinnen."
+      },
+      {
+        "label": "Das Gesetz sauber lassen",
+        "explain": "Das Gesetz verabschieden."
+      }
+    ]
+  },
+  "m3-rep-letter": {
+    "title": "Rundschreiben an die Kollegen",
+    "body": "Sie wollen Mitunterzeichner für Ihren Gesetzentwurf.",
+    "options": [
+      {
+        "label": "Ein überparteiliches Schreiben verschicken",
+        "explain": "Breite Unterstützung."
+      },
+      {
+        "label": "Die eigene Partei ansprechen",
+        "explain": "Schnelle Erfolge."
+      }
+    ]
+  },
+  "m3-rep-floor": {
+    "title": "Redezeit im Plenum",
+    "body": "Sie erhalten eine Minute im Plenum des Repräsentantenhauses.",
+    "options": [
+      {
+        "label": "Die Geschichte eines Bürgers aus dem Wahlkreis erzählen",
+        "explain": "Menschlich."
+      },
+      {
+        "label": "Die andere Partei angreifen",
+        "explain": "Die eigenen Reihen mobilisieren."
+      }
+    ]
+  },
+  "m3-rep-select": {
+    "title": "Berufung in einen Sonderausschuss",
+    "body": "Die Führung bietet einen Sitz in einem öffentlichkeitswirksamen Sonderausschuss an.",
+    "options": [
+      {
+        "label": "Annehmen",
+        "explain": "Bundesweite Bühne."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Bei der Sache bleiben."
+      }
+    ]
+  },
+  "m3-pres-library": {
+    "title": "Standort der Präsidentenbibliothek",
+    "body": "Städte bewerben sich darum, Ihre künftige Bibliothek zu beherbergen.",
+    "options": [
+      {
+        "label": "Ihre Heimatstadt wählen",
+        "explain": "Wurzeln."
+      },
+      {
+        "label": "Eine Stadt in einem umkämpften Bundesstaat wählen",
+        "explain": "Strategie."
+      }
+    ]
+  },
+  "m3-pres-dog": {
+    "title": "Das erste Haustier",
+    "body": "Mitarbeiter schlagen vor, einen Hund aus dem Tierheim zu adoptieren.",
+    "options": [
+      {
+        "label": "Einen adoptieren",
+        "explain": "Menschlicher wirken."
+      },
+      {
+        "label": "Keine Haustiere",
+        "explain": "Voller Haushalt."
+      }
+    ]
+  },
+  "m3-pres-golf": {
+    "title": "Kritik am Golfen am Wochenende",
+    "body": "Kritiker zählen Ihre Golfrunden.",
+    "options": [
+      {
+        "label": "Weniger spielen",
+        "explain": "Außenwirkung."
+      },
+      {
+        "label": "Die Kritiker ignorieren",
+        "explain": "Erholung ist nötig."
+      }
+    ]
+  },
+  "m3-pres-health": {
+    "title": "Fragen zu Ihrer Gesundheit",
+    "body": "Kommentatoren stellen Ihre Ausdauer infrage.",
+    "options": [
+      {
+        "label": "Die vollständigen Krankenakten veröffentlichen",
+        "explain": "Transparenz."
+      },
+      {
+        "label": "Einen straffen öffentlichen Terminplan absolvieren",
+        "explain": "Vitalität zeigen."
+      }
+    ]
+  },
+  "m3-pres-family": {
+    "title": "Geschäfte Ihres Kindes",
+    "body": "Reporter durchleuchten die Auslandsgeschäfte Ihres erwachsenen Kindes.",
+    "options": [
+      {
+        "label": "Anweisen, dass es sich zurückzieht",
+        "explain": "Interessenkonflikte vermeiden."
+      },
+      {
+        "label": "Seine Privatsphäre verteidigen",
+        "explain": "Familie."
+      }
+    ]
+  },
+  "m3-pres-birthday": {
+    "title": "Geburtstagsfeier",
+    "body": "Mitarbeiter planen eine kleine Geburtstagsfeier im Weißen Haus.",
+    "options": [
+      {
+        "label": "Soldatenfamilien einladen",
+        "explain": "Dankbarkeit."
+      },
+      {
+        "label": "Sie privat halten",
+        "explain": "Bescheiden."
+      }
+    ]
+  },
+  "m3-pres-ceremony": {
+    "title": "Liste für die Freiheitsmedaille",
+    "body": "Mitarbeiter schlagen Empfänger der Freiheitsmedaille vor.",
+    "options": [
+      {
+        "label": "Persönlichkeiten beider Parteien aufnehmen",
+        "explain": "Einigkeit."
+      },
+      {
+        "label": "Ihre Verbündeten ehren",
+        "explain": "Loyalität."
+      }
+    ]
+  },
+  "m3-pres-pardon": {
+    "title": "Ein verurteilter Verbündeter bittet um Begnadigung",
+    "body": "Ein früherer Verbündeter, der wegen Betrugs verurteilt wurde, bittet um Begnadigung.",
+    "options": [
+      {
+        "label": "Sie gewähren",
+        "explain": "Loyalität."
+      },
+      {
+        "label": "Sie verweigern",
+        "explain": "Rechtsstaat."
+      }
+    ]
+  },
+  "m3-pres-clemency": {
+    "title": "Straferlass für Tausende Verurteilte",
+    "body": "Fürsprecher drängen auf Straferlass für Tausende gewaltlose Straftäter.",
+    "options": [
+      {
+        "label": "Ihn gewähren",
+        "explain": "Zweite Chancen."
+      },
+      {
+        "label": "Fall für Fall entscheiden",
+        "explain": "Vorsicht."
+      }
+    ]
+  },
+  "m3-pres-religious": {
+    "title": "Treffen mit dem Papst",
+    "body": "Der Papst lädt Sie in den Vatikan ein.",
+    "options": [
+      {
+        "label": "Annehmen",
+        "explain": "Moralische Autorität."
+      },
+      {
+        "label": "Den Außenminister entsenden",
+        "explain": "Keine Zeit."
+      }
+    ]
+  },
+  "m3-pres-funeral": {
+    "title": "Trauerrede beim Staatsbegräbnis",
+    "body": "Sie werden gebeten, die Trauerrede auf einen früheren Präsidenten der anderen Partei zu halten.",
+    "options": [
+      {
+        "label": "Eine großzügige Trauerrede halten",
+        "explain": "Anstand."
+      },
+      {
+        "label": "Kurz sprechen",
+        "explain": "Korrekt."
+      }
+    ]
+  },
+  "m3-pres-vacation": {
+    "title": "Zeitpunkt des Sommerurlaubs",
+    "body": "Eine Krise braut sich zusammen, als Ihr Urlaub beginnt.",
+    "options": [
+      {
+        "label": "Den Urlaub absagen",
+        "explain": "Pflicht."
+      },
+      {
+        "label": "Aus dem Urlaub arbeiten",
+        "explain": "Erholung ist wichtig."
+      }
+    ]
+  },
+  "m3-pres-anniversary": {
+    "title": "Jahrestag des 11. September",
+    "body": "Sie leiten die Gedenkfeier am Ground Zero.",
+    "options": [
+      {
+        "label": "Gemeinsam mit den Angehörigen die Namen verlesen",
+        "explain": "Feierlich."
+      },
+      {
+        "label": "Eine Ansprache halten",
+        "explain": "Stimme der Nation."
+      }
+    ]
+  },
+  "m3-pres-thanks": {
+    "title": "Soldaten an Thanksgiving",
+    "body": "Sie können über Thanksgiving Soldaten im Ausland besuchen.",
+    "options": [
+      {
+        "label": "Die geheime Reise antreten",
+        "explain": "Moral der Truppe."
+      },
+      {
+        "label": "Sie per Video anrufen",
+        "explain": "Sicherheit."
+      }
+    ]
+  },
+  "m3-pres-tree": {
+    "title": "Entzünden des nationalen Weihnachtsbaums",
+    "body": "Heute Abend wird der nationale Weihnachtsbaum entzündet.",
+    "options": [
+      {
+        "label": "Eine herzliche Rede halten",
+        "explain": "Brauchtum."
+      },
+      {
+        "label": "Sich kurz fassen",
+        "explain": "Zurückhaltend."
+      }
+    ]
+  },
+  "m3-pres-hanukkah": {
+    "title": "Empfänge zu den Feiertagen",
+    "body": "Mitarbeiter planen Empfänge für mehrere Religionsgemeinschaften.",
+    "options": [
+      {
+        "label": "Alle ausrichten",
+        "explain": "Offen für alle."
+      },
+      {
+        "label": "Eine gemeinsame Veranstaltung ausrichten",
+        "explain": "Einfacher."
+      }
+    ]
+  },
+  "m3-pres-juneteenth": {
+    "title": "Gedenken an Juneteenth",
+    "body": "Sie sind zu einem Juneteenth-Fest eingeladen.",
+    "options": [
+      {
+        "label": "Teilnehmen und sprechen",
+        "explain": "Anerkennung."
+      },
+      {
+        "label": "Eine Proklamation erlassen",
+        "explain": "Förmlich."
+      }
+    ]
+  },
+  "m3-pres-labor": {
+    "title": "Umzug zum Tag der Arbeit",
+    "body": "Gewerkschaften laden Sie ein, am Tag der Arbeit mitzumarschieren.",
+    "options": [
+      {
+        "label": "Mitmarschieren",
+        "explain": "Solidarität."
+      },
+      {
+        "label": "Anderswo eine Rede halten",
+        "explain": "Breitere Botschaft."
+      }
+    ]
+  },
+  "m3-pres-memorial": {
+    "title": "Memorial Day in Arlington",
+    "body": "Sie legen in Arlington den Kranz nieder.",
+    "options": [
+      {
+        "label": "Über die Gefallenen sprechen",
+        "explain": "Gewicht."
+      },
+      {
+        "label": "Kurze Worte",
+        "explain": "Den Augenblick wirken lassen."
+      }
+    ]
+  },
+  "m3-pres-july4": {
+    "title": "Feier zum 4. Juli",
+    "body": "Mitarbeiter schlagen einen großen militärischen Überflug vor.",
+    "options": [
+      {
+        "label": "Ihn genehmigen",
+        "explain": "Patriotismus."
+      },
+      {
+        "label": "Ein Picknick ausrichten",
+        "explain": "Schlicht."
+      }
+    ]
+  },
+  "m3-pres-king": {
+    "title": "King-Tag des Engagements",
+    "body": "Sie können am Martin-Luther-King-Tag ehrenamtlich helfen.",
+    "options": [
+      {
+        "label": "An einer Schule mithelfen",
+        "explain": "Dienst an der Gemeinschaft."
+      },
+      {
+        "label": "In einer Kirche sprechen",
+        "explain": "Besinnung."
+      }
+    ]
+  },
+  "m3-gov-snow": {
+    "title": "Schneetag für Landesbedienstete",
+    "body": "Ein Sturm löst Forderungen aus, die Behörden des Bundesstaates zu schließen.",
+    "options": [
+      {
+        "label": "Die Behörden schließen",
+        "explain": "Sicherheit."
+      },
+      {
+        "label": "Geöffnet lassen",
+        "explain": "Dienstleistungen sind wichtig."
+      }
+    ]
+  },
+  "m3-gov-license": {
+    "title": "Wartezeiten bei der Kfz-Zulassungsstelle",
+    "body": "Die Wartezeiten bei der Kfz-Zulassungsstelle erreichen vier Stunden.",
+    "options": [
+      {
+        "label": "Mit Online-Diensten modernisieren",
+        "explain": "Effizienz."
+      },
+      {
+        "label": "Die Öffnungszeiten verlängern",
+        "explain": "Schnelle Abhilfe."
+      }
+    ]
+  },
+  "m3-gov-prison": {
+    "title": "Gefängnisse zu 140 Prozent belegt",
+    "body": "Die Gefängnisse des Bundesstaates sind zu 140 Prozent belegt.",
+    "options": [
+      {
+        "label": "Die vorzeitige Entlassung auf Bewährung ausweiten",
+        "explain": "Überbelegung verringern."
+      },
+      {
+        "label": "Ein neues Gefängnis bauen",
+        "explain": "Öffentliche Sicherheit."
+      }
+    ]
+  },
+  "m3-gov-cannabis": {
+    "title": "Gesetz zu Cannabis für den Freizeitgebrauch",
+    "body": "Die Abgeordneten verabschieden ein Gesetz zur Legalisierung von Cannabis.",
+    "options": [
+      {
+        "label": "Es unterzeichnen",
+        "explain": "Neue Einnahmen."
+      },
+      {
+        "label": "Es mit einem Veto stoppen",
+        "explain": "Öffentliche Gesundheit."
+      }
+    ]
+  },
+  "m3-gov-casino": {
+    "title": "Neue Kasinolizenz",
+    "body": "Ein Investor will ein Kasino nahe der Hauptstadt.",
+    "options": [
+      {
+        "label": "Sie genehmigen",
+        "explain": "Arbeitsplätze."
+      },
+      {
+        "label": "Sie verweigern",
+        "explain": "Bedenken der Bevölkerung."
+      }
+    ]
+  },
+  "m3-gov-park": {
+    "title": "Neuer Naturpark des Bundesstaates",
+    "body": "Eine Familie stiftet Land für einen Naturpark des Bundesstaates.",
+    "options": [
+      {
+        "label": "Annehmen und finanzieren",
+        "explain": "Naturschutz."
+      },
+      {
+        "label": "Annehmen, aber die Finanzierung aufschieben",
+        "explain": "Haushalt."
+      }
+    ]
+  },
+  "m3-gov-ev": {
+    "title": "Verbot des Verkaufs von Benzinautos",
+    "body": "Aktivisten wollen ab 2035 den Verkauf neuer Benzinautos verbieten.",
+    "options": [
+      {
+        "label": "Es einführen",
+        "explain": "Führungsrolle beim Klima."
+      },
+      {
+        "label": "Es ablehnen",
+        "explain": "Wahlfreiheit der Verbraucher."
+      }
+    ]
+  },
+  "m3-gov-child": {
+    "title": "Mangel an Kinderbetreuung",
+    "body": "Eltern finden keine Kinderbetreuung.",
+    "options": [
+      {
+        "label": "Anbieter bezuschussen",
+        "explain": "Familien helfen."
+      },
+      {
+        "label": "Bürokratie bei der Zulassung abbauen",
+        "explain": "Mehr Angebot."
+      }
+    ]
+  },
+  "m3-gov-teachers": {
+    "title": "Lehrermangel",
+    "body": "In Hunderten von Klassenzimmern fehlen Lehrkräfte.",
+    "options": [
+      {
+        "label": "Einstiegsprämien",
+        "explain": "Anwerben."
+      },
+      {
+        "label": "Beschleunigte Lehrbefähigung",
+        "explain": "Mehr Lehrkräfte."
+      }
+    ]
+  },
+  "m3-gov-police": {
+    "title": "Streit um die Polizeifinanzierung",
+    "body": "Stadtführungen kürzen die Polizeihaushalte.",
+    "options": [
+      {
+        "label": "Landesmittel für die Polizei unterstützen",
+        "explain": "Öffentliche Sicherheit."
+      },
+      {
+        "label": "Die Entscheidungen vor Ort unterstützen",
+        "explain": "Kommunale Selbstverwaltung."
+      }
+    ]
+  },
+  "m3-gov-tax-cut": {
+    "title": "Vorstoß zur Abschaffung der Einkommensteuer",
+    "body": "Verbündete wollen die Einkommensteuer des Bundesstaates schrittweise abschaffen.",
+    "options": [
+      {
+        "label": "Ihn unterstützen",
+        "explain": "Um Arbeitsplätze konkurrieren."
+      },
+      {
+        "label": "Ihn ablehnen",
+        "explain": "Dienstleistungen finanzieren."
+      }
+    ]
+  },
+  "m3-gov-courts": {
+    "title": "Ernennung am Obersten Gericht des Bundesstaates",
+    "body": "Sie können einen Richter am Obersten Gericht des Bundesstaates ernennen.",
+    "options": [
+      {
+        "label": "Einen angesehenen Gemäßigten wählen",
+        "explain": "Vertrauen."
+      },
+      {
+        "label": "Einen ideologischen Verbündeten wählen",
+        "explain": "Vermächtnis."
+      }
+    ]
+  },
+  "m3-gov-elections": {
+    "title": "Gesetz zum Wahlrecht des Bundesstaates",
+    "body": "Die Legislative verabschiedet neue Wahlregeln.",
+    "options": [
+      {
+        "label": "Es unterzeichnen",
+        "explain": "Wahlsicherheit."
+      },
+      {
+        "label": "Es mit einem Veto stoppen",
+        "explain": "Zugang zur Wahl."
+      }
+    ]
+  },
+  "m3-gov-trade": {
+    "title": "Handelsmission im Ausland",
+    "body": "Wirtschaftsführer wollen, dass Sie eine Handelsmission nach Asien leiten.",
+    "options": [
+      {
+        "label": "Sie leiten",
+        "explain": "Investitionen gewinnen."
+      },
+      {
+        "label": "Den Handelsminister entsenden",
+        "explain": "Zu Hause bleiben."
+      }
+    ]
+  },
+  "m3-gov-disaster": {
+    "title": "FEMA lehnt Hilfe ab",
+    "body": "Die FEMA lehnt Ihren Antrag auf Katastrophenhilfe ab.",
+    "options": [
+      {
+        "label": "Öffentlich Widerspruch einlegen",
+        "explain": "Druck."
+      },
+      {
+        "label": "Mittel des Bundesstaates einsetzen",
+        "explain": "Jetzt handeln."
+      }
+    ]
+  }
+}

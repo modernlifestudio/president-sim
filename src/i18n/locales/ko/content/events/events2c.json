@@ -1,0 +1,856 @@
+{
+  "ib-cos-poll-memo": {
+    "title": "내부 여론조사 메모",
+    "body": "여론조사 담당자가 교외 지역 여성 유권자들이 등을 돌리고 있다고 말한다.",
+    "options": [
+      {
+        "label": "생활 밀착형 현안으로 전환",
+        "explain": "생활비 부담이다."
+      },
+      {
+        "label": "기존 노선 유지",
+        "explain": "일관성이다."
+      }
+    ]
+  },
+  "ib-cos-friday": {
+    "title": "금요일 밤 보고서 공개",
+    "body": "참모들이 껄끄러운 보고서를 금요일 늦게 공개하자고 한다.",
+    "options": [
+      {
+        "label": "금요일 밤에 공개",
+        "explain": "묻어 버린다."
+      },
+      {
+        "label": "화요일에 공개",
+        "explain": "책임을 진다."
+      }
+    ]
+  },
+  "ib-cos-holiday": {
+    "title": "휴가 계획",
+    "body": "힘든 보도가 이어지는 주에 가족이 해변 휴가를 원한다.",
+    "options": [
+      {
+        "label": "휴가를 떠난다",
+        "explain": "재충전이다."
+      },
+      {
+        "label": "취소한다",
+        "explain": "대외 이미지다."
+      }
+    ]
+  },
+  "ib-cos-memoir-staff": {
+    "title": "참모 비밀유지계약",
+    "body": "변호사들이 모든 참모에게 비밀유지계약을 요구하자고 제안한다.",
+    "options": [
+      {
+        "label": "의무화한다",
+        "explain": "통제다."
+      },
+      {
+        "label": "거부한다",
+        "explain": "개방성이다."
+      }
+    ]
+  },
+  "ib-cab-dni-threat": {
+    "title": "연례 위협 평가",
+    "body": "국가정보국장이 직설적인 위협 평가를 공개하려 한다.",
+    "options": [
+      {
+        "label": "수정 없이 공개",
+        "explain": "솔직함이다."
+      },
+      {
+        "label": "표현 완화",
+        "explain": "외교다."
+      }
+    ]
+  },
+  "ib-cab-cia-covert": {
+    "title": "비밀 작전 승인 요청",
+    "body": "CIA가 테러 자금책을 겨냥한 비밀 작전 승인을 요청한다.",
+    "options": [
+      {
+        "label": "서명한다",
+        "explain": "행동에 나선다."
+      },
+      {
+        "label": "거절한다",
+        "explain": "역풍의 위험이다."
+      }
+    ]
+  },
+  "ib-cab-nsa-china": {
+    "title": "중국산 항만 크레인",
+    "body": "참모들이 미국 항구의 중국산 크레인이 정보 수집에 악용될 수 있다고 경고한다.",
+    "options": [
+      {
+        "label": "교체한다",
+        "explain": "안보다."
+      },
+      {
+        "label": "점검한다",
+        "explain": "비용이 덜 든다."
+      }
+    ]
+  },
+  "ib-cab-vp-tiebreak": {
+    "title": "부통령의 결정표",
+    "body": "당신의 지명자를 두고 상원 표결이 50 대 50으로 동률이 되었다.",
+    "options": [
+      {
+        "label": "부통령이 결정표를 던지게 한다",
+        "explain": "일을 마무리한다."
+      },
+      {
+        "label": "지명을 철회한다",
+        "explain": "소란을 피한다."
+      }
+    ]
+  },
+  "ib-media-docu": {
+    "title": "스트리밍 다큐멘터리",
+    "body": "한 스트리밍 업체가 다큐멘터리를 위해 비하인드 취재를 원한다.",
+    "options": [
+      {
+        "label": "허용한다",
+        "explain": "인간적인 면모를 보여 준다."
+      },
+      {
+        "label": "거절한다",
+        "explain": "사생활이다."
+      }
+    ]
+  },
+  "ib-media-leak-bio": {
+    "title": "비공식 전기",
+    "body": "한 기자가 비공식 전기를 쓰고 있다.",
+    "options": [
+      {
+        "label": "제한적으로 인터뷰에 응한다",
+        "explain": "내용을 이끈다."
+      },
+      {
+        "label": "무시한다",
+        "explain": "거리를 둔다."
+      }
+    ]
+  },
+  "ib-media-viral": {
+    "title": "화제가 된 영상",
+    "body": "낯선 사람을 돕는 당신의 영상이 빠르게 퍼지고 있다.",
+    "options": [
+      {
+        "label": "공유한다",
+        "explain": "기세를 탄다."
+      },
+      {
+        "label": "겸손하게 넘어간다",
+        "explain": "진정성이다."
+      }
+    ]
+  },
+  "ib-media-press-pool": {
+    "title": "공동 기자단 구성 갈등",
+    "body": "공보실이 공동 기자단에 참여할 언론사를 직접 고르려 한다.",
+    "options": [
+      {
+        "label": "직접 결정한다",
+        "explain": "우호적인 보도다."
+      },
+      {
+        "label": "관례를 지킨다",
+        "explain": "언론의 자유다."
+      }
+    ]
+  },
+  "ib-lobby-crypto": {
+    "title": "암호화폐 업계 모금 행사",
+    "body": "암호화폐 업계 경영진이 대규모 모금 행사를 열겠다고 제안한다.",
+    "options": [
+      {
+        "label": "참석한다",
+        "explain": "자금이다."
+      },
+      {
+        "label": "거절한다",
+        "explain": "거리를 둔다."
+      }
+    ]
+  },
+  "ib-lobby-farm": {
+    "title": "무역을 둘러싼 농업계 로비",
+    "body": "농업 단체들이 보복 조치로 대두 수출이 타격을 입고 있다고 경고한다.",
+    "options": [
+      {
+        "label": "농업 지원을 약속한다",
+        "explain": "숨통을 틔운다."
+      },
+      {
+        "label": "새 무역 협정을 추진한다",
+        "explain": "장기적인 해법이다."
+      }
+    ]
+  },
+  "ib-lobby-hospitals": {
+    "title": "병원 가격 투명성",
+    "body": "병원들이 가격 공개에 저항하고 있다.",
+    "options": [
+      {
+        "label": "투명성을 강제한다",
+        "explain": "소비자다."
+      },
+      {
+        "label": "시행을 미룬다",
+        "explain": "업계다."
+      }
+    ]
+  },
+  "ib-lobby-unions-pension": {
+    "title": "연금 구제 요청",
+    "body": "한 노조 연금 기금이 지급 불능에 직면했다.",
+    "options": [
+      {
+        "label": "구제를 지지한다",
+        "explain": "은퇴자들이다."
+      },
+      {
+        "label": "거절한다",
+        "explain": "도덕적 해이다."
+      }
+    ]
+  },
+  "ib-whip-proxy": {
+    "title": "대리 투표 공방",
+    "body": "의원들이 갓 태어난 아이를 돌보는 동안 원격으로 투표하기를 원한다.",
+    "options": [
+      {
+        "label": "대리 투표를 지지한다",
+        "explain": "가족 친화적이다."
+      },
+      {
+        "label": "반대한다",
+        "explain": "출근해서 일해야 한다."
+      }
+    ]
+  },
+  "ib-whip-motion": {
+    "title": "하원의장 해임 결의",
+    "body": "강경파가 하원의장을 끌어내리겠다고 위협한다.",
+    "options": [
+      {
+        "label": "하원의장을 지킨다",
+        "explain": "안정이다."
+      },
+      {
+        "label": "중립을 지킨다",
+        "explain": "싸움을 피한다."
+      }
+    ]
+  },
+  "ib-whip-ethics": {
+    "title": "우군 의원에 대한 윤리 진정",
+    "body": "한 우군 의원이 윤리 조사를 받고 있다.",
+    "options": [
+      {
+        "label": "물러나라고 요구한다",
+        "explain": "깨끗하다."
+      },
+      {
+        "label": "옹호한다",
+        "explain": "충성이다."
+      }
+    ]
+  },
+  "ib-econ-strike-wave": {
+    "title": "잇따른 파업",
+    "body": "파업이 호텔에서 병원으로 번지고 있다.",
+    "options": [
+      {
+        "label": "노동자들을 지지한다",
+        "explain": "노동계다."
+      },
+      {
+        "label": "빠른 타결을 촉구한다",
+        "explain": "중립이다."
+      }
+    ]
+  },
+  "ib-econ-automation": {
+    "title": "콜센터 자동화",
+    "body": "콜센터들이 직원을 소프트웨어로 대체하고 있다.",
+    "options": [
+      {
+        "label": "노동자 전환 지원에 예산을 투입",
+        "explain": "노동자를 돕는다."
+      },
+      {
+        "label": "흐름에 맡긴다",
+        "explain": "효율이다."
+      }
+    ]
+  },
+  "ib-econ-dollar": {
+    "title": "수출을 옥죄는 강달러",
+    "body": "달러 급등이 제조업체들을 괴롭히고 있다.",
+    "options": [
+      {
+        "label": "달러 약세를 유도하는 발언을 한다",
+        "explain": "수출업체다."
+      },
+      {
+        "label": "침묵한다",
+        "explain": "시장이다."
+      }
+    ]
+  },
+  "ib-econ-eggs": {
+    "title": "다시 오른 장바구니 물가",
+    "body": "식료품 물가 상승이 다시 머리기사를 장식하고 있다.",
+    "options": [
+      {
+        "label": "폭리 조사를 시작한다",
+        "explain": "행동이다."
+      },
+      {
+        "label": "공급 요인을 설명한다",
+        "explain": "솔직함이다."
+      }
+    ]
+  },
+  "ib-dip-pope": {
+    "title": "교황 알현",
+    "body": "바티칸이 교황과의 비공개 알현을 제안한다.",
+    "options": [
+      {
+        "label": "수락한다",
+        "explain": "도덕적 위상이다."
+      },
+      {
+        "label": "국무장관을 보낸다",
+        "explain": "바쁘다."
+      }
+    ]
+  },
+  "ib-dip-king": {
+    "title": "국왕의 국빈 방문",
+    "body": "영국 국왕이 국빈 방문을 계획하고 있다.",
+    "options": [
+      {
+        "label": "성대한 국빈 만찬을 연다",
+        "explain": "특별한 관계다."
+      },
+      {
+        "label": "소박하게 맞는다",
+        "explain": "격식을 낮춘다."
+      }
+    ]
+  },
+  "ib-dip-brics": {
+    "title": "달러에 맞서는 통화권",
+    "body": "신흥국들이 달러를 거치지 않는 무역을 논의하고 있다.",
+    "options": [
+      {
+        "label": "핵심 회원국을 끌어안는다",
+        "explain": "관여다."
+      },
+      {
+        "label": "결과를 경고한다",
+        "explain": "압박이다."
+      }
+    ]
+  },
+  "ib-dip-whale": {
+    "title": "해양 조약",
+    "body": "동맹국들이 공해 보전 조약에 서명하라고 요구한다.",
+    "options": [
+      {
+        "label": "서명한다",
+        "explain": "보전이다."
+      },
+      {
+        "label": "거절한다",
+        "explain": "주권이다."
+      }
+    ]
+  },
+  "ib-gov-tariff-pain": {
+    "title": "관세 피해를 호소하는 주지사들",
+    "body": "농업 주 주지사들이 보복 조치로 수출이 무너지고 있다고 말한다.",
+    "options": [
+      {
+        "label": "농산물을 면제한다",
+        "explain": "숨통을 틔운다."
+      },
+      {
+        "label": "강경하게 버틴다",
+        "explain": "협상 지렛대다."
+      }
+    ]
+  },
+  "ib-gov-transit": {
+    "title": "대중교통 재정 절벽",
+    "body": "대도시 대중교통 체계가 재정 절벽에 직면했다.",
+    "options": [
+      {
+        "label": "긴급 대중교통 지원",
+        "explain": "도시다."
+      },
+      {
+        "label": "먼저 개혁을 요구한다",
+        "explain": "책임성이다."
+      }
+    ]
+  },
+  "ib-emerg-solar": {
+    "title": "태양 폭풍 경보",
+    "body": "예보 당국이 강력한 태양 폭풍이 위성과 전력망을 덮칠 수 있다고 경고한다.",
+    "options": [
+      {
+        "label": "전력망 보호 조치를 지시한다",
+        "explain": "대비한다."
+      },
+      {
+        "label": "지켜본다",
+        "explain": "아마 괜찮을 것이다."
+      }
+    ]
+  },
+  "ib-emerg-dam": {
+    "title": "위험한 댐",
+    "body": "폭우가 마을 위쪽의 노후 댐을 위협하고 있다.",
+    "options": [
+      {
+        "label": "대피를 명령한다",
+        "explain": "안전이 먼저다."
+      },
+      {
+        "label": "보강하고 기다린다",
+        "explain": "공황을 피한다."
+      }
+    ]
+  },
+  "ib-emerg-mine": {
+    "title": "광산 붕괴",
+    "body": "광부 12명이 지하에 갇혔다.",
+    "options": [
+      {
+        "label": "연방 구조대를 보낸다",
+        "explain": "총력 대응이다."
+      },
+      {
+        "label": "주 정부의 구조 작업을 지원한다",
+        "explain": "조율한다."
+      }
+    ]
+  },
+  "dc-tiktok-creator": {
+    "title": "인플루언서 홍보",
+    "body": "디지털 팀이 인플루언서에게 돈을 주고 당신을 홍보하자고 한다.",
+    "options": [
+      {
+        "label": "광고임을 밝히고 진행한다",
+        "explain": "젊은 유권자에게 닿는다."
+      },
+      {
+        "label": "건너뛴다",
+        "explain": "전통적인 방식이다."
+      }
+    ]
+  },
+  "dc-term-limits-congress": {
+    "title": "의회 임기 제한",
+    "body": "의회 임기 제한을 위한 헌법 개정안이 힘을 얻고 있다.",
+    "options": [
+      {
+        "label": "지지한다",
+        "explain": "대중적 개혁이다."
+      },
+      {
+        "label": "반대한다",
+        "explain": "경험이 중요하다."
+      }
+    ]
+  },
+  "dc-stock-ban": {
+    "title": "의원 주식 거래 금지",
+    "body": "유권자 대다수가 의회 의원의 주식 거래 금지를 지지한다.",
+    "options": [
+      {
+        "label": "금지를 앞장서 추진한다",
+        "explain": "깨끗한 정부다."
+      },
+      {
+        "label": "공개 의무만 지지한다",
+        "explain": "완만한 조치다."
+      }
+    ]
+  },
+  "dc-daylight": {
+    "title": "서머타임 영구 시행",
+    "body": "시계를 바꾸는 관행을 끝내는 법안이 올라와 있다.",
+    "options": [
+      {
+        "label": "지지한다",
+        "explain": "인기가 있다."
+      },
+      {
+        "label": "반대한다",
+        "explain": "어두운 겨울 아침이다."
+      }
+    ]
+  },
+  "dc-national-service": {
+    "title": "국가 봉사 프로그램",
+    "body": "참모들이 자발적인 1년 국가 봉사를 제안한다.",
+    "options": [
+      {
+        "label": "시작한다",
+        "explain": "시민 의식의 회복이다."
+      },
+      {
+        "label": "보류한다",
+        "explain": "비용이다."
+      }
+    ]
+  },
+  "dc-metric": {
+    "title": "우주 계획의 야심",
+    "body": "NASA가 유인 화성 탐사에 대한 약속을 원한다.",
+    "options": [
+      {
+        "label": "화성 탐사를 약속한다",
+        "explain": "영감을 준다."
+      },
+      {
+        "label": "달에 집중한다",
+        "explain": "현실적이다."
+      }
+    ]
+  },
+  "dc-olympic-boycott": {
+    "title": "외교적 보이콧",
+    "body": "활동가들이 권위주의 개최국의 대회에 대한 외교적 보이콧을 촉구한다.",
+    "options": [
+      {
+        "label": "외교적으로 보이콧한다",
+        "explain": "가치다."
+      },
+      {
+        "label": "참석한다",
+        "explain": "관여다."
+      }
+    ]
+  },
+  "dc-reparations": {
+    "title": "배상 위원회",
+    "body": "배상 문제를 연구할 위원회를 설치하는 법안이 있다.",
+    "options": [
+      {
+        "label": "위원회를 지지한다",
+        "explain": "연구해 본다."
+      },
+      {
+        "label": "반대한다",
+        "explain": "분열을 부른다."
+      }
+    ]
+  },
+  "dc-forgive-medical": {
+    "title": "의료비 부채 구제",
+    "body": "의료비 부채를 신용 보고서에서 삭제하는 계획이 있다.",
+    "options": [
+      {
+        "label": "채택한다",
+        "explain": "숨통을 틔운다."
+      },
+      {
+        "label": "검토한다",
+        "explain": "신중함이다."
+      }
+    ]
+  },
+  "dc-baby-bonus": {
+    "title": "출산 장려금",
+    "body": "참모들이 5,000달러의 출산 장려금을 제안한다.",
+    "options": [
+      {
+        "label": "제안한다",
+        "explain": "가족 친화적이다."
+      },
+      {
+        "label": "대신 보육을 확대한다",
+        "explain": "표적이 분명하다."
+      }
+    ]
+  },
+  "dc-housing-federal-land": {
+    "title": "연방 토지의 주택",
+    "body": "내무부가 도시 인근의 연방 토지를 주택용으로 내놓을 수 있다.",
+    "options": [
+      {
+        "label": "내놓는다",
+        "explain": "더 많은 주택이다."
+      },
+      {
+        "label": "보호 상태로 둔다",
+        "explain": "보전이다."
+      }
+    ]
+  },
+  "dc-water-rights-tribes": {
+    "title": "부족 수리권 합의",
+    "body": "한 원주민 부족이 오래 미뤄진 수리권 합의를 요구하고 있다.",
+    "options": [
+      {
+        "label": "승인한다",
+        "explain": "정의다."
+      },
+      {
+        "label": "미룬다",
+        "explain": "비용이다."
+      }
+    ]
+  },
+  "dc-sports-betting": {
+    "title": "스포츠 베팅 광고",
+    "body": "부모들이 스포츠 베팅 광고에 대한 제한을 원한다.",
+    "options": [
+      {
+        "label": "광고 제한을 지지한다",
+        "explain": "아이들을 지킨다."
+      },
+      {
+        "label": "주에 맡긴다",
+        "explain": "연방주의다."
+      }
+    ]
+  },
+  "dc-cyber-insurance": {
+    "title": "몸값 지급 금지",
+    "body": "참모들이 랜섬웨어 몸값 지급을 금지하자는 방안을 제안한다.",
+    "options": [
+      {
+        "label": "지급을 금지한다",
+        "explain": "범죄자의 돈줄을 끊는다."
+      },
+      {
+        "label": "신고 의무만 둔다",
+        "explain": "현실적이다."
+      }
+    ]
+  },
+  "dc-quantum": {
+    "title": "양자 암호 경쟁",
+    "body": "전문가들이 경쟁국들이 10년 안에 현재의 암호를 깰 수 있다고 경고한다.",
+    "options": [
+      {
+        "label": "양자 내성 암호 전환에 예산을 투입",
+        "explain": "미래를 대비한다."
+      },
+      {
+        "label": "표준이 나올 때까지 기다린다",
+        "explain": "신중하다."
+      }
+    ]
+  },
+  "dc-drone-wall": {
+    "title": "국경 감시 기술",
+    "body": "국토안보부가 장벽 대신 감시탑을 제안한다.",
+    "options": [
+      {
+        "label": "감시탑에 예산을 투입",
+        "explain": "스마트한 국경이다."
+      },
+      {
+        "label": "물리적 장벽에 예산을 투입",
+        "explain": "눈에 보인다."
+      }
+    ]
+  },
+  "rp-farm-district": {
+    "title": "어려움에 처한 낙농가",
+    "body": "당신 지역구의 낙농가들이 파산 위기에 몰리고 있다.",
+    "options": [
+      {
+        "label": "긴급 우유 가격 조정을 추진한다",
+        "explain": "지역구의 대변자다."
+      },
+      {
+        "label": "시장 개혁을 지지한다",
+        "explain": "장기적이다."
+      }
+    ]
+  },
+  "rp-post-office": {
+    "title": "우체국 폐쇄",
+    "body": "우편 당국이 당신 지역구의 시골 우체국 세 곳을 폐쇄하려 한다.",
+    "options": [
+      {
+        "label": "폐쇄에 맞선다",
+        "explain": "지역구민을 위한 서비스다."
+      },
+      {
+        "label": "통폐합을 받아들인다",
+        "explain": "효율이다."
+      }
+    ]
+  },
+  "rp-veterans-office": {
+    "title": "민원 적체",
+    "body": "당신 지역구 사무소에 답을 받지 못한 재향군인 민원이 수백 건 쌓여 있다.",
+    "options": [
+      {
+        "label": "민원 담당 직원을 늘린다",
+        "explain": "봉사다."
+      },
+      {
+        "label": "가장 오래된 민원을 우선 처리한다",
+        "explain": "우선순위 조정이다."
+      }
+    ]
+  },
+  "sn-treaty": {
+    "title": "조약 비준",
+    "body": "한 무역 조약이 상원 3분의 2의 찬성을 필요로 한다.",
+    "options": [
+      {
+        "label": "비준에 찬성한다",
+        "explain": "정치가다."
+      },
+      {
+        "label": "반대한다",
+        "explain": "노동자를 지킨다."
+      }
+    ]
+  },
+  "sn-whip-race": {
+    "title": "원내총무 출마",
+    "body": "상원 원내총무에 출마할 수 있다.",
+    "options": [
+      {
+        "label": "출마한다",
+        "explain": "지도력이다."
+      },
+      {
+        "label": "평의원으로 남는다",
+        "explain": "자유다."
+      }
+    ]
+  },
+  "sn-impeach-trial": {
+    "title": "탄핵 심판의 배심원",
+    "body": "당신은 대통령 탄핵 심판에서 배심원 역할을 맡고 있다.",
+    "options": [
+      {
+        "label": "당론대로 표결한다",
+        "explain": "충성이다."
+      },
+      {
+        "label": "양심에 따라 표결한다",
+        "explain": "용기의 표본이다."
+      }
+    ]
+  },
+  "gv-hurricane-prep": {
+    "title": "허리케인 시즌 대비",
+    "body": "예보 당국이 활발한 허리케인 시즌을 예측한다.",
+    "options": [
+      {
+        "label": "물자를 미리 배치한다",
+        "explain": "대비한다."
+      },
+      {
+        "label": "폭풍을 기다린다",
+        "explain": "비용을 아낀다."
+      }
+    ]
+  },
+  "gv-ballot-measure": {
+    "title": "주민 발의",
+    "body": "유권자들이 최저임금 주민 발의안을 두고 결정하게 된다.",
+    "options": [
+      {
+        "label": "지지한다",
+        "explain": "인기가 있다."
+      },
+      {
+        "label": "반대한다",
+        "explain": "기업 환경이다."
+      }
+    ]
+  },
+  "gv-legislature-session": {
+    "title": "특별 회기",
+    "body": "재산세 문제를 다루도록 주의회를 특별 회기로 소집할 수 있다.",
+    "options": [
+      {
+        "label": "소집한다",
+        "explain": "지금 행동한다."
+      },
+      {
+        "label": "정규 회기를 기다린다",
+        "explain": "인내다."
+      }
+    ]
+  },
+  "gv-campus": {
+    "title": "대학 등록금 동결",
+    "body": "학생들이 주립대학 등록금 동결을 원한다.",
+    "options": [
+      {
+        "label": "등록금을 동결한다",
+        "explain": "부담 완화다."
+      },
+      {
+        "label": "성과에 예산을 연계한다",
+        "explain": "책임성이다."
+      }
+    ]
+  },
+  "cp-rally-weather": {
+    "title": "빗속의 유세",
+    "body": "폭풍이 당신의 가장 큰 야외 유세를 위협하고 있다.",
+    "options": [
+      {
+        "label": "그래도 연다",
+        "explain": "뚝심이다."
+      },
+      {
+        "label": "실내로 옮긴다",
+        "explain": "군중이 줄어든다."
+      }
+    ]
+  },
+  "cp-town-hall-tv": {
+    "title": "방송 타운홀 토론",
+    "body": "한 방송사가 부동층 유권자들과 함께하는 황금 시간대 타운홀 토론을 제안한다.",
+    "options": [
+      {
+        "label": "수락한다",
+        "explain": "설득한다."
+      },
+      {
+        "label": "거절한다",
+        "explain": "위험하다."
+      }
+    ]
+  },
+  "cp-surrogate": {
+    "title": "유명인 지원 유세",
+    "body": "유명한 음악가가 당신을 위해 선거 운동을 하고 싶어 한다.",
+    "options": [
+      {
+        "label": "수락한다",
+        "explain": "열기다."
+      },
+      {
+        "label": "거절한다",
+        "explain": "시선을 분산시킨다."
+      }
+    ]
+  }
+}

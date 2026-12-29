@@ -1,0 +1,66 @@
+{
+  "locale": "ja",
+  "achievements": [
+    {
+      "id": "presidentsim_sworn_in",
+      "points": 50,
+      "title": "就任宣誓",
+      "beforeEarnedDescription": "大統領として就任宣誓を行う。",
+      "afterEarnedDescription": "大統領として就任宣誓を行いました。"
+    },
+    {
+      "id": "presidentsim_first_100_days",
+      "points": 75,
+      "title": "最初の100日",
+      "beforeEarnedDescription": "大統領として最初の100日を務める。",
+      "afterEarnedDescription": "大統領として最初の100日を務めました。"
+    },
+    {
+      "id": "presidentsim_crisis_manager",
+      "points": 100,
+      "title": "危機管理",
+      "beforeEarnedDescription": "危機を1件解決する。",
+      "afterEarnedDescription": "危機を解決しました。"
+    },
+    {
+      "id": "presidentsim_balanced_books",
+      "points": 75,
+      "title": "均衡財政",
+      "beforeEarnedDescription": "大統領として連邦予算を均衡させる。",
+      "afterEarnedDescription": "大統領として連邦予算を均衡させました。"
+    },
+    {
+      "id": "presidentsim_steady_approval",
+      "points": 100,
+      "title": "安定した支持率",
+      "beforeEarnedDescription": "大統領として支持率70%に達するか、任期終了時に支持率50%以上を保つ。",
+      "afterEarnedDescription": "支持率を安定して保ちました。"
+    },
+    {
+      "id": "presidentsim_reelected",
+      "points": 75,
+      "title": "再選",
+      "beforeEarnedDescription": "大統領として再選を果たす。",
+      "afterEarnedDescription": "大統領として再選を果たしました。"
+    },
+    {
+      "id": "presidentsim_two_full_terms",
+      "points": 100,
+      "title": "2期満了",
+      "beforeEarnedDescription": "大統領として2期を最後まで務める。",
+      "afterEarnedDescription": "大統領として2期を最後まで務めました。"
+    }
+  ],
+  "leaderboard": {
+    "id": "presidentsim_end_of_term_approval",
+    "name": "任期終了時の支持率",
+    "scoreFormat": "Integer",
+    "scoreFormatSuffix": "%",
+    "scoreFormatSuffixPlural": "%",
+    "sortOrder": "High to Low",
+    "scoreRange": {
+      "min": 0,
+      "max": 100
+    }
+  }
+}

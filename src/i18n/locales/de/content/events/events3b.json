@@ -1,0 +1,1122 @@
+{
+  "l3-hear-ceo": {
+    "title": "Ein Bankchef im Kreuzverhör",
+    "body": "Bei einer Anhörung zu Überziehungsgebühren haben Sie fünf Minuten, um den Chef einer Großbank zu befragen.",
+    "options": [
+      {
+        "label": "Auf den viralen Moment setzen",
+        "explain": "Schlagzeilen machen."
+      },
+      {
+        "label": "Inhaltliche Fragen stellen",
+        "explain": "Glaubwürdigkeit aufbauen."
+      }
+    ]
+  },
+  "l3-hear-whistle": {
+    "title": "Aussage eines Hinweisgebers",
+    "body": "Ein Hinweisgeber eines Rüstungskonzerns möchte vor Ihrem Ausschuss aussagen.",
+    "options": [
+      {
+        "label": "Die Aussage unterstützen",
+        "explain": "Rechenschaft."
+      },
+      {
+        "label": "Es diskret behandeln",
+        "explain": "Einen Zirkus vermeiden."
+      }
+    ]
+  },
+  "l3-hear-tech": {
+    "title": "Vorbereitung einer Tech-Anhörung",
+    "body": "Mitarbeiter haben harte Fragen für Führungskräfte sozialer Medien vorbereitet.",
+    "options": [
+      {
+        "label": "Den Schutz von Kindern in den Mittelpunkt stellen",
+        "explain": "Überparteiliches Anliegen."
+      },
+      {
+        "label": "Die Zensur in den Mittelpunkt stellen",
+        "explain": "Priorität der Basis."
+      }
+    ]
+  },
+  "l3-hear-boring": {
+    "title": "Unauffällige Kontrollanhörung",
+    "body": "Eine Kontrollanhörung zur Verschwendung bei der Beschaffung fand kein Echo in der Presse.",
+    "options": [
+      {
+        "label": "Trotzdem einen Bericht veröffentlichen",
+        "explain": "Die Arbeit machen."
+      },
+      {
+        "label": "Weitergehen",
+        "explain": "Größere Auseinandersetzungen wählen."
+      }
+    ]
+  },
+  "l3-hear-walkout": {
+    "title": "Auszug aus dem Ausschuss",
+    "body": "Die andere Partei verlässt aus Protest eine Ausschussberatung.",
+    "options": [
+      {
+        "label": "Ohne sie fortfahren",
+        "explain": "Weitermachen."
+      },
+      {
+        "label": "Vertagen und verhandeln",
+        "explain": "Sie zurückholen."
+      }
+    ]
+  },
+  "l3-hear-subpoena": {
+    "title": "Abstimmung über eine Vorladung",
+    "body": "Der Vorsitzende Ihres Ausschusses will einen früheren Amtsträger aus Ihrer eigenen Partei vorladen.",
+    "options": [
+      {
+        "label": "Mit Ja stimmen",
+        "explain": "Prinzip vor Partei."
+      },
+      {
+        "label": "Mit Nein stimmen",
+        "explain": "Parteitreue."
+      }
+    ]
+  },
+  "l3-hear-surprise": {
+    "title": "Ihr Ausschnitt aus der Anhörung wird viral",
+    "body": "Ein scharfer Wortwechsel zwischen Ihnen und einem Zeugen hat zehn Millionen Aufrufe.",
+    "options": [
+      {
+        "label": "Damit Spenden sammeln",
+        "explain": "Das Eisen schmieden, solange es heiß ist."
+      },
+      {
+        "label": "Unauffällig bleiben",
+        "explain": "Inhalt statt Prominenz."
+      }
+    ]
+  },
+  "l3-whip-count": {
+    "title": "Anruf des Einpeitschers vor einer schwierigen Abstimmung",
+    "body": "Der Einpeitscher braucht Ihre Stimme für ein Gesetz, das in Ihrem Wahlkreis unbeliebt ist.",
+    "options": [
+      {
+        "label": "Mit der Partei stimmen",
+        "explain": "Teamplayer."
+      },
+      {
+        "label": "Nach Ihrem Wahlkreis stimmen",
+        "explain": "Die Wähler zuerst."
+      }
+    ]
+  },
+  "l3-whip-trade": {
+    "title": "Angebot eines Stimmentauschs",
+    "body": "Ein Kollege bietet an, Ihr Gesetz zu unterstützen, wenn Sie sein Projekt unterstützen.",
+    "options": [
+      {
+        "label": "Den Tausch eingehen",
+        "explain": "Gesetzgebung ist Mannschaftssport."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Jedes Gesetz nach seinem Inhalt beurteilen."
+      }
+    ]
+  },
+  "l3-whip-leadership": {
+    "title": "Wahl der Parteiführung",
+    "body": "Ihre Partei wählt eine neue Führung, und beide Kandidaten wollen Ihre Unterstützung.",
+    "options": [
+      {
+        "label": "Den Favoriten unterstützen",
+        "explain": "Auf der Seite der Sieger stehen."
+      },
+      {
+        "label": "Den Reformer unterstützen",
+        "explain": "Bewegung in die Sache bringen."
+      }
+    ]
+  },
+  "l3-whip-rule": {
+    "title": "Aufstand bei der Abstimmung über die Verfahrensregel",
+    "body": "Hardliner drohen, die Verfahrensregel für ein Ausgabengesetz zu Fall zu bringen.",
+    "options": [
+      {
+        "label": "Sich den Rebellen anschließen",
+        "explain": "Druckmittel."
+      },
+      {
+        "label": "Der Führung helfen, sie durchzubringen",
+        "explain": "Ordnung."
+      }
+    ]
+  },
+  "l3-whip-discharge": {
+    "title": "Unterschrift unter den überparteilichen Antrag",
+    "body": "Ein überparteilicher Antrag auf Entlassung aus dem Ausschuss würde eine Abstimmung erzwingen, die die Führung blockiert.",
+    "options": [
+      {
+        "label": "Ihn unterzeichnen",
+        "explain": "Das Repräsentantenhaus abstimmen lassen."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Die Führung respektieren."
+      }
+    ]
+  },
+  "l3-whip-proxy": {
+    "title": "Versäumte Abstimmungen",
+    "body": "Eine Lokalzeitung stellt fest, dass Sie während des Wahlkampfs 12 Abstimmungen versäumt haben.",
+    "options": [
+      {
+        "label": "Sich zu lückenloser Anwesenheit verpflichten",
+        "explain": "Präsenz zeigen."
+      },
+      {
+        "label": "Die Abwägung erklären",
+        "explain": "Wahlkämpfe zählen."
+      }
+    ]
+  },
+  "l3-fili-talk": {
+    "title": "Die ganze Nacht das Wort im Senat halten",
+    "body": "Sie könnten stundenlang gegen ein Gesetz reden, das Sie ablehnen.",
+    "options": [
+      {
+        "label": "Die ganze Nacht reden",
+        "explain": "Ein Zeichen setzen."
+      },
+      {
+        "label": "Verfahrensverzögerungen nutzen",
+        "explain": "Still wirksam."
+      }
+    ]
+  },
+  "l3-fili-reform": {
+    "title": "Abstimmung über eine Ausnahme vom Filibuster",
+    "body": "Die Führung will eine Ausnahme für ein Gesetz zum Wahlrecht.",
+    "options": [
+      {
+        "label": "Für die Ausnahme stimmen",
+        "explain": "Das Gesetz durchbringen."
+      },
+      {
+        "label": "Mit Nein stimmen",
+        "explain": "Die Rechte der Minderheit schützen."
+      }
+    ]
+  },
+  "l3-fili-gang": {
+    "title": "Einladung einer überparteilichen Gruppe",
+    "body": "Eine Gruppe von zehn Senatoren lädt Sie ein, einer überparteilichen Arbeitsgruppe beizutreten.",
+    "options": [
+      {
+        "label": "Der Gruppe beitreten",
+        "explain": "Vermittler."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Bei der Führung bleiben."
+      }
+    ]
+  },
+  "l3-fili-hold": {
+    "title": "Einen Einspruch einlegen",
+    "body": "Sie können eine Nominierung mit einem Einspruch blockieren, um Zugeständnisse für Ihren Bundesstaat zu erreichen.",
+    "options": [
+      {
+        "label": "Den Einspruch einlegen",
+        "explain": "Druckmittel für Ihren Bundesstaat."
+      },
+      {
+        "label": "Es laufen lassen",
+        "explain": "Kollegialität."
+      }
+    ]
+  },
+  "l3-fili-cloture": {
+    "title": "Die Rechnung beim Debattenschluss",
+    "body": "Der Führung fehlen zwei Stimmen für den Debattenschluss bei einem Gesetz, das Sie unterstützen.",
+    "options": [
+      {
+        "label": "Kollegen auf der anderen Seite des Gangs umwerben",
+        "explain": "Die Stimmen finden."
+      },
+      {
+        "label": "Es scheitern lassen und damit Wahlkampf machen",
+        "explain": "Es zum Thema machen."
+      }
+    ]
+  },
+  "l3-conf-cabinet": {
+    "title": "Umstrittener Kandidat für das Kabinett",
+    "body": "Ein Kandidat mit wenig Erfahrung kommt vor Ihren Ausschuss.",
+    "options": [
+      {
+        "label": "Für die Bestätigung stimmen",
+        "explain": "Rücksicht auf den Präsidenten."
+      },
+      {
+        "label": "Dagegen stimmen",
+        "explain": "Beraten und zustimmen."
+      }
+    ]
+  },
+  "l3-conf-judge": {
+    "title": "Die Entscheidung über den blauen Zettel",
+    "body": "Ein Richterkandidat aus Ihrem Heimatstaat braucht Ihren blauen Zettel.",
+    "options": [
+      {
+        "label": "Den blauen Zettel zurücksenden",
+        "explain": "Die Richterbank besetzen."
+      },
+      {
+        "label": "Ihn zurückhalten",
+        "explain": "Eine andere Wahl verlangen."
+      }
+    ]
+  },
+  "l3-conf-ambassador": {
+    "title": "Spender als Botschafterkandidat",
+    "body": "Ein Großspender, der als Botschafter nominiert wurde, konnte den Staatschef des Landes nicht nennen.",
+    "options": [
+      {
+        "label": "Mit Nein stimmen",
+        "explain": "Kompetenz zählt."
+      },
+      {
+        "label": "Mit Ja stimmen",
+        "explain": "Repräsentativer Posten."
+      }
+    ]
+  },
+  "l3-conf-justice": {
+    "title": "Bestätigungsabstimmung für den Obersten Gerichtshof",
+    "body": "Sie sind eine entscheidende Stimme bei einem Kandidaten für den Obersten Gerichtshof.",
+    "options": [
+      {
+        "label": "Für die Bestätigung stimmen",
+        "explain": "Qualifizierter Kandidat."
+      },
+      {
+        "label": "Dagegen stimmen",
+        "explain": "Rechtsauffassung."
+      }
+    ]
+  },
+  "l3-conf-hearing": {
+    "title": "Ihre Frage in der Anhörung wird viral",
+    "body": "Eine pointierte Frage, die Sie einem Kandidaten gestellt haben, beherrscht die Nachrichtensender.",
+    "options": [
+      {
+        "label": "Darauf aufbauen",
+        "explain": "Das eigene Profil schärfen."
+      },
+      {
+        "label": "Zu Sachthemen übergehen",
+        "explain": "Seriös bleiben."
+      }
+    ]
+  },
+  "l3-town-angry": {
+    "title": "Demonstranten zur Gesundheitspolitik füllen Ihre Bürgerversammlung",
+    "body": "Hunderte Demonstranten füllen Ihre Bürgerversammlung wegen der Gesundheitspolitik.",
+    "options": [
+      {
+        "label": "Jede Frage beantworten",
+        "explain": "Sich stellen."
+      },
+      {
+        "label": "Früher beenden",
+        "explain": "Einen viralen Zusammenbruch vermeiden."
+      }
+    ]
+  },
+  "l3-town-virtual": {
+    "title": "Telefonische Bürgerversammlung",
+    "body": "Mitarbeiter schlagen eine telefonische Bürgerversammlung statt Veranstaltungen vor Ort vor.",
+    "options": [
+      {
+        "label": "Sie vor Ort abhalten",
+        "explain": "Zugänglichkeit."
+      },
+      {
+        "label": "Auf das Telefon setzen",
+        "explain": "Mehr Menschen erreichen."
+      }
+    ]
+  },
+  "l3-town-farmer": {
+    "title": "Farmer bei der Bürgerversammlung",
+    "body": "Farmer aus der Region fordern Hilfe bei Verlusten durch die Dürre.",
+    "options": [
+      {
+        "label": "Einen Vorstoß für Katastrophenhilfe zusagen",
+        "explain": "An ihrer Seite stehen."
+      },
+      {
+        "label": "Die Grenzen des Bundes erklären",
+        "explain": "Ehrlichkeit."
+      }
+    ]
+  },
+  "l3-town-veteran": {
+    "title": "Beschwerde eines Veteranen über die Veteranenbehörde",
+    "body": "Ein Veteran erzählt eine erschütternde Geschichte über Verzögerungen bei der Veteranenbehörde.",
+    "options": [
+      {
+        "label": "Vor Ort einen Fall anlegen",
+        "explain": "Persönliche Hilfe."
+      },
+      {
+        "label": "Eine Anhörung zusagen",
+        "explain": "Lösung für das System."
+      }
+    ]
+  },
+  "l3-town-teacher": {
+    "title": "Lehrkräfte füllen den Saal",
+    "body": "Lehrkräfte wollen Ihre Unterstützung für höhere Bildungsausgaben des Bundes.",
+    "options": [
+      {
+        "label": "Unterstützung zusagen",
+        "explain": "Hinter den Lehrkräften stehen."
+      },
+      {
+        "label": "Über Entscheidungen vor Ort sprechen",
+        "explain": "Die Bundesstaaten führen."
+      }
+    ]
+  },
+  "l3-town-heckler": {
+    "title": "Ein Zwischenrufer geht zu weit",
+    "body": "Ein Zwischenrufer stört Ihre Bürgerversammlung mit persönlichen Beleidigungen.",
+    "options": [
+      {
+        "label": "Ruhig darauf eingehen",
+        "explain": "Höflichkeit vorleben."
+      },
+      {
+        "label": "Ihn hinausführen lassen",
+        "explain": "Ordnung wahren."
+      }
+    ]
+  },
+  "l3-dist-plant": {
+    "title": "Werksschließung in Ihrem Wahlkreis",
+    "body": "Ein großer Arbeitgeber schließt ein Werk mit 900 Arbeitsplätzen.",
+    "options": [
+      {
+        "label": "Um einen Zuschuss des Bundes kämpfen",
+        "explain": "Arbeitsplätze retten."
+      },
+      {
+        "label": "Sich auf Umschulungen konzentrieren",
+        "explain": "Nach vorn blicken."
+      }
+    ]
+  },
+  "l3-dist-earmark": {
+    "title": "Zweckgebundene Mittel für Brücke und Krankenhaus",
+    "body": "Sie können zweckgebundene Mittel für eine Brücke und einen Krankenhausflügel beantragen.",
+    "options": [
+      {
+        "label": "Beides beantragen",
+        "explain": "Etwas für die Heimat erreichen."
+      },
+      {
+        "label": "Nichts beantragen",
+        "explain": "Keine Gefälligkeitsprojekte."
+      }
+    ]
+  },
+  "l3-dist-post": {
+    "title": "Benennung eines Postamts",
+    "body": "Eine Familie bittet Sie, ein Postamt nach einem gefallenen Soldaten zu benennen.",
+    "options": [
+      {
+        "label": "Das Gesetz einbringen",
+        "explain": "Die Gefallenen ehren."
+      },
+      {
+        "label": "Stattdessen ein Denkmal vorschlagen",
+        "explain": "Eine andere Würdigung."
+      }
+    ]
+  },
+  "l3-dist-flood": {
+    "title": "Sturzfluten in der Heimat",
+    "body": "Sturzfluten treffen Ihren Wahlkreis während einer entscheidenden Abstimmungswoche.",
+    "options": [
+      {
+        "label": "Sofort nach Hause fliegen",
+        "explain": "Vor Ort sein."
+      },
+      {
+        "label": "Bleiben, um über Hilfe abzustimmen",
+        "explain": "Das Geld beschaffen."
+      }
+    ]
+  },
+  "l3-dist-office": {
+    "title": "Personal im Wahlkreisbüro",
+    "body": "Ihr Rückstand bei Bürgeranliegen ist auf 400 Fälle angewachsen.",
+    "options": [
+      {
+        "label": "Zwei weitere Sachbearbeiter einstellen",
+        "explain": "Den Bürgern dienen."
+      },
+      {
+        "label": "Den Rückstand nach Dringlichkeit ordnen",
+        "explain": "Mit weniger mehr erreichen."
+      }
+    ]
+  },
+  "l3-dist-fair": {
+    "title": "Runde über die Kreismessen",
+    "body": "Fünf Kreismessen finden am selben Wochenende statt.",
+    "options": [
+      {
+        "label": "Alle fünf besuchen",
+        "explain": "Politik zum Anfassen."
+      },
+      {
+        "label": "Die größte auswählen",
+        "explain": "Effizienz."
+      }
+    ]
+  },
+  "l3-dist-parade": {
+    "title": "Streit um eine Einladung zur Parade",
+    "body": "Eine Aktivistengruppe lädt Sie ein, bei ihrer Parade mitzumarschieren.",
+    "options": [
+      {
+        "label": "Mitmarschieren",
+        "explain": "Solidarität zeigen."
+      },
+      {
+        "label": "Höflich ablehnen",
+        "explain": "Streit vermeiden."
+      }
+    ]
+  },
+  "l3-dist-school": {
+    "title": "Schießerei an einer Schule in Ihrem Wahlkreis",
+    "body": "Eine Schießerei an einer örtlichen Highschool lässt die Gemeinde erschüttert zurück.",
+    "options": [
+      {
+        "label": "Auf neue Waffengesetze drängen",
+        "explain": "Jetzt handeln."
+      },
+      {
+        "label": "Sich auf Mittel für die Sicherheit an Schulen konzentrieren",
+        "explain": "Gemeinsamer Nenner."
+      }
+    ]
+  },
+  "l3-comm-assign": {
+    "title": "Wunsch nach einem Ausschusssitz",
+    "body": "Sie können einen Sitz im Haushaltsausschuss oder im Ausschuss für Energie und Handel beantragen.",
+    "options": [
+      {
+        "label": "Haushaltsausschuss",
+        "explain": "Über das Geld bestimmen."
+      },
+      {
+        "label": "Energie und Handel",
+        "explain": "Breite Zuständigkeit."
+      }
+    ]
+  },
+  "l3-comm-chair": {
+    "title": "Vorsitz eines Unterausschusses",
+    "body": "Die Führung bietet Ihnen den Vorsitz eines Unterausschusses an, wenn Sie loyal bleiben.",
+    "options": [
+      {
+        "label": "Annehmen",
+        "explain": "Macht."
+      },
+      {
+        "label": "Ablehnen, um unabhängig zu bleiben",
+        "explain": "Freiheit."
+      }
+    ]
+  },
+  "l3-comm-markup": {
+    "title": "Änderungsantrag in der Ausschussberatung",
+    "body": "Sie können einen Änderungsantrag einbringen, der die Mittel für Breitband im ländlichen Raum schützt.",
+    "options": [
+      {
+        "label": "Ihn einbringen",
+        "explain": "Etwas für das ländliche Amerika erreichen."
+      },
+      {
+        "label": "Ihn für das Plenum aufheben",
+        "explain": "Größere Bühne."
+      }
+    ]
+  },
+  "l3-comm-report": {
+    "title": "Überparteilicher Ausschussbericht",
+    "body": "Ihr Ausschuss legt einen seltenen einstimmigen Bericht zur Behandlung von Opioidabhängigkeit vor.",
+    "options": [
+      {
+        "label": "Ihn im Fernsehen vertreten",
+        "explain": "Ergebnisse zeigen."
+      },
+      {
+        "label": "Den Vorsitzenden vorangehen lassen",
+        "explain": "Die Anerkennung teilen."
+      }
+    ]
+  },
+  "l3-comm-staff": {
+    "title": "Verlust Ihres besten Mitarbeiters",
+    "body": "Ihr wichtigster Mitarbeiter für Gesetzgebung wechselt zu einer Lobbyfirma.",
+    "options": [
+      {
+        "label": "Ein Gegenangebot machen",
+        "explain": "Talente halten."
+      },
+      {
+        "label": "Ihm alles Gute wünschen",
+        "explain": "Drehtür."
+      }
+    ]
+  },
+  "l3-bill-first": {
+    "title": "Ihr erstes Gesetz",
+    "body": "Sie müssen Ihr erstes Gesetz auswählen, das Sie einbringen.",
+    "options": [
+      {
+        "label": "Wohnungen für Veteranen",
+        "explain": "Beliebt und überparteilich."
+      },
+      {
+        "label": "Reform der Wahlkampffinanzierung",
+        "explain": "Eigenes Schwerpunktthema."
+      }
+    ]
+  },
+  "l3-bill-cosponsor": {
+    "title": "Bitte um Mitträgerschaft",
+    "body": "Ein Kollege der anderen Partei bittet Sie, ein Gesetz zur Krebsforschung mitzutragen.",
+    "options": [
+      {
+        "label": "Es mittragen",
+        "explain": "Überparteilichkeit."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Ihm nicht helfen."
+      }
+    ]
+  },
+  "l3-bill-stuck": {
+    "title": "Ihr Gesetz steckt im Ausschuss fest",
+    "body": "Der Vorsitzende will Ihr Gesetz nicht auf die Tagesordnung setzen.",
+    "options": [
+      {
+        "label": "Es an ein Gesetz hängen, das verabschiedet werden muss",
+        "explain": "Kreativ."
+      },
+      {
+        "label": "Mitträger gewinnen",
+        "explain": "Geduld."
+      }
+    ]
+  },
+  "l3-bill-passes": {
+    "title": "Ihr Gesetz passiert das Repräsentantenhaus",
+    "body": "Ihr Gesetz wurde mit 300 Stimmen angenommen.",
+    "options": [
+      {
+        "label": "Eine Feier veranstalten",
+        "explain": "Den Erfolg für sich verbuchen."
+      },
+      {
+        "label": "Den Kollegen still danken",
+        "explain": "Kollegial."
+      }
+    ]
+  },
+  "l3-bill-poison": {
+    "title": "Änderungsantrag als Giftpille",
+    "body": "Die andere Partei fügt Ihrem Gesetz eine Giftpille hinzu.",
+    "options": [
+      {
+        "label": "Ihn annehmen, um das Gesetz durchzubringen",
+        "explain": "Etwas ist besser als nichts."
+      },
+      {
+        "label": "Das Gesetz zurückziehen",
+        "explain": "Prinzip."
+      }
+    ]
+  },
+  "l3-fund-pac": {
+    "title": "Geld von Unternehmens-PACs",
+    "body": "Ihr Finanzchef sagt, der Verzicht auf Geld von Unternehmens-PACs koste 400.000 Dollar.",
+    "options": [
+      {
+        "label": "Es ablehnen",
+        "explain": "Sauberer Wahlkampf."
+      },
+      {
+        "label": "Es annehmen",
+        "explain": "Wettbewerbsfähige Wahlkampfkasse."
+      }
+    ]
+  },
+  "l3-fund-call": {
+    "title": "Zeit für Spenderanrufe",
+    "body": "Ihr Finanzteam möchte vier Stunden Spenderanrufe am Tag.",
+    "options": [
+      {
+        "label": "Die Anrufe machen",
+        "explain": "Geld zählt."
+      },
+      {
+        "label": "Höchstens zwei Stunden",
+        "explain": "Gesetze machen."
+      }
+    ]
+  },
+  "l3-fund-small": {
+    "title": "Welle von Kleinspenden",
+    "body": "Ein viraler Moment hat Tausende kleine Spenden eingebracht.",
+    "options": [
+      {
+        "label": "Den Spendern mit einem Video danken",
+        "explain": "Gemeinschaft aufbauen."
+      },
+      {
+        "label": "Es still verbuchen",
+        "explain": "Für später aufheben."
+      }
+    ]
+  },
+  "l3-fund-stock": {
+    "title": "Prüfung von Aktienhandel",
+    "body": "Eine Kontrollorganisation meldet zeitlich auffällige Aktiengeschäfte Ihres Ehepartners.",
+    "options": [
+      {
+        "label": "Das Vermögen in einen Blind Trust legen",
+        "explain": "Zweifel ausräumen."
+      },
+      {
+        "label": "Darauf beharren, dass es Zufall war",
+        "explain": "Sich verteidigen."
+      }
+    ]
+  },
+  "l3-fund-ban": {
+    "title": "Verbot des Aktienhandels für Kongressmitglieder",
+    "body": "Ein Gesetz würde Mitgliedern des Kongresses den Handel mit Aktien verbieten.",
+    "options": [
+      {
+        "label": "Es mittragen",
+        "explain": "Aufräumen."
+      },
+      {
+        "label": "Es ablehnen",
+        "explain": "Persönliche Freiheit."
+      }
+    ]
+  },
+  "l3-media-sunday": {
+    "title": "Einladung in eine Sonntagssendung",
+    "body": "Eine Sonntagmorgensendung möchte Sie zum Haushalt befragen.",
+    "options": [
+      {
+        "label": "Annehmen",
+        "explain": "Nationale Aufmerksamkeit."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Fangfragen vermeiden."
+      }
+    ]
+  },
+  "l3-media-podcast": {
+    "title": "Auftritt in einem beliebten Podcast",
+    "body": "Ein führender Podcast mit jungem Publikum möchte ein langes Interview.",
+    "options": [
+      {
+        "label": "Zusagen",
+        "explain": "Junge Wähler erreichen."
+      },
+      {
+        "label": "Absagen",
+        "explain": "Unberechenbares Format."
+      }
+    ]
+  },
+  "l3-media-local": {
+    "title": "Interview für die Wahlempfehlung der Lokalzeitung",
+    "body": "Die wichtigste Zeitung des Wahlkreises möchte ein Gespräch mit der Redaktion.",
+    "options": [
+      {
+        "label": "Zusagen",
+        "explain": "Die Lokalpresse respektieren."
+      },
+      {
+        "label": "Auslassen",
+        "explain": "Sie empfehlen Sie nie."
+      }
+    ]
+  },
+  "l3-media-attack": {
+    "title": "Moderator eines Nachrichtensenders greift Sie an",
+    "body": "Ein Moderator zur besten Sendezeit hat zehn Minuten lang Ihre Abstimmung angegriffen.",
+    "options": [
+      {
+        "label": "In den sozialen Medien antworten",
+        "explain": "Zurückschlagen."
+      },
+      {
+        "label": "Es ignorieren",
+        "explain": "Es nicht nähren."
+      }
+    ]
+  },
+  "l3-sen-presidential": {
+    "title": "Gerüchte über eine Präsidentschaftskandidatur",
+    "body": "Kommentatoren sagen, Sie könnten für das Präsidentenamt kandidieren.",
+    "options": [
+      {
+        "label": "Iowa und New Hampshire besuchen",
+        "explain": "Die Lage sondieren."
+      },
+      {
+        "label": "Interesse bestreiten",
+        "explain": "Sich auf den Senat konzentrieren."
+      }
+    ]
+  },
+  "l3-sen-foreign": {
+    "title": "Senatsdelegation ins Ausland",
+    "body": "Sie sind zu einer Kongressdelegation nach Europa und Asien eingeladen.",
+    "options": [
+      {
+        "label": "Mitreisen",
+        "explain": "Außenpolitische Erfahrung sammeln."
+      },
+      {
+        "label": "Zu Hause bleiben",
+        "explain": "Kritik an Vergnügungsreisen vermeiden."
+      }
+    ]
+  },
+  "l3-sen-treaty": {
+    "title": "Steuerabkommen braucht zwei Drittel",
+    "body": "Ein Steuerabkommen braucht zwei Drittel des Senats.",
+    "options": [
+      {
+        "label": "Für die Ratifizierung stimmen",
+        "explain": "Globale Zusammenarbeit."
+      },
+      {
+        "label": "Mit Nein stimmen",
+        "explain": "Souveränität."
+      }
+    ]
+  },
+  "l3-sen-war": {
+    "title": "Resolution zu den Kriegsbefugnissen",
+    "body": "Eine Resolution würde die Unterstützung der USA für einen Militäreinsatz im Ausland beenden.",
+    "options": [
+      {
+        "label": "Mit Ja stimmen",
+        "explain": "Der Kongress muss zustimmen."
+      },
+      {
+        "label": "Mit Nein stimmen",
+        "explain": "Hinter dem Oberbefehlshaber stehen."
+      }
+    ]
+  },
+  "l3-sen-seniority": {
+    "title": "Der dienstältere Senator brüskiert Sie",
+    "body": "Der dienstältere Senator Ihres Bundesstaates schließt Sie von einer Ankündigung für den Heimatstaat aus.",
+    "options": [
+      {
+        "label": "Eine eigene Veranstaltung abhalten",
+        "explain": "Sich behaupten."
+      },
+      {
+        "label": "Darüber hinwegsehen",
+        "explain": "Auf lange Sicht spielen."
+      }
+    ]
+  },
+  "l3-sen-rural": {
+    "title": "Schließungen ländlicher Krankenhäuser",
+    "body": "Drei ländliche Krankenhäuser in Ihrem Bundesstaat stehen vor der Schließung.",
+    "options": [
+      {
+        "label": "Ein Rettungsgesetz einbringen",
+        "explain": "Die Versorgung auf dem Land retten."
+      },
+      {
+        "label": "Auf Telemedizin setzen",
+        "explain": "Die Versorgung modernisieren."
+      }
+    ]
+  },
+  "l3-rep-freshman": {
+    "title": "Sprecher der neuen Abgeordneten",
+    "body": "Andere neu gewählte Abgeordnete wollen Sie als Sprecher ihrer Gruppe.",
+    "options": [
+      {
+        "label": "Annehmen",
+        "explain": "Weg in die Führung."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Interne Machtkämpfe vermeiden."
+      }
+    ]
+  },
+  "l3-rep-primary-threat": {
+    "title": "Herausforderer in der Vorwahl taucht auf",
+    "body": "Ein gut finanzierter Herausforderer vom Flügel Ihrer Partei bereitet eine Kandidatur vor.",
+    "options": [
+      {
+        "label": "Sich zur Basis hin bewegen",
+        "explain": "Die Gefahr entschärfen."
+      },
+      {
+        "label": "Den Kurs halten",
+        "explain": "Auf Ihre Bilanz vertrauen."
+      }
+    ]
+  },
+  "l3-rep-district-swing": {
+    "title": "Ihr Wahlkreis wird umkämpft",
+    "body": "Durch den neuen Zuschnitt ist Ihr Sitz umkämpft geworden.",
+    "options": [
+      {
+        "label": "Ihre Abstimmungen mäßigen",
+        "explain": "Sich anpassen."
+      },
+      {
+        "label": "Mehr Geld sammeln",
+        "explain": "Den Gegner überbieten."
+      }
+    ]
+  },
+  "l3-rep-caucus": {
+    "title": "Beitritt zu einer ideologischen Gruppe",
+    "body": "Zwei Gruppen wollen Sie als Mitglied.",
+    "options": [
+      {
+        "label": "Der Gruppe der Problemlöser beitreten",
+        "explain": "Überparteilich."
+      },
+      {
+        "label": "Der Gruppe der Hardliner beitreten",
+        "explain": "Kämpfen."
+      }
+    ]
+  },
+  "l3-rep-speaker": {
+    "title": "Drama bei der Wahl des Sprechers",
+    "body": "Die Wahl des Sprechers geht in mehrere Wahlgänge.",
+    "options": [
+      {
+        "label": "Den Kandidaten in jedem Wahlgang unterstützen",
+        "explain": "Loyalität."
+      },
+      {
+        "label": "Die Stimme für Regeländerungen zurückhalten",
+        "explain": "Druckmittel."
+      }
+    ]
+  },
+  "l3-rep-motion": {
+    "title": "Ein Flügel will den Sprecher absetzen",
+    "body": "Ein Flügel reicht einen Antrag ein, den Sprecher abzusetzen.",
+    "options": [
+      {
+        "label": "Für die Vertagung des Antrags stimmen",
+        "explain": "Stabilität."
+      },
+      {
+        "label": "Für die Absetzung stimmen",
+        "explain": "Rechenschaft."
+      }
+    ]
+  },
+  "l3-ethics-gift": {
+    "title": "Geschenkreise eines Lobbyisten",
+    "body": "Ein Lobbyist bietet eine bezahlte Bildungsreise ins Ausland an.",
+    "options": [
+      {
+        "label": "Ablehnen",
+        "explain": "Den Anschein vermeiden."
+      },
+      {
+        "label": "Mit Offenlegung annehmen",
+        "explain": "Legal und nützlich."
+      }
+    ]
+  },
+  "l3-ethics-staff": {
+    "title": "Vorwurf gegen einen Mitarbeiter",
+    "body": "Einem leitenden Mitarbeiter wird Belästigung vorgeworfen.",
+    "options": [
+      {
+        "label": "Ihn suspendieren und ermitteln",
+        "explain": "Null Toleranz."
+      },
+      {
+        "label": "Auf die Fakten warten",
+        "explain": "Faires Verfahren."
+      }
+    ]
+  },
+  "l3-ethics-residence": {
+    "title": "Frage zum Wohnsitz",
+    "body": "Reporter fragen, ob Sie wirklich in Ihrem Wahlkreis wohnen.",
+    "options": [
+      {
+        "label": "Die Unterlagen vorlegen",
+        "explain": "Transparenz."
+      },
+      {
+        "label": "Es abtun",
+        "explain": "Verleumdung."
+      }
+    ]
+  },
+  "l3-ethics-sleep": {
+    "title": "Übernachten im Büro",
+    "body": "Ein Bericht stellt fest, dass Sie in Ihrem Büro im Kapitol schlafen, um Geld zu sparen.",
+    "options": [
+      {
+        "label": "Es verteidigen",
+        "explain": "Sparsam."
+      },
+      {
+        "label": "Sich eine Wohnung nehmen",
+        "explain": "Die Geschichte beenden."
+      }
+    ]
+  },
+  "l3-cmp-debate": {
+    "title": "Debatte im Kongresswahlkampf",
+    "body": "Ihr Gegner fordert Sie zu fünf Debatten heraus.",
+    "options": [
+      {
+        "label": "Zwei annehmen",
+        "explain": "Vernünftig."
+      },
+      {
+        "label": "Alle fünf annehmen",
+        "explain": "Selbstvertrauen."
+      }
+    ]
+  },
+  "l3-cmp-ad": {
+    "title": "Entscheidung über einen Angriffsspot",
+    "body": "Ihre Berater wollen einen Spot, der die Bilanz Ihres Gegners als Unternehmer angreift.",
+    "options": [
+      {
+        "label": "Ihn senden",
+        "explain": "Ihn definieren."
+      },
+      {
+        "label": "Einen positiven Porträtspot senden",
+        "explain": "Sich vorstellen."
+      }
+    ]
+  },
+  "l3-cmp-endorse": {
+    "title": "Unterstützung durch eine Gewerkschaft",
+    "body": "Eine große Gewerkschaft wägt ihre Wahlempfehlung ab.",
+    "options": [
+      {
+        "label": "Ihre Forderungen erfüllen",
+        "explain": "Sie sich verdienen."
+      },
+      {
+        "label": "Für sich werben",
+        "explain": "Auf der eigenen Bilanz stehen."
+      }
+    ]
+  },
+  "l3-cmp-gotv": {
+    "title": "Budget für die Wählermobilisierung",
+    "body": "Ihr Wahlkampfleiter vor Ort will die Ausgaben für Haustürbesuche verdoppeln.",
+    "options": [
+      {
+        "label": "Sie verdoppeln",
+        "explain": "Die Bodenarbeit gewinnt."
+      },
+      {
+        "label": "In Fernsehwerbung investieren",
+        "explain": "Große Reichweite."
+      }
+    ]
+  },
+  "l3-cmp-turnout": {
+    "title": "Zahlen zur vorzeitigen Stimmabgabe",
+    "body": "Die vorzeitige Stimmabgabe in Ihren Hochburgen bleibt zurück.",
+    "options": [
+      {
+        "label": "Einen prominenten Wahlkampfhelfer holen",
+        "explain": "Neuer Schwung."
+      },
+      {
+        "label": "Offensive per SMS",
+        "explain": "Günstig und gezielt."
+      }
+    ]
+  },
+  "l3-cmp-gaffe": {
+    "title": "Ausrutscher im Wahlkampf",
+    "body": "Sie haben den Namen einer Stadt in Ihrem eigenen Wahlkreis falsch ausgesprochen.",
+    "options": [
+      {
+        "label": "Über sich selbst lachen",
+        "explain": "Nahbar."
+      },
+      {
+        "label": "Es ignorieren",
+        "explain": "Es geht vorbei."
+      }
+    ]
+  },
+  "l3-cmp-yard": {
+    "title": "Diebstahl von Wahlplakaten",
+    "body": "Über Nacht wurden Hunderte Ihrer Wahlplakate gestohlen.",
+    "options": [
+      {
+        "label": "Einen witzigen Spot darüber machen",
+        "explain": "Aus der Not eine Tugend machen."
+      },
+      {
+        "label": "Es still melden",
+        "explain": "Weitergehen."
+      }
+    ]
+  },
+  "l3-cmp-poll": {
+    "title": "Durchgesickerte interne Umfrage",
+    "body": "Ihre interne Umfrage, die ein knappes Rennen zeigt, ist durchgesickert.",
+    "options": [
+      {
+        "label": "Sie zum Spendensammeln nutzen",
+        "explain": "Dringlichkeit."
+      },
+      {
+        "label": "Sie herunterspielen",
+        "explain": "Panik vermeiden."
+      }
+    ]
+  }
+}

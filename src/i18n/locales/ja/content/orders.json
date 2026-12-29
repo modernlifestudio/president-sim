@@ -1,0 +1,517 @@
+{
+  "xo-hiring-freeze": {
+    "title": "連邦職員の採用凍結",
+    "summary": "連邦政府の文民職員の採用を凍結します。",
+    "approvalIssues": [
+      "労働組合が反対"
+    ]
+  },
+  "xo-student-debt": {
+    "title": "学生ローン救済令",
+    "summary": "連邦学生ローンの一部を免除します。",
+    "approvalIssues": [
+      "訴訟の可能性",
+      "費用"
+    ]
+  },
+  "xo-price-gouging": {
+    "title": "不当な価格つり上げ対策令",
+    "summary": "不当な価格つり上げに対処するよう各省庁に指示します。",
+    "approvalIssues": [
+      "経済界は越権だと批判"
+    ]
+  },
+  "xo-procurement": {
+    "title": "米国製品優先調達令",
+    "summary": "連邦契約における米国産比率の基準を引き上げます。",
+    "approvalIssues": [
+      "同盟国が不満"
+    ]
+  },
+  "xo-waste": {
+    "title": "政府効率化指令",
+    "summary": "すべての省庁の無駄を監査します。",
+    "approvalIssues": [
+      "職員が不安"
+    ]
+  },
+  "xo-cyber-ci": {
+    "title": "重要インフラサイバー対策令",
+    "summary": "パイプラインと公益事業者にサイバー基準を義務づけます。",
+    "approvalIssues": [
+      "業界の対応コスト"
+    ]
+  },
+  "xo-automation-gov": {
+    "title": "連邦自動システム令",
+    "summary": "政府が購入する自動システムの安全性試験を義務づけます。",
+    "approvalIssues": [
+      "ハイテク業界の反発"
+    ]
+  },
+  "xo-zero-trust": {
+    "title": "ゼロトラスト連邦ネットワーク令",
+    "summary": "連邦ITをゼロトラスト型のセキュリティに移行します。",
+    "approvalIssues": [
+      "影響は軽微"
+    ]
+  },
+  "xo-data-broker": {
+    "title": "外国データブローカー禁止令",
+    "summary": "敵対国への米国データの販売を禁止します。",
+    "approvalIssues": [
+      "企業のコスト増"
+    ]
+  },
+  "xo-app-ban": {
+    "title": "敵対国アプリ規制令",
+    "summary": "敵対国が支配するアプリを規制します。",
+    "approvalIssues": [
+      "表現の自由をめぐる訴訟"
+    ]
+  },
+  "xo-border-emergency": {
+    "title": "国境非常事態宣言",
+    "summary": "国境の非常事態を宣言し、資金を振り替えます。",
+    "approvalIssues": [
+      "訴訟",
+      "越権との批判"
+    ]
+  },
+  "xo-intel-sharing": {
+    "title": "同盟国情報共有指令",
+    "summary": "ファイブ・アイズのパートナーとの情報共有を拡大します。",
+    "approvalIssues": [
+      "プライバシーへの懸念"
+    ]
+  },
+  "xo-readiness": {
+    "title": "部隊即応態勢令",
+    "summary": "整備と訓練を大幅に強化します。",
+    "approvalIssues": [
+      "費用"
+    ]
+  },
+  "xo-sanctions-auth": {
+    "title": "制裁執行令",
+    "summary": "既存の制裁の執行を強化します。",
+    "approvalIssues": [
+      "経済界との摩擦"
+    ]
+  },
+  "xo-cbrn": {
+    "title": "生物防衛備え令",
+    "summary": "備蓄とパンデミックの早期警戒を進めます。",
+    "approvalIssues": [
+      "影響は軽微"
+    ]
+  },
+  "xo-tariff": {
+    "title": "緊急関税布告",
+    "summary": "非常時の権限に基づいて関税を課します。",
+    "approvalIssues": [
+      "価格上昇",
+      "貿易戦争"
+    ]
+  },
+  "xo-dereg": {
+    "title": "規制一時停止令",
+    "summary": "新たな連邦規制を凍結します。",
+    "approvalIssues": [
+      "消費者団体が反対"
+    ]
+  },
+  "xo-supply": {
+    "title": "供給網強靱化令",
+    "summary": "重要な供給網を把握し、多様化します。",
+    "approvalIssues": [
+      "影響は軽微"
+    ]
+  },
+  "xo-noncompete": {
+    "title": "競業避止制限令",
+    "summary": "連邦契約における競業避止条項を制限します。",
+    "approvalIssues": [
+      "企業による訴訟"
+    ]
+  },
+  "xo-trade-mission": {
+    "title": "貿易使節団指令",
+    "summary": "閣僚が率いる海外貿易使節団を派遣します。",
+    "approvalIssues": [
+      "影響は軽微"
+    ]
+  },
+  "xo-climate": {
+    "title": "連邦クリーン電力指令",
+    "summary": "連邦政府の建物にクリーン電力の基準を設けます。",
+    "approvalIssues": [
+      "化石燃料の州が提訴"
+    ]
+  },
+  "xo-drill": {
+    "title": "連邦所有地エネルギー令",
+    "summary": "連邦所有地を新たな採掘権の対象として開放します。",
+    "approvalIssues": [
+      "環境団体による訴訟"
+    ]
+  },
+  "xo-spr": {
+    "title": "戦略石油備蓄の放出",
+    "summary": "戦略備蓄から石油を放出します。",
+    "approvalIssues": [
+      "備蓄を減らす"
+    ]
+  },
+  "xo-grid-emergency": {
+    "title": "電力網緊急対策令",
+    "summary": "最も脆弱な電力網を緊急に強化します。",
+    "approvalIssues": [
+      "公益事業者のコスト増"
+    ]
+  },
+  "xo-infra-fast": {
+    "title": "インフラ迅速化令",
+    "summary": "連邦事業の審査を迅速化します。",
+    "approvalIssues": [
+      "環境団体による訴訟"
+    ]
+  },
+  "xo-ethics": {
+    "title": "行政府倫理令",
+    "summary": "退任する高官のロビー活動を禁止します。",
+    "approvalIssues": [
+      "職員の不満"
+    ]
+  },
+  "xo-voting": {
+    "title": "投票アクセス令",
+    "summary": "有権者登録を支援するよう各省庁に指示します。",
+    "approvalIssues": [
+      "党派的な攻撃"
+    ]
+  },
+  "xo-religious": {
+    "title": "信教の自由令",
+    "summary": "連邦補助金における信仰団体を保護します。",
+    "approvalIssues": [
+      "公民権団体が反対"
+    ]
+  },
+  "xo-police-standards": {
+    "title": "警察基準令",
+    "summary": "連邦の武力行使基準を定めます。",
+    "approvalIssues": [
+      "警察組合が反対"
+    ]
+  },
+  "xo-opioids": {
+    "title": "オピオイド緊急対策令",
+    "summary": "オピオイドを公衆衛生上の緊急事態と宣言します。",
+    "approvalIssues": [
+      "影響は軽微"
+    ]
+  },
+  "xo-housing": {
+    "title": "住宅向け連邦所有地令",
+    "summary": "余剰の連邦所有地を住宅用に開放します。",
+    "approvalIssues": [
+      "地元の反対"
+    ]
+  },
+  "xo-veterans-jobs": {
+    "title": "退役軍人採用令",
+    "summary": "連邦職員の採用で退役軍人を優先します。",
+    "approvalIssues": [
+      "影響は軽微"
+    ]
+  },
+  "xo-payment-pause": {
+    "title": "学生ローン返済猶予の延長",
+    "summary": "連邦学生ローンの返済猶予を6か月延長します。",
+    "approvalIssues": [
+      "納税者の負担",
+      "裁判所が権限を疑問視"
+    ]
+  },
+  "xo-irs-service": {
+    "title": "内国歳入庁納税者サービス指令",
+    "summary": "還付の迅速化、電話の待ち時間短縮、無料の電子申告を命じます。",
+    "approvalIssues": [
+      "影響は軽微"
+    ]
+  },
+  "xo-improper-payments": {
+    "title": "不適正支払い対策",
+    "summary": "重複や不正な連邦支払いを止めるよう各省庁に指示します。",
+    "approvalIssues": [
+      "支援団体は受給資格のある家庭が打ち切られることを懸念"
+    ]
+  },
+  "xo-junk-fees": {
+    "title": "不当手数料対策",
+    "summary": "チケット、ホテル、銀行取引の隠れた手数料を禁止するよう規制当局に指示します。",
+    "approvalIssues": [
+      "業界は越権だと批判"
+    ]
+  },
+  "xo-opportunity-zones": {
+    "title": "機会特区再生令",
+    "summary": "連邦補助金を困窮した地域に振り向けます。",
+    "approvalIssues": [
+      "住民より投資家が得をするとの批判"
+    ]
+  },
+  "xo-fed-telework": {
+    "title": "オフィス回帰令",
+    "summary": "連邦職員の大半のフルタイム在宅勤務を廃止します。",
+    "approvalIssues": [
+      "労働組合が反発",
+      "オフィス不足"
+    ]
+  },
+  "xo-workforce-train": {
+    "title": "職業訓練向けペル奨学金拡大指令",
+    "summary": "短期の資格取得課程にも職業訓練の助成を開放します。",
+    "approvalIssues": [
+      "質の管理への懸念"
+    ]
+  },
+  "xo-hypersonic": {
+    "title": "極超音速防衛加速令",
+    "summary": "極超音速兵器に対するミサイル防衛を迅速化します。",
+    "approvalIssues": [
+      "費用",
+      "軍拡競争への警告"
+    ]
+  },
+  "xo-national-guard": {
+    "title": "州兵の国境派遣",
+    "summary": "国境警備隊を支援するため州兵部隊を派遣します。",
+    "approvalIssues": [
+      "連邦の統制をめぐり州が提訴"
+    ]
+  },
+  "xo-cfius": {
+    "title": "外国投資審査令",
+    "summary": "軍事基地周辺の外国による買収の審査を強化します。",
+    "approvalIssues": [
+      "投資家が遅れを不満"
+    ]
+  },
+  "xo-space-force": {
+    "title": "宇宙領域把握指令",
+    "summary": "衛星の追跡と米国の宇宙資産の防護を拡大します。",
+    "approvalIssues": [
+      "費用"
+    ]
+  },
+  "xo-veterans-care": {
+    "title": "退役軍人地域医療令",
+    "summary": "より多くの退役軍人が退役軍人省の費用で民間の医師を受診できるようにします。",
+    "approvalIssues": [
+      "退役軍人省の労働組合が反対"
+    ]
+  },
+  "xo-arctic-patrol": {
+    "title": "北極圏安全保障戦略令",
+    "summary": "北極圏での哨戒と砕氷船の即応態勢を強化します。",
+    "approvalIssues": [
+      "費用"
+    ]
+  },
+  "xo-cartel-terror": {
+    "title": "カルテルのテロ組織指定令",
+    "summary": "主要なカルテルを外国テロ組織に指定します。",
+    "approvalIssues": [
+      "メキシコが反発",
+      "法的な疑問"
+    ]
+  },
+  "xo-merger-review": {
+    "title": "競争・合併審査令",
+    "summary": "大規模合併の独占禁止審査の強化を命じます。",
+    "approvalIssues": [
+      "ウォール街が取引の遅れを警告"
+    ]
+  },
+  "xo-export-promotion": {
+    "title": "輸出促進構想",
+    "summary": "商務省と輸出入銀行が小規模輸出業者を支援します。",
+    "approvalIssues": [
+      "影響は軽微"
+    ]
+  },
+  "xo-de-minimis": {
+    "title": "少額免税の抜け穴を封鎖",
+    "summary": "低価格の小包の無関税での輸入を廃止します。",
+    "approvalIssues": [
+      "オンライン購入者の負担増"
+    ]
+  },
+  "xo-red-tape": {
+    "title": "規制「2対1」令",
+    "summary": "新たな規制1件ごとに2件の規制の廃止を義務づけます。",
+    "approvalIssues": [
+      "消費者団体が反対",
+      "訴訟"
+    ]
+  },
+  "xo-small-biz-contracts": {
+    "title": "中小企業向け契約目標",
+    "summary": "中小企業に発注される契約の割合を引き上げます。",
+    "approvalIssues": [
+      "大手請負業者の不満"
+    ]
+  },
+  "xo-shipbuilding": {
+    "title": "造船業再生令",
+    "summary": "米国建造の船舶を優先し、外国建造の船舶に手数料を課します。",
+    "approvalIssues": [
+      "荷主がコスト増を警告"
+    ]
+  },
+  "xo-right-to-repair": {
+    "title": "修理する権利令",
+    "summary": "農業機械や電子機器の独立系業者による修理を守るよう各省庁に指示します。",
+    "approvalIssues": [
+      "メーカーが反対"
+    ]
+  },
+  "xo-chip-security": {
+    "title": "半導体供給安全保障令",
+    "summary": "連邦調達で信頼できる半導体供給業者を優先します。",
+    "approvalIssues": [
+      "コスト増"
+    ]
+  },
+  "xo-ransomware": {
+    "title": "ランサムウェア対応令",
+    "summary": "ランサムウェア集団を妨害し、支払いを凍結する対策チームを設けます。",
+    "approvalIssues": [
+      "プライバシーへの懸念"
+    ]
+  },
+  "xo-broadband-map": {
+    "title": "ブロードバンドアクセス令",
+    "summary": "地方のブロードバンド許認可を迅速化し、整備状況の地図を修正します。",
+    "approvalIssues": [
+      "通信事業者が地図に異議"
+    ]
+  },
+  "xo-quantum": {
+    "title": "耐量子暗号指令",
+    "summary": "連邦システムを耐量子暗号に移行します。",
+    "approvalIssues": [
+      "省庁のコスト増"
+    ]
+  },
+  "xo-kids-online": {
+    "title": "子どものオンライン安全令",
+    "summary": "未成年者を狙った有害な設計を抑えるよう規制当局に指示します。",
+    "approvalIssues": [
+      "表現の自由をめぐる訴訟",
+      "ハイテク業界の働きかけ"
+    ]
+  },
+  "xo-gov-tech": {
+    "title": "デジタルサービス近代化令",
+    "summary": "税、パスポート、給付の申請書をオンライン化し、スマートフォンでの利用を優先します。",
+    "approvalIssues": [
+      "影響は軽微"
+    ]
+  },
+  "xo-spectrum": {
+    "title": "周波数確保令",
+    "summary": "次世代無線通信のために連邦の電波を開放します。",
+    "approvalIssues": [
+      "国防総省が周波数帯の喪失に抵抗"
+    ]
+  },
+  "xo-mental-health": {
+    "title": "メンタルヘルス相談窓口令",
+    "summary": "988相談窓口と移動式対応チームに資金を充てます。",
+    "approvalIssues": [
+      "費用"
+    ]
+  },
+  "xo-school-choice": {
+    "title": "学校選択拡大令",
+    "summary": "連邦の教育補助金を、チャータースクールや私立学校に通う生徒にも使えるようにします。",
+    "approvalIssues": [
+      "教員組合が反対",
+      "訴訟"
+    ]
+  },
+  "xo-free-speech": {
+    "title": "表現の自由回復令",
+    "summary": "連邦当局者が、合法的な表現を削除するようプラットフォームに圧力をかけることを禁じます。",
+    "approvalIssues": [
+      "批判派は偽情報の増加を懸念"
+    ]
+  },
+  "xo-drug-pricing": {
+    "title": "最恵国待遇の薬価令",
+    "summary": "一部のメディケアの薬価を、他の富裕国が支払う価格に連動させます。",
+    "approvalIssues": [
+      "製薬会社が提訴"
+    ]
+  },
+  "xo-reentry": {
+    "title": "再出発支援令",
+    "summary": "連邦刑務所を出所する人向けの就労支援を拡充します。",
+    "approvalIssues": [
+      "犯罪に甘いとの攻撃"
+    ]
+  },
+  "xo-permit-reform": {
+    "title": "許認可期限令",
+    "summary": "連邦の環境審査を2年以内に制限します。",
+    "approvalIssues": [
+      "環境団体による訴訟"
+    ]
+  },
+  "xo-lng-exports": {
+    "title": "LNG輸出承認令",
+    "summary": "新たな天然ガス輸出基地の承認を再開します。",
+    "approvalIssues": [
+      "気候団体が反対",
+      "家庭用ガス料金の上昇"
+    ]
+  },
+  "xo-nuclear": {
+    "title": "先進原子力導入令",
+    "summary": "小型モジュール炉の認可を迅速化します。",
+    "approvalIssues": [
+      "廃棄物の保管への懸念"
+    ]
+  },
+  "xo-ev-charging": {
+    "title": "EV充電回廊令",
+    "summary": "州間高速道路沿いに急速充電器を設置します。",
+    "approvalIssues": [
+      "地方の州は懐疑的"
+    ]
+  },
+  "xo-water-pipes": {
+    "title": "鉛管交換令",
+    "summary": "鉛製の水道管の交換を加速します。",
+    "approvalIssues": [
+      "費用"
+    ]
+  },
+  "xo-critical-minerals": {
+    "title": "重要鉱物生産令",
+    "summary": "重要鉱物の国内採掘と加工を迅速化します。",
+    "approvalIssues": [
+      "先住民部族と環境団体の反対"
+    ]
+  },
+  "xo-wildfire": {
+    "title": "山火事対策強化令",
+    "summary": "過密になった連邦の森林を間伐し、送電線を強化します。",
+    "approvalIssues": [
+      "影響は軽微"
+    ]
+  }
+}

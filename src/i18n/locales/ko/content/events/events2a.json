@@ -1,0 +1,926 @@
+{
+  "ib-cos-reshuffle": {
+    "title": "중간선거 앞둔 참모 이탈",
+    "body": "여러 고위 보좌관이 중간선거 전에 떠나고 싶어 한다.",
+    "options": [
+      {
+        "label": "거물급 인사 영입",
+        "explain": "경험 많은 인재들이다."
+      },
+      {
+        "label": "내부 승진",
+        "explain": "충성스러운 팀이다."
+      }
+    ]
+  },
+  "ib-cos-schedule": {
+    "title": "순방과 입법 사이",
+    "body": "비서실장은 경합주를 순회하거나, 워싱턴에 남아 표 결집에 나서거나 둘 중 하나를 택해야 한다고 말한다.",
+    "options": [
+      {
+        "label": "경합주 순회",
+        "explain": "선거 운동 모드다."
+      },
+      {
+        "label": "남아서 표 결집",
+        "explain": "내부 승부다."
+      }
+    ]
+  },
+  "ib-cos-presser": {
+    "title": "기자회견 요청",
+    "body": "단독 기자회견을 연 지 두 달이 지났다.",
+    "options": [
+      {
+        "label": "이번 주 개최",
+        "explain": "소통하는 모습이다."
+      },
+      {
+        "label": "인터뷰만 유지",
+        "explain": "주도권을 쥔다."
+      }
+    ]
+  },
+  "ib-cos-speech": {
+    "title": "집무실 대국민 연설",
+    "body": "참모진이 경제를 주제로 황금 시간대 집무실 연설을 하자고 제안한다.",
+    "options": [
+      {
+        "label": "연설한다",
+        "explain": "큰 무대다."
+      },
+      {
+        "label": "위기 때를 위해 아껴 둔다",
+        "explain": "남용하지 않는다."
+      }
+    ]
+  },
+  "ib-cos-leakers": {
+    "title": "기밀 유출 조사 제안",
+    "body": "기밀 유출이 잇따르자 비서실장이 고위 참모들에게 거짓말 탐지기 조사를 하자고 한다.",
+    "options": [
+      {
+        "label": "거짓말 탐지기 승인",
+        "explain": "단속한다."
+      },
+      {
+        "label": "제안 거부",
+        "explain": "팀을 믿는다."
+      }
+    ]
+  },
+  "ib-cos-ethics": {
+    "title": "윤리 서약 개정",
+    "body": "감시 단체들이 퇴임하는 참모에 대해 더 엄격한 로비 금지 규정을 요구한다.",
+    "options": [
+      {
+        "label": "5년 금지 채택",
+        "explain": "깨끗한 정부다."
+      },
+      {
+        "label": "현행 규정 유지",
+        "explain": "인재 영입이 중요하다."
+      }
+    ]
+  },
+  "ib-cab-state-travel": {
+    "title": "국무장관 순방 계획",
+    "body": "국무장관이 아시아 10개국 순방을 제안한다.",
+    "options": [
+      {
+        "label": "순방 승인",
+        "explain": "존재감을 보인다."
+      },
+      {
+        "label": "일정 단축",
+        "explain": "국내에 집중한다."
+      }
+    ]
+  },
+  "ib-cab-treasury-sanctions": {
+    "title": "재무부 제재안",
+    "body": "재무부가 허위 정보 공작에 자금을 대는 올리가르히들을 겨냥한 제재안을 마련했다.",
+    "options": [
+      {
+        "label": "승인",
+        "explain": "압박한다."
+      },
+      {
+        "label": "협상 때까지 보류",
+        "explain": "협상 카드로 쓴다."
+      }
+    ]
+  },
+  "ib-cab-ag-indict": {
+    "title": "법무부 장관의 독립성",
+    "body": "법무부 장관이 법무부의 독립성을 공개적으로 확인해 달라고 요청한다.",
+    "options": [
+      {
+        "label": "독립성 확인",
+        "explain": "규범을 지킨다."
+      },
+      {
+        "label": "언급 거부",
+        "explain": "선택지를 남겨 둔다."
+      }
+    ]
+  },
+  "ib-cab-dhs-grants": {
+    "title": "국토안보 보조금",
+    "body": "국토안보부가 보조금을 대도시에서 농촌 카운티로 옮기고 싶어 한다.",
+    "options": [
+      {
+        "label": "전환 승인",
+        "explain": "농촌에 집중한다."
+      },
+      {
+        "label": "기존 배분 방식 유지",
+        "explain": "위험도 기준이다."
+      }
+    ]
+  },
+  "ib-cab-hhs-drug": {
+    "title": "의약품 부족 경고",
+    "body": "보건복지부가 소아용 항생제 부족을 경고한다.",
+    "options": [
+      {
+        "label": "국방물자생산법 발동",
+        "explain": "지금 당장 더 만든다."
+      },
+      {
+        "label": "제조사에 증산 요청",
+        "explain": "자발적 협조다."
+      }
+    ]
+  },
+  "ib-cab-ed-loans": {
+    "title": "학자금 대출 관리업체 부실",
+    "body": "교육부 장관은 대출 관리업체들이 수백만 건의 계좌를 잘못 처리하고 있다고 말한다.",
+    "options": [
+      {
+        "label": "최악의 업체 계약 해지",
+        "explain": "책임을 묻는다."
+      },
+      {
+        "label": "경고 발령",
+        "explain": "절차를 밟는다."
+      }
+    ]
+  },
+  "ib-cab-energy-reactors": {
+    "title": "소형 원자로",
+    "body": "에너지부 장관이 소형 모듈 원자로의 인허가를 신속히 처리하고 싶어 한다.",
+    "options": [
+      {
+        "label": "신속 처리",
+        "explain": "깨끗하고 안정적인 전력이다."
+      },
+      {
+        "label": "정상 심사 유지",
+        "explain": "신중하게 간다."
+      }
+    ]
+  },
+  "ib-cab-commerce-chips": {
+    "title": "반도체 수출 통제",
+    "body": "상무부가 첨단 반도체 수출 제한을 강화하자고 제안한다.",
+    "options": [
+      {
+        "label": "통제 강화",
+        "explain": "안보다."
+      },
+      {
+        "label": "현행 규정 유지",
+        "explain": "통상이다."
+      }
+    ]
+  },
+  "ib-cab-labor-heat": {
+    "title": "작업장 폭염 기준",
+    "body": "노동부 장관이 최초의 연방 폭염 안전 규정을 제안한다.",
+    "options": [
+      {
+        "label": "승인",
+        "explain": "노동자 안전이다."
+      },
+      {
+        "label": "의견 수렴까지 연기",
+        "explain": "절차를 밟는다."
+      }
+    ]
+  },
+  "ib-cab-dot-bridges": {
+    "title": "노후 교량 보고서",
+    "body": "교통부는 상태가 나쁜 교량이 4만 개에 이른다고 보고한다.",
+    "options": [
+      {
+        "label": "보수 우선",
+        "explain": "먼저 고친다."
+      },
+      {
+        "label": "예산 편성까지 대기",
+        "explain": "순서를 지킨다."
+      }
+    ]
+  },
+  "ib-cab-ag-snap": {
+    "title": "보충영양지원제도 근로 요건",
+    "body": "농무부가 식품 지원의 근로 요건을 강화할지 묻는다.",
+    "options": [
+      {
+        "label": "강화",
+        "explain": "근로가 먼저다."
+      },
+      {
+        "label": "유지",
+        "explain": "사회 안전망이다."
+      }
+    ]
+  },
+  "ib-cab-hud-rents": {
+    "title": "사상 최고 임대료",
+    "body": "주택도시개발부는 30개 대도시권의 임대료가 사상 최고치를 기록했다고 보고한다.",
+    "options": [
+      {
+        "label": "주택 바우처 확대",
+        "explain": "세입자를 돕는다."
+      },
+      {
+        "label": "용도지역 개혁 인센티브 추진",
+        "explain": "더 많이 짓는다."
+      }
+    ]
+  },
+  "ib-cab-interior-lease": {
+    "title": "해상풍력 임대권",
+    "body": "내무부가 새로운 해상풍력 임대권을 경매에 부치고 싶어 한다.",
+    "options": [
+      {
+        "label": "경매 진행",
+        "explain": "청정에너지다."
+      },
+      {
+        "label": "어업 단체를 고려해 보류",
+        "explain": "의견을 듣는다."
+      }
+    ]
+  },
+  "ib-cab-va-claims": {
+    "title": "소각 구덩이 질환 청구 급증",
+    "body": "재향군인들이 소각 구덩이 관련 질환으로 사상 최대 규모의 청구를 냈다.",
+    "options": [
+      {
+        "label": "심사 인력 충원",
+        "explain": "속도를 낸다."
+      },
+      {
+        "label": "처리 자동화",
+        "explain": "효율이다."
+      }
+    ]
+  },
+  "ib-intel-satellite": {
+    "title": "위성 이상 접근",
+    "body": "외국 위성이 미국 정찰 위성을 바짝 따라다니고 있다.",
+    "options": [
+      {
+        "label": "항의 제기",
+        "explain": "외교다."
+      },
+      {
+        "label": "우주 방어 가속",
+        "explain": "억지력이다."
+      }
+    ]
+  },
+  "ib-intel-election": {
+    "title": "선거 개입 경고",
+    "body": "정보 당국이 다음 선거를 겨냥한 외국의 영향력 공작을 경고한다.",
+    "options": [
+      {
+        "label": "국민에게 공개",
+        "explain": "유권자를 미리 대비시킨다."
+      },
+      {
+        "label": "의회에 비공개 보고",
+        "explain": "신중하게 다룬다."
+      }
+    ]
+  },
+  "ib-intel-mole": {
+    "title": "내부 스파이 의혹",
+    "body": "방첩 당국이 한 방산 업체 안에 내부 스파이가 있다고 의심한다.",
+    "options": [
+      {
+        "label": "감시 승인",
+        "explain": "찾아낸다."
+      },
+      {
+        "label": "조용히 접근 제한",
+        "explain": "확산을 막는다."
+      }
+    ]
+  },
+  "ib-intel-balloon": {
+    "title": "정찰 풍선 포착",
+    "body": "고고도 풍선 하나가 몬태나 상공을 떠돌고 있다.",
+    "options": [
+      {
+        "label": "해상 상공에서 격추",
+        "explain": "안전하고 단호하다."
+      },
+      {
+        "label": "추적하며 분석",
+        "explain": "더 알아낸다."
+      }
+    ]
+  },
+  "ib-intel-drone": {
+    "title": "테러 지도자 위치 확인",
+    "body": "분석가들이 외딴 은신처에서 테러 지도자의 위치를 찾아냈다.",
+    "options": [
+      {
+        "label": "공격 승인",
+        "explain": "정의다."
+      },
+      {
+        "label": "확실해질 때까지 대기",
+        "explain": "민간인 피해를 피한다."
+      }
+    ]
+  },
+  "ib-intel-sanction": {
+    "title": "제재 회피 네트워크",
+    "body": "정보 당국이 석유 제재를 회피하는 해운 회사들을 적발했다.",
+    "options": [
+      {
+        "label": "해당 회사 제재",
+        "explain": "법을 집행한다."
+      },
+      {
+        "label": "일단 감시",
+        "explain": "가격 급등을 피한다."
+      }
+    ]
+  },
+  "ib-gov-wildfire-funds": {
+    "title": "서부 주지사들의 산불 예산 요구",
+    "body": "서부 주지사들이 연중 근무하는 연방 소방관을 요청한다.",
+    "options": [
+      {
+        "label": "예산 지원",
+        "explain": "예방이다."
+      },
+      {
+        "label": "계절 인력만 유지",
+        "explain": "비용이다."
+      }
+    ]
+  },
+  "ib-gov-national-guard": {
+    "title": "주방위군 배치 갈등",
+    "body": "한 주지사가 연방 임무에 주방위군을 보내기를 거부한다.",
+    "options": [
+      {
+        "label": "주방위군 연방 통제권 발동",
+        "explain": "권한을 행사한다."
+      },
+      {
+        "label": "다른 병력 확보",
+        "explain": "충돌을 피한다."
+      }
+    ]
+  },
+  "ib-gov-broadband": {
+    "title": "묶인 초고속 인터넷 예산",
+    "body": "주지사들이 연방 초고속 인터넷 예산이 서류 절차에 묶여 있다고 불만을 제기한다.",
+    "options": [
+      {
+        "label": "행정 절차 간소화",
+        "explain": "속도를 낸다."
+      },
+      {
+        "label": "안전장치 유지",
+        "explain": "낭비를 막는다."
+      }
+    ]
+  },
+  "ib-gov-weed": {
+    "title": "대마초 등급 조정",
+    "body": "대마초를 합법화한 주들의 주지사가 연방 차원의 대마초 등급 조정을 촉구한다.",
+    "options": [
+      {
+        "label": "대마초 등급 조정",
+        "explain": "제도를 현대화한다."
+      },
+      {
+        "label": "그대로 둔다",
+        "explain": "논란을 피한다."
+      }
+    ]
+  },
+  "ib-gov-water": {
+    "title": "콜로라도강 물 배분",
+    "body": "7개 주가 콜로라도강 물 감축에 합의하지 못하고 있다.",
+    "options": [
+      {
+        "label": "연방 차원의 감축 부과",
+        "explain": "단호하다."
+      },
+      {
+        "label": "추가 협상 중재",
+        "explain": "인내한다."
+      }
+    ]
+  },
+  "ib-media-poll": {
+    "title": "혹독한 새 여론조사",
+    "body": "주요 여론조사에서 경제 분야 지지율이 뒤처진 것으로 나타났다.",
+    "options": [
+      {
+        "label": "메시지 전환",
+        "explain": "상황에 맞춘다."
+      },
+      {
+        "label": "조사 결과 일축",
+        "explain": "자신감을 보인다."
+      }
+    ]
+  },
+  "ib-media-podcast": {
+    "title": "인기 팟캐스트 출연 요청",
+    "body": "청취자 1천만 명을 둔 팟캐스터가 세 시간짜리 대담을 원한다.",
+    "options": [
+      {
+        "label": "출연",
+        "explain": "새로운 유권자에게 다가간다."
+      },
+      {
+        "label": "거절",
+        "explain": "위험한 형식이다."
+      }
+    ]
+  },
+  "ib-media-latenight": {
+    "title": "심야 토크쇼 출연 요청",
+    "body": "한 심야 토크쇼 진행자가 출연을 요청한다.",
+    "options": [
+      {
+        "label": "출연해 농담하기",
+        "explain": "호감을 산다."
+      },
+      {
+        "label": "고사",
+        "explain": "품위를 지킨다."
+      }
+    ]
+  },
+  "ib-media-oped": {
+    "title": "옛 동료의 비판 기고",
+    "body": "옛 동료가 당신을 신랄하게 비판하는 기고문을 썼다.",
+    "options": [
+      {
+        "label": "품위 있게 대응",
+        "explain": "정치가다운 모습이다."
+      },
+      {
+        "label": "맞받아치기",
+        "explain": "공세적으로 간다."
+      }
+    ]
+  },
+  "ib-media-local": {
+    "title": "지역 방송 순회",
+    "body": "참모진이 경합 지역에서 일주일간 지역 방송 인터뷰를 하자고 제안한다.",
+    "options": [
+      {
+        "label": "순회 진행",
+        "explain": "현장 조직력이다."
+      },
+      {
+        "label": "전국 매체에 집중",
+        "explain": "규모를 살린다."
+      }
+    ]
+  },
+  "ib-media-factcheck": {
+    "title": "사실 검증에 걸린 주장",
+    "body": "사실 검증 기관이 당신의 주장 하나를 거짓으로 판정했다.",
+    "options": [
+      {
+        "label": "정정 발표",
+        "explain": "신뢰성이다."
+      },
+      {
+        "label": "주장 고수",
+        "explain": "절대 물러서지 않는다."
+      }
+    ]
+  },
+  "ib-lobby-oil": {
+    "title": "석유 업계의 제안",
+    "body": "석유 업계 경영진이 인허가를 신속히 처리해 주면 투자하겠다고 약속한다.",
+    "options": [
+      {
+        "label": "약속 수용",
+        "explain": "일자리와 에너지다."
+      },
+      {
+        "label": "거절",
+        "explain": "기후 목표다."
+      }
+    ]
+  },
+  "ib-lobby-banks": {
+    "title": "은행권의 자본 규제 로비",
+    "body": "대형 은행들이 자본 요건 완화를 원한다.",
+    "options": [
+      {
+        "label": "완화 지지",
+        "explain": "대출을 늘린다."
+      },
+      {
+        "label": "반대",
+        "explain": "안전성이다."
+      }
+    ]
+  },
+  "ib-lobby-guns": {
+    "title": "총기 권리 단체 면담",
+    "body": "한 총기 권리 단체가 표결 전에 면담을 원한다.",
+    "options": [
+      {
+        "label": "면담",
+        "explain": "의견을 듣는다."
+      },
+      {
+        "label": "거절",
+        "explain": "입장을 분명히 한다."
+      }
+    ]
+  },
+  "ib-lobby-aarp": {
+    "title": "사회보장 연금을 둘러싼 노인 단체",
+    "body": "노인 로비 단체가 어떤 급여 변경에도 반대한다고 경고한다.",
+    "options": [
+      {
+        "label": "삭감 없음 약속",
+        "explain": "급여를 지킨다."
+      },
+      {
+        "label": "재정 지속 가능성 논의",
+        "explain": "솔직하다."
+      }
+    ]
+  },
+  "ib-lobby-defense": {
+    "title": "방산 업체의 호소",
+    "body": "한 업체가 전투기 사업이 삭감되면 해고가 있을 것이라고 경고한다.",
+    "options": [
+      {
+        "label": "사업 보호",
+        "explain": "일자리."
+      },
+      {
+        "label": "검토 결과에 맡기기",
+        "explain": "비용 대비 효과다."
+      }
+    ]
+  },
+  "ib-lobby-tech": {
+    "title": "빅테크의 반독점 소송 철회 요청",
+    "body": "거대 기술 기업들이 반독점 소송을 취하해 달라고 한다.",
+    "options": [
+      {
+        "label": "합의 가능성 시사",
+        "explain": "기업 친화적이다."
+      },
+      {
+        "label": "소송 진행",
+        "explain": "경쟁이다."
+      }
+    ]
+  },
+  "ib-whip-count": {
+    "title": "중요 표결의 표 계산",
+    "body": "원내총무는 표가 세 표 부족하다고 말한다.",
+    "options": [
+      {
+        "label": "직접 전화",
+        "explain": "정치적 자본을 쓴다."
+      },
+      {
+        "label": "표결 연기",
+        "explain": "재정비한다."
+      }
+    ]
+  },
+  "ib-whip-rebels": {
+    "title": "반발 세력의 위협",
+    "body": "여당 내 한 무리가 의사 규칙 표결을 무산시키겠다고 위협한다.",
+    "options": [
+      {
+        "label": "요구 수용",
+        "explain": "평화를 택한다."
+      },
+      {
+        "label": "허세라고 맞받기",
+        "explain": "기강을 세운다."
+      }
+    ]
+  },
+  "ib-whip-retire": {
+    "title": "잇따른 은퇴 선언",
+    "body": "여당 의원 12명이 은퇴를 발표한다.",
+    "options": [
+      {
+        "label": "강력한 후보 영입",
+        "explain": "다시 세운다."
+      },
+      {
+        "label": "흐름에 맡기기",
+        "explain": "자연스러운 교체다."
+      }
+    ]
+  },
+  "ib-whip-crossover": {
+    "title": "협상에 열린 야당 의원들",
+    "body": "야당 중도파 의원 다섯 명이 당신의 법안을 지지할 수 있다고 신호를 보낸다.",
+    "options": [
+      {
+        "label": "설득 시도",
+        "explain": "초당적이다."
+      },
+      {
+        "label": "여당과 함께 간다",
+        "explain": "단결이다."
+      }
+    ]
+  },
+  "ib-whip-discharge": {
+    "title": "본회의 상정 청원",
+    "body": "본회의 상정 청원이 지도부가 반대하는 본회의 표결을 강제할 수 있다.",
+    "options": [
+      {
+        "label": "서명",
+        "explain": "독립성이다."
+      },
+      {
+        "label": "반대",
+        "explain": "팀플레이어다."
+      }
+    ]
+  },
+  "ib-econ-inflation": {
+    "title": "예상보다 높은 물가",
+    "body": "소비자 물가가 예상보다 높게 나왔다.",
+    "options": [
+      {
+        "label": "생활비 대책 발표",
+        "explain": "행동한다."
+      },
+      {
+        "label": "연방준비제도 탓으로 돌리기",
+        "explain": "그쪽 일이다."
+      }
+    ]
+  },
+  "ib-econ-gdp": {
+    "title": "국내총생산 발표",
+    "body": "분기 국내총생산 성장률이 예상을 웃돌았다.",
+    "options": [
+      {
+        "label": "성과로 내세우기",
+        "explain": "탄력을 받는다."
+      },
+      {
+        "label": "노동자에게 공 돌리기",
+        "explain": "겸손하다."
+      }
+    ]
+  },
+  "ib-econ-layoffs": {
+    "title": "기술 업계 해고",
+    "body": "주요 기술 기업들이 5만 명 해고를 발표한다.",
+    "options": [
+      {
+        "label": "직업 훈련 확대",
+        "explain": "노동자를 돕는다."
+      },
+      {
+        "label": "침묵",
+        "explain": "민간 부문의 일이다."
+      }
+    ]
+  },
+  "ib-econ-housing": {
+    "title": "주택담보대출 금리 급등",
+    "body": "주택담보대출 금리가 20년 만에 최고치를 기록했다.",
+    "options": [
+      {
+        "label": "생애 첫 주택 구매자 지원 추진",
+        "explain": "구매자를 돕는다."
+      },
+      {
+        "label": "공급에 집중",
+        "explain": "장기적 해법이다."
+      }
+    ]
+  },
+  "ib-econ-rating": {
+    "title": "신용평가사 경고",
+    "body": "한 신용평가사가 재정적자 추세에 대해 경고한다.",
+    "options": [
+      {
+        "label": "재정적자 위원회 제안",
+        "explain": "진지함을 보인다."
+      },
+      {
+        "label": "경고 일축",
+        "explain": "정치적 공세다."
+      }
+    ]
+  },
+  "ib-dip-ally-spat": {
+    "title": "동맹국 도청 파문",
+    "body": "미국 정보 당국이 동맹국 지도자를 감시했다는 보도가 나왔다.",
+    "options": [
+      {
+        "label": "비공개 사과",
+        "explain": "관계를 회복한다."
+      },
+      {
+        "label": "언급 거부",
+        "explain": "절대 확인하지 않는다."
+      }
+    ]
+  },
+  "ib-dip-ambassador": {
+    "title": "대사 인선",
+    "body": "후원자들이 대사 자리를 노리고 있다.",
+    "options": [
+      {
+        "label": "직업 외교관 임명",
+        "explain": "전문성이다."
+      },
+      {
+        "label": "후원자 보상",
+        "explain": "관례다."
+      }
+    ]
+  },
+  "ib-dip-india": {
+    "title": "인도 국방 협력",
+    "body": "인도가 제트 엔진 공동 생산을 제안한다.",
+    "options": [
+      {
+        "label": "동의",
+        "explain": "전략적 파트너다."
+      },
+      {
+        "label": "지연",
+        "explain": "기술 안보다."
+      }
+    ]
+  },
+  "ib-dip-mexico-water": {
+    "title": "물 조약 분쟁",
+    "body": "멕시코가 리오그란데강 물 공급 의무를 지키지 못하고 있다.",
+    "options": [
+      {
+        "label": "인내심 있게 협상",
+        "explain": "우호 관계다."
+      },
+      {
+        "label": "관세 위협",
+        "explain": "압박한다."
+      }
+    ]
+  },
+  "ib-dip-canada-defence": {
+    "title": "캐나다와 북미항공우주방위사령부",
+    "body": "캐나다가 북미항공우주방위사령부 현대화 비용을 분담하고 싶어 한다.",
+    "options": [
+      {
+        "label": "분담 합의",
+        "explain": "동반 관계다."
+      },
+      {
+        "label": "캐나다에 더 많은 부담 요구",
+        "explain": "부담 분담이다."
+      }
+    ]
+  },
+  "ib-dip-japan-steel": {
+    "title": "일본 기업의 철강사 인수",
+    "body": "일본 기업이 미국의 상징적인 철강 회사를 인수하고 싶어 한다.",
+    "options": [
+      {
+        "label": "조건부 승인",
+        "explain": "투자다."
+      },
+      {
+        "label": "저지",
+        "explain": "산업을 보호한다."
+      }
+    ]
+  },
+  "ib-dip-latam-migration": {
+    "title": "역내 이주 협약",
+    "body": "라틴아메리카 지도자들이 공동 이주 대책을 제안한다.",
+    "options": [
+      {
+        "label": "참여",
+        "explain": "공동 책임이다."
+      },
+      {
+        "label": "독자 대응",
+        "explain": "통제권을 지킨다."
+      }
+    ]
+  },
+  "ib-dip-africa-minerals": {
+    "title": "핵심 광물 협정",
+    "body": "한 아프리카 국가가 코발트와 리튬 접근권을 제안한다.",
+    "options": [
+      {
+        "label": "협정 체결",
+        "explain": "공급망이다."
+      },
+      {
+        "label": "노동 기준 먼저 요구",
+        "explain": "가치다."
+      }
+    ]
+  },
+  "ib-emerg-measles": {
+    "title": "홍역 집단 발생",
+    "body": "예방접종률이 낮은 지역 사회에서 홍역이 퍼지고 있다.",
+    "options": [
+      {
+        "label": "연방 접종 캠페인",
+        "explain": "공중보건이다."
+      },
+      {
+        "label": "주에 맡기기",
+        "explain": "지역 자치다."
+      }
+    ]
+  },
+  "ib-emerg-water": {
+    "title": "오염된 수돗물",
+    "body": "한 도시 상수도에서 높은 납 수치가 검출되었다.",
+    "options": [
+      {
+        "label": "연방 긴급 지원",
+        "explain": "지금 행동한다."
+      },
+      {
+        "label": "주 정부 책임",
+        "explain": "연방주의다."
+      }
+    ]
+  },
+  "ib-emerg-bridge": {
+    "title": "교량 붕괴",
+    "body": "선박이 주요 교량을 들이받아 작업자 여섯 명이 숨졌다.",
+    "options": [
+      {
+        "label": "연방 전액 부담 재건 약속",
+        "explain": "단호하다."
+      },
+      {
+        "label": "비용 추산 대기",
+        "explain": "신중하다."
+      }
+    ]
+  },
+  "ib-emerg-shooting": {
+    "title": "총기 난사",
+    "body": "학교에서 벌어진 총기 난사로 온 나라가 슬픔에 잠겼다.",
+    "options": [
+      {
+        "label": "새로운 총기 규제 촉구",
+        "explain": "행동한다."
+      },
+      {
+        "label": "단합과 정신건강 예산 촉구",
+        "explain": "합의를 모은다."
+      }
+    ]
+  },
+  "ib-emerg-ice": {
+    "title": "얼음 폭풍",
+    "body": "얼음 폭풍으로 중서부 전역의 전력 공급이 끊겼다.",
+    "options": [
+      {
+        "label": "비상사태 선포",
+        "explain": "신속한 지원이다."
+      },
+      {
+        "label": "상황 주시",
+        "explain": "기다린다."
+      }
+    ]
+  }
+}

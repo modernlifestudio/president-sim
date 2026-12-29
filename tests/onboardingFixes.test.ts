@@ -65,7 +65,7 @@ describe('1. Skippable 3-step first-month guide', () => {
 
   it('renders an inline, non-blocking card on the Desk with Skip and Next / Got it', () => {
     expect(app).toContain('{guideCard}');
-    expect(app).toContain('testID="guide-skip" label="Skip"');
+    expect(app).toContain("testID=\"guide-skip\" label={t('onboarding.guide_skip')}");
     expect(app).toContain('testID="guide-next"');
     expect(app).toContain('OB.saveGuide(asyncStorageAdapter, n)');
     expect(app).not.toMatch(/<Modal[^>]*guide/);
@@ -101,8 +101,8 @@ describe('3. Defaults-first setup, locked paid items off the main setup', () => 
   it('offers Start as President Whitmore as the primary action with Customize as secondary', () => {
     expect(OB.START_WITH_DEFAULTS_LABEL).toBe('Start as President Whitmore');
     expect(OB.CUSTOMIZE_LABEL).toBe('Customize your President');
-    expect(app).toContain('testID="start-defaults" label={OB.START_WITH_DEFAULTS_LABEL} onPress={() => startPresidency(true)}');
-    expect(app).toContain('label={OB.CUSTOMIZE_LABEL} onPress={() => setCustomizeOpen(true)}');
+    expect(app).toContain("testID=\"start-defaults\" label={t('onboarding.start_with_defaults')} onPress={() => startPresidency(true)}");
+    expect(app).toContain("label={t('onboarding.customize')} onPress={() => setCustomizeOpen(true)}");
     expect(app).toContain('{customizeOpen ? <>');
     expect(app).toContain("useState(false); const [moreScenariosOpen");
     const d = E.defaultProfile();
@@ -123,6 +123,7 @@ describe('3. Defaults-first setup, locked paid items off the main setup', () => 
     expect(OB.primarySetupPacks(all, (id) => id === all[0])).toEqual([all[0]]);
     expect(OB.MORE_SCENARIOS_LABEL).toBe('More scenarios (optional)');
     expect(app).toContain('testID="more-scenarios"');
+    expect(app).toContain("{t('onboarding.more_scenarios')}");
     expect(app).toContain('{moreScenariosOpen ? <View');
   });
 });
@@ -131,7 +132,7 @@ describe('4. Title screen copy', () => {
   it('shows the free-years line under the main button', () => {
     expect(OB.FREE_YEARS_LINE).toBe('Your first two years in office are free.');
     const i = app.indexOf('testID="take-oath"');
-    const j = app.indexOf('{OB.FREE_YEARS_LINE}');
+    const j = app.indexOf("t('onboarding.free_years_line')");
     expect(i).toBeGreaterThan(0);
     expect(j).toBeGreaterThan(i);
     expect(j - i).toBeLessThan(200);
@@ -140,9 +141,9 @@ describe('4. Title screen copy', () => {
   it('moves Unlock Full Game off the first title screen into More ways to play', () => {
     const title = app.slice(app.indexOf('// ---------- Title ----------'), app.indexOf('// ---------- Setup ----------'));
     expect(title).not.toContain('<Btn kind="quiet" label="Unlock Full Game"');
-    expect(title).toContain('testID="title-unlock" label="Unlock Full Game"');
+    expect(title).toContain("testID=\"title-unlock\" label={t('app.unlock_full_game')}");
     expect(title.indexOf('title-unlock')).toBeGreaterThan(title.indexOf('moreWays ? <Card'));
-    expect(title).toContain('Restore Purchases');
+    expect(title).toContain("t('app.restore_purchases')");
   });
 });
 

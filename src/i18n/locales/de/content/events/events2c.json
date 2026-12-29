@@ -1,0 +1,856 @@
+{
+  "ib-cos-poll-memo": {
+    "title": "Internes Umfragememo",
+    "body": "Ihr Meinungsforscher sagt, Frauen in den Vororten wenden sich ab.",
+    "options": [
+      {
+        "label": "Auf Themen des Alltags umschwenken",
+        "explain": "Lebenshaltungskosten."
+      },
+      {
+        "label": "Den Kurs halten",
+        "explain": "Beständigkeit."
+      }
+    ]
+  },
+  "ib-cos-friday": {
+    "title": "Veröffentlichung am Freitagabend",
+    "body": "Mitarbeiter wollen einen unangenehmen Bericht am späten Freitag veröffentlichen.",
+    "options": [
+      {
+        "label": "Ihn am Freitagabend veröffentlichen",
+        "explain": "Ihn untergehen lassen."
+      },
+      {
+        "label": "Ihn am Dienstag veröffentlichen",
+        "explain": "Dazu stehen."
+      }
+    ]
+  },
+  "ib-cos-holiday": {
+    "title": "Urlaubspläne",
+    "body": "Ihre Familie möchte in einer schwierigen Nachrichtenwoche Strandurlaub machen.",
+    "options": [
+      {
+        "label": "Den Urlaub antreten",
+        "explain": "Auftanken."
+      },
+      {
+        "label": "Ihn absagen",
+        "explain": "Außenwirkung."
+      }
+    ]
+  },
+  "ib-cos-memoir-staff": {
+    "title": "Verschwiegenheitsvereinbarungen für Mitarbeiter",
+    "body": "Juristen schlagen Verschwiegenheitsvereinbarungen für alle Mitarbeiter vor.",
+    "options": [
+      {
+        "label": "Sie verlangen",
+        "explain": "Kontrolle behalten."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Offenheit."
+      }
+    ]
+  },
+  "ib-cab-dni-threat": {
+    "title": "Jährliche Bedrohungsanalyse",
+    "body": "Der Direktor der nationalen Nachrichtendienste will eine schonungslose Bedrohungsanalyse veröffentlichen.",
+    "options": [
+      {
+        "label": "Sie ungekürzt veröffentlichen",
+        "explain": "Freimut."
+      },
+      {
+        "label": "Die Sprache abmildern",
+        "explain": "Diplomatie."
+      }
+    ]
+  },
+  "ib-cab-cia-covert": {
+    "title": "Genehmigung einer verdeckten Operation",
+    "body": "Die CIA beantragt die Genehmigung einer verdeckten Operation gegen einen Terrorfinanzier.",
+    "options": [
+      {
+        "label": "Sie unterzeichnen",
+        "explain": "Handeln."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Gefahr eines Rückschlags."
+      }
+    ]
+  },
+  "ib-cab-nsa-china": {
+    "title": "Chinesische Hafenkräne",
+    "body": "Berater warnen, dass in China hergestellte Kräne in US-Häfen ausspioniert werden könnten.",
+    "options": [
+      {
+        "label": "Sie ersetzen",
+        "explain": "Sicherheit."
+      },
+      {
+        "label": "Sie überprüfen",
+        "explain": "Günstiger."
+      }
+    ]
+  },
+  "ib-cab-vp-tiebreak": {
+    "title": "Stichentscheid des Vizepräsidenten",
+    "body": "Eine Abstimmung im Senat über Ihren Kandidaten steht 50 zu 50.",
+    "options": [
+      {
+        "label": "Den Vizepräsidenten den Stichentscheid fällen lassen",
+        "explain": "Es durchziehen."
+      },
+      {
+        "label": "Den Kandidaten zurückziehen",
+        "explain": "Das Drama vermeiden."
+      }
+    ]
+  },
+  "ib-media-docu": {
+    "title": "Dokumentation eines Streamingdienstes",
+    "body": "Ein Streamingdienst möchte für eine Dokumentation Zugang hinter die Kulissen.",
+    "options": [
+      {
+        "label": "Ihn gewähren",
+        "explain": "Menschlich zeigen."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Privatsphäre."
+      }
+    ]
+  },
+  "ib-media-leak-bio": {
+    "title": "Nicht autorisierte Biografie",
+    "body": "Ein Journalist schreibt eine nicht autorisierte Biografie.",
+    "options": [
+      {
+        "label": "Begrenzte Interviews geben",
+        "explain": "Sie mitgestalten."
+      },
+      {
+        "label": "Sie ignorieren",
+        "explain": "Abstand halten."
+      }
+    ]
+  },
+  "ib-media-viral": {
+    "title": "Viraler Videoclip",
+    "body": "Ein Clip, in dem Sie einem Fremden helfen, verbreitet sich rasant.",
+    "options": [
+      {
+        "label": "Ihn teilen",
+        "explain": "Schwung."
+      },
+      {
+        "label": "Bescheiden bleiben",
+        "explain": "Authentisch."
+      }
+    ]
+  },
+  "ib-media-press-pool": {
+    "title": "Streit um den Pressepool",
+    "body": "Ihr Pressebüro möchte auswählen, welche Medien in den Pressepool kommen.",
+    "options": [
+      {
+        "label": "Die Kontrolle übernehmen",
+        "explain": "Wohlwollende Berichterstattung."
+      },
+      {
+        "label": "Die Tradition beibehalten",
+        "explain": "Pressefreiheit."
+      }
+    ]
+  },
+  "ib-lobby-crypto": {
+    "title": "Spendenveranstaltung der Kryptobranche",
+    "body": "Manager der Kryptobranche bieten an, eine große Spendenveranstaltung auszurichten.",
+    "options": [
+      {
+        "label": "Teilnehmen",
+        "explain": "Geld regiert."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Abstand halten."
+      }
+    ]
+  },
+  "ib-lobby-farm": {
+    "title": "Agrarlobby zum Handel",
+    "body": "Agrarverbände warnen, dass Vergeltungsmaßnahmen den Sojaexporten schaden.",
+    "options": [
+      {
+        "label": "Hilfen für die Landwirtschaft zusagen",
+        "explain": "Entlastung."
+      },
+      {
+        "label": "Neue Handelsabkommen vorantreiben",
+        "explain": "Langfristig."
+      }
+    ]
+  },
+  "ib-lobby-hospitals": {
+    "title": "Preistransparenz der Krankenhäuser",
+    "body": "Krankenhäuser wehren sich dagegen, ihre Preise zu veröffentlichen.",
+    "options": [
+      {
+        "label": "Transparenz durchsetzen",
+        "explain": "Im Sinne der Verbraucher."
+      },
+      {
+        "label": "Die Durchsetzung verschieben",
+        "explain": "Rücksicht auf die Branche."
+      }
+    ]
+  },
+  "ib-lobby-unions-pension": {
+    "title": "Bitte um Rettung einer Pensionskasse",
+    "body": "Eine Pensionskasse der Gewerkschaften steht vor der Zahlungsunfähigkeit.",
+    "options": [
+      {
+        "label": "Eine Rettung unterstützen",
+        "explain": "Für die Rentner."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Moralisches Risiko."
+      }
+    ]
+  },
+  "ib-whip-proxy": {
+    "title": "Streit um die Stimmabgabe durch Stellvertreter",
+    "body": "Abgeordnete wollen aus der Ferne abstimmen, während sie sich um Neugeborene kümmern.",
+    "options": [
+      {
+        "label": "Die Stimmabgabe durch Stellvertreter unterstützen",
+        "explain": "Familienfreundlich."
+      },
+      {
+        "label": "Dagegenstellen",
+        "explain": "Zur Arbeit erscheinen."
+      }
+    ]
+  },
+  "ib-whip-motion": {
+    "title": "Antrag auf Absetzung des Sprechers",
+    "body": "Hardliner drohen, den Sprecher des Repräsentantenhauses abzusetzen.",
+    "options": [
+      {
+        "label": "Den Sprecher verteidigen",
+        "explain": "Stabilität."
+      },
+      {
+        "label": "Neutral bleiben",
+        "explain": "Den Streit vermeiden."
+      }
+    ]
+  },
+  "ib-whip-ethics": {
+    "title": "Ethikbeschwerde gegen einen Verbündeten",
+    "body": "Gegen einen Verbündeten läuft eine Ethikuntersuchung.",
+    "options": [
+      {
+        "label": "Zum Rückzug aus dem Amt auffordern",
+        "explain": "Sauber bleiben."
+      },
+      {
+        "label": "Ihn verteidigen",
+        "explain": "Loyalität."
+      }
+    ]
+  },
+  "ib-econ-strike-wave": {
+    "title": "Streikwelle",
+    "body": "Streiks breiten sich von Hotels auf Krankenhäuser aus.",
+    "options": [
+      {
+        "label": "Sich hinter die Beschäftigten stellen",
+        "explain": "Aufseiten der Arbeitnehmer."
+      },
+      {
+        "label": "Zu schnellen Einigungen drängen",
+        "explain": "Unparteiisch bleiben."
+      }
+    ]
+  },
+  "ib-econ-automation": {
+    "title": "Automatisierung in Callcentern",
+    "body": "Callcenter ersetzen Personal durch Software.",
+    "options": [
+      {
+        "label": "Den Übergang der Beschäftigten finanzieren",
+        "explain": "Beschäftigten helfen."
+      },
+      {
+        "label": "Es laufen lassen",
+        "explain": "Effizienz."
+      }
+    ]
+  },
+  "ib-econ-dollar": {
+    "title": "Starker Dollar schadet den Exporten",
+    "body": "Ein stark steigender Dollar schadet den Herstellern.",
+    "options": [
+      {
+        "label": "Den Dollar herunterreden",
+        "explain": "Für die Exporteure."
+      },
+      {
+        "label": "Schweigen",
+        "explain": "Den Märkten überlassen."
+      }
+    ]
+  },
+  "ib-econ-eggs": {
+    "title": "Lebensmittelpreise steigen erneut",
+    "body": "Die Inflation bei Lebensmitteln ist wieder in den Schlagzeilen.",
+    "options": [
+      {
+        "label": "Eine Untersuchung wegen Wucherpreisen einleiten",
+        "explain": "Handeln."
+      },
+      {
+        "label": "Angebotsfaktoren erklären",
+        "explain": "Ehrlich."
+      }
+    ]
+  },
+  "ib-dip-pope": {
+    "title": "Audienz beim Papst",
+    "body": "Der Vatikan bietet eine Privataudienz beim Papst an.",
+    "options": [
+      {
+        "label": "Annehmen",
+        "explain": "Moralisches Ansehen."
+      },
+      {
+        "label": "Den Außenminister entsenden",
+        "explain": "Keine Zeit."
+      }
+    ]
+  },
+  "ib-dip-king": {
+    "title": "Staatsbesuch des Königs",
+    "body": "Der britische Monarch plant einen Staatsbesuch.",
+    "options": [
+      {
+        "label": "Ein großes Staatsbankett ausrichten",
+        "explain": "Besondere Beziehung."
+      },
+      {
+        "label": "Es bescheiden halten",
+        "explain": "Zurückhaltend."
+      }
+    ]
+  },
+  "ib-dip-brics": {
+    "title": "Rivalisierender Währungsblock",
+    "body": "Schwellenländer erörtern, außerhalb des Dollars zu handeln.",
+    "options": [
+      {
+        "label": "Um wichtige Mitglieder werben",
+        "explain": "Im Gespräch bleiben."
+      },
+      {
+        "label": "Vor Konsequenzen warnen",
+        "explain": "Druck ausüben."
+      }
+    ]
+  },
+  "ib-dip-whale": {
+    "title": "Meeresschutzabkommen",
+    "body": "Verbündete wollen, dass Sie ein Abkommen zum Schutz der Hohen See unterzeichnen.",
+    "options": [
+      {
+        "label": "Es unterzeichnen",
+        "explain": "Naturschutz."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Souveränität."
+      }
+    ]
+  },
+  "ib-gov-tariff-pain": {
+    "title": "Gouverneure zu den Folgen der Zölle",
+    "body": "Gouverneure von Agrarstaaten sagen, Vergeltungsmaßnahmen würden die Exporte erdrücken.",
+    "options": [
+      {
+        "label": "Agrarprodukte ausnehmen",
+        "explain": "Entlastung."
+      },
+      {
+        "label": "Hart bleiben",
+        "explain": "Ein Druckmittel."
+      }
+    ]
+  },
+  "ib-gov-transit": {
+    "title": "Finanzielle Klippe im Nahverkehr",
+    "body": "Nahverkehrssysteme der Großstädte stehen vor einer finanziellen Klippe.",
+    "options": [
+      {
+        "label": "Nothilfe für den Nahverkehr",
+        "explain": "Für die Städte."
+      },
+      {
+        "label": "Zuerst Reformen verlangen",
+        "explain": "Rechenschaft."
+      }
+    ]
+  },
+  "ib-emerg-solar": {
+    "title": "Warnung vor einem Sonnensturm",
+    "body": "Prognostiker warnen, ein schwerer Sonnensturm könnte Satelliten und Stromnetze treffen.",
+    "options": [
+      {
+        "label": "Schutzmaßnahmen für die Netze anordnen",
+        "explain": "Vorbereiten."
+      },
+      {
+        "label": "Beobachten",
+        "explain": "Wohl kein Problem."
+      }
+    ]
+  },
+  "ib-emerg-dam": {
+    "title": "Staudamm in Gefahr",
+    "body": "Starker Regen bedroht einen alternden Staudamm oberhalb einer Stadt.",
+    "options": [
+      {
+        "label": "Die Evakuierung anordnen",
+        "explain": "Sicherheit zuerst."
+      },
+      {
+        "label": "Ihn sichern und abwarten",
+        "explain": "Panik vermeiden."
+      }
+    ]
+  },
+  "ib-emerg-mine": {
+    "title": "Grubenunglück",
+    "body": "Zwölf Bergleute sind unter Tage eingeschlossen.",
+    "options": [
+      {
+        "label": "Rettungsteams des Bundes schicken",
+        "explain": "Alle Kräfte mobilisieren."
+      },
+      {
+        "label": "Die Bemühungen des Bundesstaates unterstützen",
+        "explain": "Koordinieren."
+      }
+    ]
+  },
+  "dc-tiktok-creator": {
+    "title": "Kampagne mit Influencern",
+    "body": "Ihr Digitalteam möchte Influencer dafür bezahlen, für Sie zu werben.",
+    "options": [
+      {
+        "label": "Es mit Kennzeichnung tun",
+        "explain": "Junge Wähler erreichen."
+      },
+      {
+        "label": "Darauf verzichten",
+        "explain": "Auf die klassische Art."
+      }
+    ]
+  },
+  "dc-term-limits-congress": {
+    "title": "Amtszeitbegrenzung für den Kongress",
+    "body": "Eine Verfassungsänderung zur Begrenzung der Amtszeiten im Kongress gewinnt an Fahrt.",
+    "options": [
+      {
+        "label": "Sie unterstützen",
+        "explain": "Populistische Reform."
+      },
+      {
+        "label": "Dagegenstellen",
+        "explain": "Erfahrung zählt."
+      }
+    ]
+  },
+  "dc-stock-ban": {
+    "title": "Verbot des Aktienhandels für Abgeordnete",
+    "body": "Die Wähler unterstützen mit großer Mehrheit ein Verbot des Aktienhandels für Mitglieder des Kongresses.",
+    "options": [
+      {
+        "label": "Sich für das Verbot starkmachen",
+        "explain": "Saubere Regierungsführung."
+      },
+      {
+        "label": "Nur Offenlegung unterstützen",
+        "explain": "Bescheiden."
+      }
+    ]
+  },
+  "dc-daylight": {
+    "title": "Dauerhafte Sommerzeit",
+    "body": "Ein Gesetzentwurf würde die Zeitumstellung beenden.",
+    "options": [
+      {
+        "label": "Ihn unterstützen",
+        "explain": "Beliebt."
+      },
+      {
+        "label": "Dagegenstellen",
+        "explain": "Dunkle Wintermorgen."
+      }
+    ]
+  },
+  "dc-national-service": {
+    "title": "Programm für einen nationalen Dienst",
+    "body": "Berater schlagen ein freiwilliges Jahr im nationalen Dienst vor.",
+    "options": [
+      {
+        "label": "Es starten",
+        "explain": "Erneuerung des Gemeinsinns."
+      },
+      {
+        "label": "Es auf Eis legen",
+        "explain": "Kosten."
+      }
+    ]
+  },
+  "dc-metric": {
+    "title": "Ehrgeiz im Raumfahrtprogramm",
+    "body": "Die NASA will eine verbindliche Zusage für eine bemannte Marsmission.",
+    "options": [
+      {
+        "label": "Sich auf den Mars festlegen",
+        "explain": "Begeistern."
+      },
+      {
+        "label": "Sich auf den Mond konzentrieren",
+        "explain": "Realistisch."
+      }
+    ]
+  },
+  "dc-olympic-boycott": {
+    "title": "Diplomatischer Boykott",
+    "body": "Aktivisten drängen auf einen diplomatischen Boykott der Spiele eines autoritären Gastgebers.",
+    "options": [
+      {
+        "label": "Diplomatischen Boykott erklären",
+        "explain": "Werte."
+      },
+      {
+        "label": "Teilnehmen",
+        "explain": "Im Gespräch bleiben."
+      }
+    ]
+  },
+  "dc-reparations": {
+    "title": "Kommission zu Wiedergutmachungen",
+    "body": "Ein Gesetzentwurf würde eine Kommission zur Untersuchung von Wiedergutmachungen einsetzen.",
+    "options": [
+      {
+        "label": "Die Kommission unterstützen",
+        "explain": "Es untersuchen lassen."
+      },
+      {
+        "label": "Dagegenstellen",
+        "explain": "Spaltend."
+      }
+    ]
+  },
+  "dc-forgive-medical": {
+    "title": "Entlastung bei medizinischen Schulden",
+    "body": "Ein Plan würde medizinische Schulden aus den Kreditauskünften streichen.",
+    "options": [
+      {
+        "label": "Ihn übernehmen",
+        "explain": "Entlastung."
+      },
+      {
+        "label": "Ihn prüfen",
+        "explain": "Vorsicht."
+      }
+    ]
+  },
+  "dc-baby-bonus": {
+    "title": "Babybonus",
+    "body": "Berater schlagen einen Babybonus von 5.000 Dollar vor.",
+    "options": [
+      {
+        "label": "Ihn vorschlagen",
+        "explain": "Familienfreundlich."
+      },
+      {
+        "label": "Stattdessen die Kinderbetreuung ausbauen",
+        "explain": "Gezielt vorgehen."
+      }
+    ]
+  },
+  "dc-housing-federal-land": {
+    "title": "Wohnungen auf Bundesland",
+    "body": "Das Innenministerium könnte Bundesflächen in der Nähe von Städten für den Wohnungsbau freigeben.",
+    "options": [
+      {
+        "label": "Sie freigeben",
+        "explain": "Mehr Wohnungen."
+      },
+      {
+        "label": "Sie geschützt lassen",
+        "explain": "Naturschutz."
+      }
+    ]
+  },
+  "dc-water-rights-tribes": {
+    "title": "Vergleich über Wasserrechte indigener Stämme",
+    "body": "Eine indigene Nation strebt einen lange verzögerten Vergleich über Wasserrechte an.",
+    "options": [
+      {
+        "label": "Ihn genehmigen",
+        "explain": "Gerechtigkeit."
+      },
+      {
+        "label": "Aufschieben",
+        "explain": "Kosten."
+      }
+    ]
+  },
+  "dc-sports-betting": {
+    "title": "Werbung für Sportwetten",
+    "body": "Eltern wollen Grenzen für Werbung für Sportwetten.",
+    "options": [
+      {
+        "label": "Werbebeschränkungen unterstützen",
+        "explain": "Kinder schützen."
+      },
+      {
+        "label": "Es den Bundesstaaten überlassen",
+        "explain": "Föderalismus."
+      }
+    ]
+  },
+  "dc-cyber-insurance": {
+    "title": "Verbot von Lösegeldzahlungen",
+    "body": "Berater schlagen vor, Lösegeldzahlungen bei Ransomware zu verbieten.",
+    "options": [
+      {
+        "label": "Zahlungen verbieten",
+        "explain": "Den Kriminellen die Einnahmen entziehen."
+      },
+      {
+        "label": "Nur eine Meldepflicht einführen",
+        "explain": "Pragmatisch."
+      }
+    ]
+  },
+  "dc-quantum": {
+    "title": "Wettlauf um Quantenverschlüsselung",
+    "body": "Experten warnen, Rivalen könnten die heutige Verschlüsselung innerhalb eines Jahrzehnts knacken.",
+    "options": [
+      {
+        "label": "Den Übergang zu quantensicherer Verschlüsselung finanzieren",
+        "explain": "Zukunftssicher."
+      },
+      {
+        "label": "Auf Standards warten",
+        "explain": "Abgewogen."
+      }
+    ]
+  },
+  "dc-drone-wall": {
+    "title": "Technik an der Grenze",
+    "body": "Das Heimatschutzministerium schlägt Überwachungstürme statt einer Mauer vor.",
+    "options": [
+      {
+        "label": "Die Türme finanzieren",
+        "explain": "Intelligente Grenze."
+      },
+      {
+        "label": "Physische Sperren finanzieren",
+        "explain": "Sichtbar."
+      }
+    ]
+  },
+  "rp-farm-district": {
+    "title": "Milchbauern in Not",
+    "body": "Milchbauern in Ihrem Wahlkreis gehen zugrunde.",
+    "options": [
+      {
+        "label": "Eine Notfallregelung für Milchpreise vorantreiben",
+        "explain": "Fürsprecher vor Ort."
+      },
+      {
+        "label": "Marktreformen unterstützen",
+        "explain": "Langfristig."
+      }
+    ]
+  },
+  "rp-post-office": {
+    "title": "Schließung von Postämtern",
+    "body": "Die Post plant, drei ländliche Postämter in Ihrem Wahlkreis zu schließen.",
+    "options": [
+      {
+        "label": "Gegen die Schließungen kämpfen",
+        "explain": "Dienst an den Bürgern."
+      },
+      {
+        "label": "Die Zusammenlegung hinnehmen",
+        "explain": "Effizienz."
+      }
+    ]
+  },
+  "rp-veterans-office": {
+    "title": "Rückstand bei Bürgeranliegen",
+    "body": "Ihr Wahlkreisbüro hat Hunderte unbeantwortete Fälle von Veteranen.",
+    "options": [
+      {
+        "label": "Mehr Sachbearbeiter einstellen",
+        "explain": "Bessere Betreuung."
+      },
+      {
+        "label": "Die ältesten Fälle vorziehen",
+        "explain": "Nach Dringlichkeit."
+      }
+    ]
+  },
+  "sn-treaty": {
+    "title": "Ratifizierung eines Vertrags",
+    "body": "Ein Handelsvertrag braucht zwei Drittel des Senats.",
+    "options": [
+      {
+        "label": "Für die Ratifizierung stimmen",
+        "explain": "Staatsmännisch."
+      },
+      {
+        "label": "Mit Nein stimmen",
+        "explain": "Arbeitnehmer schützen."
+      }
+    ]
+  },
+  "sn-whip-race": {
+    "title": "Kandidatur für das Amt des Einpeitschers",
+    "body": "Sie könnten für das Amt des Einpeitschers Ihrer Partei im Senat kandidieren.",
+    "options": [
+      {
+        "label": "Kandidieren",
+        "explain": "Führung."
+      },
+      {
+        "label": "Ein einfacher Senator bleiben",
+        "explain": "Handlungsfreiheit."
+      }
+    ]
+  },
+  "sn-impeach-trial": {
+    "title": "Geschworener im Amtsenthebungsverfahren",
+    "body": "Sie sitzen als Geschworener in einem Amtsenthebungsverfahren gegen einen Präsidenten.",
+    "options": [
+      {
+        "label": "Mit Ihrer Partei stimmen",
+        "explain": "Loyalität."
+      },
+      {
+        "label": "Nach Ihrem Gewissen stimmen",
+        "explain": "Ein Beispiel für Mut."
+      }
+    ]
+  },
+  "gv-hurricane-prep": {
+    "title": "Vorbereitung auf die Hurrikansaison",
+    "body": "Prognostiker sagen eine aktive Hurrikansaison voraus.",
+    "options": [
+      {
+        "label": "Vorräte im Voraus bereitstellen",
+        "explain": "Vorbereitet."
+      },
+      {
+        "label": "Auf die Stürme warten",
+        "explain": "Geld sparen."
+      }
+    ]
+  },
+  "gv-ballot-measure": {
+    "title": "Volksabstimmung",
+    "body": "Die Wähler entscheiden über eine Volksinitiative zum Mindestlohn.",
+    "options": [
+      {
+        "label": "Sie unterstützen",
+        "explain": "Beliebt."
+      },
+      {
+        "label": "Dagegenstellen",
+        "explain": "Wirtschaftsklima."
+      }
+    ]
+  },
+  "gv-legislature-session": {
+    "title": "Sondersitzung",
+    "body": "Sie können das Parlament zu einer Sondersitzung über die Grundsteuer einberufen.",
+    "options": [
+      {
+        "label": "Sie einberufen",
+        "explain": "Jetzt handeln."
+      },
+      {
+        "label": "Auf die reguläre Sitzung warten",
+        "explain": "Geduld."
+      }
+    ]
+  },
+  "gv-campus": {
+    "title": "Einfrieren der Studiengebühren",
+    "body": "Studierende wollen ein Einfrieren der Studiengebühren an staatlichen Universitäten.",
+    "options": [
+      {
+        "label": "Die Studiengebühren einfrieren",
+        "explain": "Bezahlbarkeit."
+      },
+      {
+        "label": "Die Finanzierung an Ergebnisse knüpfen",
+        "explain": "Rechenschaft."
+      }
+    ]
+  },
+  "cp-rally-weather": {
+    "title": "Kundgebung im Regen",
+    "body": "Stürme bedrohen Ihre größte Kundgebung unter freiem Himmel.",
+    "options": [
+      {
+        "label": "Sie trotzdem abhalten",
+        "explain": "Beharrlichkeit."
+      },
+      {
+        "label": "Sie nach drinnen verlegen",
+        "explain": "Kleinere Menge."
+      }
+    ]
+  },
+  "cp-town-hall-tv": {
+    "title": "Im Fernsehen übertragene Bürgerversammlung",
+    "body": "Ein Sender bietet eine Bürgerversammlung zur besten Sendezeit mit unentschlossenen Wählern an.",
+    "options": [
+      {
+        "label": "Annehmen",
+        "explain": "Überzeugen."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Riskant."
+      }
+    ]
+  },
+  "cp-surrogate": {
+    "title": "Prominenter Wahlkampfhelfer",
+    "body": "Ein berühmter Musiker möchte für Sie Wahlkampf machen.",
+    "options": [
+      {
+        "label": "Annehmen",
+        "explain": "Begeisterung."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Ablenkung."
+      }
+    ]
+  }
+}

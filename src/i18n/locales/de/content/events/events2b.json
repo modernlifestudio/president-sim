@@ -1,0 +1,1542 @@
+{
+  "dc-min-wage": {
+    "title": "Bundesweiter Mindestlohn",
+    "body": "Fürsprecher drängen darauf, den bundesweiten Mindestlohn auf 17 Dollar anzuheben.",
+    "options": [
+      {
+        "label": "Für 17 Dollar eintreten",
+        "explain": "Mutig."
+      },
+      {
+        "label": "Regional gestaffelte 12 Dollar unterstützen",
+        "explain": "Kompromiss."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Kleine Betriebe."
+      }
+    ]
+  },
+  "dc-paid-leave": {
+    "title": "Bundesweite bezahlte Freistellung",
+    "body": "Ein Plan für bezahlte Familienzeit gewinnt an Schwung.",
+    "options": [
+      {
+        "label": "Für 12 Wochen eintreten",
+        "explain": "Familien."
+      },
+      {
+        "label": "Steuergutschrift für Arbeitgeber",
+        "explain": "Günstiger."
+      }
+    ]
+  },
+  "dc-childcare": {
+    "title": "Engpass bei der Kinderbetreuung",
+    "body": "In 20 Bundesstaaten kostet die Kinderbetreuung mehr als die Miete.",
+    "options": [
+      {
+        "label": "Zuschussplan für die Kinderbetreuung",
+        "explain": "Hilfe für Eltern."
+      },
+      {
+        "label": "Die Steuergutschrift für Kinder ausweiten",
+        "explain": "Einfacher."
+      },
+      {
+        "label": "Anbieter deregulieren",
+        "explain": "Angebot."
+      }
+    ]
+  },
+  "dc-insulin": {
+    "title": "Preisdeckel für Insulin",
+    "body": "Vorgeschlagen wird ein Preisdeckel von 35 Dollar für Insulin für alle Patienten.",
+    "options": [
+      {
+        "label": "Unterstützen",
+        "explain": "Beliebt."
+      },
+      {
+        "label": "Nur für Medicare",
+        "explain": "Eng gefasst."
+      }
+    ]
+  },
+  "dc-tariff-steel": {
+    "title": "Stahlzölle",
+    "body": "Stahlarbeiter wollen höhere Zölle; Autohersteller warnen vor den Kosten.",
+    "options": [
+      {
+        "label": "Stahlzölle erhöhen",
+        "explain": "Arbeitsplätze schützen."
+      },
+      {
+        "label": "Beibehalten",
+        "explain": "Bisheriger Kurs."
+      },
+      {
+        "label": "Senken",
+        "explain": "Niedrigere Kosten."
+      }
+    ]
+  },
+  "dc-gas-export": {
+    "title": "Exportgenehmigungen für Flüssigerdgas",
+    "body": "Gasunternehmen wollen neue Exportgenehmigungen.",
+    "options": [
+      {
+        "label": "Exporte genehmigen",
+        "explain": "Verbündete und Arbeitsplätze."
+      },
+      {
+        "label": "Zur Prüfung aussetzen",
+        "explain": "Klima."
+      }
+    ]
+  },
+  "dc-antitrust-grocery": {
+    "title": "Mega-Fusion im Lebensmittelhandel",
+    "body": "Die beiden größten Supermarktketten planen einen Zusammenschluss.",
+    "options": [
+      {
+        "label": "Klage zur Verhinderung einreichen",
+        "explain": "Wettbewerb."
+      },
+      {
+        "label": "Mit Auflagen zum Verkauf von Teilen zulassen",
+        "explain": "Pragmatisch."
+      }
+    ]
+  },
+  "dc-price-gouging": {
+    "title": "Verbot von Wucherpreisen",
+    "body": "Ihr Team bringt ein bundesweites Verbot von Wucherpreisen bei Lebensmitteln ins Spiel.",
+    "options": [
+      {
+        "label": "Das Verbot vorschlagen",
+        "explain": "Populistisch."
+      },
+      {
+        "label": "Stattdessen versteckte Gebühren angehen",
+        "explain": "Enger gefasst."
+      }
+    ]
+  },
+  "dc-junk-fees": {
+    "title": "Vorgehen gegen versteckte Gebühren",
+    "body": "Die Aufsichtsbehörden können versteckte Gebühren bei Tickets und Hotels verbieten.",
+    "options": [
+      {
+        "label": "Sie verbieten",
+        "explain": "Verbraucher."
+      },
+      {
+        "label": "Nur Offenlegung vorschreiben",
+        "explain": "Zurückhaltend."
+      }
+    ]
+  },
+  "dc-crypto-reserve": {
+    "title": "Strategische Bitcoin-Reserve",
+    "body": "Spender aus der Kryptobranche wollen eine Bitcoin-Reserve des Bundes.",
+    "options": [
+      {
+        "label": "Einrichten",
+        "explain": "Mutig."
+      },
+      {
+        "label": "Prüfen lassen",
+        "explain": "Absicherung."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Umsicht."
+      }
+    ]
+  },
+  "dc-social-security-age": {
+    "title": "Vorschlag zum Rentenalter",
+    "body": "Eine Kommission schlägt vor, das Rentenalter auf 69 anzuheben.",
+    "options": [
+      {
+        "label": "Befürworten",
+        "explain": "Zahlungsfähigkeit."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Senioren schützen."
+      },
+      {
+        "label": "Stattdessen die Beitragsbemessungsgrenze aufheben",
+        "explain": "Die Reichen besteuern."
+      }
+    ]
+  },
+  "dc-medicare-negotiate": {
+    "title": "Preisverhandlungen für Medicare-Medikamente",
+    "body": "Die Preisverhandlungen für Medikamente sollen auf 50 Präparate ausgeweitet werden.",
+    "options": [
+      {
+        "label": "Ausweiten",
+        "explain": "Einsparungen."
+      },
+      {
+        "label": "Die bisherige Liste beibehalten",
+        "explain": "Stabilität."
+      }
+    ]
+  },
+  "dc-public-option": {
+    "title": "Öffentliche Krankenversicherung als Option",
+    "body": "Progressive drängen auf eine öffentliche Versicherungsoption.",
+    "options": [
+      {
+        "label": "Unterstützen",
+        "explain": "Mutige Reform."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Zu weitreichend."
+      }
+    ]
+  },
+  "dc-abortion-pill": {
+    "title": "Urteil zur Abtreibungspille",
+    "body": "Ein Gerichtsurteil gefährdet den Zugang zum medikamentösen Schwangerschaftsabbruch.",
+    "options": [
+      {
+        "label": "Die Zulassung durch die FDA verteidigen",
+        "explain": "Wissenschaft."
+      },
+      {
+        "label": "Neutral bleiben",
+        "explain": "Den Kulturkampf vermeiden."
+      }
+    ]
+  },
+  "dc-abortion-federal": {
+    "title": "Bundesgesetz zur Abtreibung",
+    "body": "Ihre Partei will eine Abstimmung über ein Bundesgesetz zur Abtreibung.",
+    "options": [
+      {
+        "label": "Auf die Abstimmung drängen",
+        "explain": "Forderung der Basis."
+      },
+      {
+        "label": "Den Bundesstaaten überlassen",
+        "explain": "Föderalismus."
+      }
+    ]
+  },
+  "dc-guns-redflag": {
+    "title": "Anreize für Gesetze zur Waffenwegnahme",
+    "body": "Ein überparteilicher Plan finanziert Gesetze der Bundesstaaten zur vorübergehenden Waffenwegnahme.",
+    "options": [
+      {
+        "label": "Unterstützen",
+        "explain": "Mittelweg."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Sorgen um Grundrechte."
+      }
+    ]
+  },
+  "dc-assault-ban": {
+    "title": "Verbot von Sturmgewehren",
+    "body": "Aktivisten fordern ein Verbot von Sturmgewehren.",
+    "options": [
+      {
+        "label": "Dafür kämpfen",
+        "explain": "Mutig."
+      },
+      {
+        "label": "Stattdessen Altersgrenzen unterstützen",
+        "explain": "Enger gefasst."
+      }
+    ]
+  },
+  "dc-death-penalty": {
+    "title": "Todesstrafe auf Bundesebene",
+    "body": "Der Justizminister fragt, ob in einem Terrorfall die Todesstrafe beantragt werden soll.",
+    "options": [
+      {
+        "label": "Sie beantragen",
+        "explain": "Gerechtigkeit."
+      },
+      {
+        "label": "Lebenslange Haft beantragen",
+        "explain": "Prinzip."
+      }
+    ]
+  },
+  "dc-police-reform": {
+    "title": "Paket zur Polizeireform",
+    "body": "Ein Gesetz zur Polizeireform verbietet Würgegriffe und finanziert Schulungen.",
+    "options": [
+      {
+        "label": "Unterstützen",
+        "explain": "Reformen."
+      },
+      {
+        "label": "Nur Mittel für Schulungen unterstützen",
+        "explain": "Polizeifreundlich."
+      }
+    ]
+  },
+  "dc-bail": {
+    "title": "Gegenwind für die Kautionsreform",
+    "body": "Ein Anstieg der Kriminalität wird der Kautionsreform angelastet.",
+    "options": [
+      {
+        "label": "Härtere Kautionsregeln unterstützen",
+        "explain": "Sicherheit."
+      },
+      {
+        "label": "Die Reform verteidigen",
+        "explain": "Gerechtigkeit."
+      }
+    ]
+  },
+  "dc-clemency": {
+    "title": "Massenbegnadigung für Drogenstraftäter",
+    "body": "Fürsprecher bitten um Begnadigung für 2.000 gewaltlose Drogenstraftäter.",
+    "options": [
+      {
+        "label": "Begnadigung gewähren",
+        "explain": "Zweite Chancen."
+      },
+      {
+        "label": "Einzelfallprüfung",
+        "explain": "Umsichtig."
+      }
+    ]
+  },
+  "dc-voting-rights": {
+    "title": "Gesetz zum Wahlrecht",
+    "body": "Ein Gesetz zum Wahlrecht stellt die vorherige Prüfung durch den Bund wieder her.",
+    "options": [
+      {
+        "label": "Sich dafür starkmachen",
+        "explain": "Demokratie."
+      },
+      {
+        "label": "Einen Kompromiss mit Wählerausweis unterstützen",
+        "explain": "Überparteilich."
+      }
+    ]
+  },
+  "dc-dc-statehood": {
+    "title": "Eigenstaatlichkeit für Washington, D.C.",
+    "body": "Aktivisten drängen auf die Eigenstaatlichkeit des District of Columbia.",
+    "options": [
+      {
+        "label": "Unterstützen",
+        "explain": "Vertretung."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Verfassungsrechtliche Bedenken."
+      }
+    ]
+  },
+  "dc-court-term-limits": {
+    "title": "Amtszeitbegrenzung am Supreme Court",
+    "body": "Reformer schlagen Amtszeiten von 18 Jahren für die Richter vor.",
+    "options": [
+      {
+        "label": "Befürworten",
+        "explain": "Reformen."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Unabhängigkeit."
+      }
+    ]
+  },
+  "dc-court-ethics": {
+    "title": "Ethikkodex für den Supreme Court",
+    "body": "Berichte über nicht offengelegte Geschenke an Richter lösen Empörung aus.",
+    "options": [
+      {
+        "label": "Einen verbindlichen Kodex fordern",
+        "explain": "Rechenschaft."
+      },
+      {
+        "label": "Die Gewaltenteilung achten",
+        "explain": "Zurückhaltung."
+      }
+    ]
+  },
+  "dc-court-defy": {
+    "title": "Urteil gegen Ihre Politik",
+    "body": "Der Supreme Court hat eines Ihrer zentralen Vorhaben gekippt.",
+    "options": [
+      {
+        "label": "Folge leisten und neu gestalten",
+        "explain": "Rechtsstaat."
+      },
+      {
+        "label": "Das Urteil angreifen",
+        "explain": "Die Basis mobilisieren."
+      }
+    ]
+  },
+  "dc-ec-reform": {
+    "title": "Reform der Auszählung der Wahlmännerstimmen",
+    "body": "Ein Gesetzentwurf stellt klar, wie der Kongress die Stimmen der Wahlmänner auszählt.",
+    "options": [
+      {
+        "label": "Mittragen",
+        "explain": "Stabilität."
+      },
+      {
+        "label": "Sich heraushalten",
+        "explain": "Keine Priorität."
+      }
+    ]
+  },
+  "dc-filibuster-carveout": {
+    "title": "Ausnahme vom Filibuster",
+    "body": "Die Führung will für ein Gesetz eine Ausnahme vom Filibuster.",
+    "options": [
+      {
+        "label": "Die Ausnahme unterstützen",
+        "explain": "Ergebnisse."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Präzedenzfall."
+      }
+    ]
+  },
+  "dc-recess-appoint": {
+    "title": "Ernennung während der Sitzungspause",
+    "body": "Der Senat verschleppt Ihre Nominierungen.",
+    "options": [
+      {
+        "label": "Mit Ernennungen in der Sitzungspause drohen",
+        "explain": "Hartes Spiel."
+      },
+      {
+        "label": "Ein Paket aushandeln",
+        "explain": "Kompromiss."
+      }
+    ]
+  },
+  "dc-emergency-powers": {
+    "title": "Ausrufung des nationalen Notstands",
+    "body": "Berater schlagen vor, den Notstand auszurufen, um Mittel umzulenken.",
+    "options": [
+      {
+        "label": "Ausrufen",
+        "explain": "Macht der Exekutive."
+      },
+      {
+        "label": "Den Kongress einschalten",
+        "explain": "Gewaltenteilung."
+      }
+    ]
+  },
+  "dc-war-powers": {
+    "title": "Abstimmung über die Kriegsbefugnisse",
+    "body": "Der Kongress will über eine Begrenzung Ihrer Militäreinsätze abstimmen.",
+    "options": [
+      {
+        "label": "Eine Ermächtigung einholen",
+        "explain": "Verfassungsgemäß."
+      },
+      {
+        "label": "Die Befugnisse des Oberbefehlshabers geltend machen",
+        "explain": "Im Alleingang."
+      }
+    ]
+  },
+  "dc-census": {
+    "title": "Staatsangehörigkeitsfrage bei der Volkszählung",
+    "body": "Verbündete wollen eine Frage zur Staatsangehörigkeit in der Volkszählung.",
+    "options": [
+      {
+        "label": "Aufnehmen",
+        "explain": "Forderung der Basis."
+      },
+      {
+        "label": "Weglassen",
+        "explain": "Genauigkeit."
+      }
+    ]
+  },
+  "dc-moderation": {
+    "title": "Moderation in sozialen Medien",
+    "body": "Plattformen stehen wegen der Moderation von Inhalten unter Druck.",
+    "options": [
+      {
+        "label": "Transparenzregeln vorantreiben",
+        "explain": "Mittelweg."
+      },
+      {
+        "label": "Plattformen drängen, Falschinformationen zu entfernen",
+        "explain": "Riskant."
+      },
+      {
+        "label": "Sich heraushalten",
+        "explain": "Meinungsfreiheit."
+      }
+    ]
+  },
+  "dc-kids-phones": {
+    "title": "Handys in Schulen",
+    "body": "Eltern wollen einen landesweiten Vorstoß, Handys aus den Klassenzimmern fernzuhalten.",
+    "options": [
+      {
+        "label": "Eine landesweite Kampagne unterstützen",
+        "explain": "Beliebt."
+      },
+      {
+        "label": "Den Schulen überlassen",
+        "explain": "Vor Ort."
+      }
+    ]
+  },
+  "dc-deepfake": {
+    "title": "Deepfakes im Wahlkampf",
+    "body": "Ein gefälschtes Video eines Kandidaten verbreitet sich rasant.",
+    "options": [
+      {
+        "label": "Ein Gesetz zur Kennzeichnung von Deepfakes unterstützen",
+        "explain": "Wahlen schützen."
+      },
+      {
+        "label": "Auf die Plattformen setzen",
+        "explain": "Zurückhaltend."
+      }
+    ]
+  },
+  "dc-privacy": {
+    "title": "Bundesweites Datenschutzgesetz",
+    "body": "Ein Datenschutzgesetz des Bundes hat überparteiliche Unterstützung.",
+    "options": [
+      {
+        "label": "Sich dafür starkmachen",
+        "explain": "Verbraucher."
+      },
+      {
+        "label": "Die Bundesstaaten vorangehen lassen",
+        "explain": "Flickenteppich."
+      }
+    ]
+  },
+  "dc-net-neutrality": {
+    "title": "Netzneutralität",
+    "body": "Die Aufsichtsbehörden können die Netzneutralität wiederherstellen.",
+    "options": [
+      {
+        "label": "Wiederherstellen",
+        "explain": "Offenes Internet."
+      },
+      {
+        "label": "So lassen",
+        "explain": "Markt."
+      }
+    ]
+  },
+  "dc-chips-plant": {
+    "title": "Verzögerung beim Chipwerk",
+    "body": "Ein Vorzeige-Chipwerk liegt hinter dem Zeitplan.",
+    "options": [
+      {
+        "label": "Zusätzliche Subventionen gewähren",
+        "explain": "Fertigstellen."
+      },
+      {
+        "label": "Hart bleiben",
+        "explain": "Rechenschaft."
+      }
+    ]
+  },
+  "dc-ev-mandate": {
+    "title": "Regeln für Elektroautos",
+    "body": "Autohersteller wollen langsamere Emissionsziele.",
+    "options": [
+      {
+        "label": "Die Ziele verlangsamen",
+        "explain": "Industrie."
+      },
+      {
+        "label": "Beibehalten",
+        "explain": "Klima."
+      }
+    ]
+  },
+  "dc-nuclear-plant": {
+    "title": "Ein Kernkraftwerk wieder in Betrieb nehmen",
+    "body": "Ein stillgelegtes Kernkraftwerk könnte mit Darlehen des Bundes wieder ans Netz gehen.",
+    "options": [
+      {
+        "label": "Das Darlehen genehmigen",
+        "explain": "Sauberer Strom."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Kosten."
+      }
+    ]
+  },
+  "dc-pipeline": {
+    "title": "Grenzüberschreitende Pipeline",
+    "body": "Eine Pipeline aus Kanada braucht eine Genehmigung des Bundes.",
+    "options": [
+      {
+        "label": "Genehmigen",
+        "explain": "Energie."
+      },
+      {
+        "label": "Verweigern",
+        "explain": "Klima."
+      }
+    ]
+  },
+  "dc-arctic-drill": {
+    "title": "Bohrungen in der Arktis",
+    "body": "Ölkonzerne wollen Förderrechte im arktischen Schutzgebiet.",
+    "options": [
+      {
+        "label": "Förderrechte genehmigen",
+        "explain": "Energie."
+      },
+      {
+        "label": "Das Schutzgebiet bewahren",
+        "explain": "Naturschutz."
+      }
+    ]
+  },
+  "dc-national-monument": {
+    "title": "Neues nationales Schutzgebiet",
+    "body": "Indigene Stämme bitten Sie, heiliges Land als Schutzgebiet unter Schutz zu stellen.",
+    "options": [
+      {
+        "label": "Ausweisen",
+        "explain": "Naturschutz."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Widerstand vor Ort."
+      }
+    ]
+  },
+  "dc-high-speed-rail": {
+    "title": "Hochgeschwindigkeitsbahn",
+    "body": "Eine Hochgeschwindigkeitsstrecke liegt über dem Budget.",
+    "options": [
+      {
+        "label": "Weiter finanzieren",
+        "explain": "Weitblick."
+      },
+      {
+        "label": "Verluste begrenzen",
+        "explain": "Umsicht."
+      }
+    ]
+  },
+  "dc-ufo": {
+    "title": "Unbekannte Flugobjekte",
+    "body": "Piloten melden unerklärliche Objekte; der Kongress will Offenlegung.",
+    "options": [
+      {
+        "label": "Berichte freigeben",
+        "explain": "Transparenz."
+      },
+      {
+        "label": "Geheim halten",
+        "explain": "Sicherheit."
+      }
+    ]
+  },
+  "dc-nato-article5": {
+    "title": "Übung zu Artikel 5",
+    "body": "Verbündete bitten Sie, Artikel 5 des NATO-Vertrags zu bekräftigen.",
+    "options": [
+      {
+        "label": "Deutlich bekräftigen",
+        "explain": "Bündnis."
+      },
+      {
+        "label": "An die Ausgaben knüpfen",
+        "explain": "Druckmittel."
+      }
+    ]
+  },
+  "dc-ukraine-peace": {
+    "title": "Vorschlag für Friedensgespräche",
+    "body": "Ein neutrales Land bietet an, Friedensgespräche in Europa auszurichten.",
+    "options": [
+      {
+        "label": "Die Gespräche unterstützen",
+        "explain": "Diplomatie."
+      },
+      {
+        "label": "Auf den Bedingungen der Verbündeten beharren",
+        "explain": "Standhaft."
+      }
+    ]
+  },
+  "dc-israel-aid": {
+    "title": "Bedingungen für Militärhilfe",
+    "body": "Abgeordnete wollen Bedingungen für die Militärhilfe an einen Verbündeten im Nahen Osten.",
+    "options": [
+      {
+        "label": "Bedingungen stellen",
+        "explain": "Druckmittel."
+      },
+      {
+        "label": "Die Hilfe bedingungslos lassen",
+        "explain": "Loyalität."
+      }
+    ]
+  },
+  "dc-saudi-deal": {
+    "title": "Angebot eines Verteidigungspakts",
+    "body": "Ein Golfstaat bietet die Normalisierung mit Israel im Gegenzug für einen Verteidigungspakt mit den USA an.",
+    "options": [
+      {
+        "label": "Den Pakt anstreben",
+        "explain": "Historisch."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Verpflichtungen vermeiden."
+      }
+    ]
+  },
+  "dc-taiwan-arms": {
+    "title": "Waffenverkauf an Taiwan",
+    "body": "Ein großes Waffenpaket für Taiwan ist bereit.",
+    "options": [
+      {
+        "label": "Genehmigen",
+        "explain": "Abschreckung."
+      },
+      {
+        "label": "Aufschieben",
+        "explain": "Gespräche mit Peking."
+      }
+    ]
+  },
+  "dc-china-summit": {
+    "title": "Gipfel mit der Führung Chinas",
+    "body": "Peking schlägt einen Gipfel zu Handel und Fentanyl vor.",
+    "options": [
+      {
+        "label": "Annehmen",
+        "explain": "Dialog."
+      },
+      {
+        "label": "Vorbedingungen stellen",
+        "explain": "Druckmittel."
+      }
+    ]
+  },
+  "dc-russia-sanctions": {
+    "title": "Eingefrorene russische Vermögenswerte",
+    "body": "Verbündete wollen eingefrorene russische Vermögenswerte für den Wiederaufbau einziehen.",
+    "options": [
+      {
+        "label": "Die Einziehung unterstützen",
+        "explain": "Sie zahlen lassen."
+      },
+      {
+        "label": "Nur die Zinserträge nutzen",
+        "explain": "Rechtliche Vorsicht."
+      }
+    ]
+  },
+  "dc-g7-climate": {
+    "title": "Klimafinanzierung der G7",
+    "body": "Die G7 will eine Zusage zur Klimafinanzierung.",
+    "options": [
+      {
+        "label": "10 Milliarden Dollar zusagen",
+        "explain": "Führungsrolle."
+      },
+      {
+        "label": "Nur private Finanzierung zusagen",
+        "explain": "Günstig."
+      }
+    ]
+  },
+  "dc-un-vote": {
+    "title": "Resolution des UN-Sicherheitsrats",
+    "body": "Über eine Resolution zum Waffenstillstand soll abgestimmt werden.",
+    "options": [
+      {
+        "label": "Zustimmen",
+        "explain": "Frieden."
+      },
+      {
+        "label": "Veto einlegen",
+        "explain": "Der Verbündete zuerst."
+      },
+      {
+        "label": "Sich enthalten",
+        "explain": "Mittelweg."
+      }
+    ]
+  },
+  "dc-greenland": {
+    "title": "Investitionen in Grönland",
+    "body": "Berater wollen einen großen Investitionsvorstoß der USA in Grönland.",
+    "options": [
+      {
+        "label": "Eine Partnerschaft anbieten",
+        "explain": "Arktisstrategie."
+      },
+      {
+        "label": "Über einen Kauf sprechen",
+        "explain": "Provokant."
+      }
+    ]
+  },
+  "dc-cuba": {
+    "title": "Kubapolitik",
+    "body": "Kubanisch-amerikanische Gruppen und Agrarstaaten sind sich über die Kubapolitik uneinig.",
+    "options": [
+      {
+        "label": "Beschränkungen lockern",
+        "explain": "Dialog."
+      },
+      {
+        "label": "Sanktionen verschärfen",
+        "explain": "Druck."
+      }
+    ]
+  },
+  "dc-venezuela": {
+    "title": "Öllizenz für Venezuela",
+    "body": "Ölkonzerne wollen Lizenzen zur Förderung venezolanischen Öls.",
+    "options": [
+      {
+        "label": "Lizenzen erteilen",
+        "explain": "Niedrigere Preise."
+      },
+      {
+        "label": "Sanktionen beibehalten",
+        "explain": "Demokratie."
+      }
+    ]
+  },
+  "dc-haiti": {
+    "title": "Sicherheitsmission in Haiti",
+    "body": "Eine von der UN unterstützte Mission in Haiti braucht Finanzierung.",
+    "options": [
+      {
+        "label": "Finanzieren",
+        "explain": "Stabilität."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Nicht unser Kampf."
+      }
+    ]
+  },
+  "dc-asylum-cap": {
+    "title": "Obergrenze für Asylanträge",
+    "body": "Grenzbeamte wollen eine tägliche Obergrenze für Asylanträge.",
+    "options": [
+      {
+        "label": "Die Obergrenze einführen",
+        "explain": "Ordnung."
+      },
+      {
+        "label": "Mehr Richter einstellen",
+        "explain": "Verfahren."
+      }
+    ]
+  },
+  "dc-h1b": {
+    "title": "Visa für Fachkräfte",
+    "body": "Technologieunternehmen wollen mehr Visa für Fachkräfte.",
+    "options": [
+      {
+        "label": "Visa ausweiten",
+        "explain": "Innovationskraft."
+      },
+      {
+        "label": "Unverändert lassen",
+        "explain": "Löhne schützen."
+      }
+    ]
+  },
+  "dc-daca": {
+    "title": "Urteil zu DACA",
+    "body": "Ein Gerichtsurteil gefährdet den Schutz junger Einwanderer.",
+    "options": [
+      {
+        "label": "Ein Gesetz vorantreiben",
+        "explain": "Dauerhafte Lösung."
+      },
+      {
+        "label": "Berufungen abwarten",
+        "explain": "Abwarten."
+      }
+    ]
+  },
+  "dc-deport": {
+    "title": "Prioritäten bei Abschiebungen",
+    "body": "Das Heimatschutzministerium fragt, ob sich Abschiebungen auf Straftäter konzentrieren sollen.",
+    "options": [
+      {
+        "label": "Auf Straftäter konzentrieren",
+        "explain": "Gezielt."
+      },
+      {
+        "label": "Die Durchsetzung ausweiten",
+        "explain": "Hart."
+      }
+    ]
+  },
+  "dc-flag-burning": {
+    "title": "Protest mit Flaggenverbrennung",
+    "body": "Demonstranten haben vor einem Bundesgebäude Flaggen verbrannt.",
+    "options": [
+      {
+        "label": "Verurteilen und die Meinungsfreiheit verteidigen",
+        "explain": "Ausgewogen."
+      },
+      {
+        "label": "Eine Verfassungsänderung fordern",
+        "explain": "Kulturkampf."
+      }
+    ]
+  },
+  "dc-school-prayer": {
+    "title": "Fall zum Gebet in der Schule",
+    "body": "Ein Trainer wird suspendiert, weil er auf dem Spielfeld gebetet hat.",
+    "options": [
+      {
+        "label": "Die Religionsfreiheit verteidigen",
+        "explain": "Religiöse Wähler."
+      },
+      {
+        "label": "Sich heraushalten",
+        "explain": "Sache vor Ort."
+      }
+    ]
+  },
+  "dc-trans-sports": {
+    "title": "Regeln für den Schulsport",
+    "body": "Eine heftige Debatte über die Teilnahmeberechtigung im Schulsport erreicht Washington.",
+    "options": [
+      {
+        "label": "Den Bundesstaaten überlassen",
+        "explain": "Föderalismus."
+      },
+      {
+        "label": "Leitlinien des Bundes erlassen",
+        "explain": "Position beziehen."
+      }
+    ]
+  },
+  "dc-book-bans": {
+    "title": "Streit um Schulbibliotheken",
+    "body": "Eltern und Bibliothekare streiten über die Entfernung von Büchern.",
+    "options": [
+      {
+        "label": "Die Bibliothekare verteidigen",
+        "explain": "Freie Meinungsäußerung."
+      },
+      {
+        "label": "Die Prüfung durch Eltern unterstützen",
+        "explain": "Eltern zuerst."
+      }
+    ]
+  },
+  "dc-college-costs": {
+    "title": "Studienkosten",
+    "body": "Die Studiengebühren steigen erneut.",
+    "options": [
+      {
+        "label": "Kostenlose Community Colleges",
+        "explain": "Mutig."
+      },
+      {
+        "label": "Die Kreditzinsen deckeln",
+        "explain": "Gezielt."
+      }
+    ]
+  },
+  "dc-apprentices": {
+    "title": "Vorstoß für Ausbildungsplätze",
+    "body": "Wirtschaft und Gewerkschaften unterstützen einen Ausbau der betrieblichen Ausbildung.",
+    "options": [
+      {
+        "label": "Finanzieren",
+        "explain": "Qualifikation."
+      },
+      {
+        "label": "Nur Steuergutschriften",
+        "explain": "Günstig."
+      }
+    ]
+  },
+  "dc-hunger": {
+    "title": "Schulessen",
+    "body": "Fürsprecher wollen kostenloses Schulessen für jedes Kind.",
+    "options": [
+      {
+        "label": "Kostenloses Essen für alle unterstützen",
+        "explain": "Kinder zuerst."
+      },
+      {
+        "label": "Bedürftigkeit prüfen",
+        "explain": "Gezielt."
+      }
+    ]
+  },
+  "dc-opioid-settlement": {
+    "title": "Geld aus dem Opioid-Vergleich",
+    "body": "Die Bundesstaaten geben das Geld aus dem Vergleich sehr unterschiedlich aus.",
+    "options": [
+      {
+        "label": "Leitlinien des Bundes erlassen",
+        "explain": "Rechenschaft."
+      },
+      {
+        "label": "Die Bundesstaaten entscheiden lassen",
+        "explain": "Flexibilität."
+      }
+    ]
+  },
+  "dc-veterans-toxic": {
+    "title": "Belastung von Veteranen mit Giftstoffen",
+    "body": "Ein Gesetz weitet die Versorgung von Veteranen aus, die Giftstoffen ausgesetzt waren.",
+    "options": [
+      {
+        "label": "Unterstützen",
+        "explain": "Pflicht."
+      },
+      {
+        "label": "Gegenfinanzierung suchen",
+        "explain": "Haushaltspolitisch."
+      }
+    ]
+  },
+  "dc-farm-bill": {
+    "title": "Frist für das Agrargesetz",
+    "body": "Das Agrargesetz läuft bald aus.",
+    "options": [
+      {
+        "label": "Eine Verlängerung vorantreiben",
+        "explain": "Stabilität."
+      },
+      {
+        "label": "Für Reformen kämpfen",
+        "explain": "Wandel."
+      }
+    ]
+  },
+  "rp-caucus": {
+    "title": "Einem Caucus beitreten",
+    "body": "Sie können dem überparteilichen Caucus der Problem Solvers oder dem ideologischen Caucus Ihrer Partei beitreten.",
+    "options": [
+      {
+        "label": "Zu den Problem Solvers gehen",
+        "explain": "Überparteiliches Profil."
+      },
+      {
+        "label": "Ideologischer Caucus der eigenen Partei",
+        "explain": "Glaubwürdigkeit bei der Basis."
+      }
+    ]
+  },
+  "rp-earmark": {
+    "title": "Finanzierung von Projekten vor Ort",
+    "body": "Sie können zweckgebundene Mittel für Ihren Wahlkreis beantragen.",
+    "options": [
+      {
+        "label": "Eine neue Brücke beantragen",
+        "explain": "Geld in den Wahlkreis holen."
+      },
+      {
+        "label": "Zweckgebundene Mittel ablehnen",
+        "explain": "Prinzip."
+      }
+    ]
+  },
+  "rp-townhall": {
+    "title": "Telefonische Bürgerversammlung",
+    "body": "Ihre Mitarbeiter können eine telefonische Bürgerversammlung mit 20.000 Bürgern Ihres Wahlkreises ausrichten.",
+    "options": [
+      {
+        "label": "Ausrichten",
+        "explain": "Nahbar."
+      },
+      {
+        "label": "Auslassen",
+        "explain": "Keine Zeit."
+      }
+    ]
+  },
+  "rp-redistrict": {
+    "title": "Drohung mit neuem Wahlkreiszuschnitt",
+    "body": "Das Parlament des Bundesstaates könnte Ihren Wahlkreis neu zuschneiden.",
+    "options": [
+      {
+        "label": "Bei den Abgeordneten des Bundesstaates werben",
+        "explain": "Selbsterhalt."
+      },
+      {
+        "label": "Sich auf einen schwierigeren Wahlkreis vorbereiten",
+        "explain": "Hinnehmen."
+      }
+    ]
+  },
+  "rp-vote-shutdown": {
+    "title": "Abstimmung über eine Übergangslösung zur Regierungsschließung",
+    "body": "Die Führung will Ihre Stimme für ein Übergangsgesetz.",
+    "options": [
+      {
+        "label": "Mit Ja stimmen",
+        "explain": "Die Regierung arbeitsfähig halten."
+      },
+      {
+        "label": "Mit Nein stimmen",
+        "explain": "Auf Kürzungen beharren."
+      }
+    ]
+  },
+  "rp-committee-hearing": {
+    "title": "Viral gehende Anhörung",
+    "body": "Sie können einen Konzernchef bei einer Ausschussanhörung in die Mangel nehmen.",
+    "options": [
+      {
+        "label": "In die Mangel nehmen",
+        "explain": "Moment fürs Netz."
+      },
+      {
+        "label": "Sachfragen stellen",
+        "explain": "Seriös."
+      }
+    ]
+  },
+  "rp-speaker": {
+    "title": "Wahl des Sprechers",
+    "body": "Ihre Partei ist gespalten darüber, wer Sprecher werden soll.",
+    "options": [
+      {
+        "label": "Den Favoriten unterstützen",
+        "explain": "Mannschaftsspieler."
+      },
+      {
+        "label": "Den Herausforderer unterstützen",
+        "explain": "Für frischen Wind sorgen."
+      }
+    ]
+  },
+  "rp-primary": {
+    "title": "Herausforderer in der Vorwahl",
+    "body": "Ein gut finanzierter Herausforderer greift Sie von Ihrer eigenen Seite an.",
+    "options": [
+      {
+        "label": "Sich zur Basis hin bewegen",
+        "explain": "Überleben."
+      },
+      {
+        "label": "Mit Ihrer Bilanz antreten",
+        "explain": "Beständig."
+      }
+    ]
+  },
+  "sn-hold": {
+    "title": "Eine Nominierung blockieren",
+    "body": "Sie können einen Kandidaten der Regierung mit einem Einspruch blockieren.",
+    "options": [
+      {
+        "label": "Den Einspruch einlegen",
+        "explain": "Druckmittel."
+      },
+      {
+        "label": "Durchlassen",
+        "explain": "Kollegialität."
+      }
+    ]
+  },
+  "sn-filibuster-speech": {
+    "title": "Filibuster durch Dauerrede",
+    "body": "Sie können stundenlang das Wort gegen ein Gesetz behalten.",
+    "options": [
+      {
+        "label": "12 Stunden lang sprechen",
+        "explain": "Landesweite Bekanntheit."
+      },
+      {
+        "label": "Still mit Nein stimmen",
+        "explain": "Unauffällig."
+      }
+    ]
+  },
+  "sn-confirm": {
+    "title": "Abstimmung über die Bestätigung eines Kabinettsmitglieds",
+    "body": "Ein umstrittener Kandidat für das Kabinett braucht Ihre Stimme.",
+    "options": [
+      {
+        "label": "Für die Bestätigung stimmen",
+        "explain": "Rücksicht auf die Regierung."
+      },
+      {
+        "label": "Mit Nein stimmen",
+        "explain": "Prinzip."
+      }
+    ]
+  },
+  "sn-scotus-vote": {
+    "title": "Bestätigung am Supreme Court",
+    "body": "Ihre Stimme gibt bei einem Kandidaten für den Supreme Court den Ausschlag.",
+    "options": [
+      {
+        "label": "Bestätigen",
+        "explain": "Qualifiziert."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Ideologie."
+      }
+    ]
+  },
+  "sn-foreign-trip": {
+    "title": "Kongressdelegation im Ausland",
+    "body": "Sie können eine Delegation zu einem NATO-Verbündeten anführen.",
+    "options": [
+      {
+        "label": "Die Reise leiten",
+        "explain": "Außenpolitische Kompetenz."
+      },
+      {
+        "label": "Zu Hause bleiben",
+        "explain": "Die Bürger im Wahlkreis."
+      }
+    ]
+  },
+  "sn-gang": {
+    "title": "Überparteiliche Gruppe",
+    "body": "Senatoren beider Parteien laden Sie in eine überparteiliche Arbeitsgruppe ein.",
+    "options": [
+      {
+        "label": "Beitreten",
+        "explain": "Vermittler."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Die Partei zuerst."
+      }
+    ]
+  },
+  "sn-sunday": {
+    "title": "Die sonntäglichen Talkshows",
+    "body": "Alle fünf Sonntagssendungen wollen Sie an diesem Wochenende.",
+    "options": [
+      {
+        "label": "Alle fünf machen",
+        "explain": "Landesweite Bekanntheit."
+      },
+      {
+        "label": "Eine auswählen",
+        "explain": "Konzentration."
+      }
+    ]
+  },
+  "sn-blue-slip": {
+    "title": "Richterkandidat aus Ihrem Bundesstaat",
+    "body": "Ein Kandidat für ein Bundesbezirksgericht aus Ihrem Bundesstaat braucht Ihre Zustimmung.",
+    "options": [
+      {
+        "label": "Die Zustimmung erteilen",
+        "explain": "Zusammenarbeit."
+      },
+      {
+        "label": "Die Zustimmung verweigern",
+        "explain": "Blockieren."
+      }
+    ]
+  },
+  "gv-veto": {
+    "title": "Veto gegen den Haushalt des Bundesstaates",
+    "body": "Das Parlament hat Ihnen einen Haushalt mit Lieblingsprojekten vorgelegt.",
+    "options": [
+      {
+        "label": "Die Gefälligkeitsprojekte per Einzelveto streichen",
+        "explain": "Sparsamkeit."
+      },
+      {
+        "label": "Unterzeichnen",
+        "explain": "Einen Streit vermeiden."
+      }
+    ]
+  },
+  "gv-tax-relief": {
+    "title": "Steuerrückzahlung im Bundesstaat",
+    "body": "Ihr Bundesstaat hat einen Überschuss.",
+    "options": [
+      {
+        "label": "Schecks zur Rückzahlung verschicken",
+        "explain": "Beliebt."
+      },
+      {
+        "label": "Straßen und Schulen finanzieren",
+        "explain": "Investition."
+      }
+    ]
+  },
+  "gv-prison": {
+    "title": "Überbelegung der Gefängnisse",
+    "body": "Die Gefängnisse des Bundesstaates sind zu 140 % ausgelastet.",
+    "options": [
+      {
+        "label": "Ein neues Gefängnis bauen",
+        "explain": "Kapazität."
+      },
+      {
+        "label": "Die Bewährung ausweiten",
+        "explain": "Reformen."
+      }
+    ]
+  },
+  "gv-business": {
+    "title": "Werbung um ein Werk",
+    "body": "Ein Autohersteller wählt zwischen Ihrem Bundesstaat und einem Nachbarstaat.",
+    "options": [
+      {
+        "label": "Große Anreize anbieten",
+        "explain": "Die Arbeitsplätze gewinnen."
+      },
+      {
+        "label": "Übliche Anreize anbieten",
+        "explain": "Umsichtig."
+      }
+    ]
+  },
+  "gv-pardon": {
+    "title": "Gnadengesuch",
+    "body": "Ein Todeskandidat beantragt mit neuen Beweisen eine Begnadigung.",
+    "options": [
+      {
+        "label": "Einen Aufschub gewähren",
+        "explain": "Vorsicht."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Die Gerichte entscheiden lassen."
+      }
+    ]
+  },
+  "gv-schools": {
+    "title": "Klage zur Schulfinanzierung",
+    "body": "Das oberste Gericht des Bundesstaates erklärt die Schulfinanzierung für verfassungswidrig.",
+    "options": [
+      {
+        "label": "Der Auflage folgen und neu finanzieren",
+        "explain": "Rechtsstaat."
+      },
+      {
+        "label": "Anfechten",
+        "explain": "Dagegenhalten."
+      }
+    ]
+  },
+  "gv-sanctuary": {
+    "title": "Bitte des Bundes zur Einwanderung",
+    "body": "Bundesbeamte wollen Hilfe der Landespolizei bei Razzien gegen Einwanderer.",
+    "options": [
+      {
+        "label": "Zusammenarbeiten",
+        "explain": "Durchsetzung."
+      },
+      {
+        "label": "Verweigern",
+        "explain": "Eigenständigkeit des Bundesstaates."
+      }
+    ]
+  },
+  "gv-medicaid-exp": {
+    "title": "Ausweitung von Medicaid",
+    "body": "Fürsprecher wollen, dass Ihr Bundesstaat Medicaid ausweitet.",
+    "options": [
+      {
+        "label": "Ausweiten",
+        "explain": "Versicherungsschutz."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Kosten."
+      }
+    ]
+  },
+  "gv-roads": {
+    "title": "Benzinsteuer für Straßen",
+    "body": "Die Straßen verfallen; eine höhere Benzinsteuer würde sie instand setzen.",
+    "options": [
+      {
+        "label": "Die Benzinsteuer erhöhen",
+        "explain": "Straßen reparieren."
+      },
+      {
+        "label": "Stattdessen Kredite aufnehmen",
+        "explain": "Keine neuen Steuern."
+      }
+    ]
+  },
+  "gv-guard-border": {
+    "title": "Nationalgarde an die Grenze",
+    "body": "Andere Gouverneure schicken Truppen der Nationalgarde an die Grenze.",
+    "options": [
+      {
+        "label": "Truppen schicken",
+        "explain": "Solidarität."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Vorrang für Aufgaben im eigenen Bundesstaat."
+      }
+    ]
+  },
+  "cp-ad-buy": {
+    "title": "Werbestrategie",
+    "body": "Ihr Werbeteam will den Ton festlegen.",
+    "options": [
+      {
+        "label": "Positive Spots zur eigenen Biografie",
+        "explain": "Sympathie."
+      },
+      {
+        "label": "Vergleichsspots",
+        "explain": "Den Gegner zeichnen."
+      }
+    ]
+  },
+  "cp-vp-vet": {
+    "title": "Überprüfung des Kandidaten für die Vizepräsidentschaft",
+    "body": "Ihr Prüfteam hat ein Problem bei Ihrem bevorzugten Kandidaten für die Vizepräsidentschaft gefunden.",
+    "options": [
+      {
+        "label": "Jemand anderen wählen",
+        "explain": "Sicher."
+      },
+      {
+        "label": "Ihn trotzdem wählen",
+        "explain": "Mutig."
+      }
+    ]
+  },
+  "cp-swing-tour": {
+    "title": "Bustour durch die Swing States",
+    "body": "Vorgeschlagen wird eine einwöchige Bustour durch den Rust Belt.",
+    "options": [
+      {
+        "label": "Machen",
+        "explain": "Politik zum Anfassen."
+      },
+      {
+        "label": "Stattdessen große Kundgebungen",
+        "explain": "Reichweite."
+      }
+    ]
+  },
+  "cp-endorse-gov": {
+    "title": "Unterstützung durch einen Gouverneur",
+    "body": "Ein beliebter Gouverneur eines Swing States will Sie unterstützen.",
+    "options": [
+      {
+        "label": "Mit einer gemeinsamen Kundgebung annehmen",
+        "explain": "Rückenwind."
+      },
+      {
+        "label": "Still annehmen",
+        "explain": "Unauffällig."
+      }
+    ]
+  },
+  "cp-convention": {
+    "title": "Thema der Parteitagsrede",
+    "body": "Ihre Rede auf dem Parteitag braucht ein Leitmotiv.",
+    "options": [
+      {
+        "label": "Einheit und Hoffnung",
+        "explain": "Breite Wirkung."
+      },
+      {
+        "label": "Kampf für arbeitende Familien",
+        "explain": "Populistisch."
+      }
+    ]
+  },
+  "cp-debate-zinger": {
+    "title": "Pointierter Satz in der Debatte",
+    "body": "Ihr Trainer hat einen vernichtenden Einzeiler geschrieben.",
+    "options": [
+      {
+        "label": "Verwenden",
+        "explain": "Geht durchs Netz."
+      },
+      {
+        "label": "Präsidial bleiben",
+        "explain": "Seriös."
+      }
+    ]
+  },
+  "cp-early-vote": {
+    "title": "Vorstoß zur vorzeitigen Stimmabgabe",
+    "body": "Ihr Wahlkampfleiter vor Ort will viel Geld in die vorzeitige Stimmabgabe stecken.",
+    "options": [
+      {
+        "label": "Kräftig investieren",
+        "explain": "Stimmen sichern."
+      },
+      {
+        "label": "Sich auf den Wahltag konzentrieren",
+        "explain": "Traditionell."
+      }
+    ]
+  },
+  "cp-oppo": {
+    "title": "Recherche über den Gegner",
+    "body": "Ihr Team hat belastende, aber unbestätigte Erkenntnisse über Ihren Rivalen.",
+    "options": [
+      {
+        "label": "Durchsickern lassen",
+        "explain": "Hartes Spiel."
+      },
+      {
+        "label": "Unter Verschluss halten",
+        "explain": "Sauberer Wahlkampf."
+      }
+    ]
+  },
+  "cp-small-donors": {
+    "title": "Welle von Kleinspenden",
+    "body": "Ein Moment, der sich rasant verbreitet, bringt eine Flut von Kleinspenden.",
+    "options": [
+      {
+        "label": "Jetzt für Werbung ausgeben",
+        "explain": "Schwung."
+      },
+      {
+        "label": "Für den Herbst aufsparen",
+        "explain": "Disziplin."
+      }
+    ]
+  },
+  "cp-concede": {
+    "title": "Rivale steigt aus der Vorwahl aus",
+    "body": "Ein Rivale steigt aus und könnte Sie unterstützen.",
+    "options": [
+      {
+        "label": "Ihm eine Rolle anbieten",
+        "explain": "Einheit."
+      },
+      {
+        "label": "Nur danken",
+        "explain": "Unabhängigkeit."
+      }
+    ]
+  }
+}

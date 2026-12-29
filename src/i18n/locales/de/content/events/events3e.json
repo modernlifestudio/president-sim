@@ -1,0 +1,982 @@
+{
+  "f3-taiwan-transit": {
+    "title": "Zwischenstopp der Führung Taiwans",
+    "body": "Die Führung Taiwans plant einen Zwischenstopp in New York.",
+    "options": [
+      {
+        "label": "Einen öffentlichen Besuch zulassen",
+        "explain": "An der Seite der Demokratien stehen."
+      },
+      {
+        "label": "Ihn unauffällig halten",
+        "explain": "Provokationen vermeiden."
+      }
+    ]
+  },
+  "f3-china-students": {
+    "title": "Beschränkung von Visa für Studierende aus Rivalenstaaten",
+    "body": "Falken wollen die Visa für chinesische Doktoranden beschränken.",
+    "options": [
+      {
+        "label": "Visa für MINT-Fächer beschränken",
+        "explain": "Sicherheit."
+      },
+      {
+        "label": "Die Türen offen halten",
+        "explain": "Talente und Einfluss durch Anziehung."
+      }
+    ]
+  },
+  "f3-china-fentanyl": {
+    "title": "Gespräche über Fentanyl-Vorläufersubstanzen",
+    "body": "Peking bietet an, Vorläufersubstanzen einzudämmen, wenn im Gegenzug Zölle gesenkt werden.",
+    "options": [
+      {
+        "label": "Das Angebot annehmen",
+        "explain": "Leben retten."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Keine Verknüpfung."
+      }
+    ]
+  },
+  "f3-china-balloon": {
+    "title": "Spionageballon über Montana",
+    "body": "Ein ausländischer Spionageballon treibt über das Land.",
+    "options": [
+      {
+        "label": "Ihn jetzt abschießen",
+        "explain": "Souveränität."
+      },
+      {
+        "label": "Warten, bis er über dem Meer ist",
+        "explain": "Gefahr durch Trümmer vermeiden."
+      }
+    ]
+  },
+  "f3-china-port": {
+    "title": "Sicherheitsrisiko durch Hafenkräne",
+    "body": "Geheimdienste warnen, dass im Ausland hergestellte Hafenkräne zur Spionage genutzt werden könnten.",
+    "options": [
+      {
+        "label": "Ersatz finanzieren",
+        "explain": "Sicherheit."
+      },
+      {
+        "label": "Überprüfungen anordnen",
+        "explain": "Günstiger."
+      }
+    ]
+  },
+  "f3-russia-prisoner": {
+    "title": "Angebot eines Gefangenenaustauschs",
+    "body": "Moskau bietet an, einen inhaftierten Marineinfanteristen gegen einen Waffenhändler auszutauschen.",
+    "options": [
+      {
+        "label": "Annehmen",
+        "explain": "Ihn nach Hause holen."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Schlechter Präzedenzfall."
+      }
+    ]
+  },
+  "f3-russia-cyber": {
+    "title": "Russischer Hackerangriff auf Versorger",
+    "body": "Russische Hacker sind in mehrere Netzwerke von Versorgungsunternehmen eingedrungen.",
+    "options": [
+      {
+        "label": "Im Cyberraum zurückschlagen",
+        "explain": "Abschreckung."
+      },
+      {
+        "label": "Die Abwehr stärken und Diplomaten ausweisen",
+        "explain": "Maßvoll."
+      }
+    ]
+  },
+  "f3-russia-arms": {
+    "title": "Auslaufen eines Rüstungskontrollvertrags",
+    "body": "Der letzte Atomwaffenvertrag mit Russland läuft bald aus.",
+    "options": [
+      {
+        "label": "Eine Verlängerung vorschlagen",
+        "explain": "Stabilität."
+      },
+      {
+        "label": "Ihn auslaufen lassen",
+        "explain": "Die Einbeziehung Chinas fordern."
+      }
+    ]
+  },
+  "f3-ukraine-aid": {
+    "title": "Hilfspaket für Osteuropa",
+    "body": "Verbündete bitten um ein neues Militärhilfepaket für einen bedrängten Partner.",
+    "options": [
+      {
+        "label": "Ein großes Paket bewilligen",
+        "explain": "An der Seite der Verbündeten stehen."
+      },
+      {
+        "label": "Kleineres Paket mit Bedingungen",
+        "explain": "Lastenteilung."
+      }
+    ]
+  },
+  "f3-eu-digital": {
+    "title": "Digitalsteuer der EU",
+    "body": "Die neue Digitalsteuer der EU trifft amerikanische Technologiekonzerne.",
+    "options": [
+      {
+        "label": "Mit Zöllen drohen",
+        "explain": "Amerikanische Firmen verteidigen."
+      },
+      {
+        "label": "Ein globales Abkommen aushandeln",
+        "explain": "Zusammenarbeit."
+      }
+    ]
+  },
+  "f3-eu-steel": {
+    "title": "Waffenruhe im Stahlzollstreit",
+    "body": "Europa bietet an, Vergeltungszölle aufzuheben, wenn Sie die Stahlzölle lockern.",
+    "options": [
+      {
+        "label": "Annehmen",
+        "explain": "Frieden im Handel."
+      },
+      {
+        "label": "Die Zölle beibehalten",
+        "explain": "Stahlarbeiter schützen."
+      }
+    ]
+  },
+  "f3-uk-intel": {
+    "title": "Streit um Geheimdienstinformationen der Five Eyes",
+    "body": "Ein Leck belastet den Austausch von Geheimdienstinformationen mit Großbritannien.",
+    "options": [
+      {
+        "label": "Den Premierminister persönlich anrufen",
+        "explain": "Vertrauen wiederherstellen."
+      },
+      {
+        "label": "Die Dienste das regeln lassen",
+        "explain": "Alltag der Behörden."
+      }
+    ]
+  },
+  "f3-canada-water": {
+    "title": "Abkommen über das Wasser der Großen Seen",
+    "body": "Kanada möchte einen neuen Pakt über das Wasser der Großen Seen.",
+    "options": [
+      {
+        "label": "Ihn unterzeichnen",
+        "explain": "Gemeinsame Verantwortung."
+      },
+      {
+        "label": "Verzögern",
+        "explain": "Bedenken der Industrie."
+      }
+    ]
+  },
+  "f3-mexico-cartel": {
+    "title": "Angriffe auf Kartelle",
+    "body": "Falken wollen Militärschläge gegen Labore der Kartelle in Mexiko.",
+    "options": [
+      {
+        "label": "Verdeckte Schläge genehmigen",
+        "explain": "Die Kartelle treffen."
+      },
+      {
+        "label": "Mit Mexiko zusammenarbeiten",
+        "explain": "Souveränität."
+      }
+    ]
+  },
+  "f3-mexico-energy": {
+    "title": "Energie-Nationalismus in Mexiko",
+    "body": "Mexiko bevorzugt seinen staatlichen Ölkonzern gegenüber amerikanischen Investoren.",
+    "options": [
+      {
+        "label": "Eine Handelsbeschwerde einreichen",
+        "explain": "Das Abkommen durchsetzen."
+      },
+      {
+        "label": "Stille Diplomatie",
+        "explain": "Partnerschaft."
+      }
+    ]
+  },
+  "f3-india-trade": {
+    "title": "Zollgespräche mit Indien",
+    "body": "Indien bietet an, die Zölle auf amerikanische Agrarprodukte zu senken.",
+    "options": [
+      {
+        "label": "Ein kleines Abkommen abschließen",
+        "explain": "Schneller Erfolg."
+      },
+      {
+        "label": "Auf mehr bestehen",
+        "explain": "Größeres Abkommen."
+      }
+    ]
+  },
+  "f3-japan-steel": {
+    "title": "Japanisches Angebot für einen US-Stahlkonzern",
+    "body": "Ein japanisches Unternehmen bietet für einen traditionsreichen amerikanischen Stahlhersteller.",
+    "options": [
+      {
+        "label": "Es zulassen",
+        "explain": "Investition eines Verbündeten."
+      },
+      {
+        "label": "Es blockieren",
+        "explain": "Nationales Wahrzeichen."
+      }
+    ]
+  },
+  "f3-korea-nuke": {
+    "title": "Nordkoreanischer Raketentest",
+    "body": "Nordkorea testet eine Rakete, die über Japan fliegt.",
+    "options": [
+      {
+        "label": "Gemeinsame Manöver mit Seoul und Tokio",
+        "explain": "Entschlossenheit zeigen."
+      },
+      {
+        "label": "Auf UN-Sanktionen drängen",
+        "explain": "Diplomatie."
+      }
+    ]
+  },
+  "f3-mideast-hostages": {
+    "title": "Verhandlungen über Geiseln",
+    "body": "Eine militante Gruppe hält Amerikaner fest und fordert Gespräche.",
+    "options": [
+      {
+        "label": "Vermittelte Gespräche unterstützen",
+        "explain": "Sie nach Hause holen."
+      },
+      {
+        "label": "Rettung durch Spezialkräfte",
+        "explain": "Keine Verhandlungen."
+      }
+    ]
+  },
+  "f3-mideast-shipping": {
+    "title": "Angriffe auf die Schifffahrt im Roten Meer",
+    "body": "Militante greifen Handelsschiffe in einer wichtigen Meerenge an.",
+    "options": [
+      {
+        "label": "Eine Marinekoalition anführen",
+        "explain": "Freie Schifffahrt."
+      },
+      {
+        "label": "Die Schifffahrt umleiten",
+        "explain": "Eskalation vermeiden."
+      }
+    ]
+  },
+  "f3-mideast-iran": {
+    "title": "Durchbruch bei der Urananreicherung",
+    "body": "Geheimdienste sagen, eine Regionalmacht sei nur Wochen von waffenfähigem Uran entfernt.",
+    "options": [
+      {
+        "label": "Gespräche wieder aufnehmen",
+        "explain": "Diplomatie zuerst."
+      },
+      {
+        "label": "Sanktionen verschärfen und Optionen vorbereiten",
+        "explain": "Druck."
+      }
+    ]
+  },
+  "f3-africa-coup": {
+    "title": "Putsch in einem Partnerland",
+    "body": "Eine Militärjunta hat in einem westafrikanischen Partnerland die Macht ergriffen.",
+    "options": [
+      {
+        "label": "Die Hilfe aussetzen",
+        "explain": "Die Demokratie verteidigen."
+      },
+      {
+        "label": "Den Kontakt aufrechterhalten",
+        "explain": "Beziehungen im Kampf gegen den Terrorismus."
+      }
+    ]
+  },
+  "f3-africa-minerals": {
+    "title": "Angebot von Abbaurechten für Kobalt",
+    "body": "Ein zentralafrikanisches Land bietet Abbaurechte für Kobalt an.",
+    "options": [
+      {
+        "label": "Mit Arbeitsstandards unterzeichnen",
+        "explain": "Verantwortungsvolle Beschaffung."
+      },
+      {
+        "label": "Schnell unterzeichnen",
+        "explain": "China zuvorkommen."
+      }
+    ]
+  },
+  "f3-latam-venezuela": {
+    "title": "Umstrittene Wahl in Caracas",
+    "body": "Eine südamerikanische Regierung beansprucht den Sieg bei einer umstrittenen Abstimmung.",
+    "options": [
+      {
+        "label": "Sanktionen verhängen",
+        "explain": "Demokratie zählt."
+      },
+      {
+        "label": "Über Öllizenzen verhandeln",
+        "explain": "Pragmatismus."
+      }
+    ]
+  },
+  "f3-latam-panama": {
+    "title": "Dürre am Panamakanal",
+    "body": "Eine Dürre begrenzt den Verkehr durch den Kanal und treibt die Transportkosten.",
+    "options": [
+      {
+        "label": "Technische Hilfe anbieten",
+        "explain": "Den Handel in Gang halten."
+      },
+      {
+        "label": "Beobachten",
+        "explain": "Nicht unser Problem."
+      }
+    ]
+  },
+  "f3-latam-haiti": {
+    "title": "Haiti bittet um eine internationale Truppe",
+    "body": "Die Regierung Haitis bittet um eine internationale Sicherheitsmission.",
+    "options": [
+      {
+        "label": "Eine multinationale Mission finanzieren",
+        "explain": "Einem Nachbarn helfen."
+      },
+      {
+        "label": "Nur humanitäre Hilfe",
+        "explain": "Verstrickung vermeiden."
+      }
+    ]
+  },
+  "f3-trade-wto": {
+    "title": "WTO-Urteil gegen die USA",
+    "body": "Die WTO entscheidet gegen amerikanische Subventionen.",
+    "options": [
+      {
+        "label": "Sich fügen",
+        "explain": "Regelbasierten Handel."
+      },
+      {
+        "label": "Das Urteil ignorieren",
+        "explain": "Souveränität."
+      }
+    ]
+  },
+  "f3-trade-pact": {
+    "title": "Handelsrahmen für den Pazifik",
+    "body": "Asiatische Verbündete wollen ein verbindliches Handelsabkommen.",
+    "options": [
+      {
+        "label": "Ein umfassendes Abkommen aushandeln",
+        "explain": "China etwas entgegensetzen."
+      },
+      {
+        "label": "Begrenzter Rahmen",
+        "explain": "Arbeitnehmer schützen."
+      }
+    ]
+  },
+  "f3-trade-tariff": {
+    "title": "Vorschlag eines allgemeinen Zollsatzes",
+    "body": "Berater schlagen einen einheitlichen Zoll von 10 % vor.",
+    "options": [
+      {
+        "label": "Ihn einführen",
+        "explain": "Arbeitsplätze zurückholen."
+      },
+      {
+        "label": "Ihn ablehnen",
+        "explain": "Verbraucherpreise."
+      }
+    ]
+  },
+  "f3-trade-export": {
+    "title": "Verschärfung der Ausfuhr moderner Chips",
+    "body": "Das Handelsministerium will die Ausfuhr moderner Chips an Rivalen verschärfen.",
+    "options": [
+      {
+        "label": "Die Kontrollen verschärfen",
+        "explain": "Technologischer Vorsprung."
+      },
+      {
+        "label": "Die geltenden Regeln beibehalten",
+        "explain": "Einnahmen der Industrie."
+      }
+    ]
+  },
+  "f3-econ-recession": {
+    "title": "Rezessionswarnung",
+    "body": "Die Zinskurve kehrt sich um, und Ökonomen warnen vor einer Rezession.",
+    "options": [
+      {
+        "label": "Ein Konjunkturpaket vorbereiten",
+        "explain": "Vorausdenken."
+      },
+      {
+        "label": "Die Märkte beruhigen",
+        "explain": "Panik vermeiden."
+      }
+    ]
+  },
+  "f3-econ-boom": {
+    "title": "Einstellungsboom",
+    "body": "Die Arbeitslosigkeit erreicht den tiefsten Stand seit 50 Jahren.",
+    "options": [
+      {
+        "label": "Eine Siegesrunde drehen",
+        "explain": "Feiern."
+      },
+      {
+        "label": "Vor Überhitzung warnen",
+        "explain": "Vorsicht."
+      }
+    ]
+  },
+  "f3-econ-dollar": {
+    "title": "Starker Dollar schadet Exporteuren",
+    "body": "Hersteller klagen, der starke Dollar vernichte Exporte.",
+    "options": [
+      {
+        "label": "Den Dollar herunterreden",
+        "explain": "Exporteuren helfen."
+      },
+      {
+        "label": "Schweigen",
+        "explain": "Die Märkte bestimmen die Kurse."
+      }
+    ]
+  },
+  "f3-econ-insurance": {
+    "title": "Gebäudeversicherer ziehen sich zurück",
+    "body": "Versicherer stellen in katastrophengefährdeten Bundesstaaten keine Policen mehr aus.",
+    "options": [
+      {
+        "label": "Rückversicherungsgarantie des Bundes",
+        "explain": "Häuser versicherbar halten."
+      },
+      {
+        "label": "Die Bundesstaaten das regeln lassen",
+        "explain": "Fehlanreize vermeiden."
+      }
+    ]
+  },
+  "f3-econ-airline": {
+    "title": "Fusion von Fluggesellschaften",
+    "body": "Zwei große Fluggesellschaften planen eine Fusion.",
+    "options": [
+      {
+        "label": "Sie blockieren",
+        "explain": "Passagiere schützen."
+      },
+      {
+        "label": "Mit Auflagen genehmigen",
+        "explain": "Effizienz."
+      }
+    ]
+  },
+  "f3-econ-rail": {
+    "title": "Regeln nach einer Güterzugentgleisung",
+    "body": "Eine Entgleisung mit giftigen Stoffen löst Forderungen nach Sicherheitsregeln für die Bahn aus.",
+    "options": [
+      {
+        "label": "Strenge Regeln unterstützen",
+        "explain": "Sicherheit."
+      },
+      {
+        "label": "Freiwillige Standards",
+        "explain": "Kosten vermeiden."
+      }
+    ]
+  },
+  "f3-econ-eggs": {
+    "title": "Eierpreise schießen in die Höhe",
+    "body": "Die Vogelgrippe treibt die Eierpreise auf Rekordhöhen.",
+    "options": [
+      {
+        "label": "Den Ersatz der Bestände finanzieren",
+        "explain": "Das Angebot wiederherstellen."
+      },
+      {
+        "label": "Mehr Einfuhren zulassen",
+        "explain": "Schnelle Entlastung."
+      }
+    ]
+  },
+  "f3-econ-rent": {
+    "title": "Anstieg der Mieten",
+    "body": "Die Mieten steigen innerhalb eines Jahres um 12 %.",
+    "options": [
+      {
+        "label": "Eine bundesweite Steuergutschrift für Mieter unterstützen",
+        "explain": "Mietern helfen."
+      },
+      {
+        "label": "Reformen beim Bauen vorantreiben",
+        "explain": "Angebot."
+      }
+    ]
+  },
+  "f3-econ-oil": {
+    "title": "Förderkürzung der OPEC",
+    "body": "Die OPEC kündigt überraschend eine Förderkürzung an.",
+    "options": [
+      {
+        "label": "Verbündete drängen, mehr zu fördern",
+        "explain": "Diplomatie."
+      },
+      {
+        "label": "Die heimische Förderung steigern",
+        "explain": "Energieunabhängigkeit."
+      }
+    ]
+  },
+  "f3-econ-tax": {
+    "title": "Auslaufende Steuersenkungen",
+    "body": "Umfangreiche Steuersenkungen laufen zum Jahresende aus.",
+    "options": [
+      {
+        "label": "Sie nur für die Mittelschicht verlängern",
+        "explain": "Gezielt."
+      },
+      {
+        "label": "Sie alle verlängern",
+        "explain": "Planungssicherheit."
+      }
+    ]
+  },
+  "f3-court-gerry": {
+    "title": "Oberster Gerichtshof urteilt über Wahlkreismanipulation",
+    "body": "Das Gericht lehnt es ab, parteiische Wahlkreiskarten zu kontrollieren.",
+    "options": [
+      {
+        "label": "Eine Reform fordern",
+        "explain": "Faire Wahlkreise."
+      },
+      {
+        "label": "Das Urteil akzeptieren",
+        "explain": "Geltendes Recht."
+      }
+    ]
+  },
+  "f3-court-guns": {
+    "title": "Urteil zu Waffenrechten",
+    "body": "Das Gericht hebt das Waffenerlaubnisgesetz eines Bundesstaates auf.",
+    "options": [
+      {
+        "label": "Das Urteil begrüßen",
+        "explain": "Zweiter Verfassungszusatz."
+      },
+      {
+        "label": "Es kritisieren",
+        "explain": "Öffentliche Sicherheit."
+      }
+    ]
+  },
+  "f3-court-speech": {
+    "title": "Urteil zur Meinungsfreiheit auf Plattformen",
+    "body": "Das Gericht begrenzt den Druck der Regierung auf soziale Medien.",
+    "options": [
+      {
+        "label": "Es loben",
+        "explain": "Meinungsfreiheit."
+      },
+      {
+        "label": "Vor Desinformation warnen",
+        "explain": "Verantwortung."
+      }
+    ]
+  },
+  "f3-court-affirm": {
+    "title": "Urteil zur Studienplatzvergabe",
+    "body": "Das Gericht beendet die Berücksichtigung der ethnischen Herkunft bei der Zulassung.",
+    "options": [
+      {
+        "label": "Neue Förderprogramme fordern",
+        "explain": "Chancen."
+      },
+      {
+        "label": "Die Entscheidung begrüßen",
+        "explain": "Gleichbehandlung."
+      }
+    ]
+  },
+  "f3-court-agency": {
+    "title": "Urteil zur Macht der Behörden",
+    "body": "Das Gericht beendet die richterliche Zurückhaltung gegenüber Bundesbehörden.",
+    "options": [
+      {
+        "label": "Den Kongress bitten, klar zu gesetzgeben",
+        "explain": "Sich anpassen."
+      },
+      {
+        "label": "Mit neuen Regeln dagegenhalten",
+        "explain": "Weiter regieren."
+      }
+    ]
+  },
+  "f3-court-immunity": {
+    "title": "Urteil zur Immunität des Präsidenten",
+    "body": "Das Gericht fällt ein weitreichendes Urteil zur Immunität des Präsidenten.",
+    "options": [
+      {
+        "label": "Eine Verfassungsänderung fordern",
+        "explain": "Rechenschaft."
+      },
+      {
+        "label": "Das Urteil respektieren",
+        "explain": "Weitergehen."
+      }
+    ]
+  },
+  "f3-const-amend": {
+    "title": "Verfassungszusatz für einen ausgeglichenen Haushalt",
+    "body": "Ein Verfassungszusatz für einen ausgeglichenen Haushalt gewinnt an Schwung.",
+    "options": [
+      {
+        "label": "Ihn unterstützen",
+        "explain": "Haushaltssanierung."
+      },
+      {
+        "label": "Ihn ablehnen",
+        "explain": "Wirtschaftlicher Spielraum."
+      }
+    ]
+  },
+  "f3-const-term": {
+    "title": "Vorstoß für Amtszeitbegrenzungen",
+    "body": "Die Wähler unterstützen Amtszeitbegrenzungen mit überwältigender Mehrheit.",
+    "options": [
+      {
+        "label": "Einen Verfassungszusatz unterstützen",
+        "explain": "Auf die Wähler hören."
+      },
+      {
+        "label": "Ihn ablehnen",
+        "explain": "Erfahrung zählt."
+      }
+    ]
+  },
+  "f3-const-ec": {
+    "title": "Pakt für die landesweite Mehrheitswahl",
+    "body": "Bundesstaaten treiben einen Pakt voran, Präsidenten per Volksmehrheit zu wählen.",
+    "options": [
+      {
+        "label": "Ihn befürworten",
+        "explain": "Eine Person, eine Stimme."
+      },
+      {
+        "label": "Das Wahlmännerkollegium verteidigen",
+        "explain": "Föderalismus."
+      }
+    ]
+  },
+  "f3-const-dc": {
+    "title": "Das Repräsentantenhaus beschließt die Eigenstaatlichkeit von DC",
+    "body": "Das Repräsentantenhaus stimmt dafür, DC zum Bundesstaat zu machen.",
+    "options": [
+      {
+        "label": "Es unterstützen",
+        "explain": "Vertretung."
+      },
+      {
+        "label": "Es ablehnen",
+        "explain": "Verfassungsrechtliche Bedenken."
+      }
+    ]
+  },
+  "f3-const-250": {
+    "title": "250. Jahrestag der USA",
+    "body": "Die Nation bereitet sich darauf vor, 250 Jahre Unabhängigkeit zu feiern.",
+    "options": [
+      {
+        "label": "Ein nationales Jahr des Dienstes an der Gemeinschaft vorantreiben",
+        "explain": "Einen."
+      },
+      {
+        "label": "Lokale Feiern unterstützen",
+        "explain": "Von der Basis getragen."
+      }
+    ]
+  },
+  "f3-tech-quantum": {
+    "title": "Durchbruch beim Quantencomputing",
+    "body": "Ein US-Labor meldet einen Durchbruch bei Quantencomputern, der Verschlüsselungen knacken könnte.",
+    "options": [
+      {
+        "label": "Sicherheit für die Zeit nach Quantencomputern finanzieren",
+        "explain": "Vorsorgen."
+      },
+      {
+        "label": "Die Wissenschaft feiern",
+        "explain": "Amerikanische Führungsrolle."
+      }
+    ]
+  },
+  "f3-tech-deepfake": {
+    "title": "Gefälschtes Video von Ihnen verbreitet sich rasant",
+    "body": "Ein täuschend echtes gefälschtes Video von Ihnen verbreitet sich im Netz.",
+    "options": [
+      {
+        "label": "Ein Gesetz zur Kennzeichnung vorantreiben",
+        "explain": "Die Demokratie schützen."
+      },
+      {
+        "label": "Es schnell widerlegen",
+        "explain": "Schnelle Reaktion."
+      }
+    ]
+  },
+  "f3-tech-privacy": {
+    "title": "Bundesweites Datenschutzgesetz",
+    "body": "Ein überparteiliches Datenschutzgesetz gewinnt an Fahrt.",
+    "options": [
+      {
+        "label": "Es unterstützen",
+        "explain": "Verbraucher schützen."
+      },
+      {
+        "label": "Das private Klagerecht ablehnen",
+        "explain": "Klagen vermeiden."
+      }
+    ]
+  },
+  "f3-tech-tiktok": {
+    "title": "Verbot einer App in ausländischem Besitz",
+    "body": "Abgeordnete bewegen sich auf ein Verbot einer Video-App in ausländischem Besitz zu.",
+    "options": [
+      {
+        "label": "Das Verbot unterstützen",
+        "explain": "Nationale Sicherheit."
+      },
+      {
+        "label": "Einen erzwungenen Verkauf anstreben",
+        "explain": "Die App erhalten."
+      }
+    ]
+  },
+  "f3-tech-robotaxi": {
+    "title": "Unfall eines Robotaxis",
+    "body": "Ein fahrerloses Taxi verletzt einen Fußgänger schwer.",
+    "options": [
+      {
+        "label": "Bundesweite Standards fordern",
+        "explain": "Sicherheit zuerst."
+      },
+      {
+        "label": "Übereilte Regeln vermeiden",
+        "explain": "Innovationskraft."
+      }
+    ]
+  },
+  "f3-tech-space": {
+    "title": "Mission zur Mondlandung",
+    "body": "Eine bemannte Mondlandung steht in wenigen Wochen bevor.",
+    "options": [
+      {
+        "label": "Beim Start dabei sein",
+        "explain": "Die Nation begeistern."
+      },
+      {
+        "label": "Vom Büro aus zuschauen",
+        "explain": "Weiterarbeiten."
+      }
+    ]
+  },
+  "f3-energy-ev": {
+    "title": "Ausbau der Ladeinfrastruktur für Elektroautos",
+    "body": "Die Ladestationen hinken den Verkäufen von Elektroautos hinterher.",
+    "options": [
+      {
+        "label": "Mehr Bundesmittel unterstützen",
+        "explain": "Das Netz aufbauen."
+      },
+      {
+        "label": "Den Markt bauen lassen",
+        "explain": "Privatwirtschaft."
+      }
+    ]
+  },
+  "f3-energy-lng": {
+    "title": "Pause bei LNG-Exporten",
+    "body": "Aktivisten wollen eine Pause bei neuen Terminals für den Gasexport.",
+    "options": [
+      {
+        "label": "Die Pause unterstützen",
+        "explain": "Klimaschutz."
+      },
+      {
+        "label": "Weiter genehmigen",
+        "explain": "Verbündeten helfen."
+      }
+    ]
+  },
+  "f3-energy-coal": {
+    "title": "Schließung von Kohlekraftwerken",
+    "body": "Kohlestädten droht die Schließung ihrer Kraftwerke.",
+    "options": [
+      {
+        "label": "Zuschüsse für den Wandel unterstützen",
+        "explain": "Den Gemeinden helfen."
+      },
+      {
+        "label": "Gegen die Schließungen kämpfen",
+        "explain": "Arbeitsplätze retten."
+      }
+    ]
+  },
+  "f3-energy-solar": {
+    "title": "Streit um Solarzölle",
+    "body": "Heimische Solarhersteller wollen Zölle auf Einfuhren.",
+    "options": [
+      {
+        "label": "Zölle unterstützen",
+        "explain": "Im eigenen Land produzieren."
+      },
+      {
+        "label": "Zölle ablehnen",
+        "explain": "Günstige Solarenergie."
+      }
+    ]
+  },
+  "f3-media-merger": {
+    "title": "Fusion von Medienriesen",
+    "body": "Zwei Medienkonzerne planen eine Fusion.",
+    "options": [
+      {
+        "label": "Sie ablehnen",
+        "explain": "Vielfalt der Stimmen."
+      },
+      {
+        "label": "Neutral bleiben",
+        "explain": "Entscheidung des Marktes."
+      }
+    ]
+  },
+  "f3-media-local": {
+    "title": "Lokalzeitungen schließen",
+    "body": "Landesweit schließen jede Woche zwei Zeitungen.",
+    "options": [
+      {
+        "label": "Steuergutschriften für Lokaljournalismus unterstützen",
+        "explain": "Lokale Nachrichten retten."
+      },
+      {
+        "label": "Den Markt entscheiden lassen",
+        "explain": "Keine Rettungspakete."
+      }
+    ]
+  },
+  "f3-culture-olympics": {
+    "title": "Triumph des Olympiateams",
+    "body": "Das US-Team führt den Medaillenspiegel an.",
+    "options": [
+      {
+        "label": "Die Athleten empfangen",
+        "explain": "Feiern."
+      },
+      {
+        "label": "Glückwünsche veröffentlichen",
+        "explain": "Schlicht."
+      }
+    ]
+  },
+  "f3-culture-strike": {
+    "title": "Streik der Drehbuchautoren in Hollywood",
+    "body": "Autoren und Schauspieler streiken wegen Bezahlung und Automatisierung.",
+    "options": [
+      {
+        "label": "Unterstützung für die Beschäftigten äußern",
+        "explain": "Solidarität mit den Arbeitnehmern."
+      },
+      {
+        "label": "Neutral bleiben",
+        "explain": "Privater Streit."
+      }
+    ]
+  },
+  "f3-culture-mascot": {
+    "title": "Streit um einen Teamnamen",
+    "body": "Ein Profiteam steht unter Druck, seinen Namen zu ändern.",
+    "options": [
+      {
+        "label": "Die Änderung unterstützen",
+        "explain": "Respekt."
+      },
+      {
+        "label": "Sie ablehnen",
+        "explain": "Das Hergebrachte."
+      }
+    ]
+  },
+  "f3-culture-holiday": {
+    "title": "Vorschlag für einen neuen bundesweiten Feiertag",
+    "body": "Ein Gesetz würde einen neuen bundesweiten Feiertag schaffen.",
+    "options": [
+      {
+        "label": "Es unterstützen",
+        "explain": "Anerkennung."
+      },
+      {
+        "label": "Es ablehnen",
+        "explain": "Kosten für Arbeitgeber."
+      }
+    ]
+  },
+  "f3-culture-hate": {
+    "title": "Antisemitischer Anschlag",
+    "body": "Ein Anschlag auf eine Synagoge erschüttert die Nation.",
+    "options": [
+      {
+        "label": "Die Gemeinde besuchen",
+        "explain": "Solidarität."
+      },
+      {
+        "label": "Eine deutliche Erklärung abgeben",
+        "explain": "Verurteilung."
+      }
+    ]
+  },
+  "f3-culture-mosque": {
+    "title": "Vandalismus an einer Moschee",
+    "body": "Eine Moschee wird bei einem Hassverbrechen verwüstet.",
+    "options": [
+      {
+        "label": "Hinreisen und es verurteilen",
+        "explain": "Religionsfreiheit."
+      },
+      {
+        "label": "Eine Erklärung abgeben",
+        "explain": "Hass verurteilen."
+      }
+    ]
+  },
+  "f3-culture-ufo": {
+    "title": "Kongress hört Aussagen zu UFOs",
+    "body": "Frühere Amtsträger sagen über nicht identifizierte Flugphänomene aus.",
+    "options": [
+      {
+        "label": "Transparenz fordern",
+        "explain": "Öffentliches Interesse."
+      },
+      {
+        "label": "Den Rummel abtun",
+        "explain": "Nur ernste Angelegenheiten."
+      }
+    ]
+  }
+}

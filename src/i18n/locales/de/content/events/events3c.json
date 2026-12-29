@@ -1,0 +1,926 @@
+{
+  "g3-bud-shortfall": {
+    "title": "Einnahmelücke zur Jahresmitte",
+    "body": "Die Steuereinnahmen liegen 800 Millionen Dollar unter der Prognose.",
+    "options": [
+      {
+        "label": "Auf den Reservefonds zurückgreifen",
+        "explain": "Kürzungen vermeiden."
+      },
+      {
+        "label": "Kürzungen bei den Behörden anordnen",
+        "explain": "Die Bücher ausgleichen."
+      }
+    ]
+  },
+  "g3-bud-surplus": {
+    "title": "Unerwarteter Überschuss im Bundesstaat",
+    "body": "Ein starkes Jahr bescherte dem Bundesstaat einen Überschuss von 2 Milliarden Dollar.",
+    "options": [
+      {
+        "label": "Rückerstattungsschecks verschicken",
+        "explain": "Das Geld an die Steuerzahler zurückgeben."
+      },
+      {
+        "label": "Pensionsverbindlichkeiten tilgen",
+        "explain": "Langfristige Stabilität."
+      }
+    ]
+  },
+  "g3-bud-pension": {
+    "title": "Krise des Pensionsfonds",
+    "body": "Aktuare warnen, dass der Pensionsfonds der Lehrkräfte stark unterfinanziert ist.",
+    "options": [
+      {
+        "label": "Reformen schrittweise einführen",
+        "explain": "Das Problem fair lösen."
+      },
+      {
+        "label": "Die volle Zahlung leisten",
+        "explain": "Das Versprechen halten."
+      }
+    ]
+  },
+  "g3-bud-medicaid": {
+    "title": "Entscheidung zur Ausweitung von Medicaid",
+    "body": "Die Legislative berät, ob Medicaid ausgeweitet werden soll.",
+    "options": [
+      {
+        "label": "Auf die Ausweitung drängen",
+        "explain": "Die Nichtversicherten absichern."
+      },
+      {
+        "label": "Die Ausweitung ablehnen",
+        "explain": "Kostenkontrolle."
+      }
+    ]
+  },
+  "g3-bud-gas-tax": {
+    "title": "Erhöhung der Benzinsteuer im Bundesstaat",
+    "body": "Straßenbauingenieure sagen, die Straßen bräuchten eine Erhöhung der Benzinsteuer um 10 Cent.",
+    "options": [
+      {
+        "label": "Die Erhöhung unterstützen",
+        "explain": "Die Straßen instand setzen."
+      },
+      {
+        "label": "Stattdessen Anleihen nutzen",
+        "explain": "Keine neuen Steuern."
+      }
+    ]
+  },
+  "g3-bud-lottery": {
+    "title": "Legalisierung von Sportwetten",
+    "body": "Abgeordnete wollen Sportwetten legalisieren, um Schulen zu finanzieren.",
+    "options": [
+      {
+        "label": "Unterzeichnen",
+        "explain": "Neue Einnahmen."
+      },
+      {
+        "label": "Ein Veto einlegen",
+        "explain": "Glücksspiel schadet Familien."
+      }
+    ]
+  },
+  "g3-bud-film": {
+    "title": "Steuergutschrift für Filmproduktionen",
+    "body": "Studios versprechen Produktionen, wenn Sie die Filmförderung ausweiten.",
+    "options": [
+      {
+        "label": "Die Gutschriften ausweiten",
+        "explain": "Arbeitsplätze holen."
+      },
+      {
+        "label": "Sie auslaufen lassen",
+        "explain": "Subventionen für Konzerne."
+      }
+    ]
+  },
+  "g3-bud-prop": {
+    "title": "Aufstand gegen die Grundsteuer",
+    "body": "Hausbesitzer sind wütend über stark steigende Einheitswerte.",
+    "options": [
+      {
+        "label": "Jährliche Erhöhungen deckeln",
+        "explain": "Entlastung."
+      },
+      {
+        "label": "Härtefallregelungen für Senioren ausweiten",
+        "explain": "Gezielte Hilfe."
+      }
+    ]
+  },
+  "g3-bud-rating": {
+    "title": "Warnung zur Bonität des Bundesstaates",
+    "body": "Eine Ratingagentur setzt Ihren Bundesstaat auf die Beobachtungsliste mit negativem Ausblick.",
+    "options": [
+      {
+        "label": "Einen Haushaltsplan ankündigen",
+        "explain": "Die Märkte beruhigen."
+      },
+      {
+        "label": "Die Agentur abtun",
+        "explain": "Das ist Politik."
+      }
+    ]
+  },
+  "g3-bud-veto": {
+    "title": "Einzelposten-Veto",
+    "body": "Der Haushalt enthält 200 Lieblingsprojekte der Legislative.",
+    "options": [
+      {
+        "label": "Die meisten per Einzelposten-Veto streichen",
+        "explain": "Haushaltsdisziplin."
+      },
+      {
+        "label": "Wie verabschiedet unterzeichnen",
+        "explain": "Den Frieden wahren."
+      }
+    ]
+  },
+  "g3-bud-late": {
+    "title": "Haushalt über die Frist hinaus",
+    "body": "Das neue Haushaltsjahr beginnt morgen ohne Haushalt.",
+    "options": [
+      {
+        "label": "Den Plan der Legislative annehmen",
+        "explain": "Eine Schließung der Verwaltung vermeiden."
+      },
+      {
+        "label": "Nicht notwendige Dienste einstellen",
+        "explain": "Hart bleiben."
+      }
+    ]
+  },
+  "g3-guard-flood": {
+    "title": "Einsatz der Nationalgarde",
+    "body": "Die Flüsse erreichen ihren Höchststand, und Ortschaften müssen evakuiert werden.",
+    "options": [
+      {
+        "label": "Die Garde jetzt aktivieren",
+        "explain": "Der Lage voraus sein."
+      },
+      {
+        "label": "Auf Anfragen der Kommunen warten",
+        "explain": "Eine Überreaktion vermeiden."
+      }
+    ]
+  },
+  "g3-guard-border": {
+    "title": "Die Partei will Ihre Garde an der Grenze",
+    "body": "Ihre Partei will, dass Sie Truppen der Nationalgarde an die Südgrenze schicken.",
+    "options": [
+      {
+        "label": "Sie schicken",
+        "explain": "Entschlossenheit zeigen."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Aufgabe des Bundes."
+      }
+    ]
+  },
+  "g3-guard-overseas": {
+    "title": "Auslandseinsatz der Nationalgarde",
+    "body": "Das Pentagon stellt einen Teil Ihrer Nationalgarde für einen Auslandseinsatz unter Bundesbefehl.",
+    "options": [
+      {
+        "label": "Den Einsatz öffentlich unterstützen",
+        "explain": "Patriotismus."
+      },
+      {
+        "label": "Bedenken zur Katastrophenbereitschaft äußern",
+        "explain": "Den Bundesstaat schützen."
+      }
+    ]
+  },
+  "g3-guard-protest": {
+    "title": "Unruhen nach einem Urteil",
+    "body": "In Ihrer größten Stadt sind Proteste gewaltsam geworden.",
+    "options": [
+      {
+        "label": "Die Nationalgarde einsetzen",
+        "explain": "Die Ordnung wiederherstellen."
+      },
+      {
+        "label": "Die örtliche Polizei und den Dialog unterstützen",
+        "explain": "Deeskalieren."
+      }
+    ]
+  },
+  "g3-infra-bridge": {
+    "title": "Brücke aus Sicherheitsgründen gesperrt",
+    "body": "Prüfer sperren eine wichtige Brücke, die täglich von 80.000 Autos genutzt wird.",
+    "options": [
+      {
+        "label": "Notauftrag für den Ersatzbau",
+        "explain": "Tempo."
+      },
+      {
+        "label": "Öffentliche Ausschreibung",
+        "explain": "Guter Gegenwert für die Steuerzahler."
+      }
+    ]
+  },
+  "g3-infra-transit": {
+    "title": "Nahverkehr am Abgrund",
+    "body": "Dem Nahverkehr der Hauptstadt droht eine Haushaltsklippe.",
+    "options": [
+      {
+        "label": "Ihn finanziell retten",
+        "explain": "Die Stadt in Bewegung halten."
+      },
+      {
+        "label": "Zuerst Reformen verlangen",
+        "explain": "Rechenschaft."
+      }
+    ]
+  },
+  "g3-infra-broadband": {
+    "title": "Breitbandförderung für den ländlichen Raum",
+    "body": "Bundesmittel für den Breitbandausbau im ländlichen Raum treffen ein.",
+    "options": [
+      {
+        "label": "Die ärmsten Landkreise bevorzugen",
+        "explain": "Gerechtigkeit."
+      },
+      {
+        "label": "Den schnellsten Ausbau bevorzugen",
+        "explain": "Geschwindigkeit."
+      }
+    ]
+  },
+  "g3-infra-rail": {
+    "title": "Projekt für eine Hochgeschwindigkeitsbahn",
+    "body": "Die Kosten für die Hochgeschwindigkeitsstrecke des Bundesstaates haben sich verdoppelt.",
+    "options": [
+      {
+        "label": "Weiterbauen",
+        "explain": "Zu Ende bringen, was wir begonnen haben."
+      },
+      {
+        "label": "Das Projekt zurückfahren",
+        "explain": "Die Verluste stoppen."
+      }
+    ]
+  },
+  "g3-infra-water": {
+    "title": "Austausch von Bleirohren",
+    "body": "Tests zeigen Blei im Trinkwasser von Hunderten Schulen.",
+    "options": [
+      {
+        "label": "Ein Sofortprogramm starten",
+        "explain": "Kinder schützen."
+      },
+      {
+        "label": "Ein Plan in Stufen",
+        "explain": "Haushaltsvorsicht."
+      }
+    ]
+  },
+  "g3-infra-airport": {
+    "title": "Ausbau des Flughafens",
+    "body": "Der Hauptflughafen möchte ein neues Terminal.",
+    "options": [
+      {
+        "label": "Ihn unterstützen",
+        "explain": "Tor zur Wirtschaft."
+      },
+      {
+        "label": "Für eine Prüfung pausieren",
+        "explain": "Bedenken der Anwohner."
+      }
+    ]
+  },
+  "g3-infra-dam": {
+    "title": "Warnung vor einem alternden Staudamm",
+    "body": "Ingenieure warnen, dass ein alter Staudamm bei einem großen Sturm brechen könnte.",
+    "options": [
+      {
+        "label": "Notreparaturen anordnen",
+        "explain": "Sicherheit."
+      },
+      {
+        "label": "Den Stausee absenken",
+        "explain": "Günstige Lösung."
+      }
+    ]
+  },
+  "g3-house-showdown": {
+    "title": "Machtprobe im Parlament",
+    "body": "Die Legislative überstimmt Ihr Veto gegen ein Steuergesetz.",
+    "options": [
+      {
+        "label": "Es den Wählern vorlegen",
+        "explain": "Volksinitiative."
+      },
+      {
+        "label": "Einen neuen Kompromiss aushandeln",
+        "explain": "Einigung."
+      }
+    ]
+  },
+  "g3-house-special": {
+    "title": "Einberufung einer Sondersitzung",
+    "body": "Sie könnten eine Sondersitzung zu den Grundsteuern einberufen.",
+    "options": [
+      {
+        "label": "Sie einberufen",
+        "explain": "Handeln erzwingen."
+      },
+      {
+        "label": "Auf die reguläre Sitzung warten",
+        "explain": "Ein Scheitern vermeiden."
+      }
+    ]
+  },
+  "g3-house-walkout": {
+    "title": "Abgeordnete fliehen aus dem Bundesstaat",
+    "body": "Abgeordnete der Minderheit sind aus dem Bundesstaat geflohen, um die Beschlussfähigkeit zu verhindern.",
+    "options": [
+      {
+        "label": "Die Staatspolizei anweisen, sie zurückzuholen",
+        "explain": "Die Regeln durchsetzen."
+      },
+      {
+        "label": "Ihre Rückkehr aushandeln",
+        "explain": "Die Lage entschärfen."
+      }
+    ]
+  },
+  "g3-house-speaker": {
+    "title": "Fehde mit dem Parlamentspräsidenten",
+    "body": "Der Parlamentspräsident Ihrer eigenen Partei blockiert Ihre Agenda.",
+    "options": [
+      {
+        "label": "Gegen seine Verbündeten Wahlkampf machen",
+        "explain": "Harte Gangart."
+      },
+      {
+        "label": "Ihn zum Abendessen treffen",
+        "explain": "Persönliche Beziehung."
+      }
+    ]
+  },
+  "g3-house-redistrict": {
+    "title": "Wahlkreiskarte des Bundesstaates",
+    "body": "Die Legislative legt Ihnen eine stark parteiische Wahlkreiskarte vor.",
+    "options": [
+      {
+        "label": "Sie unterzeichnen",
+        "explain": "Der Partei helfen."
+      },
+      {
+        "label": "Ein Veto einlegen",
+        "explain": "Faire Wahlkreise."
+      }
+    ]
+  },
+  "g3-house-ethics": {
+    "title": "Abgeordneter angeklagt",
+    "body": "Ein wichtiger Verbündeter in der Legislative wird wegen Bestechung angeklagt.",
+    "options": [
+      {
+        "label": "Den Rücktritt fordern",
+        "explain": "Saubere Regierungsführung."
+      },
+      {
+        "label": "Auf den Prozess warten",
+        "explain": "Unschuldsvermutung."
+      }
+    ]
+  },
+  "g3-edu-teacher": {
+    "title": "Gehaltserhöhung für Lehrkräfte",
+    "body": "Lehrkräfte drohen mit Streik, wenn es keine Gehaltserhöhung gibt.",
+    "options": [
+      {
+        "label": "Eine Erhöhung um 6 % gewähren",
+        "explain": "Lehrkräfte wertschätzen."
+      },
+      {
+        "label": "2 % plus Prämien anbieten",
+        "explain": "Haushaltsrealität."
+      }
+    ]
+  },
+  "g3-edu-choice": {
+    "title": "Bildungsgutscheine für die freie Schulwahl",
+    "body": "Abgeordnete verabschieden allgemeine Bildungsgutscheine.",
+    "options": [
+      {
+        "label": "Unterzeichnen",
+        "explain": "Wahlfreiheit der Eltern."
+      },
+      {
+        "label": "Ein Veto einlegen",
+        "explain": "Öffentliche Schulen schützen."
+      }
+    ]
+  },
+  "g3-edu-college": {
+    "title": "Kostenloses Community College",
+    "body": "Fürsprecher wollen gebührenfreie Community Colleges.",
+    "options": [
+      {
+        "label": "Es unterstützen",
+        "explain": "Chancengleichheit."
+      },
+      {
+        "label": "Stattdessen Stipendien ausweiten",
+        "explain": "Gezielt."
+      }
+    ]
+  },
+  "g3-edu-scores": {
+    "title": "Testergebnisse sinken",
+    "body": "Die landesweiten Ergebnisse im Lesen sind stark gefallen.",
+    "options": [
+      {
+        "label": "Eine Leseinitiative starten",
+        "explain": "Zurück zu den Grundlagen."
+      },
+      {
+        "label": "Die Pandemie verantwortlich machen",
+        "explain": "Einordnung."
+      }
+    ]
+  },
+  "g3-edu-university": {
+    "title": "Streit um den Universitätspräsidenten",
+    "body": "Der Präsident der führenden Universität sieht sich wegen Protesten auf dem Campus Rücktrittsforderungen ausgesetzt.",
+    "options": [
+      {
+        "label": "Den Rücktritt fordern",
+        "explain": "Rechenschaft."
+      },
+      {
+        "label": "Die Autonomie der Universität achten",
+        "explain": "Sich heraushalten."
+      }
+    ]
+  },
+  "g3-health-rural": {
+    "title": "Rettung eines ländlichen Krankenhauses",
+    "body": "Ein ländliches Krankenhaus wird ohne Hilfe des Bundesstaates schließen.",
+    "options": [
+      {
+        "label": "Soforthilfe gewähren",
+        "explain": "Die Versorgung vor Ort erhalten."
+      },
+      {
+        "label": "Plan zur regionalen Zusammenlegung",
+        "explain": "Tragfähigkeit."
+      }
+    ]
+  },
+  "g3-health-opioid": {
+    "title": "Verwendung des Vergleichs über 500 Millionen Dollar",
+    "body": "Der Bundesstaat erhielt 500 Millionen Dollar aus Vergleichen im Opioidstreit.",
+    "options": [
+      {
+        "label": "Behandlungszentren finanzieren",
+        "explain": "Den Leidenden helfen."
+      },
+      {
+        "label": "Polizeiprogramme finanzieren",
+        "explain": "Das Angebot eindämmen."
+      }
+    ]
+  },
+  "g3-health-mental": {
+    "title": "Krisendienst für psychische Gesundheit",
+    "body": "Fürsprecher wollen ein landesweites Kriseninterventionsteam.",
+    "options": [
+      {
+        "label": "Es finanzieren",
+        "explain": "Mitgefühl."
+      },
+      {
+        "label": "Es in zwei Landkreisen erproben",
+        "explain": "Zuerst testen."
+      }
+    ]
+  },
+  "g3-health-abortion": {
+    "title": "Abtreibungsgesetz auf Ihrem Schreibtisch",
+    "body": "Die Legislative verabschiedet ein Gesetz zum Zugang zu Abtreibungen.",
+    "options": [
+      {
+        "label": "Unterzeichnen",
+        "explain": "Zu Ihrer Koalition stehen."
+      },
+      {
+        "label": "Ein Veto einlegen",
+        "explain": "Persönliche Überzeugung."
+      }
+    ]
+  },
+  "g3-crime-parole": {
+    "title": "Streit um eine Entlassung auf Bewährung",
+    "body": "Ein von Ihrem Bewährungsausschuss entlassener Häftling wird des Mordes beschuldigt.",
+    "options": [
+      {
+        "label": "Entlassungen aussetzen und überprüfen",
+        "explain": "Öffentliche Sicherheit."
+      },
+      {
+        "label": "Das System verteidigen",
+        "explain": "Nicht überreagieren."
+      }
+    ]
+  },
+  "g3-crime-clemency": {
+    "title": "DNA-Gesuch aus der Todeszelle",
+    "body": "Ein Mann in der Todeszelle legt neue DNA-Beweise vor.",
+    "options": [
+      {
+        "label": "Einen Aufschub gewähren",
+        "explain": "Gerechtigkeit muss zweifelsfrei sein."
+      },
+      {
+        "label": "Die Gerichte entscheiden lassen",
+        "explain": "Das Verfahren respektieren."
+      }
+    ]
+  },
+  "g3-crime-retail": {
+    "title": "Organisierter Ladendiebstahl",
+    "body": "Überfälle mit eingeschlagenen Schaufenstern beherrschen die Lokalnachrichten.",
+    "options": [
+      {
+        "label": "Eine Sonderkommission des Bundesstaates einrichten",
+        "explain": "Hart durchgreifen."
+      },
+      {
+        "label": "Örtliche Staatsanwälte finanzieren",
+        "explain": "Die Kommunen unterstützen."
+      }
+    ]
+  },
+  "g3-crime-fentanyl": {
+    "title": "Rekordbeschlagnahme von Fentanyl",
+    "body": "Die Staatspolizei hat den größten Fentanyl-Fund in der Geschichte des Bundesstaates gemacht.",
+    "options": [
+      {
+        "label": "Eine Pressekonferenz abhalten",
+        "explain": "Ergebnisse zeigen."
+      },
+      {
+        "label": "Der Polizei den Erfolg überlassen",
+        "explain": "Bescheidenheit."
+      }
+    ]
+  },
+  "g3-econ-plant": {
+    "title": "Bieterwettstreit um ein Batteriewerk",
+    "body": "Ein Autohersteller wird ein Batteriewerk für 5 Milliarden Dollar in Ihrem Bundesstaat oder bei einem Nachbarn bauen.",
+    "options": [
+      {
+        "label": "Anreize von 1 Milliarde Dollar anbieten",
+        "explain": "Das Werk gewinnen."
+      },
+      {
+        "label": "Ein bescheidenes Paket anbieten",
+        "explain": "Keine Bietergefechte."
+      }
+    ]
+  },
+  "g3-econ-layoffs": {
+    "title": "Massenentlassungen bei einem Technologiekonzern",
+    "body": "Ein großer Arbeitgeber kündigt 4.000 Entlassungen an.",
+    "options": [
+      {
+        "label": "Schnelle Umschulung",
+        "explain": "Den Beschäftigten helfen."
+      },
+      {
+        "label": "Ersatzfirmen anwerben",
+        "explain": "Die Lücke füllen."
+      }
+    ]
+  },
+  "g3-econ-minwage": {
+    "title": "Gesetz zum Mindestlohn im Bundesstaat",
+    "body": "Die Legislative hat einen Mindestlohn von 15 Dollar im Bundesstaat beschlossen.",
+    "options": [
+      {
+        "label": "Unterzeichnen",
+        "explain": "Die Löhne erhöhen."
+      },
+      {
+        "label": "Ein Veto einlegen",
+        "explain": "Kleine Unternehmen."
+      }
+    ]
+  },
+  "g3-econ-tourism": {
+    "title": "Tourismuskampagne",
+    "body": "Der Tourismusverband möchte eine landesweite Werbekampagne.",
+    "options": [
+      {
+        "label": "Sie finanzieren",
+        "explain": "Besucher anlocken."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Das Geld anders ausgeben."
+      }
+    ]
+  },
+  "g3-econ-farm": {
+    "title": "Dürre trifft die Farmer",
+    "body": "In den ländlichen Farmgebieten häufen sich die Ernteausfälle.",
+    "options": [
+      {
+        "label": "Eine Katastrophenerklärung des Bundes beantragen",
+        "explain": "Hilfe holen."
+      },
+      {
+        "label": "Hilfspaket des Bundesstaates",
+        "explain": "Selbst handeln."
+      }
+    ]
+  },
+  "g3-econ-housing": {
+    "title": "Baurechtsreform im ganzen Bundesstaat",
+    "body": "Ein Gesetz würde Doppelhäuser im ganzen Bundesstaat zulassen.",
+    "options": [
+      {
+        "label": "Unterzeichnen",
+        "explain": "Mehr Wohnraum."
+      },
+      {
+        "label": "Ein Veto einlegen",
+        "explain": "Kommunale Selbstbestimmung."
+      }
+    ]
+  },
+  "g3-env-wildfire": {
+    "title": "Evakuierung wegen eines Waldbrands",
+    "body": "Ein sich rasch ausbreitendes Feuer bedroht eine Bergstadt.",
+    "options": [
+      {
+        "label": "Eine verbindliche Evakuierung anordnen",
+        "explain": "Menschenleben zuerst."
+      },
+      {
+        "label": "Freiwillige Evakuierung",
+        "explain": "Die freie Entscheidung respektieren."
+      }
+    ]
+  },
+  "g3-env-climate": {
+    "title": "Klimaplan des Bundesstaates",
+    "body": "Aktivisten wollen bis 2040 ein Ziel von 100 % sauberem Strom.",
+    "options": [
+      {
+        "label": "Das Ziel unterzeichnen",
+        "explain": "Beim Klimaschutz vorangehen."
+      },
+      {
+        "label": "Ein weniger strenges Ziel setzen",
+        "explain": "Bezahlbarkeit."
+      }
+    ]
+  },
+  "g3-env-pipeline": {
+    "title": "Genehmigung für eine Pipeline",
+    "body": "Ein Pipelineunternehmen benötigt eine wasserrechtliche Genehmigung des Bundesstaates.",
+    "options": [
+      {
+        "label": "Sie erteilen",
+        "explain": "Energie und Arbeitsplätze."
+      },
+      {
+        "label": "Sie verweigern",
+        "explain": "Das Wasser schützen."
+      }
+    ]
+  },
+  "g3-env-hurricane": {
+    "title": "Hurrikan erreicht das Festland",
+    "body": "Ein Hurrikan der Kategorie 4 wird in 48 Stunden auf Land treffen.",
+    "options": [
+      {
+        "label": "Die Küste evakuieren",
+        "explain": "Sicherheit."
+      },
+      {
+        "label": "Den meisten das Ausharren vor Ort empfehlen",
+        "explain": "Ein Verkehrschaos vermeiden."
+      }
+    ]
+  },
+  "g3-env-snow": {
+    "title": "Schneesturm legt Autobahnen lahm",
+    "body": "Ein Schneesturm lässt Autofahrer auf der Interstate stranden.",
+    "options": [
+      {
+        "label": "Den Notstand ausrufen",
+        "explain": "Kräfte mobilisieren."
+      },
+      {
+        "label": "Sich auf die Straßenmeistereien verlassen",
+        "explain": "Beherrschbar."
+      }
+    ]
+  },
+  "g3-media-spot": {
+    "title": "Im Rampenlicht der nationalen Medien",
+    "body": "Ein landesweites Magazin möchte Sie als aufsteigenden Star porträtieren.",
+    "options": [
+      {
+        "label": "Vollen Zugang gewähren",
+        "explain": "Den Moment nutzen."
+      },
+      {
+        "label": "Den Zugang begrenzen",
+        "explain": "Auf den Bundesstaat konzentriert bleiben."
+      }
+    ]
+  },
+  "g3-media-cable": {
+    "title": "Fehde im Kabelfernsehen",
+    "body": "Ein Moderator eines landesweiten Kabelsenders gibt Ihnen die Schuld an einem Problem des Bundesstaates.",
+    "options": [
+      {
+        "label": "In seine Sendung gehen",
+        "explain": "Sich ihm stellen."
+      },
+      {
+        "label": "Es ignorieren",
+        "explain": "Die Wähler des Bundesstaates zählen."
+      }
+    ]
+  },
+  "g3-media-book": {
+    "title": "Angebot für einen Buchvertrag",
+    "body": "Ein Verlag bietet einen Vertrag für Ihre Memoiren an.",
+    "options": [
+      {
+        "label": "Annehmen",
+        "explain": "Eine nationale Marke aufbauen."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Sich aufs Regieren konzentrieren."
+      }
+    ]
+  },
+  "g3-media-viral": {
+    "title": "Viraler Moment bei einer Pressekonferenz",
+    "body": "Sie haben einen Reporter zurechtgewiesen, und der Clip verbreitete sich rasant im Netz.",
+    "options": [
+      {
+        "label": "Sich entschuldigen",
+        "explain": "Großmut."
+      },
+      {
+        "label": "Dazu stehen",
+        "explain": "Authentizität."
+      }
+    ]
+  },
+  "g3-nat-assoc": {
+    "title": "Nationale Vereinigung der Gouverneure",
+    "body": "Sie könnten den Vorsitz der nationalen Vereinigung der Gouverneure übernehmen.",
+    "options": [
+      {
+        "label": "Für den Vorsitz kandidieren",
+        "explain": "Nationales Profil."
+      },
+      {
+        "label": "Verzichten",
+        "explain": "Zu Hause bleiben."
+      }
+    ]
+  },
+  "g3-nat-feds": {
+    "title": "Klage gegen die Bundesregierung",
+    "body": "Ihr Generalstaatsanwalt möchte die Bundesregierung wegen einer neuen Vorschrift verklagen.",
+    "options": [
+      {
+        "label": "Sich der Klage anschließen",
+        "explain": "Die Rechte der Bundesstaaten verteidigen."
+      },
+      {
+        "label": "Stattdessen eine Ausnahmegenehmigung anstreben",
+        "explain": "Zusammenarbeit."
+      }
+    ]
+  },
+  "g3-nat-iowa": {
+    "title": "Reise in die frühen Vorwahlstaaten",
+    "body": "Nationale Spender wollen, dass Sie die Staaten der frühen Vorwahlen besuchen.",
+    "options": [
+      {
+        "label": "Hinfahren",
+        "explain": "Die Lage sondieren."
+      },
+      {
+        "label": "Zu Hause bleiben",
+        "explain": "Die Arbeit erledigen."
+      }
+    ]
+  },
+  "g3-nat-endorse": {
+    "title": "Bitte um Unterstützung im Präsidentschaftswahlkampf",
+    "body": "Zwei Präsidentschaftsbewerber bitten um Ihre Unterstützung.",
+    "options": [
+      {
+        "label": "Früh eine Empfehlung aussprechen",
+        "explain": "Königsmacher."
+      },
+      {
+        "label": "Neutral bleiben",
+        "explain": "Einigkeit."
+      }
+    ]
+  },
+  "g3-ethics-plane": {
+    "title": "Nutzung des Regierungsflugzeugs",
+    "body": "Reporter finden heraus, dass Sie das Flugzeug des Bundesstaates für eine Familienfeier genutzt haben.",
+    "options": [
+      {
+        "label": "Die Kosten erstatten",
+        "explain": "Verantwortung übernehmen."
+      },
+      {
+        "label": "Es mit der Sicherheit rechtfertigen",
+        "explain": "Notwendig."
+      }
+    ]
+  },
+  "g3-ethics-donor": {
+    "title": "Auftrag für einen Spender",
+    "body": "Die Firma eines Ihrer wichtigsten Spender erhielt einen großen Auftrag ohne Ausschreibung.",
+    "options": [
+      {
+        "label": "Stornieren und neu ausschreiben",
+        "explain": "Saubere Regierungsführung."
+      },
+      {
+        "label": "Den Auftrag verteidigen",
+        "explain": "Die beste Firma."
+      }
+    ]
+  },
+  "g3-ethics-email": {
+    "title": "Nutzung privater E-Mail-Konten",
+    "body": "Reporter enthüllen, dass Mitarbeiter private E-Mail-Konten für Amtsgeschäfte genutzt haben.",
+    "options": [
+      {
+        "label": "Eine vollständige Freigabe der Unterlagen anordnen",
+        "explain": "Transparenz."
+      },
+      {
+        "label": "Es als belanglos abtun",
+        "explain": "Zur Tagesordnung übergehen."
+      }
+    ]
+  },
+  "g3-pardon-holiday": {
+    "title": "Begnadigungen zu den Feiertagen",
+    "body": "Mitarbeiter schlagen eine Reihe von Begnadigungen für gewaltlose Straftäter vor.",
+    "options": [
+      {
+        "label": "Sie gewähren",
+        "explain": "Zweite Chancen."
+      },
+      {
+        "label": "Dieses Jahr darauf verzichten",
+        "explain": "Risiken vermeiden."
+      }
+    ]
+  },
+  "g3-tribal-compact": {
+    "title": "Glücksspielvertrag mit einem indigenen Volk",
+    "body": "Ein indigenes Volk möchte seinen Glücksspielvertrag neu verhandeln.",
+    "options": [
+      {
+        "label": "In gutem Glauben verhandeln",
+        "explain": "Partnerschaft."
+      },
+      {
+        "label": "Einen höheren Anteil an den Einnahmen verlangen",
+        "explain": "Hartes Feilschen."
+      }
+    ]
+  },
+  "g3-sports-stadium": {
+    "title": "Forderung nach Stadionzuschüssen",
+    "body": "Das Football-Profiteam droht mit einem Umzug, falls es kein neues Stadion bekommt.",
+    "options": [
+      {
+        "label": "Öffentliche Finanzierung anbieten",
+        "explain": "Das Team halten."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Keine Wohltaten für Milliardäre."
+      }
+    ]
+  }
+}

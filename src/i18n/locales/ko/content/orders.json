@@ -1,0 +1,517 @@
+{
+  "xo-hiring-freeze": {
+    "title": "연방 공무원 채용 동결",
+    "summary": "연방 민간 공무원 채용을 동결합니다.",
+    "approvalIssues": [
+      "노동조합 반대"
+    ]
+  },
+  "xo-student-debt": {
+    "title": "학자금 대출 탕감 명령",
+    "summary": "연방 학자금 대출 일부를 탕감합니다.",
+    "approvalIssues": [
+      "소송 가능성",
+      "비용"
+    ]
+  },
+  "xo-price-gouging": {
+    "title": "폭리 단속 명령",
+    "summary": "폭리를 단속하도록 각 기관에 지시합니다.",
+    "approvalIssues": [
+      "재계는 월권이라고 비판"
+    ]
+  },
+  "xo-procurement": {
+    "title": "미국산 우선 조달 명령",
+    "summary": "연방 계약에서 미국산 비율 기준을 높입니다.",
+    "approvalIssues": [
+      "동맹국 불만"
+    ]
+  },
+  "xo-waste": {
+    "title": "정부 효율화 지침",
+    "summary": "모든 기관의 낭비를 감사합니다.",
+    "approvalIssues": [
+      "직원들 불안"
+    ]
+  },
+  "xo-cyber-ci": {
+    "title": "핵심 기반 시설 사이버 명령",
+    "summary": "송유관과 공공 서비스 사업자에 사이버 기준을 의무화합니다.",
+    "approvalIssues": [
+      "업계의 준수 비용"
+    ]
+  },
+  "xo-automation-gov": {
+    "title": "연방 자동화 시스템 명령",
+    "summary": "정부가 구매하는 자동화 시스템의 안전성 시험을 의무화합니다.",
+    "approvalIssues": [
+      "기술 업계 반발"
+    ]
+  },
+  "xo-zero-trust": {
+    "title": "제로 트러스트 연방 네트워크 명령",
+    "summary": "연방 IT를 제로 트러스트 보안으로 전환합니다.",
+    "approvalIssues": [
+      "영향 미미"
+    ]
+  },
+  "xo-data-broker": {
+    "title": "외국 데이터 중개업체 금지",
+    "summary": "적대국에 미국 데이터를 판매하는 것을 금지합니다.",
+    "approvalIssues": [
+      "기업 비용 증가"
+    ]
+  },
+  "xo-app-ban": {
+    "title": "적대국 앱 제한 명령",
+    "summary": "적대국이 통제하는 앱을 제한합니다.",
+    "approvalIssues": [
+      "표현의 자유 관련 소송"
+    ]
+  },
+  "xo-border-emergency": {
+    "title": "국경 비상사태 선포",
+    "summary": "국경 비상사태를 선포하고 예산을 전용합니다.",
+    "approvalIssues": [
+      "소송",
+      "월권 비판"
+    ]
+  },
+  "xo-intel-sharing": {
+    "title": "동맹국 정보 공유 지침",
+    "summary": "파이브 아이즈 파트너와의 정보 공유를 확대합니다.",
+    "approvalIssues": [
+      "프라이버시 우려"
+    ]
+  },
+  "xo-readiness": {
+    "title": "군 대비 태세 명령",
+    "summary": "정비와 훈련을 대폭 강화합니다.",
+    "approvalIssues": [
+      "비용"
+    ]
+  },
+  "xo-sanctions-auth": {
+    "title": "제재 집행 명령",
+    "summary": "기존 제재의 집행을 강화합니다.",
+    "approvalIssues": [
+      "재계와의 마찰"
+    ]
+  },
+  "xo-cbrn": {
+    "title": "생물 방어 대비 명령",
+    "summary": "비축과 팬데믹 조기 경보를 추진합니다.",
+    "approvalIssues": [
+      "영향 미미"
+    ]
+  },
+  "xo-tariff": {
+    "title": "비상 관세 포고",
+    "summary": "비상 권한에 따라 관세를 부과합니다.",
+    "approvalIssues": [
+      "가격 상승",
+      "무역 전쟁"
+    ]
+  },
+  "xo-dereg": {
+    "title": "규제 일시 중지 명령",
+    "summary": "새로운 연방 규정을 동결합니다.",
+    "approvalIssues": [
+      "소비자 단체 반대"
+    ]
+  },
+  "xo-supply": {
+    "title": "공급망 회복력 명령",
+    "summary": "핵심 공급망을 파악하고 다변화합니다.",
+    "approvalIssues": [
+      "영향 미미"
+    ]
+  },
+  "xo-noncompete": {
+    "title": "경업 금지 제한 명령",
+    "summary": "연방 계약의 경업 금지 조항을 제한합니다.",
+    "approvalIssues": [
+      "기업의 소송"
+    ]
+  },
+  "xo-trade-mission": {
+    "title": "통상 사절단 지침",
+    "summary": "각료가 이끄는 해외 통상 사절단을 파견합니다.",
+    "approvalIssues": [
+      "영향 미미"
+    ]
+  },
+  "xo-climate": {
+    "title": "연방 청정 전력 지침",
+    "summary": "연방 건물에 청정 전력 기준을 적용합니다.",
+    "approvalIssues": [
+      "화석 연료 주 소송"
+    ]
+  },
+  "xo-drill": {
+    "title": "연방 토지 에너지 명령",
+    "summary": "연방 토지를 새로운 임대 대상으로 개방합니다.",
+    "approvalIssues": [
+      "환경 소송"
+    ]
+  },
+  "xo-spr": {
+    "title": "전략 비축유 방출",
+    "summary": "전략 비축분에서 석유를 방출합니다.",
+    "approvalIssues": [
+      "비축분 감소"
+    ]
+  },
+  "xo-grid-emergency": {
+    "title": "전력망 비상 명령",
+    "summary": "가장 취약한 전력망을 긴급 개선합니다.",
+    "approvalIssues": [
+      "공공 서비스 사업자 비용 증가"
+    ]
+  },
+  "xo-infra-fast": {
+    "title": "인프라 신속 처리 명령",
+    "summary": "연방 사업 검토를 앞당깁니다.",
+    "approvalIssues": [
+      "환경 소송"
+    ]
+  },
+  "xo-ethics": {
+    "title": "행정부 윤리 명령",
+    "summary": "퇴임하는 고위 공직자의 로비를 금지합니다.",
+    "approvalIssues": [
+      "직원들 불만"
+    ]
+  },
+  "xo-voting": {
+    "title": "투표 접근 명령",
+    "summary": "유권자 등록을 지원하도록 각 기관에 지시합니다.",
+    "approvalIssues": [
+      "당파적 공격"
+    ]
+  },
+  "xo-religious": {
+    "title": "종교의 자유 명령",
+    "summary": "연방 보조금에서 신앙 단체를 보호합니다.",
+    "approvalIssues": [
+      "시민권 단체 반대"
+    ]
+  },
+  "xo-police-standards": {
+    "title": "경찰 기준 명령",
+    "summary": "연방 물리력 사용 기준을 정합니다.",
+    "approvalIssues": [
+      "경찰 노조 반대"
+    ]
+  },
+  "xo-opioids": {
+    "title": "오피오이드 비상 명령",
+    "summary": "오피오이드를 공중 보건 비상사태로 선포합니다.",
+    "approvalIssues": [
+      "영향 미미"
+    ]
+  },
+  "xo-housing": {
+    "title": "주택용 연방 토지 명령",
+    "summary": "남는 연방 토지를 주택용으로 내놓습니다.",
+    "approvalIssues": [
+      "지역 반발"
+    ]
+  },
+  "xo-veterans-jobs": {
+    "title": "재향군인 채용 명령",
+    "summary": "연방 공무원 채용에서 재향군인을 우선합니다.",
+    "approvalIssues": [
+      "영향 미미"
+    ]
+  },
+  "xo-payment-pause": {
+    "title": "학자금 대출 상환 유예 연장",
+    "summary": "연방 학자금 대출 상환 유예를 6개월 연장합니다.",
+    "approvalIssues": [
+      "납세자 부담",
+      "법원이 권한에 의문 제기"
+    ]
+  },
+  "xo-irs-service": {
+    "title": "국세청 납세자 서비스 지침",
+    "summary": "더 빠른 환급, 짧은 전화 대기 시간, 무료 전자 신고를 명령합니다.",
+    "approvalIssues": [
+      "영향 미미"
+    ]
+  },
+  "xo-improper-payments": {
+    "title": "부적정 지급 단속",
+    "summary": "중복되거나 부정한 연방 지급을 막도록 각 기관에 지시합니다.",
+    "approvalIssues": [
+      "지원 단체는 자격이 있는 가정이 끊길까 우려"
+    ]
+  },
+  "xo-junk-fees": {
+    "title": "부당 수수료 대책",
+    "summary": "티켓, 호텔, 은행 거래의 숨은 수수료를 금지하도록 규제 기관에 지시합니다.",
+    "approvalIssues": [
+      "업계는 월권이라고 비판"
+    ]
+  },
+  "xo-opportunity-zones": {
+    "title": "기회 특구 활성화 명령",
+    "summary": "연방 보조금을 낙후 지역으로 돌립니다.",
+    "approvalIssues": [
+      "주민보다 투자자가 더 이득을 본다는 비판"
+    ]
+  },
+  "xo-fed-telework": {
+    "title": "사무실 복귀 명령",
+    "summary": "연방 공무원의 대부분 전일 재택근무를 끝냅니다.",
+    "approvalIssues": [
+      "노동조합 반발",
+      "사무 공간 부족"
+    ]
+  },
+  "xo-workforce-train": {
+    "title": "직업 훈련 펠 장학금 확대 지침",
+    "summary": "단기 자격증 과정에도 직업 훈련 지원금을 개방합니다.",
+    "approvalIssues": [
+      "품질 관리 우려"
+    ]
+  },
+  "xo-hypersonic": {
+    "title": "극초음속 방어 가속 명령",
+    "summary": "극초음속 무기에 대한 미사일 방어를 앞당깁니다.",
+    "approvalIssues": [
+      "비용",
+      "군비 경쟁 경고"
+    ]
+  },
+  "xo-national-guard": {
+    "title": "주방위군 국경 배치",
+    "summary": "국경 순찰대를 지원하기 위해 주방위군 부대를 보냅니다.",
+    "approvalIssues": [
+      "연방 통제를 두고 주들이 소송"
+    ]
+  },
+  "xo-cfius": {
+    "title": "외국인 투자 심사 명령",
+    "summary": "군사 기지 인근의 외국인 매입에 대한 심사를 강화합니다.",
+    "approvalIssues": [
+      "투자자들이 지연 불만"
+    ]
+  },
+  "xo-space-force": {
+    "title": "우주 영역 인식 지침",
+    "summary": "위성 추적과 미국 우주 자산 보호를 확대합니다.",
+    "approvalIssues": [
+      "비용"
+    ]
+  },
+  "xo-veterans-care": {
+    "title": "재향군인 지역 의료 명령",
+    "summary": "더 많은 재향군인이 재향군인부 비용으로 민간 의사를 만날 수 있게 합니다.",
+    "approvalIssues": [
+      "재향군인부 노조 반대"
+    ]
+  },
+  "xo-arctic-patrol": {
+    "title": "북극 안보 전략 명령",
+    "summary": "북극에서의 순찰과 쇄빙선 대비 태세를 강화합니다.",
+    "approvalIssues": [
+      "비용"
+    ]
+  },
+  "xo-cartel-terror": {
+    "title": "카르텔 테러 조직 지정 명령",
+    "summary": "주요 카르텔을 외국 테러 조직으로 지정합니다.",
+    "approvalIssues": [
+      "멕시코 반발",
+      "법적 문제"
+    ]
+  },
+  "xo-merger-review": {
+    "title": "경쟁 및 합병 심사 명령",
+    "summary": "대형 합병에 대한 독점 금지 심사 강화를 명령합니다.",
+    "approvalIssues": [
+      "월가가 거래 지연 경고"
+    ]
+  },
+  "xo-export-promotion": {
+    "title": "수출 촉진 구상",
+    "summary": "상무부와 수출입은행이 소규모 수출업체를 지원합니다.",
+    "approvalIssues": [
+      "영향 미미"
+    ]
+  },
+  "xo-de-minimis": {
+    "title": "소액 면세 허점 차단",
+    "summary": "저가 소포의 무관세 반입을 끝냅니다.",
+    "approvalIssues": [
+      "온라인 쇼핑객 부담 증가"
+    ]
+  },
+  "xo-red-tape": {
+    "title": "규제 ‘2대 1’ 명령",
+    "summary": "새 규정 하나마다 규정 두 개를 폐지하도록 요구합니다.",
+    "approvalIssues": [
+      "소비자 단체 반대",
+      "소송"
+    ]
+  },
+  "xo-small-biz-contracts": {
+    "title": "중소기업 계약 목표",
+    "summary": "중소기업에 돌아가는 계약 비중을 높입니다.",
+    "approvalIssues": [
+      "대형 계약업체 불만"
+    ]
+  },
+  "xo-shipbuilding": {
+    "title": "조선업 부흥 명령",
+    "summary": "미국산 선박을 우선하고 외국산 선박에 수수료를 부과합니다.",
+    "approvalIssues": [
+      "화주들이 비용 증가 경고"
+    ]
+  },
+  "xo-right-to-repair": {
+    "title": "수리할 권리 명령",
+    "summary": "농기계와 전자 기기의 독립 수리를 보호하도록 각 기관에 지시합니다.",
+    "approvalIssues": [
+      "제조업체 반대"
+    ]
+  },
+  "xo-chip-security": {
+    "title": "반도체 공급 안보 명령",
+    "summary": "연방 조달에서 신뢰할 수 있는 반도체 공급업체를 우선합니다.",
+    "approvalIssues": [
+      "비용 증가"
+    ]
+  },
+  "xo-ransomware": {
+    "title": "랜섬웨어 대응 명령",
+    "summary": "랜섬웨어 조직을 교란하고 지급을 동결하는 전담반을 만듭니다.",
+    "approvalIssues": [
+      "프라이버시 우려"
+    ]
+  },
+  "xo-broadband-map": {
+    "title": "초고속 인터넷 접근 명령",
+    "summary": "농촌 초고속 인터넷 인허가를 앞당기고 서비스 지역 지도를 바로잡습니다.",
+    "approvalIssues": [
+      "통신사가 지도에 이의 제기"
+    ]
+  },
+  "xo-quantum": {
+    "title": "양자 내성 암호화 지침",
+    "summary": "연방 시스템을 양자 내성 암호화로 전환합니다.",
+    "approvalIssues": [
+      "기관 비용 증가"
+    ]
+  },
+  "xo-kids-online": {
+    "title": "아동 온라인 안전 명령",
+    "summary": "미성년자를 겨냥한 유해한 설계를 억제하도록 규제 기관에 지시합니다.",
+    "approvalIssues": [
+      "표현의 자유 관련 소송",
+      "기술 업계 로비"
+    ]
+  },
+  "xo-gov-tech": {
+    "title": "디지털 서비스 현대화 명령",
+    "summary": "세금, 여권, 복지 신청서를 온라인으로 옮기고 모바일 사용을 우선합니다.",
+    "approvalIssues": [
+      "영향 미미"
+    ]
+  },
+  "xo-spectrum": {
+    "title": "주파수 확보 명령",
+    "summary": "차세대 무선 통신을 위해 연방 주파수를 개방합니다.",
+    "approvalIssues": [
+      "국방부가 주파수 대역 상실에 저항"
+    ]
+  },
+  "xo-mental-health": {
+    "title": "정신 건강 위기 상담 전화 명령",
+    "summary": "988 위기 상담 전화와 이동식 대응팀에 예산을 투입합니다.",
+    "approvalIssues": [
+      "비용"
+    ]
+  },
+  "xo-school-choice": {
+    "title": "학교 선택 확대 명령",
+    "summary": "연방 교육 지원금이 차터 스쿨과 사립학교에 다니는 학생에게도 따라가도록 합니다.",
+    "approvalIssues": [
+      "교사 노조 반대",
+      "소송"
+    ]
+  },
+  "xo-free-speech": {
+    "title": "표현의 자유 회복 명령",
+    "summary": "연방 관리가 합법적인 표현을 삭제하도록 플랫폼에 압력을 가하는 것을 금지합니다.",
+    "approvalIssues": [
+      "비판 측은 허위 정보 증가 우려"
+    ]
+  },
+  "xo-drug-pricing": {
+    "title": "최혜국 약가 명령",
+    "summary": "일부 메디케어 약가를 다른 부유한 국가가 지불하는 가격에 연동합니다.",
+    "approvalIssues": [
+      "제약사 소송"
+    ]
+  },
+  "xo-reentry": {
+    "title": "두 번째 기회 사회 복귀 명령",
+    "summary": "연방 교도소에서 출소하는 사람들을 위한 취업 프로그램을 확대합니다.",
+    "approvalIssues": [
+      "범죄에 관대하다는 공격"
+    ]
+  },
+  "xo-permit-reform": {
+    "title": "인허가 기한 명령",
+    "summary": "연방 환경 검토 기간을 2년으로 제한합니다.",
+    "approvalIssues": [
+      "환경 소송"
+    ]
+  },
+  "xo-lng-exports": {
+    "title": "LNG 수출 승인 명령",
+    "summary": "새로운 천연가스 수출 터미널 승인을 재개합니다.",
+    "approvalIssues": [
+      "기후 단체 반대",
+      "가정용 가스 요금 상승"
+    ]
+  },
+  "xo-nuclear": {
+    "title": "첨단 원자력 배치 명령",
+    "summary": "소형 모듈 원자로 인허가를 앞당깁니다.",
+    "approvalIssues": [
+      "폐기물 저장 우려"
+    ]
+  },
+  "xo-ev-charging": {
+    "title": "전기차 충전 회랑 명령",
+    "summary": "주간 고속도로를 따라 급속 충전기를 설치합니다.",
+    "approvalIssues": [
+      "농촌 주들 회의적"
+    ]
+  },
+  "xo-water-pipes": {
+    "title": "납 수도관 교체 명령",
+    "summary": "납 수도관 교체를 앞당깁니다.",
+    "approvalIssues": [
+      "비용"
+    ]
+  },
+  "xo-critical-minerals": {
+    "title": "핵심 광물 생산 명령",
+    "summary": "핵심 광물의 국내 채굴과 가공을 앞당깁니다.",
+    "approvalIssues": [
+      "원주민 부족과 환경 단체 반대"
+    ]
+  },
+  "xo-wildfire": {
+    "title": "산불 대응력 강화 명령",
+    "summary": "과밀해진 연방 산림을 솎아내고 송전선을 강화합니다.",
+    "approvalIssues": [
+      "영향 미미"
+    ]
+  }
+}

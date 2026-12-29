@@ -1,0 +1,926 @@
+{
+  "ib-cos-reshuffle": {
+    "title": "Personalwechsel vor den Zwischenwahlen",
+    "body": "Mehrere leitende Mitarbeiter wollen vor den Zwischenwahlen gehen.",
+    "options": [
+      {
+        "label": "Erfahrene Schwergewichte anwerben",
+        "explain": "Erfahrene Kräfte."
+      },
+      {
+        "label": "Aus den eigenen Reihen befördern",
+        "explain": "Ein loyales Team."
+      }
+    ]
+  },
+  "ib-cos-schedule": {
+    "title": "Reisen oder Gesetze voranbringen",
+    "body": "Ihr Stabschef sagt, Sie können entweder durch die Swing States reisen oder in Washington bleiben, um Stimmen zu organisieren.",
+    "options": [
+      {
+        "label": "Durch die Swing States reisen",
+        "explain": "Wahlkampfmodus."
+      },
+      {
+        "label": "Bleiben und Stimmen organisieren",
+        "explain": "Das Spiel hinter den Kulissen."
+      }
+    ]
+  },
+  "ib-cos-presser": {
+    "title": "Bitte um eine Pressekonferenz",
+    "body": "Seit zwei Monaten haben Sie keine eigene Pressekonferenz mehr gegeben.",
+    "options": [
+      {
+        "label": "Diese Woche eine abhalten",
+        "explain": "Nahbarkeit."
+      },
+      {
+        "label": "Bei Interviews bleiben",
+        "explain": "Kontrolle behalten."
+      }
+    ]
+  },
+  "ib-cos-speech": {
+    "title": "Ansprache aus dem Oval Office",
+    "body": "Mitarbeiter schlagen eine Ansprache aus dem Oval Office zur besten Sendezeit über die Wirtschaft vor.",
+    "options": [
+      {
+        "label": "Die Ansprache halten",
+        "explain": "Ein großer Moment."
+      },
+      {
+        "label": "Für eine Krise aufsparen",
+        "explain": "Nicht zu oft einsetzen."
+      }
+    ]
+  },
+  "ib-cos-leakers": {
+    "title": "Vorschlag zur Untersuchung von Indiskretionen",
+    "body": "Ihr Stabschef will nach wiederholten Indiskretionen Lügendetektortests für leitende Mitarbeiter.",
+    "options": [
+      {
+        "label": "Lügendetektortests genehmigen",
+        "explain": "Durchgreifen."
+      },
+      {
+        "label": "Die Idee ablehnen",
+        "explain": "Dem Team vertrauen."
+      }
+    ]
+  },
+  "ib-cos-ethics": {
+    "title": "Verschärfung der Ethikverpflichtung",
+    "body": "Aufseher wollen ein strengeres Lobbyverbot für ausscheidende Mitarbeiter.",
+    "options": [
+      {
+        "label": "Ein fünfjähriges Verbot einführen",
+        "explain": "Saubere Regierungsführung."
+      },
+      {
+        "label": "Die geltenden Regeln beibehalten",
+        "explain": "Die Personalgewinnung zählt."
+      }
+    ]
+  },
+  "ib-cab-state-travel": {
+    "title": "Reiseplan des Außenministers",
+    "body": "Der Außenminister schlägt eine Reise durch zehn Länder Asiens vor.",
+    "options": [
+      {
+        "label": "Die Reise genehmigen",
+        "explain": "Präsenz zeigen."
+      },
+      {
+        "label": "Sie verkürzen",
+        "explain": "Den Blick auf das Inland richten."
+      }
+    ]
+  },
+  "ib-cab-treasury-sanctions": {
+    "title": "Sanktionspaket des Finanzministeriums",
+    "body": "Das Finanzministerium hat Sanktionen gegen Oligarchen entworfen, die Desinformation finanzieren.",
+    "options": [
+      {
+        "label": "Absegnen",
+        "explain": "Druck ausüben."
+      },
+      {
+        "label": "Für Gespräche zurückhalten",
+        "explain": "Ein Druckmittel."
+      }
+    ]
+  },
+  "ib-cab-ag-indict": {
+    "title": "Unabhängigkeit des Justizministers",
+    "body": "Der Justizminister bittet Sie, die Unabhängigkeit des Justizministeriums öffentlich zu bekräftigen.",
+    "options": [
+      {
+        "label": "Sie bekräftigen",
+        "explain": "Demokratische Normen."
+      },
+      {
+        "label": "Eine Stellungnahme ablehnen",
+        "explain": "Sich Optionen offenhalten."
+      }
+    ]
+  },
+  "ib-cab-dhs-grants": {
+    "title": "Zuschüsse für die innere Sicherheit",
+    "body": "Das Heimatschutzministerium will Zuschüsse von Großstädten in ländliche Bezirke verlagern.",
+    "options": [
+      {
+        "label": "Die Verlagerung genehmigen",
+        "explain": "Fokus auf den ländlichen Raum."
+      },
+      {
+        "label": "Die Formel beibehalten",
+        "explain": "Nach Risiko verteilen."
+      }
+    ]
+  },
+  "ib-cab-hhs-drug": {
+    "title": "Warnung vor Arzneimittelknappheit",
+    "body": "Das Gesundheitsministerium warnt vor Engpässen bei Antibiotika für Kinder.",
+    "options": [
+      {
+        "label": "Den Defense Production Act anwenden",
+        "explain": "Jetzt mehr produzieren."
+      },
+      {
+        "label": "Die Hersteller bitten, mehr zu liefern",
+        "explain": "Auf freiwilliger Basis."
+      }
+    ]
+  },
+  "ib-cab-ed-loans": {
+    "title": "Versagen der Dienstleister für Studienkredite",
+    "body": "Das Bildungsministerium teilt mit, dass Dienstleister für Studienkredite Millionen Konten falsch bearbeiten.",
+    "options": [
+      {
+        "label": "Dem schlimmsten Dienstleister den Auftrag entziehen",
+        "explain": "Rechenschaft."
+      },
+      {
+        "label": "Eine Verwarnung aussprechen",
+        "explain": "Dem Verfahren seinen Lauf lassen."
+      }
+    ]
+  },
+  "ib-cab-energy-reactors": {
+    "title": "Kleine Kernreaktoren",
+    "body": "Der Energieminister will kleine modulare Reaktoren beschleunigt genehmigen.",
+    "options": [
+      {
+        "label": "Sie beschleunigt genehmigen",
+        "explain": "Sauberer, verlässlicher Strom."
+      },
+      {
+        "label": "Die normale Prüfung beibehalten",
+        "explain": "Vorsicht."
+      }
+    ]
+  },
+  "ib-cab-commerce-chips": {
+    "title": "Exportkontrollen für Chips",
+    "body": "Das Handelsministerium schlägt strengere Grenzen für den Export fortschrittlicher Chips vor.",
+    "options": [
+      {
+        "label": "Die Kontrollen verschärfen",
+        "explain": "Sicherheit."
+      },
+      {
+        "label": "Die geltenden Regeln beibehalten",
+        "explain": "Der Handel geht vor."
+      }
+    ]
+  },
+  "ib-cab-labor-heat": {
+    "title": "Hitzeschutzstandard am Arbeitsplatz",
+    "body": "Der Arbeitsminister schlägt die erste bundesweite Hitzeschutzregel vor.",
+    "options": [
+      {
+        "label": "Sie genehmigen",
+        "explain": "Sicherheit der Beschäftigten."
+      },
+      {
+        "label": "Für Stellungnahmen verschieben",
+        "explain": "Dienstweg."
+      }
+    ]
+  },
+  "ib-cab-dot-bridges": {
+    "title": "Bericht über marode Brücken",
+    "body": "Das Verkehrsministerium meldet 40.000 Brücken in schlechtem Zustand.",
+    "options": [
+      {
+        "label": "Reparaturen Vorrang geben",
+        "explain": "Zuerst instand setzen."
+      },
+      {
+        "label": "Auf den Haushalt warten",
+        "explain": "Geordnet vorgehen."
+      }
+    ]
+  },
+  "ib-cab-ag-snap": {
+    "title": "Arbeitspflichten bei der Lebensmittelhilfe SNAP",
+    "body": "Das Landwirtschaftsministerium fragt, ob die Arbeitsregeln für die Lebensmittelhilfe verschärft werden sollen.",
+    "options": [
+      {
+        "label": "Sie verschärfen",
+        "explain": "Arbeit zuerst."
+      },
+      {
+        "label": "Sie beibehalten",
+        "explain": "Das soziale Netz."
+      }
+    ]
+  },
+  "ib-cab-hud-rents": {
+    "title": "Mieten auf Rekordhoch",
+    "body": "Das Wohnungsbauministerium meldet Rekordmieten in 30 Ballungsräumen.",
+    "options": [
+      {
+        "label": "Wohngutscheine ausweiten",
+        "explain": "Mietern helfen."
+      },
+      {
+        "label": "Anreize für eine Reform des Baurechts vorantreiben",
+        "explain": "Mehr bauen."
+      }
+    ]
+  },
+  "ib-cab-interior-lease": {
+    "title": "Pachtflächen für Offshore-Windkraft",
+    "body": "Das Innenministerium will neue Pachtflächen für Offshore-Windkraft versteigern.",
+    "options": [
+      {
+        "label": "Sie versteigern",
+        "explain": "Saubere Energie."
+      },
+      {
+        "label": "Wegen der Fischerverbände pausieren",
+        "explain": "Zuhören."
+      }
+    ]
+  },
+  "ib-cab-va-claims": {
+    "title": "Anträge wegen Erkrankungen durch Brandgruben schnellen hoch",
+    "body": "Veteranen haben eine Rekordzahl von Anträgen wegen Erkrankungen durch Brandgruben gestellt.",
+    "options": [
+      {
+        "label": "Mehr Sachbearbeiter einstellen",
+        "explain": "Tempo."
+      },
+      {
+        "label": "Den Ablauf automatisieren",
+        "explain": "Effizienz."
+      }
+    ]
+  },
+  "ib-intel-satellite": {
+    "title": "Auffälligkeit bei einem Satelliten",
+    "body": "Ein ausländischer Satellit beschattet einen US-Spionagesatelliten.",
+    "options": [
+      {
+        "label": "Protest einlegen",
+        "explain": "Diplomatie."
+      },
+      {
+        "label": "Die Weltraumverteidigung beschleunigen",
+        "explain": "Abschreckung."
+      }
+    ]
+  },
+  "ib-intel-election": {
+    "title": "Warnung vor Wahlbeeinflussung",
+    "body": "Der Geheimdienst warnt vor einer ausländischen Einflusskampagne, die auf die nächste Wahl zielt.",
+    "options": [
+      {
+        "label": "Die Öffentlichkeit informieren",
+        "explain": "Die Wähler wappnen."
+      },
+      {
+        "label": "Den Kongress vertraulich unterrichten",
+        "explain": "Diskretion."
+      }
+    ]
+  },
+  "ib-intel-mole": {
+    "title": "Verdacht auf einen Maulwurf",
+    "body": "Die Spionageabwehr vermutet einen Maulwurf bei einem Rüstungsunternehmen.",
+    "options": [
+      {
+        "label": "Überwachung genehmigen",
+        "explain": "Ihn aufspüren."
+      },
+      {
+        "label": "Den Zugang still begrenzen",
+        "explain": "Eindämmen."
+      }
+    ]
+  },
+  "ib-intel-balloon": {
+    "title": "Spionageballon gesichtet",
+    "body": "Ein Ballon in großer Höhe treibt über Montana.",
+    "options": [
+      {
+        "label": "Ihn über dem Wasser abschießen",
+        "explain": "Sicher und entschlossen."
+      },
+      {
+        "label": "Ihn verfolgen und untersuchen",
+        "explain": "Mehr erfahren."
+      }
+    ]
+  },
+  "ib-intel-drone": {
+    "title": "Anführer einer Terrorgruppe geortet",
+    "body": "Analysten haben einen Terroranführer in einem abgelegenen Anwesen geortet.",
+    "options": [
+      {
+        "label": "Einen Schlag genehmigen",
+        "explain": "Gerechtigkeit."
+      },
+      {
+        "label": "Auf Gewissheit warten",
+        "explain": "Schaden für Zivilisten vermeiden."
+      }
+    ]
+  },
+  "ib-intel-sanction": {
+    "title": "Netzwerk zur Umgehung von Sanktionen",
+    "body": "Der Geheimdienst deckt Reedereien auf, die Ölsanktionen umgehen.",
+    "options": [
+      {
+        "label": "Die Firmen mit Sanktionen belegen",
+        "explain": "Durchsetzen."
+      },
+      {
+        "label": "Vorerst beobachten",
+        "explain": "Preissprünge vermeiden."
+      }
+    ]
+  },
+  "ib-gov-wildfire-funds": {
+    "title": "Gouverneure im Westen wollen Geld für die Brandbekämpfung",
+    "body": "Gouverneure im Westen bitten um ganzjährig beschäftigte Bundesfeuerwehrleute.",
+    "options": [
+      {
+        "label": "Es finanzieren",
+        "explain": "Vorsorge."
+      },
+      {
+        "label": "Nur saisonal",
+        "explain": "Kosten."
+      }
+    ]
+  },
+  "ib-gov-national-guard": {
+    "title": "Streit um den Einsatz der Nationalgarde",
+    "body": "Ein Gouverneur weigert sich, die Nationalgarde zu einem Einsatz des Bundes zu schicken.",
+    "options": [
+      {
+        "label": "Die Nationalgarde dem Bund unterstellen",
+        "explain": "Autorität durchsetzen."
+      },
+      {
+        "label": "Andere Kräfte finden",
+        "explain": "Eine Konfrontation vermeiden."
+      }
+    ]
+  },
+  "ib-gov-broadband": {
+    "title": "Breitbandgelder hängen fest",
+    "body": "Gouverneure beklagen, dass Bundesmittel für den Breitbandausbau im Papierkram feststecken.",
+    "options": [
+      {
+        "label": "Den Bürokratieaufwand abbauen",
+        "explain": "Tempo."
+      },
+      {
+        "label": "Die Schutzvorkehrungen beibehalten",
+        "explain": "Verschwendung vermeiden."
+      }
+    ]
+  },
+  "ib-gov-weed": {
+    "title": "Neueinstufung von Cannabis",
+    "body": "Gouverneure von Bundesstaaten, in denen Cannabis legal ist, drängen auf eine Neueinstufung durch den Bund.",
+    "options": [
+      {
+        "label": "Cannabis neu einstufen",
+        "explain": "Modernisieren."
+      },
+      {
+        "label": "Es so lassen",
+        "explain": "Streit vermeiden."
+      }
+    ]
+  },
+  "ib-gov-water": {
+    "title": "Einigung am Colorado River",
+    "body": "Sieben Bundesstaaten können sich nicht auf Kürzungen beim Wasser des Colorado River einigen.",
+    "options": [
+      {
+        "label": "Kürzungen durch den Bund anordnen",
+        "explain": "Entschlossen."
+      },
+      {
+        "label": "Weitere Gespräche vermitteln",
+        "explain": "Geduld."
+      }
+    ]
+  },
+  "ib-media-poll": {
+    "title": "Vernichtende neue Umfrage",
+    "body": "Eine große Umfrage zeigt, dass Sie bei der Wirtschaft zurückliegen.",
+    "options": [
+      {
+        "label": "Die Botschaft neu ausrichten",
+        "explain": "Sich anpassen."
+      },
+      {
+        "label": "Die Umfrage abtun",
+        "explain": "Selbstbewusstsein."
+      }
+    ]
+  },
+  "ib-media-podcast": {
+    "title": "Einladung zu einem beliebten Podcast",
+    "body": "Ein Podcaster mit 10 Millionen Zuhörern möchte ein dreistündiges Gespräch.",
+    "options": [
+      {
+        "label": "Zusagen",
+        "explain": "Neue Wähler erreichen."
+      },
+      {
+        "label": "Absagen",
+        "explain": "Riskantes Format."
+      }
+    ]
+  },
+  "ib-media-latenight": {
+    "title": "Einladung in eine Late-Night-Show",
+    "body": "Ein Late-Night-Moderator lädt Sie in seine Sendung ein.",
+    "options": [
+      {
+        "label": "Auftreten und mitlachen",
+        "explain": "Sympathisch."
+      },
+      {
+        "label": "Verzichten",
+        "explain": "Würde."
+      }
+    ]
+  },
+  "ib-media-oped": {
+    "title": "Kritischer Gastbeitrag eines früheren Verbündeten",
+    "body": "Ein früherer Verbündeter schreibt einen vernichtenden Gastbeitrag über Sie.",
+    "options": [
+      {
+        "label": "Großzügig antworten",
+        "explain": "Staatsmännisch."
+      },
+      {
+        "label": "Zurückschlagen",
+        "explain": "Streitlustig."
+      }
+    ]
+  },
+  "ib-media-local": {
+    "title": "Tour durch lokale Fernsehsender",
+    "body": "Ihr Team schlägt eine Woche mit Interviews im Lokalfernsehen umkämpfter Märkte vor.",
+    "options": [
+      {
+        "label": "Die Tour machen",
+        "explain": "Bodenarbeit."
+      },
+      {
+        "label": "Sich auf nationale Medien konzentrieren",
+        "explain": "Reichweite."
+      }
+    ]
+  },
+  "ib-media-factcheck": {
+    "title": "Faktenchecker beanstanden eine Aussage",
+    "body": "Faktenchecker stufen eine Ihrer Aussagen als falsch ein.",
+    "options": [
+      {
+        "label": "Eine Korrektur veröffentlichen",
+        "explain": "Glaubwürdigkeit."
+      },
+      {
+        "label": "Dazu stehen",
+        "explain": "Niemals zurückweichen."
+      }
+    ]
+  },
+  "ib-lobby-oil": {
+    "title": "Angebot der Ölindustrie",
+    "body": "Manager der Ölindustrie bieten Investitionszusagen für schnellere Genehmigungen an.",
+    "options": [
+      {
+        "label": "Die Zusagen annehmen",
+        "explain": "Arbeitsplätze und Energie."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Klimaziele."
+      }
+    ]
+  },
+  "ib-lobby-banks": {
+    "title": "Bankenlobby zu Eigenkapitalregeln",
+    "body": "Großbanken wollen lockerere Eigenkapitalvorschriften.",
+    "options": [
+      {
+        "label": "Die Lockerung unterstützen",
+        "explain": "Kreditvergabe."
+      },
+      {
+        "label": "Dagegenstellen",
+        "explain": "Sicherheit."
+      }
+    ]
+  },
+  "ib-lobby-guns": {
+    "title": "Treffen mit einem Waffenrechtsverband",
+    "body": "Ein Verband für das Recht auf Waffenbesitz möchte vor einer Abstimmung ein Treffen.",
+    "options": [
+      {
+        "label": "Sie treffen",
+        "explain": "Zuhören."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Ein Signal setzen."
+      }
+    ]
+  },
+  "ib-lobby-aarp": {
+    "title": "Seniorenverband zur Sozialversicherung",
+    "body": "Eine Seniorenlobby warnt vor jeder Änderung der Leistungen.",
+    "options": [
+      {
+        "label": "Keine Kürzungen zusagen",
+        "explain": "Leistungen schützen."
+      },
+      {
+        "label": "Über die Finanzierbarkeit sprechen",
+        "explain": "Ehrlich."
+      }
+    ]
+  },
+  "ib-lobby-defense": {
+    "title": "Bitte eines Rüstungskonzerns",
+    "body": "Ein Rüstungskonzern warnt vor Entlassungen, falls ein Kampfjetprogramm gekürzt wird.",
+    "options": [
+      {
+        "label": "Das Programm schützen",
+        "explain": "Arbeitsplätze."
+      },
+      {
+        "label": "Die Prüfung entscheiden lassen",
+        "explain": "Preis-Leistungs-Verhältnis."
+      }
+    ]
+  },
+  "ib-lobby-tech": {
+    "title": "Bitte der großen Tech-Konzerne im Kartellverfahren",
+    "body": "Tech-Giganten wollen, dass Sie ein Kartellverfahren fallen lassen.",
+    "options": [
+      {
+        "label": "Einen Vergleich in Aussicht stellen",
+        "explain": "Wirtschaftsnah."
+      },
+      {
+        "label": "Das Verfahren weiterlaufen lassen",
+        "explain": "Wettbewerb."
+      }
+    ]
+  },
+  "ib-whip-count": {
+    "title": "Stimmenzählung vor einer wichtigen Abstimmung",
+    "body": "Der Einpeitscher sagt, Ihnen fehlen drei Stimmen.",
+    "options": [
+      {
+        "label": "Persönliche Anrufe",
+        "explain": "Politisches Kapital einsetzen."
+      },
+      {
+        "label": "Die Abstimmung verschieben",
+        "explain": "Neu ordnen."
+      }
+    ]
+  },
+  "ib-whip-rebels": {
+    "title": "Rebellische Fraktion droht",
+    "body": "Ein Block Ihrer Partei droht, die Abstimmung über die Verfahrensregeln zu Fall zu bringen.",
+    "options": [
+      {
+        "label": "Auf ihre Forderungen eingehen",
+        "explain": "Frieden."
+      },
+      {
+        "label": "Ihren Bluff auffliegen lassen",
+        "explain": "Disziplin."
+      }
+    ]
+  },
+  "ib-whip-retire": {
+    "title": "Welle von Rückzügen",
+    "body": "Zwölf Mitglieder Ihrer Partei kündigen ihren Rückzug an.",
+    "options": [
+      {
+        "label": "Starke Kandidaten gewinnen",
+        "explain": "Neu aufbauen."
+      },
+      {
+        "label": "Es laufen lassen",
+        "explain": "Natürlicher Wechsel."
+      }
+    ]
+  },
+  "ib-whip-crossover": {
+    "title": "Abgeordnete der Opposition offen für einen Kompromiss",
+    "body": "Fünf gemäßigte Abgeordnete der Opposition signalisieren, dass sie Ihr Gesetz unterstützen könnten.",
+    "options": [
+      {
+        "label": "Um sie werben",
+        "explain": "Überparteilich."
+      },
+      {
+        "label": "Bei Ihrer Partei bleiben",
+        "explain": "Geschlossenheit."
+      }
+    ]
+  },
+  "ib-whip-discharge": {
+    "title": "Antrag auf Entlassung aus dem Ausschuss",
+    "body": "Ein Antrag auf Entlassung aus dem Ausschuss könnte eine Abstimmung im Plenum erzwingen, die die Führung ablehnt.",
+    "options": [
+      {
+        "label": "Ihn unterzeichnen",
+        "explain": "Unabhängigkeit."
+      },
+      {
+        "label": "Ihn ablehnen",
+        "explain": "Loyal zur Mannschaft."
+      }
+    ]
+  },
+  "ib-econ-inflation": {
+    "title": "Inflationsbericht fällt hoch aus",
+    "body": "Die Verbraucherpreise sind stärker gestiegen als erwartet.",
+    "options": [
+      {
+        "label": "Einen Plan gegen die Lebenshaltungskosten ankündigen",
+        "explain": "Handeln."
+      },
+      {
+        "label": "Auf die Fed verweisen",
+        "explain": "Ihre Aufgabe."
+      }
+    ]
+  },
+  "ib-econ-gdp": {
+    "title": "Bericht zum Bruttoinlandsprodukt",
+    "body": "Das vierteljährliche Wachstum des Bruttoinlandsprodukts übertraf die Erwartungen.",
+    "options": [
+      {
+        "label": "Den Erfolg für sich beanspruchen",
+        "explain": "Schwung."
+      },
+      {
+        "label": "Den Beschäftigten den Erfolg zuschreiben",
+        "explain": "Bescheiden."
+      }
+    ]
+  },
+  "ib-econ-layoffs": {
+    "title": "Entlassungen in der Tech-Branche",
+    "body": "Große Tech-Konzerne kündigen 50.000 Entlassungen an.",
+    "options": [
+      {
+        "label": "Die Weiterbildung ausbauen",
+        "explain": "Beschäftigten helfen."
+      },
+      {
+        "label": "Schweigen",
+        "explain": "Sache der Privatwirtschaft."
+      }
+    ]
+  },
+  "ib-econ-housing": {
+    "title": "Hypothekenzinsen springen in die Höhe",
+    "body": "Die Hypothekenzinsen erreichen den höchsten Stand seit 20 Jahren.",
+    "options": [
+      {
+        "label": "Hilfe für Erstkäufer vorantreiben",
+        "explain": "Käufern helfen."
+      },
+      {
+        "label": "Sich auf das Angebot konzentrieren",
+        "explain": "Langfristig."
+      }
+    ]
+  },
+  "ib-econ-rating": {
+    "title": "Warnung einer Ratingagentur",
+    "body": "Eine Ratingagentur warnt vor dem Verlauf des Defizits.",
+    "options": [
+      {
+        "label": "Eine Defizitkommission vorschlagen",
+        "explain": "Ernsthaftigkeit signalisieren."
+      },
+      {
+        "label": "Die Warnung abtun",
+        "explain": "Reine Politik."
+      }
+    ]
+  },
+  "ib-dip-ally-spat": {
+    "title": "Spionageaffäre mit einem Verbündeten",
+    "body": "Berichte deuten darauf hin, dass der US-Geheimdienst einen verbündeten Staatschef überwacht hat.",
+    "options": [
+      {
+        "label": "Sich unter vier Augen entschuldigen",
+        "explain": "Die Beziehungen reparieren."
+      },
+      {
+        "label": "Eine Stellungnahme ablehnen",
+        "explain": "Niemals bestätigen."
+      }
+    ]
+  },
+  "ib-dip-ambassador": {
+    "title": "Auswahl der Botschafter",
+    "body": "Spender bemühen sich um Botschafterposten.",
+    "options": [
+      {
+        "label": "Berufsdiplomaten ernennen",
+        "explain": "Professionell."
+      },
+      {
+        "label": "Spender belohnen",
+        "explain": "Wie es Brauch ist."
+      }
+    ]
+  },
+  "ib-dip-india": {
+    "title": "Verteidigungspartnerschaft mit Indien",
+    "body": "Indien schlägt vor, Triebwerke gemeinsam zu produzieren.",
+    "options": [
+      {
+        "label": "Zustimmen",
+        "explain": "Strategischer Partner."
+      },
+      {
+        "label": "Es auf die lange Bank schieben",
+        "explain": "Schutz der Technologie."
+      }
+    ]
+  },
+  "ib-dip-mexico-water": {
+    "title": "Streit um den Wasservertrag",
+    "body": "Mexiko liegt bei den Wasserlieferungen aus dem Rio Grande im Rückstand.",
+    "options": [
+      {
+        "label": "Geduldig verhandeln",
+        "explain": "Freundschaft."
+      },
+      {
+        "label": "Mit Zöllen drohen",
+        "explain": "Druck ausüben."
+      }
+    ]
+  },
+  "ib-dip-canada-defence": {
+    "title": "Kanada und die NORAD",
+    "body": "Kanada will sich die Kosten für die Modernisierung der NORAD teilen.",
+    "options": [
+      {
+        "label": "Sich auf eine Aufteilung einigen",
+        "explain": "Partnerschaft."
+      },
+      {
+        "label": "Von Kanada einen höheren Beitrag verlangen",
+        "explain": "Lastenteilung."
+      }
+    ]
+  },
+  "ib-dip-japan-steel": {
+    "title": "Übernahme durch einen japanischen Stahlkonzern",
+    "body": "Ein japanisches Unternehmen will einen traditionsreichen US-Stahlhersteller kaufen.",
+    "options": [
+      {
+        "label": "Mit Auflagen genehmigen",
+        "explain": "Investition."
+      },
+      {
+        "label": "Den Kauf blockieren",
+        "explain": "Die Industrie schützen."
+      }
+    ]
+  },
+  "ib-dip-latam-migration": {
+    "title": "Regionaler Migrationspakt",
+    "body": "Staats- und Regierungschefs Lateinamerikas schlagen einen gemeinsamen Migrationsplan vor.",
+    "options": [
+      {
+        "label": "Ihm beitreten",
+        "explain": "Gemeinsame Verantwortung."
+      },
+      {
+        "label": "Im Alleingang vorgehen",
+        "explain": "Kontrolle behalten."
+      }
+    ]
+  },
+  "ib-dip-africa-minerals": {
+    "title": "Abkommen über kritische Rohstoffe",
+    "body": "Ein afrikanischer Staat bietet Zugang zu Kobalt und Lithium an.",
+    "options": [
+      {
+        "label": "Das Abkommen unterzeichnen",
+        "explain": "Lieferketten."
+      },
+      {
+        "label": "Zuerst Arbeitsstandards verlangen",
+        "explain": "Werte."
+      }
+    ]
+  },
+  "ib-emerg-measles": {
+    "title": "Masernausbruch",
+    "body": "Ein Masernausbruch breitet sich in Gemeinden mit niedriger Impfquote aus.",
+    "options": [
+      {
+        "label": "Impfkampagne des Bundes",
+        "explain": "Öffentliche Gesundheit."
+      },
+      {
+        "label": "Es den Bundesstaaten überlassen",
+        "explain": "Lokale Kontrolle."
+      }
+    ]
+  },
+  "ib-emerg-water": {
+    "title": "Verseuchtes Trinkwasser",
+    "body": "Das Wassernetz einer Stadt weist hohe Bleiwerte auf.",
+    "options": [
+      {
+        "label": "Soforthilfe des Bundes",
+        "explain": "Jetzt handeln."
+      },
+      {
+        "label": "Zuständigkeit des Bundesstaates",
+        "explain": "Föderalismus."
+      }
+    ]
+  },
+  "ib-emerg-bridge": {
+    "title": "Brückeneinsturz",
+    "body": "Ein Schiff rammte eine große Brücke, dabei starben sechs Arbeiter.",
+    "options": [
+      {
+        "label": "Den vollständigen Wiederaufbau durch den Bund zusagen",
+        "explain": "Entschlossen."
+      },
+      {
+        "label": "Auf eine Kostenschätzung warten",
+        "explain": "Umsichtig."
+      }
+    ]
+  },
+  "ib-emerg-shooting": {
+    "title": "Amoklauf",
+    "body": "Ein Amoklauf an einer Schule lässt die Nation trauern.",
+    "options": [
+      {
+        "label": "Neue Waffengesetze fordern",
+        "explain": "Handeln."
+      },
+      {
+        "label": "Zu Einigkeit aufrufen und Mittel für die psychische Gesundheit fordern",
+        "explain": "Konsens."
+      }
+    ]
+  },
+  "ib-emerg-ice": {
+    "title": "Eissturm",
+    "body": "Ein Eissturm legt im Mittleren Westen den Strom lahm.",
+    "options": [
+      {
+        "label": "Den Notstand ausrufen",
+        "explain": "Schnelle Hilfe."
+      },
+      {
+        "label": "Beobachten",
+        "explain": "Abwarten."
+      }
+    ]
+  }
+}

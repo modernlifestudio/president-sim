@@ -1,0 +1,66 @@
+{
+  "locale": "ko",
+  "achievements": [
+    {
+      "id": "presidentsim_sworn_in",
+      "points": 50,
+      "title": "취임 선서",
+      "beforeEarnedDescription": "대통령으로서 취임 선서를 합니다.",
+      "afterEarnedDescription": "대통령으로서 취임 선서를 했습니다."
+    },
+    {
+      "id": "presidentsim_first_100_days",
+      "points": 75,
+      "title": "첫 100일",
+      "beforeEarnedDescription": "대통령으로서 첫 100일을 보냅니다.",
+      "afterEarnedDescription": "대통령으로서 첫 100일을 보냈습니다."
+    },
+    {
+      "id": "presidentsim_crisis_manager",
+      "points": 100,
+      "title": "위기 관리자",
+      "beforeEarnedDescription": "위기를 하나 해결합니다.",
+      "afterEarnedDescription": "위기를 해결했습니다."
+    },
+    {
+      "id": "presidentsim_balanced_books",
+      "points": 75,
+      "title": "균형 재정",
+      "beforeEarnedDescription": "대통령으로서 연방 예산의 균형을 맞춥니다.",
+      "afterEarnedDescription": "대통령으로서 연방 예산의 균형을 맞췄습니다."
+    },
+    {
+      "id": "presidentsim_steady_approval",
+      "points": 100,
+      "title": "안정적인 지지율",
+      "beforeEarnedDescription": "대통령으로서 지지율 70%에 도달하거나, 임기 종료 시 지지율 50% 이상을 유지합니다.",
+      "afterEarnedDescription": "지지율을 안정적으로 유지했습니다."
+    },
+    {
+      "id": "presidentsim_reelected",
+      "points": 75,
+      "title": "재선",
+      "beforeEarnedDescription": "대통령으로서 재선에 성공합니다.",
+      "afterEarnedDescription": "대통령으로서 재선에 성공했습니다."
+    },
+    {
+      "id": "presidentsim_two_full_terms",
+      "points": 100,
+      "title": "두 번의 완전한 임기",
+      "beforeEarnedDescription": "대통령으로서 두 번의 임기를 끝까지 마칩니다.",
+      "afterEarnedDescription": "대통령으로서 두 번의 임기를 끝까지 마쳤습니다."
+    }
+  ],
+  "leaderboard": {
+    "id": "presidentsim_end_of_term_approval",
+    "name": "임기 종료 지지율",
+    "scoreFormat": "Integer",
+    "scoreFormatSuffix": "%",
+    "scoreFormatSuffixPlural": "%",
+    "sortOrder": "High to Low",
+    "scoreRange": {
+      "min": 0,
+      "max": 100
+    }
+  }
+}

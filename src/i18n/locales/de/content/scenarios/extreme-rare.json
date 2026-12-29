@@ -1,0 +1,466 @@
+{
+  "sc-155-two-simultaneous-international-wars": {
+    "background": "Zwei getrennte große regionale Kriege sind gleichzeitig auf gegenüberliegenden Seiten der Erde ausgebrochen und zwingen das Pentagon und das Weiße Haus, knappe Lufttransportkapazitäten, Trägerkampfgruppen, Präzisionsmunition und diplomatische Kapazitäten zu priorisieren. Opportunistische Rivalen rechneten damit, dass die strategischen Kapazitäten Amerikas nicht zwei ausgewachsene Kriegsschauplätze gleichzeitig abschrecken könnten. Eine Überforderung riskiert militärische Erschöpfung und innenpolitischen Gegenwind, während das Aufgeben eines der beiden Schauplätze jahrzehntelange globale Abschreckung zunichtemachen könnte. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Opportunistische Rivalen rechneten damit, dass die strategischen Kapazitäten Amerikas nicht zwei ausgewachsene Kriegsschauplätze gleichzeitig abschrecken könnten.",
+    "intelBriefing": "Die Vereinigten Stabschefs bestätigen, dass die Munitionsbestände der USA eine intensive Unterstützung auf einem vorrangigen Schauplatz und eine defensive Eindämmung aus Luft und See auf dem zweiten tragen können, sofern die Verbündeten mehr leisten.",
+    "intelUncertainty": "Die Nachrichtendienste können nicht feststellen, ob die beiden Gegner ihre Zeitpläne aktiv abstimmen oder einander nur opportunistisch ausnutzen.",
+    "intelRecommendation": "Verteidigungsministerium und Außenministerium raten zu klarer strategischer Priorisierung, dazu, europäische und asiatische Verbündete zu bewegen, die Hauptlast der regionalen Bodenkämpfe zu tragen, und zu einer Steigerung der amerikanischen Rüstungsproduktion.",
+    "options": [
+      {
+        "label": "Europäische und indopazifische Verbündete bewegen, die regionale Verteidigung anzuführen, und zugleich die amerikanische Abschreckung aus Luft und See sowie die Munitionsproduktion steigern",
+        "benefits": "Verhindert eine Überdehnung, vervielfacht die Stärke der Verbündeten und bewahrt eine glaubwürdige Abschreckung auf zwei Schauplätzen.",
+        "risks": "Verlangt hohe Notfallmittel für die Verteidigung und intensive Bündnisdiplomatie."
+      },
+      {
+        "label": "Den vorrangigen strategischen Schauplatz entschieden priorisieren und zugleich im zweiten einen dringenden, von den Vereinten Nationen gestützten Waffenstillstand anstreben",
+        "benefits": "Bündelt die amerikanische Macht dort, wo am meisten auf dem Spiel steht, und vermeidet, zwei Kriege nur halb zu führen.",
+        "risks": "Partner auf dem nachrangigen Schauplatz könnten sich übergangen fühlen und stärker auf Hilfe drängen."
+      },
+      {
+        "label": "Die gesamten amerikanischen Militärreserven und die Industrie mobilisieren, um auf beiden Schauplätzen zugleich kraftvoll einzugreifen",
+        "benefits": "Demonstriert Gegnern weltweit überwältigende amerikanische Macht.",
+        "risks": "Belastet die Staatskasse, die Einsatzbereitschaft und die innenpolitische Unterstützung der USA schwer."
+      },
+      {
+        "label": "Das amerikanische Engagement in beiden Konflikten auf Wirtschaftssanktionen und humanitäre Hilfe beschränken",
+        "benefits": "Hält amerikanische Soldaten aus der Gefahrenzone und begrenzt die Kriegskosten.",
+        "risks": "Riskiert den katastrophalen Zusammenbruch regionaler Bündnisse und ermutigt künftige Aggression."
+      }
+    ]
+  },
+  "sc-156-three-allies-enter-conflict": {
+    "background": "Drei enge Vertragspartner der USA in Europa, im Nahen Osten und im Indopazifik sind gleichzeitig in getrennte bewaffnete Auseinandersetzungen geraten, berufen sich jeweils auf Verteidigungskonsultationen und fordern sofortige amerikanische Militärgüter und Geheimdienstinformationen. Regionale Brennpunkte eskalierten in rascher Folge, sodass die Partnerregierungen in Washington ihren letzten Sicherheitsgaranten sehen. Bündnisverpflichtungen einzuhalten, ohne die Einsatzbereitschaft der USA zu ruinieren oder in einen Weltkrieg zu stolpern, erfordert disziplinierte Priorisierung und diplomatische Vermittlung. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Regionale Brennpunkte eskalierten in rascher Folge, sodass die Partnerregierungen in Washington ihren letzten Sicherheitsgaranten sehen.",
+    "intelBriefing": "Logistikberichte des Pentagons besagen, dass Satellitenaufklärung in Echtzeit und Abfangraketen der Luftverteidigung sofort an alle drei Verbündeten weitergegeben werden können, während Truppenentsendungen streng rationiert bleiben müssen.",
+    "intelUncertainty": "Mindestens ein Verbündeter scheint darauf aus zu sein, Washington tiefer in eine Offensive jenseits strikter Selbstverteidigung hineinzuziehen.",
+    "intelRecommendation": "Der Nationale Sicherheitsrat empfiehlt, die Munition der Verbündeten zu bündeln, allen dreien Aufklärung und defensive Abfangraketen bereitzustellen und die Unterstützung mit festen diplomatischen Bedingungen zur Deeskalation zu verbinden.",
+    "options": [
+      {
+        "label": "Allen drei Verbündeten defensive Abfangraketen der Luftverteidigung und Aufklärung bereitstellen und die Hilfe zugleich an diplomatische Deeskalation knüpfen",
+        "benefits": "Wahrt die Bündnissolidarität verantwortungsvoll, ohne die Kontrolle über die Eskalation aus der Hand zu geben.",
+        "risks": "Verlangt aufwendige logistische Abstimmung und frustriert Verbündete, die offensive Rückendeckung wollen."
+      },
+      {
+        "label": "Einen Notgipfel aller drei verbündeten Staatschefs einberufen, um gemeinsame Abschreckung und gegenseitige Lastenteilung abzustimmen",
+        "benefits": "Verhindert, dass Verbündete um knappe amerikanische Bestände konkurrieren, und demonstriert kollektive Stärke.",
+        "risks": "Verlangsamt die sofortigen Einzellieferungen, während die diplomatische Abstimmung ausgehandelt wird."
+      },
+      {
+        "label": "Amerikanische Expeditionsstreitkräfte der Marine und Luftwaffe entsenden, um alle drei Verbündeten bedingungslos zu unterstützen",
+        "benefits": "Beruhigt die Partnerhauptstädte vollständig.",
+        "risks": "Überdehnt die Streitkräfte der USA gefährlich und riskiert, einen breiteren Konflikt zwischen Großmächten auszulösen."
+      },
+      {
+        "label": "Allen drei Verbündeten mitteilen, dass Washington nur diplomatische Vermittlung und wirtschaftliche Unterstützung anbieten kann",
+        "benefits": "Bewahrt die militärischen Bestände und fiskalischen Puffer der USA.",
+        "risks": "Zerstört weltweit das Vertrauen in die vertraglichen Garantien Amerikas."
+      }
+    ]
+  },
+  "sc-157-global-alliance-collapse": {
+    "background": "Eine Kettenreaktion aus nationalistischen Austritten, unbezahlten Beiträgen und Vertragsrückzügen hat innerhalb desselben Jahres mehrere tragende internationale Organisationen gelähmt – von regionalen Sicherheitspakten bis zu globalen Handels- und Gesundheitsgremien. Jahre innenpolitischen Populismus, Streit über Lastenteilung und Vetos der Großmächte höhlten die multilateralen Institutionen der Nachkriegszeit aus. Ohne funktionierende internationale Ordnung könnten regionale Rivalitäten, Handelshemmnisse und die Weiterverbreitung von Atomwaffen unkontrolliert eskalieren. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Jahre innenpolitischen Populismus, Streit über Lastenteilung und Vetos der Großmächte höhlten die multilateralen Institutionen der Nachkriegszeit aus.",
+    "intelBriefing": "Depeschen des Außenministeriums deuten darauf hin, dass mehrere demokratische Mittelmächte darauf brennen, schlankere und wirksamere Nachfolgebündnisse aufzubauen, wenn Washington die Führung übernimmt.",
+    "intelUncertainty": "Rivalisierende autoritäre Blöcke werben aktiv um schwankende Staaten, damit sie sich konkurrierenden Einflusssphären anschließen.",
+    "intelRecommendation": "Das Außenministerium empfiehlt, einen historischen Erneuerungsgipfel nach dem Vorbild von Bretton Woods einzuberufen, um bewegliche demokratische Koalitionen mit geteilter Last aufzubauen.",
+    "options": [
+      {
+        "label": "Einen historischen Erneuerungsgipfel einberufen, um blockierte Institutionen durch schlankere demokratische Bündnisse mit geteilter Last zu ersetzen",
+        "benefits": "Stellt die internationale Ordnung zu modernen Bedingungen wieder her und festigt die amerikanische Führungsrolle für eine Generation.",
+        "risks": "Erfordert intensive diplomatische Energie und politisches Kapital."
+      },
+      {
+        "label": "Rasch auf starke bilaterale Sicherheits- und Handelspakte mit den zuverlässigsten Kernpartnern Amerikas umschwenken",
+        "benefits": "Schützt lebenswichtige Interessen der USA pragmatisch, ohne auf allgemeinen Konsens zu warten.",
+        "risks": "Lässt kleinere Nationen ungeschützt und zersplittert globale Normen."
+      },
+      {
+        "label": "Eine unmissverständliche unilaterale Haltung nach dem Motto „Amerika zuerst“ einnehmen, die sich strikt auf die souveräne Stärke der USA stützt",
+        "benefits": "Spricht Wähler an, die ausländischen Verwicklungen skeptisch gegenüberstehen.",
+        "risks": "Erhöht die Verteidigungskosten dramatisch und isoliert Washington diplomatisch."
+      },
+      {
+        "label": "Scheiternde internationale Gremien ohne neue diplomatische Initiativen von selbst auslaufen lassen",
+        "benefits": "Vermeidet kostspielige Verpflichtungen im Ausland.",
+        "risks": "Schafft ein gefährliches globales Machtvakuum, das rivalisierende Blöcke füllen."
+      }
+    ]
+  },
+  "sc-158-unexpected-superpower-emerges": {
+    "background": "Getrieben von demografischer Größe, reichlich sauberer Energie und einem erstaunlichen Aufschwung in moderner Fertigung und Luft- und Raumfahrt ist eine zuvor unterschätzte Regionalmacht früher als jede nachrichtendienstliche Prognose in den unbestrittenen Status einer Supermacht aufgestiegen. Ein Jahrzehnt wachstumsfreundlicher innenpolitischer Reformen, Sprüngen in der digitalen Infrastruktur und neutraler Außenhandel verwandelten die Nation in ein globales wirtschaftliches und militärisches Schwergewicht. Die aufsteigende Macht als respektierten strategischen Partner willkommen zu heißen, könnte die globale Stabilität für fünfzig Jahre verankern; sie als feindlichen Rivalen zu behandeln, könnte einen gefährlichen neuen Kalten Krieg heraufbeschwören. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Ein Jahrzehnt wachstumsfreundlicher innenpolitischer Reformen, Sprüngen in der digitalen Infrastruktur und neutraler Außenhandel verwandelten die Nation in ein globales wirtschaftliches und militärisches Schwergewicht.",
+    "intelBriefing": "Außenministerium und Handelsministerium bestätigen, dass die Führung der aufstrebenden Macht strategische Autonomie schätzt, aber tiefgehende Partnerschaften mit den Vereinigten Staaten in Technologie, Handel und Seefahrt anstrebt.",
+    "intelUncertainty": "Traditionelle Verbündete sorgen sich, dass eine stärkere Ausrichtung der USA auf die neue Supermacht ältere Sicherheitsgarantien verwässern könnte.",
+    "intelRecommendation": "Das Außenministerium rät nachdrücklich, einen wegweisenden Staatsbesuch auszurichten, um eine respektvolle strategische und wirtschaftliche Partnerschaft auf Augenhöhe zu begründen.",
+    "options": [
+      {
+        "label": "Einen wegweisenden Staatsbesuch ausrichten und eine strategische, technologische und maritime Partnerschaft auf Augenhöhe vorschlagen",
+        "benefits": "Bindet die aufsteigende Supermacht konstruktiv an offene internationale Normen und fördert den Handel der USA.",
+        "risks": "Erfordert behutsame Rückversicherung gegenüber älteren Verbündeten wie auch Rivalen."
+      },
+      {
+        "label": "Die aufstrebende Macht in eine erweiterte wirtschaftliche Führungsrolle der G7 und in gemeinsame Initiativen zu Raumfahrt und sauberer Energie einladen",
+        "benefits": "Bindet ihren wachsenden Einfluss friedlich in kooperative globale Institutionen ein.",
+        "risks": "Erfordert, die alteingesessenen europäischen Mitglieder davon zu überzeugen, institutionelle Sitze zu teilen."
+      },
+      {
+        "label": "Die Exportkontrollen der USA und den industriellen Protektionismus verschärfen, um ihre Wettbewerbsherausforderung für amerikanische Industrien zu bremsen",
+        "benefits": "Schützt kurzfristig sensible Technologiesektoren der USA.",
+        "risks": "Bringt einen aufsteigenden Riesen gegen sich auf und treibt ihn in Richtung rivalisierender geopolitischer Blöcke."
+      },
+      {
+        "label": "Die routinemäßige bilaterale Diplomatie beibehalten, ohne den strategischen Status aufzuwerten",
+        "benefits": "Vermeidet, bestehende regionale Gleichgewichte zu erschüttern.",
+        "risks": "Verpasst eine Chance für eine ganze Generation, die neue multipolare Welt günstig zu gestalten."
+      }
+    ]
+  },
+  "sc-159-sudden-leadership-death": {
+    "background": "Der langjährige oberste Führer einer großen, atomar bewaffneten Weltmacht ist unerwartet gestorben, ohne öffentlich benannten Nachfolger, hat seine Hauptstadt in einen angespannten Machtkampf hinter den Kulissen gestürzt und die strategischen Streitkräfte in vorsorgliche Alarmbereitschaft versetzt. Eine stark personalisierte autoritäre Herrschaft hinterließ keinen transparenten verfassungsrechtlichen Weg der Nachfolge, als eine plötzliche Krankheit eintrat. Nachfolgekrisen in Atomstaaten bergen ein akutes Risiko von Fehlkalkulationen – eröffnen aber auch ein seltenes Zeitfenster, um mit pragmatischen Nachfolgern ins Gespräch zu kommen. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Eine stark personalisierte autoritäre Herrschaft hinterließ keinen transparenten verfassungsrechtlichen Weg der Nachfolge, als eine plötzliche Krankheit eintrat.",
+    "intelBriefing": "CIA und Verteidigungsministerium bestätigen, dass rivalisierende Sicherheits- und Wirtschaftsfraktionen in der ausländischen Hauptstadt um die Kontrolle ringen, während die Grenztruppen in ihren Kasernen bleiben.",
+    "intelUncertainty": "Die Analysten sind sich wenig sicher, ob sich eine militärische Hardliner-Fraktion oder eine pragmatische technokratische Koalition durchsetzen wird.",
+    "intelRecommendation": "Der Nationale Sicherheitsrat rät zu ruhigen, disziplinierten diplomatischen Beileidsbekundungen, diskreter Kontaktaufnahme mit Pragmatikern über Hinterkanäle und stiller defensiver Bereitschaft ohne provokative militärische Schritte.",
+    "options": [
+      {
+        "label": "Würdevolles Beileid aussprechen, die stille Kommunikation über die Krisenhotline aufrechterhalten und diskret Offenheit gegenüber pragmatischen Nachfolgern signalisieren",
+        "benefits": "Senkt das Risiko nuklearer Fehlkalkulationen und ermutigt Gemäßigte im Nachfolgekampf.",
+        "risks": "Falken könnten beklagen, dass Washington einen vorübergehenden Vorteil nicht genutzt hat."
+      },
+      {
+        "label": "Die militärische und nachrichtendienstliche Bereitschaft der Verbündeten diskret erhöhen und zugleich einheitliche Notfallpläne mit der NATO und asiatischen Verbündeten abstimmen",
+        "benefits": "Schützt vor plötzlicher Ablenkungsaggression durch ein verunsichertes neues Regime.",
+        "risks": "Könnte, falls sie als aggressiv wahrgenommen wird, defensive Paranoia in der ausländischen Hauptstadt auslösen."
+      },
+      {
+        "label": "Jedem verfassungsmäßigen Nachfolger, der sich durchsetzt, sofort eine Zusicherung zu strategischer Stabilität und Rüstungskontrolle vorschlagen",
+        "benefits": "Schafft eine stabilisierende Leitplanke während eines höchst unberechenbaren Übergangs.",
+        "risks": "Könnte von einem Nachfolger aus dem Lager der Hardliner taktisch ausgenutzt werden."
+      },
+      {
+        "label": "Jedes diplomatische Engagement aussetzen, bis ein klarer neuer ausländischer Staatschef die Kontrolle gefestigt hat",
+        "benefits": "Vermeidet, auf die falsche Fraktion zu setzen.",
+        "risks": "Hinterlässt gefährliche Kommunikationslücken in der Phase größter nuklearer Unsicherheit."
+      }
+    ]
+  },
+  "sc-160-global-communications-breakdown": {
+    "background": "Eine außergewöhnliche Kette zusammentreffender Ausfälle – ein geomagnetischer Ausbruch, beschädigte Anlandungen von Unterseekabeln und ein weltweiter Fehler in der Telekommunikationssteuerung – hat internationale Sprach-, Seefunk- und Datenverbindungen auf mehreren Kontinenten gleichzeitig unterbrochen. Die eng gekoppelte globale Telekommunikationsinfrastruktur erlitt gleichzeitig natürliche und softwarebedingte Störungen, ohne ausreichende physisch getrennte Redundanz. Diplomatische Krisenhotlines, die globale Luftverkehrskontrolle und grenzüberschreitende Notfallwarnungen müssen funktionsfähig bleiben, um gefährliche Missverständnisse zu verhindern. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Die eng gekoppelte globale Telekommunikationsinfrastruktur erlitt gleichzeitig natürliche und softwarebedingte Störungen, ohne ausreichende physisch getrennte Redundanz.",
+    "intelBriefing": "Die gehärteten strategischen Verbindungen des Pentagons bleiben in Betrieb, sodass das Weiße Haus als diplomatische Notfallvermittlung zwischen den Hauptstädten dienen kann.",
+    "intelUncertainty": "Kommerzielle Telekommunikationsanbieter schätzen, dass die vollständige Wiederherstellung von Sprache und Daten weltweit fünf bis zehn Tage dauern wird.",
+    "intelRecommendation": "Verteidigungsministerium und die Kommunikationsbehörde FCC raten, diplomatische Notfallvermittlungen auf militärischem Niveau zu aktivieren, Kommunikation für Luftfahrt und Medizin zu priorisieren und nach der Krise einen globalen Vertrag über Redundanz anzuführen.",
+    "options": [
+      {
+        "label": "Die gehärteten militärischen Vermittlungsverbindungen der USA aktivieren, damit globale diplomatische Hotlines sowie Verbindungen der Luftfahrt und der Krankenhäuser bestehen bleiben",
+        "benefits": "Verhindert katastrophale geopolitische Fehlkalkulationen und rettet während des Ausfalls Menschenleben.",
+        "risks": "Belastet die Kommunikationsinfrastruktur der Verteidigung vorübergehend stark."
+      },
+      {
+        "label": "Ein Notfallnetz aus Satellitenmaschen und terrestrischem Funk als Reserve im Inland und bei Verbündeten für dauerhafte Widerstandsfähigkeit finanzieren",
+        "benefits": "Stellt sicher, dass Amerika und seine Partner nie wieder durch eine einzige Kaskade von Kommunikationsausfällen blind werden.",
+        "risks": "Erhebliche bundesweite Investitionsausgaben."
+      },
+      {
+        "label": "Bundesweite Vorranganordnungen für die Kommunikation erlassen, die die verbleibende Bandbreite der USA strikt für Verteidigung, Finanzwesen und Regierung reservieren",
+        "benefits": "Garantiert den ununterbrochenen Betrieb des Staates und des Bankwesens in ihren Kernbereichen.",
+        "risks": "Frustriert Bürger und kleine Unternehmen, die von den kommerziellen Netzen abgeschnitten sind."
+      },
+      {
+        "label": "Private globale Telekommunikationskonsortien die Routingtabellen selbstständig reparieren lassen, ohne bundesweite Notfallvermittlungen",
+        "benefits": "Vermeidet staatliche Eingriffe in private Netze.",
+        "risks": "Gefährliche diplomatische blinde Flecken bleiben an angespannten globalen Brennpunkten bestehen."
+      }
+    ]
+  },
+  "sc-161-major-international-assassination-crisis": {
+    "background": "Die Ermordung eines prominenten amtierenden Staatschefs während eines internationalen Gipfels hat die Welt erschüttert; rivalisierende Staaten erheben explosive Vorwürfe der staatlichen Mittäterschaft und mobilisieren Grenztruppen. Ein ausgeklügelter verdeckter Anschlag nutzte Sicherheitslücken beim Gipfel aus und erinnert an die gefährlichsten Auslöser größerer Kriege in der Geschichte. Rasche, glaubwürdige unabhängige forensische Untersuchungen und dringende Pendeldiplomatie des Präsidenten sind unerlässlich, um zu verhindern, dass militärische Vergeltungsschläge außer Kontrolle geraten. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Ein ausgeklügelter verdeckter Anschlag nutzte Sicherheitslücken beim Gipfel aus und erinnert an die gefährlichsten Auslöser größerer Kriege in der Geschichte.",
+    "intelBriefing": "Die US-Nachrichtendienste verfügen über vorläufige forensische Spuren, die darauf hindeuten, dass wahrscheinlich eine abtrünnige extremistische Fraktion – und nicht die beschuldigte Nachbarregierung – den Anschlag geplant hat.",
+    "intelUncertainty": "Wütende Menschenmengen und militärische Falken in der trauernden Hauptstadt fordern innerhalb von 72 Stunden sofortige militärische Vergeltung.",
+    "intelRecommendation": "Außenministerium und CIA raten dringend, überprüfte forensische Erkenntnisse mit beiden Hauptstädten zu teilen und eine Dringlichkeitssitzung des UN-Sicherheitsrats zur Abkühlung einzuberufen.",
+    "options": [
+      {
+        "label": "Überprüfte forensische Erkenntnisse der USA sofort mit beiden Hauptstädten teilen und eine Notfallmission der Vereinten Nationen zur Deeskalation anführen",
+        "benefits": "Entschärft eine Eskalationsspirale wie in Sarajevo hin zu einem größeren Krieg und beweist unverzichtbare amerikanische Staatskunst.",
+        "risks": "Das Teilen sensibler Erkenntnisse riskiert, Aufklärungsmethoden offenzulegen."
+      },
+      {
+        "label": "Amerikanische diplomatische Gesandte gemeinsam mit Abschreckungspatrouillen verbündeter Marinen entsenden, um alle Parteien vor übereilter Vergeltung zu warnen",
+        "benefits": "Erhöht den Preis impulsiver Militärschläge und verschafft den Ermittlern Zeit.",
+        "risks": "Bringt Streitkräfte der USA in die Nähe eines unberechenbaren Brennpunkts."
+      },
+      {
+        "label": "Ein unabhängiges internationales forensisches Tribunal unter Führung neutraler Nationen unterstützen, um unbestreitbare Verantwortlichkeit festzustellen",
+        "benefits": "Schafft vertrauenswürdige rechtliche Verantwortlichkeit, die die öffentliche Trauer vom Krieg weglenkt.",
+        "risks": "Braucht Wochen bis zur Veröffentlichung der Ergebnisse, während die Spannungen an den Grenzen hoch bleiben."
+      },
+      {
+        "label": "Das Attentat förmlich verurteilen, aber die Erkenntnisse der USA zurückhalten, um Quellen zu schützen",
+        "benefits": "Bewahrt die Geheimhaltung der Nachrichtendienste.",
+        "risks": "Lässt zu, dass falsche Beschuldigungen einen katastrophalen regionalen Krieg entfachen."
+      }
+    ]
+  },
+  "sc-162-multiple-government-collapses": {
+    "background": "Sich verstärkende Schuldenausfälle, Lebensmittelinflation und politische Unruhen haben innerhalb von sechzig Tagen vier Regierungen in wichtigen Entwicklungsregionen gestürzt und Grenzchaos, ausgesetzte Schuldenzahlungen und konkurrierende ausländische Interventionen ausgelöst. Hohe weltweite Kreditkosten und Schocks bei den Lebensmittelpreisen trieben fragile Staaten gleichzeitig über ihre fiskalischen und sozialen Belastungsgrenzen. Unkontrollierte Staatszusammenbrüche schaffen humanitäre Katastrophen, Flüchtlingswellen und strategische Öffnungen für rivalisierende Mächte. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Hohe weltweite Kreditkosten und Schocks bei den Lebensmittelpreisen trieben fragile Staaten gleichzeitig über ihre fiskalischen und sozialen Belastungsgrenzen.",
+    "intelBriefing": "Außenministerium und Finanzministerium bestätigen, dass Notfallfazilitäten des IWF zur Stabilisierung friedliche Übergangsregierungen stützen können, wenn die großen Gläubiger kooperieren.",
+    "intelUncertainty": "Militante Fraktionen und ausländische Söldner sondieren bereits entstehende Machtlücken in zwei der vier Hauptstädte.",
+    "intelRecommendation": "Finanzministerium und Außenministerium raten, gemeinsam mit europäischen und regionalen Partnern einen koordinierten Pakt zur Schuldenstabilisierung durch den IWF und zur humanitären Hilfe anzuführen.",
+    "options": [
+      {
+        "label": "Mit regionalen Organisationen einen Notfallpakt zu Schuldenerlass durch den IWF, Lebensmittelhilfe und verfassungsmäßigem Übergang anführen",
+        "benefits": "Stabilisiert fragile Staaten friedlich, bremst Massenmigration und verhindert Übernahmen durch rivalisierende Söldner.",
+        "risks": "Erfordert erhebliche multilaterale Finanzierung."
+      },
+      {
+        "label": "Amerikanische Staatsbürger rasch evakuieren und lebenswichtige Seewege und Botschaftskorridore mit regionalen Partnern sichern",
+        "benefits": "Schützt das Personal der USA und die Handelswege entschieden.",
+        "risks": "Lässt die breitere regionale Instabilität ungelöst."
+      },
+      {
+        "label": "Eine Handels- und Investitionspartnerschaft für demokratische Widerstandsfähigkeit starten, die stabilisierende Übergangsregierungen belohnt",
+        "benefits": "Schafft dauerhafte wirtschaftliche Anreize für verfassungsmäßige Ordnung statt autoritärer Putsche.",
+        "risks": "Braucht Zeit, bis sich vor Ort sichtbare Stabilität einstellt."
+      },
+      {
+        "label": "Multilaterale Rettungspakete vermeiden und die regionalen Nachbarn die Folgen bewältigen lassen",
+        "benefits": "Begrenzt die Belastung der amerikanischen Steuerzahler.",
+        "risks": "Beschleunigt eine gewaltige globale Flüchtlingsnotlage und die Ausweitung des Einflusses von Rivalen."
+      }
+    ]
+  },
+  "sc-163-global-refugee-emergency": {
+    "background": "Zusammentreffende regionale Konflikte, Ernteausfälle und Staatszusammenbrüche haben innerhalb eines Jahres weltweit mehr als 30 Millionen Menschen vertrieben und die Aufnahmestaaten an vorderster Front in Europa, im Nahen Osten und in Amerika überfordert. Gleichzeitige Kriege und Klimaschocks trafen fragile Grenzregionen weit schneller, als die Haushalte des UNHCR auffangen konnten. Humanitäres Mitgefühl, geordnetes Grenzmanagement und Lastenteilung mit den Verbündeten in Einklang zu bringen, gehört zu den härtesten politischen Prüfungen, vor denen ein Präsident stehen kann. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Gleichzeitige Kriege und Klimaschocks trafen fragile Grenzregionen weit schneller, als die Haushalte des UNHCR auffangen konnten.",
+    "intelBriefing": "Außenministerium und Heimatschutzministerium berichten, dass die Finanzierung sicherer regionaler Stabilisierungszentren nahe den Konfliktgebieten den Druck sowohl auf die europäischen Verbündeten als auch auf die Grenzen der USA weit wirksamer lindert als reaktive Maßnahmen.",
+    "intelUncertainty": "Die innenpolitische Polarisierung über die Aufnahmekapazität für Asylsuchende könnte sich stark verschärfen, falls die Ankünfte an der Grenze ohne klare Ordnung sprunghaft steigen.",
+    "intelRecommendation": "Außenministerium und Heimatschutzministerium empfehlen eine zweigleisige Strategie: massive Finanzierung regionaler Schutzzentren durch die Verbündeten, verbunden mit geordneter, überprüfter Neuansiedlung und sicheren Grenzverfahren.",
+    "options": [
+      {
+        "label": "Einen globalen Pakt der Verbündeten anführen, der regionale Schutzzentren, geordnete und überprüfte Neuansiedlung sowie sichere Grenzverfahren finanziert",
+        "benefits": "Rettet Leben, entlastet die Verbündeten und wahrt ein geordnetes Grenzmanagement im Inland.",
+        "risks": "Erfordert erhebliche internationale humanitäre Mittel und zieht Kritik von den Extremen beider Seiten auf sich."
+      },
+      {
+        "label": "Die humanitären Neuansiedlungsquoten der USA mutig ausweiten und zugleich bundesweite Zuschüsse an aufnahmebereite amerikanische Städte vergeben",
+        "benefits": "Zeigt historische moralische Führungsstärke und bringt tiefe weltweite Bewunderung.",
+        "risks": "Löst heftigen innenpolitischen Gegenwind in Grenz- und Vorstadtbezirken aus."
+      },
+      {
+        "label": "Die Grenzkontrollen der USA strikt verschärfen und finanzielle Hilfe ausschließlich in Flüchtlingslager im Ausland lenken",
+        "benefits": "Beruhigt inländische Wähler, die sich um Ordnung an der Grenze sorgen, und finanziert dennoch das Überleben im Ausland.",
+        "risks": "Zieht Kritik von humanitären Fürsprechern auf sich und belastet die Beziehungen zu überforderten verbündeten Aufnahmestaaten."
+      },
+      {
+        "label": "Die Mittel der USA auf dem bisherigen Grundniveau deckeln und Vertreibung als regionales Problem behandeln",
+        "benefits": "Vermeidet neue Ausgaben für Auslandshilfe.",
+        "risks": "Destabilisiert Verbündete an vorderster Front in Europa und Amerika und verschlimmert das menschliche Leid."
+      }
+    ]
+  },
+  "sc-164-international-space-emergency": {
+    "background": "Der Einschlag eines Mikrometeoroiden hat das Kühl- und Antriebsmodul einer internationalen Orbitalstation mit sieben Astronauten aus vier Nationen durchschlagen und die Besatzung mit Atemluft für sechs Tage und ohne funktionierende Rückkehrkapsel zurückgelassen. Weltraumschrott mit hoher Geschwindigkeit traf gleichzeitig ein angedocktes Rückkehrfahrzeug und den primären Sauerstoffwäscher der Station. Die Rettung einer multinationalen Besatzung im Orbit verlangt sofortige Zusammenarbeit zwischen kommerziellen amerikanischen Startanbietern und geopolitischen Rivalen – während die ganze Welt live zusieht. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Weltraumschrott mit hoher Geschwindigkeit traf gleichzeitig ein angedocktes Rückkehrfahrzeug und den primären Sauerstoffwäscher der Station.",
+    "intelBriefing": "Die NASA bestätigt, dass ein kommerzielles amerikanisches Besatzungsfahrzeug in 96 Stunden eine beschleunigte Rettung starten kann und dass auch eine Raumkapsel einer rivalisierenden Nation die Station erreichen könnte, wenn technische Andockdaten geteilt werden.",
+    "intelUncertainty": "Eine beschleunigte Startvorbereitung verringert die Sicherheitsmargen, was die Flugdirektoren der NASA sorgfältig abwägen.",
+    "intelRecommendation": "NASA und Außenministerium raten nachdrücklich, sofort eine Rettungsmission mit allen verfügbaren Kräften zu genehmigen und die Andocktelemetrie im Orbit offen mit jeder raumfahrenden Nation zu teilen.",
+    "options": [
+      {
+        "label": "Einen Rettungsstart der NASA und kommerzieller Anbieter mit allen verfügbaren Kräften genehmigen und zugleich offene Telemetrie mit allen raumfahrenden Nationen teilen",
+        "benefits": "Maximiert die Überlebenschancen der Astronauten und schafft einen unvergesslichen Moment menschlicher Einigkeit über Rivalitäten hinweg.",
+        "risks": "Nimmt knappe Zeitpläne für die Startvorbereitung und vorübergehenden technischen Austausch in Kauf."
+      },
+      {
+        "label": "Sich allein auf eine beschleunigte Rettung durch eine amerikanische kommerzielle Besatzung verlassen, ohne sensible amerikanische Andocksoftware mit Rivalen zu teilen",
+        "benefits": "Schützt proprietäre Luft- und Raumfahrttechnologie und stellt zugleich die amerikanische Überlegenheit bei Starts unter Beweis.",
+        "risks": "Verringert die Ausweichreserve, falls das Wetter den Start von der amerikanischen Rampe verzögert."
+      },
+      {
+        "label": "Die Notfallrettung mit einem dauerhaften internationalen Vertrag über Weltraumrettung und die Beseitigung von Weltraumschrott verbinden",
+        "benefits": "Verwandelt einen beklemmenden Schrecken in dauerhafte Normen für die Sicherheit im Orbit.",
+        "risks": "Erfordert diplomatische Nacharbeit und Finanzierung nach der Krise."
+      },
+      {
+        "label": "Die üblichen mehrwöchigen Zeitpläne der NASA für Sicherheitsprüfungen einhalten, bevor ein Start genehmigt wird",
+        "benefits": "Hält sich strikt an die Startchecklisten nach Lehrbuch.",
+        "risks": "Der Besatzung wird der Sauerstoff ausgehen, bevor die üblichen Zeitpläne abgeschlossen sind."
+      }
+    ]
+  },
+  "sc-165-unknown-biological-threat": {
+    "background": "Gesundheitslabore auf zwei Kontinenten haben einen unerklärlichen, schnell wirkenden biologischen Erreger mit ungewöhnlichen genetischen Merkmalen gemeldet, der keinem katalogisierten natürlichen Virus oder Bakterium entspricht. Ob der Erreger aus einem abgelegenen ökologischen Reservoir oder einem Versagen der biologischen Sicherheit in einem Labor hervorging, wird derzeit dringend untersucht. Entschlossene frühe Eindämmung, transparenter weltweiter wissenschaftlicher Austausch und ruhige öffentliche Kommunikation können verhindern, dass ein furchteinflößendes Unbekanntes zur globalen Katastrophe wird. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Ob der Erreger aus einem abgelegenen ökologischen Reservoir oder einem Versagen der biologischen Sicherheit in einem Labor hervorging, wird derzeit dringend untersucht.",
+    "intelBriefing": "CDC, NIH und Fort Detrick bestätigen, dass der Erreger auf strikte klinische Isolierung anspricht und die rasche Genomsequenzierung gemeinsam mit verbündeten Laboren bereits läuft.",
+    "intelUncertainty": "Wissenschaftler können noch weder die Übertragbarkeit bestimmen noch feststellen, ob der Ursprung ein natürlicher Übergang auf den Menschen oder ein versehentlicher Laborzwischenfall war.",
+    "intelRecommendation": "Gesundheitsministerium und Nationaler Sicherheitsrat raten, sofort Protokolle zur Eindämmung im Rahmen der Biogefahrenabwehr zu aktivieren, Genomdaten weltweit zu bündeln und voreilige geopolitische Schuldzuweisungen zu vermeiden, bis forensische Untersuchungen den Ursprung bestätigen.",
+    "options": [
+      {
+        "label": "Die bundesweite Eindämmung im Rahmen der Biogefahrenabwehr aktivieren, die Genomforschung mit Laboren weltweit bündeln und Schuldzuweisungen zum Ursprung zurückhalten, bis forensische Untersuchungen ihn bestätigen",
+        "benefits": "Maximiert wissenschaftliches Tempo und internationale Zusammenarbeit im entscheidenden Zeitfenster der Eindämmung.",
+        "risks": "Erzeugt Druck von Falken, die sofortige Beschuldigungen verlangen, bevor Beweise vorliegen."
+      },
+      {
+        "label": "Ein beschleunigtes Sofortprogramm der USA für Gegenmaßnahmen der Biogefahrenabwehr starten und strenge gezielte Gesundheitskontrollen an den Einreisestellen einführen",
+        "benefits": "Schützt das amerikanische Heimatland rasch und baut eigenständige biomedizinische Vorsorge auf.",
+        "risks": "Stört den internationalen Reiseverkehr und erhöht die Notfallausgaben."
+      },
+      {
+        "label": "Sofortige internationale Reiseverbote verhängen und aufdringliche Inspektionen der biologischen Sicherheit durch die Vereinten Nationen im Ausland verlangen",
+        "benefits": "Demonstriert früh harten Schutz des Heimatlandes.",
+        "risks": "Könnte ausländische Hauptstädte dazu bringen, den Austausch entscheidender klinischer Proben einzustellen."
+      },
+      {
+        "label": "Die Entdeckung streng geheim halten, während die CDC die vorläufige Laborprüfung abschließt",
+        "benefits": "Verhindert voreilige öffentliche Beunruhigung.",
+        "risks": "Verschenkt unersetzliche frühe Tage der Eindämmung und zerstört Vertrauen, falls sich Ausbrüche ausbreiten."
+      }
+    ]
+  },
+  "sc-166-global-financial-system-breakdown": {
+    "background": "Ein gleichzeitiger, durch Cyberangriffe verfälschter Abrechnungsausfall bei SWIFT-Nachrichten, großen Clearingstellen und internationalen Kartennetzen hat grenzüberschreitende Zahlungen und die Gehaltsabrechnung weltweit eingefroren. Eine verfälschte Synchronisierung der Kontobücher breitete sich über vernetzte globale Clearingknoten aus, bevor automatische Sicherungen griffen. Ohne funktionierende Zahlungswege kommen Handel, Gehälter und die Belieferung von Supermärkten innerhalb weniger Tage zum Erliegen; eine ruhige, entschlossene Führung durch die Zentralbanken ist zwingend. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Eine verfälschte Synchronisierung der Kontobücher breitete sich über vernetzte globale Clearingknoten aus, bevor automatische Sicherungen griffen.",
+    "intelBriefing": "Finanzministerium und Federal Reserve bestätigen, dass die zugrunde liegenden Kontostände in unveränderlichen Offline-Sicherungen unversehrt sind und Notfallbrücken für die manuelle Abrechnung innerhalb von 72 Stunden wiederhergestellt werden können.",
+    "intelUncertainty": "Der Abgleich von Millionen noch schwebender internationaler Geschäfte wird koordinierte vorübergehende Marktruhetage an den Börsen der G20 erfordern.",
+    "intelRecommendation": "Finanzministerium und Federal Reserve raten zu einer abgestimmten 48-stündigen Pause der G7 zum Marktabgleich, zu Notfallabsicherungen der Liquidität für Bargeld und Gehaltszahlungen und zu transparenten täglichen Unterrichtungen.",
+    "options": [
+      {
+        "label": "Eine abgestimmte Pause der G7 zum Abgleich der Abrechnungen koordinieren, die inländischen Gehaltszahlungen absichern und überprüfte Kontobücher sauber wiederherstellen",
+        "benefits": "Verhindert verfälschte Geschäfte, schützt die Löhne der arbeitenden Bevölkerung und stellt das globale Vertrauen rasch wieder her.",
+        "risks": "Ein kurzer Marktstopp sorgt für dramatische Schlagzeilen und vorübergehende Unannehmlichkeiten für Verbraucher."
+      },
+      {
+        "label": "Die inländischen Zahlungswege der USA auf isolierten Notfallsystemen weiterlaufen lassen und sich vorübergehend von ausländischen Clearingstellen abkoppeln",
+        "benefits": "Hält amerikanische Lebensmittelgeschäfte und Gehaltszahlungen sofort in Gang.",
+        "risks": "Lässt internationale Exporteure im Stich und zersplittert die globale finanzielle Koordination."
+      },
+      {
+        "label": "Die Krise nutzen, um eine äußerst widerstandsfähige, physisch getrennte globale Clearingarchitektur der nächsten Generation voranzutreiben",
+        "benefits": "Beseitigt die Anfälligkeit der Zahlungssysteme für einzelne Ausfallpunkte dauerhaft.",
+        "risks": "Erfordert eine umfassende Umstellung der Compliance bei den Banken und internationale Verhandlungen."
+      },
+      {
+        "label": "Die Wiederherstellung der Abrechnung allein privaten Bankenkonsortien überlassen, ohne bundesweite Liquiditätsgarantien",
+        "benefits": "Vermeidet direkte staatliche Eingriffe.",
+        "risks": "Löst landesweite Anstürme auf Geldautomaten aus und führt zu einem vollständigen globalen Finanzcrash."
+      }
+    ]
+  },
+  "sc-167-unexpected-peaceful-revolution": {
+    "background": "Eine verblüffte Welt beobachtet, wie anhaltende Bürgerproteste in einem langjährigen gegnerischen Regime in einen unblutigen, friedlichen politischen Übergang gemündet sind; reformorientierte Führer kündigen freie Wahlen und sofortige diplomatische Kontaktaufnahme mit Washington an. Wirtschaftliche Erschöpfung und breite bürgerschaftliche Solidarität überzeugten Militärbefehlshaber, Befehle zum Schießen auf Bürger zu verweigern und eine Verfassungsreform zu unterstützen. Einer fragilen friedlichen Demokratie zum Erfolg zu verhelfen, kann eine ganze Region für Generationen verwandeln – vorausgesetzt, Washington unterstützt die Eigenverantwortung vor Ort, statt Bedingungen zu diktieren. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Wirtschaftliche Erschöpfung und breite bürgerschaftliche Solidarität überzeugten Militärbefehlshaber, Befehle zum Schießen auf Bürger zu verweigern und eine Verfassungsreform zu unterstützen.",
+    "intelBriefing": "Das Außenministerium bestätigt, dass die reformorientierte Übergangskoalition breite Legitimität im Inland genießt und dringend Sanktionserleichterungen, eine Stabilisierung durch den IWF und die Einbindung in den Handel benötigt.",
+    "intelUncertainty": "Überreste des alten Sicherheitsapparats könnten einen Gegenputsch versuchen, falls sich der Lebensstandard nicht rasch verbessert.",
+    "intelRecommendation": "Das Außenministerium empfiehlt rasche Sanktionserleichterungen, ein koordiniertes Stabilisierungspaket der Verbündeten nach dem Vorbild des Marshallplans und eine respektvolle diplomatische Anerkennung.",
+    "options": [
+      {
+        "label": "Den friedlichen Übergang rasch anerkennen, die bisherigen Sanktionen aufheben und ein wirtschaftliches Stabilisierungspaket der Verbündeten anführen",
+        "benefits": "Sichert einen historischen demokratischen Durchbruch und macht aus einem früheren Gegner einen dauerhaften Partner.",
+        "risks": "Erfordert Ausgaben für Auslandshilfe und birgt Risiken, falls Störenfriede der alten Garde eine Rückkehr versuchen."
+      },
+      {
+        "label": "Schrittweise Sanktionserleichterungen und Handelszugang an überprüfte freie Wahlen und verfassungsrechtliche Meilensteine der Rechtsstaatlichkeit knüpfen",
+        "benefits": "Fördert dauerhafte demokratische Institutionen und schützt zugleich vor Rückschritten.",
+        "risks": "Langsamere wirtschaftliche Entlastung könnte die öffentliche Unterstützung der Übergangsregierung belasten."
+      },
+      {
+        "label": "Die sofortige Abwicklung aller bisherigen Waffenprogramme verlangen, bevor auch nur eine einzige Wirtschaftssanktion gelockert wird",
+        "benefits": "Gibt strengen harten Sicherheitsgarantien von vornherein Vorrang.",
+        "risks": "Könnte fragile Reformer demütigen und unbeabsichtigt Hardlinern der alten Garde zur Rückkehr verhelfen."
+      },
+      {
+        "label": "Ein ganzes Jahr abwarten, um die Dauerhaftigkeit der Revolution zu prüfen, bevor die Politik der USA geändert wird",
+        "benefits": "Keinerlei Risiko durch voreiligen Optimismus.",
+        "risks": "Entzieht einer historischen demokratischen Öffnung entscheidende frühe internationale Unterstützung."
+      }
+    ]
+  },
+  "sc-168-international-coalition-against-you": {
+    "background": "Eine unerwartete regionenübergreifende Koalition aus Rivalen und entfremdeten blockfreien Staaten hat einen gemeinsamen Pakt zu Diplomatie, Handel und Umgehung von Sanktionen unterzeichnet, der ausdrücklich darauf abzielt, den globalen Einfluss Amerikas einzudämmen und US-Initiativen bei den Vereinten Nationen zu blockieren. Aufgestauter Groll über einseitige Zölle und Sanktionen der USA oder diplomatische Reibungen brachte zuvor distanzierte Hauptstädte zu einer taktischen Abstimmung. Mit blinder Aggressivität zu reagieren, könnte einen feindlichen globalen Block dauerhaft festigen; kluge Diplomatie kann die Koalition entlang ihrer natürlichen inneren Bruchlinien spalten. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Aufgestauter Groll über einseitige Zölle und Sanktionen der USA oder diplomatische Reibungen brachte zuvor distanzierte Hauptstädte zu einer taktischen Abstimmung.",
+    "intelBriefing": "Außenministerium und CIA bestätigen, dass die Mitglieder der Koalition nur wenige echte langfristige Interessen teilen und scharfe Meinungsverschiedenheiten über Handel, Grenzen und Ideologie haben.",
+    "intelUncertainty": "Mehrere schwankende Mitglieder sind vor allem beigetreten, um Verhandlungsmacht gegenüber Washington zu gewinnen, und könnten sich für praktische bilaterale Abkommen lösen.",
+    "intelRecommendation": "Das Außenministerium rät nachdrücklich zu Keildiplomatie – schwankende Partner respektvoll neu einzubinden und zugleich die demokratischen Kernbündnisse zu stärken.",
+    "options": [
+      {
+        "label": "Eine geduldige Keildiplomatie starten, die schwankenden Mitgliedern pragmatische Handels- und Entwicklungsabkommen anbietet und zugleich die Kernverbündeten eint",
+        "benefits": "Spaltet den feindlichen Block friedlich von innen und stellt die globale Initiative Amerikas wieder her.",
+        "risks": "Erfordert, einseitige Rhetorik zu mäßigen und gezielte bilaterale Kompromisse einzugehen."
+      },
+      {
+        "label": "Einen Gipfel der demokratischen Kernverbündeten einberufen, um eine überzeugende positive Alternative aus Investitionen und offenem Handel vorzulegen",
+        "benefits": "Übertrifft den rivalisierenden Block durch Leistung statt durch Zwang.",
+        "risks": "Verlangt koordinierte Investitionsmittel der Verbündeten."
+      },
+      {
+        "label": "Umfassende Sekundärsanktionen und Zölle gegen jedes Mitglied der rivalisierenden Koalition verhängen",
+        "benefits": "Demonstriert rohe amerikanische Wirtschaftsmacht und Härte.",
+        "risks": "Riskiert, die Einigkeit der Koalition zu verhärten und einen globalen Handelskrieg zu beschleunigen."
+      },
+      {
+        "label": "Die Koalition öffentlich als hohle Rhetorik abtun und keine strategischen Anpassungen vornehmen",
+        "benefits": "Vermeidet, dem diplomatischen Theater der Rivalen Gewicht zu verleihen.",
+        "risks": "Lässt die antiamerikanische Abstimmung auf den Handels- und Energiemärkten weiter vertiefen."
+      }
+    ]
+  },
+  "sc-169-global-leadership-vacuum": {
+    "background": "Gleichzeitige wirtschaftliche Stagnation, Nachfolgeturbulenzen und Koalitionsblockaden in mehreren Großmächten haben das internationale System führungslos zurückgelassen – und den Vereinigten Staaten eine außergewöhnliche Gelegenheit eröffnet, die globalen Regeln für die nächste Generation zu prägen. Innere Krisen stellten konkurrierende bedeutende Hauptstädte genau im selben historischen Moment kalt. Mit Demut und Weitblick voranzugehen, kann eine neue Ära des Friedens und Wohlstands verankern; Hochmut oder Rückzug würden eine Chance verspielen, wie sie nur einmal in einem Jahrhundert kommt. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Innere Krisen stellten konkurrierende bedeutende Hauptstädte genau im selben historischen Moment kalt.",
+    "intelBriefing": "Verbündete wie auch Entwicklungsländer entsenden stille Gesandte, die Washington drängen, bei Handelsstabilität, Klimatechnologie und Konfliktvermittlung die Führung zu übernehmen.",
+    "intelUncertainty": "Die Wähler im Inland bleiben gegenüber kostspieligem außenpolitischem Abenteurertum skeptisch und erwarten, dass globale Führungsrolle greifbare Vorteile zu Hause bringt.",
+    "intelRecommendation": "Der Nationale Sicherheitsrat empfiehlt, eine ausgewogene, von Partnern getragene Erneuerungsagenda voranzutreiben – Handel, Wissenschaft und Friedensinstitutionen zu stärken, ohne militärische Überdehnung.",
+    "options": [
+      {
+        "label": "Einen visionären, von Partnern getragenen globalen Erneuerungspakt starten, der sich auf offenen Handel, saubere Technologie und friedliche Streitbeilegung konzentriert",
+        "benefits": "Gestaltet eine wohlhabende, stabile internationale Ordnung im Einklang mit amerikanischen Werten und Wirtschaftswachstum.",
+        "risks": "Erfordert anhaltende diplomatische Kapazitäten und bescheidene internationale Investitionen."
+      },
+      {
+        "label": "Eine selbstbewusste, von Amerika geführte Wirtschafts- und Sicherheitssphäre vorantreiben, die weltweit vorteilhafte bilaterale Bedingungen festschreibt",
+        "benefits": "Maximiert den unmittelbaren wirtschaftlichen und strategischen Einfluss der USA.",
+        "risks": "Könnte langfristigen Groll erzeugen, sobald sich andere Mächte erholen."
+      },
+      {
+        "label": "Das ruhige internationale Zeitfenster nutzen, um überwältigend in die amerikanische Infrastruktur, Industrie und den Schuldenabbau im Inland zu investieren",
+        "benefits": "Baut das innenpolitische Fundament Amerikas wieder auf, während ausländische Rivalen abgelenkt sind.",
+        "risks": "Lässt globale Institutionen ohne klare Richtung treiben."
+      },
+      {
+        "label": "Die Außenpolitik strikt auf Autopilot halten und kühne internationale Initiativen vermeiden",
+        "benefits": "Geringes Risiko diplomatischer Fehltritte.",
+        "risks": "Verspielt eine historische strategische Chance."
+      }
+    ]
+  },
+  "sc-170-world-war-risk": {
+    "background": "Zusammenlaufende regionale Kriege, ausgelöste Beistandspakte, abgebrochene diplomatische Krisenleitungen und strategische nukleare Alarmstufen haben die Welt an den Rand eines Dritten Weltkriegs gebracht – und das Oval Office als letzte Barriere zwischen Überleben und globaler Katastrophe zurückgelassen. Eine sich aufschaukelnde Kette regionaler Fehlkalkulationen, Stellvertretergefechte und Bündniseskalationen brachte große Atommächte auf Kollisionskurs. Alles – die menschliche Zivilisation, die amerikanische Republik und das endgültige Urteil der Geschichte über diese Präsidentschaft – hängt von den Entscheidungen der nächsten Stunden ab. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Eine sich aufschaukelnde Kette regionaler Fehlkalkulationen, Stellvertretergefechte und Bündniseskalationen brachte große Atommächte auf Kollisionskurs.",
+    "intelBriefing": "Die Vereinigten Stabschefs bestätigen, dass die strategische Abschreckung der USA voll gesichert ist, während nachrichtendienstliche Signale über Hinterkanäle zeigen, dass rivalisierende Staatschefs eine versehentliche nukleare Eskalation ebenso fürchten und nach einem gesichtswahrenden Ausweg suchen.",
+    "intelUncertainty": "Befehlshaber an vorderster Front auf mehreren Kontinenten handeln nach Einsatzregeln, die auf Messers Schneide stehen, sodass eine einzige verirrte Rakete den Punkt ohne Wiederkehr überschreiten könnte.",
+    "intelRecommendation": "Verteidigungsministerium und Außenministerium raten dringend, felsenfeste Entschlossenheit zur Abschreckung mit einem sofortigen persönlichen Gipfel der Staatschefs über die Hotline zu verbinden, um eine weltweite Deeskalation festzuschreiben.",
+    "options": [
+      {
+        "label": "Sofort direkte Hotlines zwischen den Staatschefs öffnen, eine gegenseitige überprüfte Deeskalation vorschlagen und einen Notfall-Friedensgipfel der Großmächte einberufen",
+        "benefits": "Holt die Menschheit durch disziplinierten Mut und Staatskunst vom nuklearen Abgrund zurück.",
+        "risks": "Erfordert schmerzhafte, gesichtswahrende Kompromisse, die Falken auf allen Seiten kritisieren werden."
+      },
+      {
+        "label": "Eiserne Abschreckungsbereitschaft der Verbündeten mit einem eng strukturierten, schrittweisen Fahrplan für einen regionalen Waffenstillstand verbinden, der von neutralen Vermittlern gestützt wird",
+        "benefits": "Verhindert, dass Gegner Diplomatie als Schwäche ausnutzen, und schafft zugleich einen dauerhaften Weg zum Frieden.",
+        "risks": "Während des schrittweisen Truppenrückzugs bleibt die Spannung hoch."
+      },
+      {
+        "label": "Die strategischen Streitkräfte der USA in höchste Bereitschaft versetzen und ein kompromissloses Ultimatum stellen, das den Rückzug des Gegners fordert",
+        "benefits": "Könnte Gegner zum Einlenken zwingen, falls sie die amerikanische Entschlossenheit für absolut halten.",
+        "risks": "Birgt das erschreckende Risiko von Fehlkalkulation, nuklearer Eskalation und einem katastrophalen Weltkrieg."
+      },
+      {
+        "label": "Das Krisenmanagement den Debatten im UN-Sicherheitsrat überlassen und die Haltung der USA unverändert lassen",
+        "benefits": "Vermeidet eine einseitige Eskalation durch den Präsidenten.",
+        "risks": "Eine langsame multilaterale Debatte kann Eskalationen an der Front, die auf Messers Schneide stehen, nicht rechtzeitig aufhalten."
+      }
+    ]
+  }
+}

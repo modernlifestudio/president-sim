@@ -1,0 +1,982 @@
+{
+  "n3-cmp-bus": {
+    "title": "Vorschlag einer Bustour",
+    "body": "Mitarbeiter wollen eine zweiwöchige Bustour durch Kleinstädte.",
+    "options": [
+      {
+        "label": "Die Tour machen",
+        "explain": "Wähler treffen."
+      },
+      {
+        "label": "Zwischen großen Kundgebungen fliegen",
+        "explain": "Reichweite."
+      }
+    ]
+  },
+  "n3-cmp-merch": {
+    "title": "Gestaltung von Werbeartikeln",
+    "body": "Ihr Team schlägt auffällige neue Wahlkampfkappen vor.",
+    "options": [
+      {
+        "label": "Sie genehmigen",
+        "explain": "Marke."
+      },
+      {
+        "label": "Beim Klassischen bleiben",
+        "explain": "Würde."
+      }
+    ]
+  },
+  "n3-cmp-song": {
+    "title": "Ein Musiker wendet sich gegen Ihren Song",
+    "body": "Eine Band verlangt, dass Sie ihren Song nicht mehr bei Kundgebungen spielen.",
+    "options": [
+      {
+        "label": "Den Song wechseln",
+        "explain": "Künstler respektieren."
+      },
+      {
+        "label": "Ihn weiter spielen",
+        "explain": "Er ist lizenziert."
+      }
+    ]
+  },
+  "n3-cmp-slogan": {
+    "title": "Wahlkampfslogan",
+    "body": "Ihr Team stellt zwei Slogans vor.",
+    "options": [
+      {
+        "label": "Hoffnungsvoller Slogan",
+        "explain": "Optimismus."
+      },
+      {
+        "label": "Kämpferischer Slogan",
+        "explain": "Energie."
+      }
+    ]
+  },
+  "n3-cmp-website": {
+    "title": "Absturz der Website",
+    "body": "Ihre Spendenseite ist während eines Ansturms abgestürzt.",
+    "options": [
+      {
+        "label": "Sich entschuldigen und die Frist verlängern",
+        "explain": "Es beheben."
+      },
+      {
+        "label": "Dem Dienstleister die Schuld geben",
+        "explain": "Ablenken."
+      }
+    ]
+  },
+  "n3-cmp-ad-spanish": {
+    "title": "Spanischsprachige Werbespots",
+    "body": "Berater wollen eine Buchung spanischsprachiger Werbung.",
+    "options": [
+      {
+        "label": "Eine große Buchung schalten",
+        "explain": "Wähler erreichen."
+      },
+      {
+        "label": "Auf Stellvertreter setzen",
+        "explain": "Günstiger."
+      }
+    ]
+  },
+  "n3-cmp-podcast": {
+    "title": "Einladung zu einem Comedy-Podcast",
+    "body": "Ein äußerst beliebter Comedy-Podcast lädt Sie für drei Stunden ein.",
+    "options": [
+      {
+        "label": "Zusagen",
+        "explain": "Neue Wähler erreichen."
+      },
+      {
+        "label": "Absagen",
+        "explain": "Riskantes Format."
+      }
+    ]
+  },
+  "n3-cmp-family": {
+    "title": "Familie im Wahlkampf",
+    "body": "Ihr Ehepartner bietet an, allein in umkämpften Bundesstaaten Wahlkampf zu machen.",
+    "options": [
+      {
+        "label": "Annehmen",
+        "explain": "Die Reichweite verdoppeln."
+      },
+      {
+        "label": "Die Familie aus der Öffentlichkeit halten",
+        "explain": "Sie schützen."
+      }
+    ]
+  },
+  "n3-cmp-poll-surge": {
+    "title": "Überraschender Umfrageaufschwung",
+    "body": "Eine Umfrage zeigt, dass Sie an die Spitze vorstoßen.",
+    "options": [
+      {
+        "label": "Damit Spenden einwerben",
+        "explain": "Schwung."
+      },
+      {
+        "label": "Bescheiden bleiben",
+        "explain": "Umfragen ändern sich."
+      }
+    ]
+  },
+  "n3-cmp-staff-war": {
+    "title": "Fehde des Wahlkampfleiters",
+    "body": "Ihr Wahlkampfleiter und Ihr Meinungsforscher liegen im Streit.",
+    "options": [
+      {
+        "label": "Hinter dem Wahlkampfleiter stehen",
+        "explain": "Befehlskette."
+      },
+      {
+        "label": "Den Wahlkampfleiter entlassen",
+        "explain": "Neuaufstellung."
+      }
+    ]
+  },
+  "n3-cmp-advance": {
+    "title": "Patzer des Vorbereitungsteams",
+    "body": "Auf dem Hintergrund Ihrer Veranstaltung war der Name des Bundesstaates falsch geschrieben.",
+    "options": [
+      {
+        "label": "Darüber lachen",
+        "explain": "Menschlich."
+      },
+      {
+        "label": "Den Leiter der Vorbereitung entlassen",
+        "explain": "Verantwortung."
+      }
+    ]
+  },
+  "n3-cmp-heckle": {
+    "title": "Demonstranten unterbrechen Ihre Rede",
+    "body": "Klimademonstranten stürmen die Bühne.",
+    "options": [
+      {
+        "label": "Einen von ihnen zum Sprechen einladen",
+        "explain": "Entwaffnend."
+      },
+      {
+        "label": "Sie vom Sicherheitsdienst entfernen lassen",
+        "explain": "Ordnung."
+      }
+    ]
+  },
+  "n3-cmp-weather": {
+    "title": "Hitze bei einer Kundgebung im Freien",
+    "body": "Anhänger werden bei Ihrer Kundgebung in der Hitze ohnmächtig.",
+    "options": [
+      {
+        "label": "Unterbrechen und Sanitäter rufen",
+        "explain": "Fürsorge."
+      },
+      {
+        "label": "Weiterreden",
+        "explain": "Schwung."
+      }
+    ]
+  },
+  "n3-cmp-diner": {
+    "title": "Fototermin im Schnellimbiss geht nach hinten los",
+    "body": "Sie wurden fotografiert, wie Sie einen Hotdog mit Messer und Gabel aßen.",
+    "options": [
+      {
+        "label": "Darüber scherzen",
+        "explain": "Selbstironisch."
+      },
+      {
+        "label": "Es ignorieren",
+        "explain": "Alberne Geschichte."
+      }
+    ]
+  },
+  "n3-cmp-farm": {
+    "title": "Besuch auf einem Bauernhof",
+    "body": "Landwirte laden Sie ein, einen Mähdrescher zu fahren.",
+    "options": [
+      {
+        "label": "Es tun",
+        "explain": "Glaubwürdigkeit auf dem Land."
+      },
+      {
+        "label": "Ein Rundgespräch abhalten",
+        "explain": "Zuhören."
+      }
+    ]
+  },
+  "n3-cmp-vet": {
+    "title": "Forum der Veteranen",
+    "body": "Ein Veteranenverband richtet ein Kandidatenforum aus.",
+    "options": [
+      {
+        "label": "Teilnehmen",
+        "explain": "Respekt."
+      },
+      {
+        "label": "Ein Video schicken",
+        "explain": "Terminkalender."
+      }
+    ]
+  },
+  "n3-cmp-youth": {
+    "title": "Tour über die Hochschulen",
+    "body": "Studierende wollen eine Position zu Studienschulden.",
+    "options": [
+      {
+        "label": "Entlastung versprechen",
+        "explain": "Die Jugend gewinnen."
+      },
+      {
+        "label": "Eine Reform der Studiengebühren versprechen",
+        "explain": "Langfristig."
+      }
+    ]
+  },
+  "n3-cmp-seniors": {
+    "title": "Bürgerversammlung mit Senioren",
+    "body": "Rentner fragen nach der Sozialversicherung.",
+    "options": [
+      {
+        "label": "Zusagen, niemals zu kürzen",
+        "explain": "Beruhigen."
+      },
+      {
+        "label": "Über die Finanzierbarkeit sprechen",
+        "explain": "Ehrlichkeit."
+      }
+    ]
+  },
+  "n3-cmp-gun": {
+    "title": "Besuch in einem Waffengeschäft",
+    "body": "Der Inhaber eines Waffengeschäfts lädt Sie zu einem Besuch ein.",
+    "options": [
+      {
+        "label": "Annehmen",
+        "explain": "Wähler auf dem Land erreichen."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Kontroversen vermeiden."
+      }
+    ]
+  },
+  "n3-cmp-union-hall": {
+    "title": "Frühstück im Gewerkschaftshaus",
+    "body": "Elektriker laden Sie zum Frühstück ein.",
+    "options": [
+      {
+        "label": "Hingehen und zuhören",
+        "explain": "Verbindungen zur Arbeitnehmerschaft."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Keine Zeit."
+      }
+    ]
+  },
+  "n3-cmp-small-biz": {
+    "title": "Rundgespräch mit Kleinunternehmern",
+    "body": "Ladenbesitzer wollen über Bürokratie sprechen.",
+    "options": [
+      {
+        "label": "Einen Vorstoß zum Bürokratieabbau versprechen",
+        "explain": "Ihnen helfen."
+      },
+      {
+        "label": "Steuergutschriften versprechen",
+        "explain": "Direkte Hilfe."
+      }
+    ]
+  },
+  "n3-cmp-hispanic": {
+    "title": "Rede vor der hispanischen Handelskammer",
+    "body": "Die Hispanische Handelskammer lädt Sie zum Sprechen ein.",
+    "options": [
+      {
+        "label": "Annehmen",
+        "explain": "Um Wähler werben."
+      },
+      {
+        "label": "Einen Stellvertreter schicken",
+        "explain": "Keine Zeit."
+      }
+    ]
+  },
+  "n3-cmp-black-church": {
+    "title": "Kirchenbesuch am Sonntag",
+    "body": "Eine traditionsreiche Kirche der schwarzen Gemeinde lädt Sie zum Sprechen ein.",
+    "options": [
+      {
+        "label": "Von Herzen sprechen",
+        "explain": "Respekt."
+      },
+      {
+        "label": "Teilnehmen, ohne zu sprechen",
+        "explain": "Bescheiden."
+      }
+    ]
+  },
+  "n3-cmp-tribal": {
+    "title": "Forum der indigenen Nationen",
+    "body": "Anführer der Ureinwohner Amerikas richten ein Forum aus.",
+    "options": [
+      {
+        "label": "Teilnehmen",
+        "explain": "Souveränität respektieren."
+      },
+      {
+        "label": "Eine Erklärung schicken",
+        "explain": "Keine Zeit."
+      }
+    ]
+  },
+  "n3-cmp-faith": {
+    "title": "Evangelikales Forum",
+    "body": "Ein evangelikales Forum lädt Kandidaten ein.",
+    "options": [
+      {
+        "label": "Teilnehmen und sich einbringen",
+        "explain": "Breites Bündnis."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Nicht Ihre Basis."
+      }
+    ]
+  },
+  "n3-cmp-lgbt": {
+    "title": "Einladung zu einer Pride-Veranstaltung",
+    "body": "Veranstalter laden Sie zu einer Pride-Veranstaltung ein.",
+    "options": [
+      {
+        "label": "Teilnehmen",
+        "explain": "Inklusion."
+      },
+      {
+        "label": "Eine Botschaft schicken",
+        "explain": "Ausgewogenheit."
+      }
+    ]
+  },
+  "n3-cmp-police": {
+    "title": "Wahlempfehlung der Polizeigewerkschaft",
+    "body": "Eine Polizeigewerkschaft wägt ihre Wahlempfehlung ab.",
+    "options": [
+      {
+        "label": "Um sie werben",
+        "explain": "Öffentliche Sicherheit."
+      },
+      {
+        "label": "Neutral bleiben",
+        "explain": "Botschaft der Reform."
+      }
+    ]
+  },
+  "n3-cmp-teachers": {
+    "title": "Forum der Lehrergewerkschaft",
+    "body": "Lehrkräfte wollen Ihren Bildungsplan kennen.",
+    "options": [
+      {
+        "label": "Höhere Gehälter versprechen",
+        "explain": "Lehrkräfte wertschätzen."
+      },
+      {
+        "label": "Freie Schulwahl versprechen",
+        "explain": "Eltern zuerst."
+      }
+    ]
+  },
+  "n3-cmp-nurses": {
+    "title": "Unterstützungserklärung der Pflegekräfte",
+    "body": "Eine Gewerkschaft der Pflegekräfte bietet Unterstützung an.",
+    "options": [
+      {
+        "label": "Sie herzlich annehmen",
+        "explain": "Helden des Gesundheitswesens."
+      },
+      {
+        "label": "Sie still annehmen",
+        "explain": "Zurückhaltend."
+      }
+    ]
+  },
+  "n3-cmp-clean": {
+    "title": "Selbstverpflichtung zu sauberer Energie",
+    "body": "Aktivisten wollen, dass Sie eine Selbstverpflichtung unterzeichnen, kein Geld aus fossilen Brennstoffen anzunehmen.",
+    "options": [
+      {
+        "label": "Sie unterzeichnen",
+        "explain": "Glaubwürdigkeit beim Klima."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Spender nicht einschränken."
+      }
+    ]
+  },
+  "n3-cmp-tax-pledge": {
+    "title": "Selbstverpflichtung gegen neue Steuern",
+    "body": "Eine Gruppe verlangt, dass Sie eine Selbstverpflichtung gegen neue Steuern unterzeichnen.",
+    "options": [
+      {
+        "label": "Sie unterzeichnen",
+        "explain": "Klares Versprechen."
+      },
+      {
+        "label": "Sich weigern",
+        "explain": "Optionen offenhalten."
+      }
+    ]
+  },
+  "n3-cmp-term-pledge": {
+    "title": "Selbstverpflichtung zur Amtszeitbegrenzung",
+    "body": "Reformer wollen, dass Sie zusagen, nur zwei Amtszeiten im Kongress zu dienen.",
+    "options": [
+      {
+        "label": "Die Selbstverpflichtung eingehen",
+        "explain": "Abgeordneter aus der Bürgerschaft."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Dienstalter zählt."
+      }
+    ]
+  },
+  "n3-cmp-public-fin": {
+    "title": "Öffentliche Wahlkampffinanzierung",
+    "body": "Sie könnten öffentliche Finanzierung mit Ausgabenobergrenzen annehmen.",
+    "options": [
+      {
+        "label": "Annehmen",
+        "explain": "Sauberes Geld."
+      },
+      {
+        "label": "Darauf verzichten",
+        "explain": "Mehr einwerben."
+      }
+    ]
+  },
+  "n3-cmp-dark-money": {
+    "title": "Gruppe mit undurchsichtiger Finanzierung",
+    "body": "Eine verschwiegene Gruppe gibt Millionen aus, um Ihren Rivalen anzugreifen.",
+    "options": [
+      {
+        "label": "Sie verurteilen",
+        "explain": "Transparenz."
+      },
+      {
+        "label": "Schweigen",
+        "explain": "Nicht Ihre Gruppe."
+      }
+    ]
+  },
+  "n3-cmp-fake-poll": {
+    "title": "Vorwurf manipulativer Umfrageanrufe",
+    "body": "Wähler sagen, sie hätten Anrufe mit suggestiven Umfragen erhalten, die Ihren Rivalen angreifen.",
+    "options": [
+      {
+        "label": "Eine Beteiligung bestreiten und ermitteln",
+        "explain": "Sauber."
+      },
+      {
+        "label": "Es ignorieren",
+        "explain": "Nicht von uns."
+      }
+    ]
+  },
+  "n3-cmp-ballot": {
+    "title": "Ein Rivale ficht Ihre Unterschriften an",
+    "body": "Ein Rivale ficht die Unterschriften auf Ihren Wahlvorschlägen an.",
+    "options": [
+      {
+        "label": "Vor Gericht kämpfen",
+        "explain": "Auf dem Stimmzettel bleiben."
+      },
+      {
+        "label": "Neue Unterschriften sammeln",
+        "explain": "Basisarbeit."
+      }
+    ]
+  },
+  "n3-cmp-concession": {
+    "title": "Anruf zur Anerkennung der Niederlage in der Vorwahl",
+    "body": "Sie haben eine knappe Vorwahl verloren.",
+    "options": [
+      {
+        "label": "Die Niederlage großmütig eingestehen",
+        "explain": "Einigkeit."
+      },
+      {
+        "label": "Eine Neuauszählung verlangen",
+        "explain": "Jede Stimme."
+      }
+    ]
+  },
+  "n3-cmp-third": {
+    "title": "Stimmenfänger einer dritten Partei",
+    "body": "Ein Kandidat einer dritten Partei zieht Ihre Wähler ab.",
+    "options": [
+      {
+        "label": "Ihn angreifen",
+        "explain": "Die eigene Flanke verteidigen."
+      },
+      {
+        "label": "Sein Thema übernehmen",
+        "explain": "Sie zurückgewinnen."
+      }
+    ]
+  },
+  "n3-cmp-nominee-unity": {
+    "title": "Einheitsessen",
+    "body": "Die Partei richtet nach der Vorwahl ein Einheitsessen aus.",
+    "options": [
+      {
+        "label": "Eine versöhnliche Rede halten",
+        "explain": "Wunden heilen."
+      },
+      {
+        "label": "Es auslassen",
+        "explain": "Noch verbittert."
+      }
+    ]
+  },
+  "n3-cmp-transition": {
+    "title": "Planung der Amtsübergabe",
+    "body": "Berater wollen im Stillen mit der Planung der Amtsübergabe beginnen.",
+    "options": [
+      {
+        "label": "Jetzt beginnen",
+        "explain": "Bereit sein."
+      },
+      {
+        "label": "Abwarten",
+        "explain": "Anmaßung vermeiden."
+      }
+    ]
+  },
+  "n3-cmp-poll-watch": {
+    "title": "Anwälte schlagen Wahlbeobachtung vor",
+    "body": "Anwälte schlagen aggressive Aktionen zur Wahlbeobachtung vor.",
+    "options": [
+      {
+        "label": "Gewöhnliche Wahlbeobachter schulen",
+        "explain": "Integrität."
+      },
+      {
+        "label": "Massenhafte Einsprüche organisieren",
+        "explain": "Mit harten Bandagen."
+      }
+    ]
+  },
+  "n3-cmp-turnout-app": {
+    "title": "App zur Wahlbeteiligung",
+    "body": "Ihr Technikteam hat eine App für die Mobilisierung über persönliche Kontakte gebaut.",
+    "options": [
+      {
+        "label": "Sie starten",
+        "explain": "Moderner Wahlkampf."
+      },
+      {
+        "label": "Bei Telefonaktionen bleiben",
+        "explain": "Bewährt."
+      }
+    ]
+  },
+  "n3-cmp-final": {
+    "title": "Die letzten 24 Stunden",
+    "body": "Sie können einen Marathon von Kundgebungen absolvieren oder sich vor der Wahl ausruhen.",
+    "options": [
+      {
+        "label": "Marathonlauf durch die Kundgebungen",
+        "explain": "Alles geben."
+      },
+      {
+        "label": "Ausruhen und Interviews geben",
+        "explain": "Ausgeruht."
+      }
+    ]
+  },
+  "n3-cmp-victory": {
+    "title": "Ort der Siegesfeier",
+    "body": "Mitarbeiter brauchen einen Veranstaltungsort für die Wahlnacht.",
+    "options": [
+      {
+        "label": "Arena in der Heimatstadt",
+        "explain": "Wurzeln."
+      },
+      {
+        "label": "Hotel in der Innenstadt",
+        "explain": "Klassisch."
+      }
+    ]
+  },
+  "n3-all-hearing": {
+    "title": "Ein Ausschnitt einer Anhörung mit Ihnen geht viral",
+    "body": "Ein Ausschnitt einer Anhörung, an der Sie beteiligt sind, verbreitet sich im Netz rasant.",
+    "options": [
+      {
+        "label": "Ihn teilen",
+        "explain": "Die Welle nutzen."
+      },
+      {
+        "label": "Ihn vorbeiziehen lassen",
+        "explain": "Rummel vermeiden."
+      }
+    ]
+  },
+  "n3-all-poll": {
+    "title": "Umfrage zur Beliebtheit",
+    "body": "Eine neue Umfrage zeigt, dass Ihre Beliebtheit sinkt.",
+    "options": [
+      {
+        "label": "Eine Zuhörtour starten",
+        "explain": "Wieder Kontakt aufnehmen."
+      },
+      {
+        "label": "Den Kurs halten",
+        "explain": "Umfragen ändern sich."
+      }
+    ]
+  },
+  "n3-all-staff": {
+    "title": "Niedrige Stimmung im Stab",
+    "body": "Ihre Mitarbeiter sind nach Monaten der Arbeit erschöpft.",
+    "options": [
+      {
+        "label": "Allen eine Woche frei geben",
+        "explain": "Neue Kraft schöpfen."
+      },
+      {
+        "label": "Durchhalten",
+        "explain": "Die Aufgabe zuerst."
+      }
+    ]
+  },
+  "n3-all-book": {
+    "title": "Streit um einen Auszug aus Ihren Memoiren",
+    "body": "Ein Auszug aus Ihren alten Memoiren wird aus dem Zusammenhang gerissen zitiert.",
+    "options": [
+      {
+        "label": "Das ganze Kapitel veröffentlichen",
+        "explain": "Zusammenhang."
+      },
+      {
+        "label": "Es ignorieren",
+        "explain": "Nicht der Mühe wert."
+      }
+    ]
+  },
+  "n3-all-donor": {
+    "title": "Bitte eines Großspenders",
+    "body": "Ein Großspender bittet um ein Treffen zu einer Vorschrift.",
+    "options": [
+      {
+        "label": "Das Treffen wahrnehmen",
+        "explain": "Offene Tür."
+      },
+      {
+        "label": "An Mitarbeiter verweisen",
+        "explain": "Abstand wahren."
+      }
+    ]
+  },
+  "n3-all-lobby": {
+    "title": "Lobbyvorstoß der Pharmaindustrie",
+    "body": "Pharmaunternehmen machen gegen Preisobergrenzen mobil.",
+    "options": [
+      {
+        "label": "Bei den Obergrenzen hart bleiben",
+        "explain": "Patienten zuerst."
+      },
+      {
+        "label": "Ihre Haltung abmildern",
+        "explain": "Innovationskraft."
+      }
+    ]
+  },
+  "n3-all-oil": {
+    "title": "Einladung der Öllobby",
+    "body": "Die Ölindustrie lädt Sie zu ihrem Jahrestreffen ein.",
+    "options": [
+      {
+        "label": "Teilnehmen und sprechen",
+        "explain": "Den Dialog suchen."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Vorrang für das Klima."
+      }
+    ]
+  },
+  "n3-all-tech-lobby": {
+    "title": "Abendessen der Tech-Lobby",
+    "body": "Führungskräfte der Technologiebranche richten ein Abendessen aus, um über Regulierung zu sprechen.",
+    "options": [
+      {
+        "label": "Teilnehmen",
+        "explain": "Der Branche zuhören."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Unabhängigkeit."
+      }
+    ]
+  },
+  "n3-all-gun-lobby": {
+    "title": "Bewertungsliste der Waffenlobby",
+    "body": "Die Waffenlobby veröffentlicht ihre Bewertung der Kandidaten.",
+    "options": [
+      {
+        "label": "Eine gute Note anstreben",
+        "explain": "Unterstützung auf dem Land."
+      },
+      {
+        "label": "Sie ignorieren",
+        "explain": "Unabhängig."
+      }
+    ]
+  },
+  "n3-all-aarp": {
+    "title": "Treffen mit einem Seniorenverband",
+    "body": "Ein Seniorenverband will Ihren Medicare-Plan kennen.",
+    "options": [
+      {
+        "label": "Sich mit ihm treffen",
+        "explain": "Senioren respektieren."
+      },
+      {
+        "label": "Einen Brief schicken",
+        "explain": "Keine Zeit."
+      }
+    ]
+  },
+  "n3-all-chamber": {
+    "title": "Bewertung durch die Handelskammer",
+    "body": "Die Handelskammer bewertet Ihr Abstimmungsverhalten.",
+    "options": [
+      {
+        "label": "Um eine gute Bewertung werben",
+        "explain": "Unterstützung der Wirtschaft."
+      },
+      {
+        "label": "Sie ignorieren",
+        "explain": "Unabhängig."
+      }
+    ]
+  },
+  "n3-all-farm-bureau": {
+    "title": "Kongress des Farm Bureau",
+    "body": "Das Farm Bureau lädt Sie zum Sprechen ein.",
+    "options": [
+      {
+        "label": "Sprechen",
+        "explain": "Stimme des ländlichen Raums."
+      },
+      {
+        "label": "Ein Video schicken",
+        "explain": "Keine Zeit."
+      }
+    ]
+  },
+  "n3-all-realtor": {
+    "title": "Immobilienmakler zum Wohnen",
+    "body": "Immobilienmakler drängen auf den Schutz der Absetzbarkeit von Hypothekenzinsen.",
+    "options": [
+      {
+        "label": "Sie unterstützen",
+        "explain": "Wohneigentum."
+      },
+      {
+        "label": "Mieter vorrangig behandeln",
+        "explain": "Gerechtigkeit."
+      }
+    ]
+  },
+  "n3-all-crypto-lobby": {
+    "title": "Vorstoß der Kryptobranche",
+    "body": "Kryptofirmen wollen ein lockeres Regelwerk.",
+    "options": [
+      {
+        "label": "Lockere Regeln unterstützen",
+        "explain": "Innovationskraft."
+      },
+      {
+        "label": "Strenge Regeln unterstützen",
+        "explain": "Anleger schützen."
+      }
+    ]
+  },
+  "n3-all-ethanol": {
+    "title": "Ethanolquote",
+    "body": "Maisbauern wollen eine höhere Ethanolquote.",
+    "options": [
+      {
+        "label": "Sie unterstützen",
+        "explain": "Ländliche Regionen."
+      },
+      {
+        "label": "Sie ablehnen",
+        "explain": "Verbraucher."
+      }
+    ]
+  },
+  "n3-all-sugar": {
+    "title": "Zuckerprogramm",
+    "body": "Zuckerproduzenten wollen die Einfuhrquoten behalten.",
+    "options": [
+      {
+        "label": "Die Quoten behalten",
+        "explain": "Erzeuger schützen."
+      },
+      {
+        "label": "Sie reformieren",
+        "explain": "Niedrigere Preise."
+      }
+    ]
+  },
+  "n3-all-defense-lobby": {
+    "title": "Angebot eines Rüstungskonzerns",
+    "body": "Ein Rüstungskonzern wirbt für ein neues Kampfjetprogramm.",
+    "options": [
+      {
+        "label": "Es unterstützen",
+        "explain": "Arbeitsplätze und Sicherheit."
+      },
+      {
+        "label": "Skeptisch bleiben",
+        "explain": "Kostenüberschreitungen."
+      }
+    ]
+  },
+  "n3-all-hospital-lobby": {
+    "title": "Krankenhauslobby zur Preistransparenz",
+    "body": "Krankenhäuser lehnen Vorschriften zur Preistransparenz ab.",
+    "options": [
+      {
+        "label": "Die Transparenz unterstützen",
+        "explain": "Patienten zuerst."
+      },
+      {
+        "label": "Die Krankenhäuser unterstützen",
+        "explain": "Belastung."
+      }
+    ]
+  },
+  "n3-all-union-lobby": {
+    "title": "Gesetz zur Gewerkschaftsgründung",
+    "body": "Gewerkschaften wollen ein Gesetz, das die Gründung von Gewerkschaften erleichtert.",
+    "options": [
+      {
+        "label": "Als Mitunterzeichner unterstützen",
+        "explain": "Arbeitnehmerrechte."
+      },
+      {
+        "label": "Ablehnen",
+        "explain": "Rechte der Arbeitgeber."
+      }
+    ]
+  },
+  "n3-all-airline-lobby": {
+    "title": "Regeln zu Gebühren der Fluggesellschaften",
+    "body": "Fluggesellschaften wehren sich gegen Regeln zu versteckten Zusatzgebühren.",
+    "options": [
+      {
+        "label": "Die Gebührenregeln unterstützen",
+        "explain": "Verbraucher."
+      },
+      {
+        "label": "Die Fluggesellschaften unterstützen",
+        "explain": "Wettbewerb."
+      }
+    ]
+  },
+  "n3-all-telecom": {
+    "title": "Telekomkonzerne bekämpfen Regeln für ein offenes Internet",
+    "body": "Telekommunikationsunternehmen lehnen die Netzneutralität ab.",
+    "options": [
+      {
+        "label": "Sie unterstützen",
+        "explain": "Offenes Internet."
+      },
+      {
+        "label": "Sie ablehnen",
+        "explain": "Investitionen."
+      }
+    ]
+  },
+  "n3-all-bank-lobby": {
+    "title": "Eigenkapitalvorschriften für Banken",
+    "body": "Banken machen gegen höhere Eigenkapitalanforderungen mobil.",
+    "options": [
+      {
+        "label": "Höheres Eigenkapital unterstützen",
+        "explain": "Sicherheit."
+      },
+      {
+        "label": "Die Anforderungen lockern",
+        "explain": "Kreditvergabe."
+      }
+    ]
+  },
+  "n3-all-tobacco": {
+    "title": "Mentholverbot",
+    "body": "Tabakkonzerne wehren sich gegen ein Verbot von Mentholzigaretten.",
+    "options": [
+      {
+        "label": "Das Verbot unterstützen",
+        "explain": "Öffentliche Gesundheit."
+      },
+      {
+        "label": "Es ablehnen",
+        "explain": "Persönliche Entscheidungsfreiheit."
+      }
+    ]
+  },
+  "n3-all-gig": {
+    "title": "Einstufung von Plattformarbeitern",
+    "body": "Fahrdienstvermittler wehren sich gegen die Einstufung als Arbeitnehmer.",
+    "options": [
+      {
+        "label": "Den Schutz der Beschäftigten unterstützen",
+        "explain": "Gerechtigkeit."
+      },
+      {
+        "label": "Die Flexibilität unterstützen",
+        "explain": "Unabhängigkeit."
+      }
+    ]
+  },
+  "n3-all-auto-lobby": {
+    "title": "Standards für den Kraftstoffverbrauch",
+    "body": "Autohersteller wollen lockerere Verbrauchsvorschriften.",
+    "options": [
+      {
+        "label": "Strenge Standards beibehalten",
+        "explain": "Klima."
+      },
+      {
+        "label": "Sie lockern",
+        "explain": "Bezahlbarkeit."
+      }
+    ]
+  },
+  "n3-all-insurance": {
+    "title": "Versicherer und unerwartete Arztrechnungen",
+    "body": "Versicherer und Ärzte streiten über unerwartete Rechnungen.",
+    "options": [
+      {
+        "label": "Sich auf die Seite der Patienten stellen",
+        "explain": "Familien schützen."
+      },
+      {
+        "label": "Neutral bleiben",
+        "explain": "Komplexes Thema."
+      }
+    ]
+  }
+}

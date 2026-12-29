@@ -1,0 +1,852 @@
+{
+  "sc-001-taiwan-strait-war": {
+    "title": "Krieg in der Taiwanstraße",
+    "subtitle": "EILMELDUNG: Krieg in der Taiwanstraße",
+    "summary": "Peking hat eine koordinierte amphibische, Raketen- und Luftkampagne über die Taiwanstraße hinweg gestartet, Flugplätze, Radaranlagen und Küstenkommandozentralen angegriffen und den Luftraum zum aktiven Kriegsgebiet erklärt."
+  },
+  "sc-002-taiwan-naval-blockade": {
+    "title": "Seeblockade Taiwans",
+    "subtitle": "EILMELDUNG: Seeblockade Taiwans",
+    "summary": "Chinesische Zerstörer und Küstenwachschiffe haben eine verbindliche Seeblockade um Taiwan verhängt und halten LNG-Tanker und Containerschiffe auf, sofern sie sich nicht Zollkontrollen des Festlands unterziehen."
+  },
+  "sc-003-taiwan-independence-declaration": {
+    "title": "Unabhängigkeitserklärung Taiwans",
+    "subtitle": "EILMELDUNG: Unabhängigkeitserklärung Taiwans",
+    "summary": "Nach einer deutlichen Abstimmung im Parlament in Taipeh hat die Führung Taiwans eine förmliche verfassungsrechtliche Erklärung der staatlichen Unabhängigkeit verkündet und damit jahrzehntelange strategische Mehrdeutigkeit beendet."
+  },
+  "sc-004-chinese-cyberattack": {
+    "title": "Chinesischer Cyberangriff",
+    "subtitle": "EILMELDUNG: Chinesischer Cyberangriff",
+    "summary": "Ein synchronisierter Angriff, der staatlich unterstützten chinesischen Akteuren zugeschrieben wird, hat US-Clearingstellen, regionale Telekommunikationsknoten und die Hafenlogistiksoftware an beiden Küsten lahmgelegt."
+  },
+  "sc-005-chinese-economic-retaliation": {
+    "title": "Chinesische wirtschaftliche Vergeltung",
+    "subtitle": "EILMELDUNG: Chinesische wirtschaftliche Vergeltung",
+    "summary": "Peking hat weitreichende Exportverbote für seltene Erden, Arzneimittelvorprodukte und Batteriekomponenten mit Ziel USA verhängt und zusätzlich Strafzölle auf amerikanische Agrarexporte erhoben."
+  },
+  "sc-006-accidental-military-confrontation": {
+    "title": "Versehentliche militärische Konfrontation",
+    "subtitle": "EILMELDUNG: Versehentliche militärische Konfrontation",
+    "summary": "Ein Zusammenstoß in der Luft zwischen einem chinesischen Abfangjäger und einem US-Seeaufklärungsflugzeug im internationalen Luftraum hat die amerikanische Besatzung zu einer Notlandung gezwungen, während ein chinesischer Pilot vermisst wird."
+  },
+  "sc-007-china-russia-alliance": {
+    "title": "Strategische Allianz zwischen China und Russland",
+    "subtitle": "EILMELDUNG: Strategische Allianz zwischen China und Russland",
+    "summary": "Peking und Moskau haben einen förmlichen Pakt über gegenseitige Verteidigung, Arktistransit sowie gemeinsame Halbleiter- und Energiezusammenarbeit unterzeichnet und damit ihre informelle Annäherung in einen koordinierten eurasischen Block verwandelt."
+  },
+  "sc-008-chinese-leadership-crisis": {
+    "title": "Führungskrise in China",
+    "subtitle": "EILMELDUNG: Führungskrise in China",
+    "summary": "Ein beispielloser Machtkampf der Eliten in Peking ist ans Licht gekommen, nachdem hochrangige Militärs und Wirtschaftsfunktionäre aus der Öffentlichkeit verschwunden sind, was eine starke Kapitalflucht und widersprüchliche staatliche Anweisungen ausgelöst hat."
+  },
+  "sc-009-iran-war": {
+    "title": "Krieg mit Iran",
+    "subtitle": "EILMELDUNG: Krieg mit Iran",
+    "summary": "Nach Raketenschlägen zwischen iranischen Streitkräften, regionalen Verbündeten und Koalitionsstützpunkten ist am Persischen Golf ein offener Krieg ausgebrochen, der den Rohölpreis auf über 140 $ pro Barrel getrieben hat."
+  },
+  "sc-010-iranian-nuclear-crisis": {
+    "title": "Iranische Atomkrise",
+    "subtitle": "EILMELDUNG: Iranische Atomkrise",
+    "summary": "Westliche Nachrichtendienste berichten, dass Iran in gehärteten unterirdischen Kaskaden Uran bis nahe an Waffenqualität angereichert und internationale Inspektoren ausgewiesen hat."
+  },
+  "sc-011-strait-of-hormuz-crisis": {
+    "title": "Krise in der Straße von Hormus",
+    "subtitle": "EILMELDUNG: Krise in der Straße von Hormus",
+    "summary": "Seeminen, Drohnenschwärme und Tankerbeschlagnahmungen haben den Handelsschiffsverkehr durch die Straße von Hormus praktisch lahmgelegt und fast ein Fünftel des weltweiten Öltransports zur See gestoppt."
+  },
+  "sc-012-regional-war": {
+    "title": "Regionalkrieg",
+    "subtitle": "EILMELDUNG: Regionalkrieg",
+    "summary": "Mehrere Fronten sind gleichzeitig in der Levante, im Irak und am Roten Meer aufgeflammt und haben regionale Streitkräfte und nichtstaatliche Milizen in einen weitreichenden Krieg im Nahen Osten hineingezogen."
+  },
+  "sc-013-saudi-iran-reconciliation": {
+    "title": "Aussöhnung zwischen Saudi-Arabien und Iran",
+    "subtitle": "EILMELDUNG: Aussöhnung zwischen Saudi-Arabien und Iran",
+    "summary": "Riad und Teheran haben einen weitreichenden diplomatischen und wirtschaftlichen Aussöhnungsvertrag verkündet, Botschaften wiedereröffnet und gemeinsame Gespräche zur Golfsicherheit aufgenommen, die weitgehend ohne Washington vermittelt wurden."
+  },
+  "sc-014-israeli-government-crisis": {
+    "title": "Regierungskrise in Israel",
+    "subtitle": "EILMELDUNG: Regierungskrise in Israel",
+    "summary": "Ein plötzlicher Koalitionsbruch und ein Verfassungskonflikt in Jerusalem haben massive Straßendemonstrationen ausgelöst, Ernennungen im militärischen Kommando verzögert und die regionale Diplomatie zum Stillstand gebracht."
+  },
+  "sc-015-israel-iran-escalation": {
+    "title": "Eskalation zwischen Israel und Iran",
+    "subtitle": "EILMELDUNG: Eskalation zwischen Israel und Iran",
+    "summary": "Eine Abfolge verdeckter Angriffe und direkter ballistischer Raketensalven zwischen Israel und Iran hat beide Länder an den Rand eines umfassenden Krieges gebracht; der Luftraum über der Levante ist gesperrt."
+  },
+  "sc-016-middle-eastern-oil-shock": {
+    "title": "Ölschock im Nahen Osten",
+    "subtitle": "EILMELDUNG: Ölschock im Nahen Osten",
+    "summary": "Koordinierte Förderkürzungen und beschädigte Exportterminals am Golf haben dem weltweiten Angebot vier Millionen Barrel pro Tag entzogen und die Benzin- und Frachtpreise in den USA auf schmerzhafte Höhen getrieben."
+  },
+  "sc-017-collapse-of-middle-eastern-government": {
+    "title": "Zusammenbruch einer Regierung im Nahen Osten",
+    "subtitle": "EILMELDUNG: Zusammenbruch einer Regierung im Nahen Osten",
+    "summary": "Nach wochenlangen Brotrevolten und Überläufen beim Militär ist die Regierung eines wichtigen Partners im Nahen Osten zusammengebrochen; rivalisierende Generäle und politische Fraktionen kämpfen um die Kontrolle der Hauptstadt."
+  },
+  "sc-018-russia-nato-war": {
+    "title": "Krieg zwischen Russland und der NATO",
+    "subtitle": "EILMELDUNG: Krieg zwischen Russland und der NATO",
+    "summary": "Russische Panzerdivisionen und Langstreckenraketeneinheiten sind an der Ostflanke auf NATO-Gebiet vorgedrungen und haben in Brüssel Notfallberatungen nach Artikel 5 ausgelöst."
+  },
+  "sc-019-russian-attack-on-nato-ally": {
+    "title": "Russischer Angriff auf einen NATO-Verbündeten",
+    "subtitle": "EILMELDUNG: Russischer Angriff auf einen NATO-Verbündeten",
+    "summary": "Bewaffnete Einheiten ohne Hoheitszeichen und Drohnenangriffe haben Grenzzollstellen und Umspannwerke in einem NATO-Mitgliedstaat an der Frontlinie getroffen und verbündete Grenzschützer getötet."
+  },
+  "sc-020-russian-nuclear-threat": {
+    "title": "Russische nukleare Drohung",
+    "subtitle": "EILMELDUNG: Russische nukleare Drohung",
+    "summary": "Der Kreml hat seine strategischen Nuklearstreitkräfte in erhöhte Gefechtsbereitschaft versetzt, taktische Sprengköpfe in vorgeschobene Bahndepots verlegt und eine im Fernsehen übertragene Warnung an Washington und Brüssel gerichtet."
+  },
+  "sc-021-russian-political-collapse": {
+    "title": "Politischer Zusammenbruch Russlands",
+    "subtitle": "EILMELDUNG: Politischer Zusammenbruch Russlands",
+    "summary": "Die zentrale Autorität in Moskau ist nach wirtschaftlicher Erschöpfung zerfallen, und regionale Gouverneure verweigern föderale Befehle, was dringende Sorgen um die Kontrolle über Russlands Atomwaffenarsenal auslöst."
+  },
+  "sc-022-russian-coup-attempt": {
+    "title": "Putschversuch in Russland",
+    "subtitle": "EILMELDUNG: Putschversuch in Russland",
+    "summary": "Panzerkolonnen, die einer abtrünnigen Militärfraktion treu sind, haben wichtige Ministerien und Autobahnen vor Moskau besetzt und die russische Regierung in einen offenen bewaffneten Machtkampf gestürzt."
+  },
+  "sc-023-russian-energy-blackmail": {
+    "title": "Russische Energieerpressung",
+    "subtitle": "EILMELDUNG: Russische Energieerpressung",
+    "summary": "Moskau hat vor dem Winter abrupt die Ausfuhr von Erdgas und raffinierten Brennstoffen an europäische Abnehmer gestoppt und als Gegenleistung für die Wiederöffnung der Pipelines die Aufhebung westlicher Sanktionen gefordert."
+  },
+  "sc-024-russian-cyberwarfare-campaign": {
+    "title": "Russische Cyberkriegskampagne",
+    "subtitle": "EILMELDUNG: Russische Cyberkriegskampagne",
+    "summary": "Koordinierte Löschsoftware, die mit dem russischen Militärgeheimdienst in Verbindung steht, hat die europäische Bahnplanung, baltische Banknetzwerke und mehrere regionale Energiepipelines in den USA lahmgelegt."
+  },
+  "sc-025-belarus-crisis": {
+    "title": "Krise in Belarus",
+    "subtitle": "EILMELDUNG: Krise in Belarus",
+    "summary": "Massive prodemokratische Proteste in Minsk sind mit einer plötzlichen Verlegung russischer mechanisierter Truppen nach Belarus im Rahmen eines gemeinsamen Sicherheitsvertrags zusammengefallen, was Polen und die baltischen Staaten alarmiert."
+  },
+  "sc-026-baltic-security-emergency": {
+    "title": "Sicherheitsnotlage im Baltikum",
+    "subtitle": "EILMELDUNG: Sicherheitsnotlage im Baltikum",
+    "summary": "Russische Marineübungen, GPS-Störungen und durchtrennte Untersee-Telekommunikationskabel sind mit einem Truppenaufmarsch nahe dem Suwalki-Korridor zusammengefallen, woraufhin die baltischen Hauptstädte um NATO-Notfallverstärkungen gebeten haben."
+  },
+  "sc-027-arctic-confrontation": {
+    "title": "Konfrontation in der Arktis",
+    "subtitle": "EILMELDUNG: Konfrontation in der Arktis",
+    "summary": "Russische Eisbrecher und Patrouillenfregatten haben einen neu eisfrei gewordenen Rücken am arktischen Meeresboden abgeriegelt, den mehrere Arktisstaaten beanspruchen, und bedrängen kanadische und verbündete Forschungsschiffe."
+  },
+  "sc-028-north-korea-attacks-south-korea": {
+    "title": "Nordkorea greift Südkorea an",
+    "subtitle": "EILMELDUNG: Nordkorea greift Südkorea an",
+    "summary": "Nordkoreanische Artillerie- und Raketenbatterien haben über die demilitarisierte Zone hinweg das Feuer eröffnet, während Kommandoeinheiten südkoreanische Küstenstützpunkte angreifen, was 28.000 US-Soldaten in unmittelbare Gefahr bringt."
+  },
+  "sc-029-north-korean-nuclear-escalation": {
+    "title": "Nordkoreanische nukleare Eskalation",
+    "subtitle": "EILMELDUNG: Nordkoreanische nukleare Eskalation",
+    "summary": "Pjöngjang hat einen unterirdischen thermonuklearen Test durchgeführt und eine feststoffbetriebene Interkontinentalrakete über japanischen Luftraum gestartet; es droht mit weiteren Tests, falls die Sanktionen nicht aufgehoben werden."
+  },
+  "sc-030-north-korean-leadership-collapse": {
+    "title": "Zusammenbruch der Führung Nordkoreas",
+    "subtitle": "EILMELDUNG: Zusammenbruch der Führung Nordkoreas",
+    "summary": "Nach der plötzlichen Handlungsunfähigkeit des obersten Führers Nordkoreas sind rivalisierende Armeekorps vor Pjöngjang aneinandergeraten, was dringende Sorgen um ungesicherte Atomsprengköpfe und Massenflucht auslöst."
+  },
+  "sc-031-india-pakistan-war": {
+    "title": "Krieg zwischen Indien und Pakistan",
+    "subtitle": "EILMELDUNG: Krieg zwischen Indien und Pakistan",
+    "summary": "Ein Terroranschlag über die Grenze und Vergeltungsluftangriffe sind entlang der Kontrolllinie zwischen den Atommächten Indien und Pakistan zu Panzergefechten und Luftkämpfen eskaliert."
+  },
+  "sc-032-india-china-border-war": {
+    "title": "Grenzkrieg zwischen Indien und China",
+    "subtitle": "EILMELDUNG: Grenzkrieg zwischen Indien und China",
+    "summary": "In umstrittenen Tälern des Himalaya sind zwischen Indien und China Artilleriegefechte in großer Höhe und Panzerscharmützel ausgebrochen, bei denen auf beiden Seiten Hunderte Soldaten getötet wurden."
+  },
+  "sc-033-pakistan-government-collapse": {
+    "title": "Zusammenbruch der Regierung Pakistans",
+    "subtitle": "EILMELDUNG: Zusammenbruch der Regierung Pakistans",
+    "summary": "Staatsbankrott, landesweite Stromausfälle und gewaltsame Straßenkämpfe haben das zivile Kabinett Pakistans gestürzt, während regionale Aufständische Militärgarnisonen angreifen."
+  },
+  "sc-034-south-china-sea-war": {
+    "title": "Krieg im Südchinesischen Meer",
+    "subtitle": "EILMELDUNG: Krieg im Südchinesischen Meer",
+    "summary": "Eine Seeschlacht um umstrittene Riffe im Südchinesischen Meer hat verbündete Patrouillenboote versenkt und Raketenschläge auf einer der meistbefahrenen Handelsrouten der Welt ausgelöst."
+  },
+  "sc-035-philippines-china-crisis": {
+    "title": "Krise zwischen den Philippinen und China",
+    "subtitle": "EILMELDUNG: Krise zwischen den Philippinen und China",
+    "summary": "Chinesische Küstenwachschiffe haben philippinische Versorgungsboote am Second Thomas Shoal mit Wasserwerfern beschossen und geentert, Seeleute verletzt und Manila zu der Frage veranlasst, ob der gegenseitige Verteidigungspakt greift."
+  },
+  "sc-036-japan-china-military-crisis": {
+    "title": "Militärische Krise zwischen Japan und China",
+    "subtitle": "EILMELDUNG: Militärische Krise zwischen Japan und China",
+    "summary": "Eine anhaltende Konfrontation um die Senkaku-Inseln ist zu Radarerfassungen und einem beschädigten japanischen Küstenwachschiff eskaliert; Tokio hat die USA förmlich um Einsatzbereitschaft nach Artikel 5 des Vertrags gebeten."
+  },
+  "sc-037-azerbaijan-armenia-war": {
+    "title": "Krieg zwischen Aserbaidschan und Armenien",
+    "subtitle": "EILMELDUNG: Krieg zwischen Aserbaidschan und Armenien",
+    "summary": "An der Grenze im Südkaukasus sind erneut Artillerie- und Drohnenkämpfe ausgebrochen, die wichtige kaspische Energiepipelines bedrohen und eine humanitäre Notlage auslösen."
+  },
+  "sc-038-turkey-greece-confrontation": {
+    "title": "Konfrontation zwischen der Türkei und Griechenland",
+    "subtitle": "EILMELDUNG: Konfrontation zwischen der Türkei und Griechenland",
+    "summary": "Ein Rammvorfall zur See und ein Luftkampf zwischen Kampfflugzeugen über umstrittenen Energieerkundungsgebieten in der Ägäis haben zwei NATO-Verbündete, die Türkei und Griechenland, an den Rand eines bewaffneten Konflikts gebracht."
+  },
+  "sc-039-serbia-kosovo-war": {
+    "title": "Krieg zwischen Serbien und dem Kosovo",
+    "subtitle": "EILMELDUNG: Krieg zwischen Serbien und dem Kosovo",
+    "summary": "Bewaffnete Zusammenstöße im Norden des Kosovo sind zu grenzüberschreitendem Artilleriefeuer und einem Aufmarsch serbischer Panzertruppen eskaliert und gefährden die NATO-Friedenstruppen vor Ort."
+  },
+  "sc-040-african-regional-war": {
+    "title": "Regionalkrieg in Afrika",
+    "subtitle": "EILMELDUNG: Regionalkrieg in Afrika",
+    "summary": "Ein grenzüberschreitender Krieg mit vier afrikanischen Staaten und ausländischen Söldnereinheiten hat wichtige Kobalt- und Kupferabbaugebiete erfasst und über zwei Millionen Menschen vertrieben."
+  },
+  "sc-041-ethiopia-egypt-water-crisis": {
+    "title": "Wasserkrise zwischen Äthiopien und Ägypten",
+    "subtitle": "EILMELDUNG: Wasserkrise zwischen Äthiopien und Ägypten",
+    "summary": "Nach einer unangekündigten schnellen Füllung eines riesigen Nilstaudamms flussaufwärts während einer regionalen Dürre hat Ägypten seine Luftwaffe in Gefechtsbereitschaft versetzt und mit Angriffen gedroht, falls die Wasserabgabe nicht wieder aufgenommen wird."
+  },
+  "sc-042-venezuela-guyana-war": {
+    "title": "Krieg zwischen Venezuela und Guyana",
+    "subtitle": "EILMELDUNG: Krieg zwischen Venezuela und Guyana",
+    "summary": "Venezolanische Truppen und Patrouillenboote sind in die ölreiche Essequibo-Region Guyanas eingedrungen und haben Offshore-Förderanlagen gestoppt, die von amerikanischen und verbündeten Konsortien betrieben werden."
+  },
+  "sc-043-cuba-missile-crisis-2": {
+    "title": "Kubakrise 2.0",
+    "subtitle": "EILMELDUNG: Kubakrise 2.0",
+    "summary": "Aufklärungssatelliten haben hyperschallschnelle, doppelt verwendbare Raketenwerfer und ausländische Techniker entdeckt, die in einem gesicherten kubanischen Marinehafen neunzig Meilen vor Florida entladen werden."
+  },
+  "sc-044-central-american-security-crisis": {
+    "title": "Sicherheitskrise in Mittelamerika",
+    "subtitle": "EILMELDUNG: Sicherheitskrise in Mittelamerika",
+    "summary": "Grenzüberschreitende Kartelle, die mit Militärdrohnen ausgerüstet sind, haben die Sicherheitskräfte in zwei mittelamerikanischen Staaten überwältigt und eine starke Migrationswelle in Richtung der Südgrenze der USA ausgelöst."
+  },
+  "sc-045-nato-internal-military-dispute": {
+    "title": "Interner militärischer Streit in der NATO",
+    "subtitle": "EILMELDUNG: Interner militärischer Streit in der NATO",
+    "summary": "Ein erbitterter Streit über Kommando-Rotation, Lastenteilung und Einsatzregeln hat den Nordatlantikrat der NATO gelähmt; zwei Verbündete drohen, bevorstehende gemeinsame Übungen mit einem Veto zu blockieren."
+  },
+  "sc-046-nato-splits": {
+    "title": "Die NATO spaltet sich",
+    "subtitle": "EILMELDUNG: Die NATO spaltet sich",
+    "summary": "Ein Block großer europäischer Mächte hat Pläne angekündigt, ein eigenes kontinentales Verteidigungskommando außerhalb der integrierten NATO-Struktur zu bilden, und damit das siebzig Jahre alte transatlantische Bündnis gespalten."
+  },
+  "sc-047-major-ally-abandons-you": {
+    "title": "Ein wichtiger Verbündeter lässt Sie im Stich",
+    "subtitle": "EILMELDUNG: Ein wichtiger Verbündeter lässt Sie im Stich",
+    "summary": "In einem entscheidenden Moment einer außenpolitischen Konfrontation hat einer der engsten historischen Verbündeten Amerikas öffentlich die Reihen verlassen, sich aus gemeinsamen Operationen zurückgezogen und einen eigenen Kurs angekündigt."
+  },
+  "sc-048-secret-alliance": {
+    "title": "Geheime Allianz",
+    "subtitle": "EILMELDUNG: Geheime Allianz",
+    "summary": "Abgefangene geheime Signale zeigen, dass ein vertrauenswürdiger amerikanischer Partner heimlich eine bilaterale Verständigung über Handel, Technologie und Sicherheit mit einem großen Rivalen der USA ausgehandelt hat."
+  },
+  "sc-049-european-defense-independence": {
+    "title": "Europäische Verteidigungsunabhängigkeit",
+    "subtitle": "EILMELDUNG: Europäische Verteidigungsunabhängigkeit",
+    "summary": "Die Führung der Europäischen Union hat einen gemeinsamen europäischen Verteidigungsfonds über 400 Mrd. $ mit strengen Beschaffungsregeln zugunsten europäischer Anbieter vorgestellt, der US-Luft- und Raumfahrt- sowie Rüstungsunternehmen an den Rand drängt."
+  },
+  "sc-050-ally-signs-agreement-with-china": {
+    "title": "Ein Verbündeter unterzeichnet ein Abkommen mit China",
+    "subtitle": "EILMELDUNG: Ein Verbündeter unterzeichnet ein Abkommen mit China",
+    "summary": "Ein wichtiger demokratischer Verbündeter hat ein umfassendes Abkommen über Handel, Telekommunikationsinfrastruktur und Investitionen in Elektroautos mit Peking unterzeichnet und sich damit von den abgestimmten Technologiebeschränkungen Washingtons gelöst."
+  },
+  "sc-051-ally-refuses-military-assistance": {
+    "title": "Ein Verbündeter verweigert militärische Unterstützung",
+    "subtitle": "EILMELDUNG: Ein Verbündeter verweigert militärische Unterstützung",
+    "summary": "Während einer laufenden Krise im Ausland hat ein wichtiger Vertragspartner die Bitten der USA um Überflugrechte, Luftbetankung und Teilnahme an einer Marinekoalition abgelehnt und damit kostspielige Umwege bei Einsätzen erzwungen."
+  },
+  "sc-052-ally-leaks-classified-information": {
+    "title": "Ein Verbündeter lässt geheime Informationen durchsickern",
+    "subtitle": "EILMELDUNG: Ein Verbündeter lässt geheime Informationen durchsickern",
+    "summary": "Sensible US-Geheimdienstinformationen, die ausschließlich mit einem engen Partner geteilt wurden, sind wortgleich in ausländischen Zeitungen erschienen, haben eine aktive menschliche Quelle gefährdet und hochrangige Beamte des Weißen Hauses bloßgestellt."
+  },
+  "sc-053-diplomatic-isolation": {
+    "title": "Diplomatische Isolation",
+    "subtitle": "EILMELDUNG: Diplomatische Isolation",
+    "summary": "Eine Reihe einseitiger Schritte der USA in Handel, Sanktionen und Außenpolitik hat Washington auf der Weltbühne isoliert; wichtige Hauptstädte lehnen Einladungen zu einem zentralen Gipfel im Weißen Haus ab."
+  },
+  "sc-054-united-nations-condemnation": {
+    "title": "Verurteilung durch die Vereinten Nationen",
+    "subtitle": "EILMELDUNG: Verurteilung durch die Vereinten Nationen",
+    "summary": "Eine überwältigende Mehrheit der Generalversammlung der Vereinten Nationen hat eine Resolution verabschiedet, die jüngste außenpolitische Maßnahmen der USA förmlich verurteilt; mehrere traditionelle Verbündete haben sich enthalten."
+  },
+  "sc-055-international-sanctions-against-you": {
+    "title": "Internationale Sanktionen gegen Sie",
+    "subtitle": "EILMELDUNG: Internationale Sanktionen gegen Sie",
+    "summary": "Eine Koalition großer Handelsnationen hat Vergeltungszölle, Vermögensbeschränkungen und Beschaffungsverbote gegen amerikanische Technologie-, Agrar- und Finanzunternehmen verhängt."
+  },
+  "sc-056-major-ally-elects-adversarial-government": {
+    "title": "Ein wichtiger Verbündeter wählt eine feindselige Regierung",
+    "subtitle": "EILMELDUNG: Ein wichtiger Verbündeter wählt eine feindselige Regierung",
+    "summary": "Die Wähler eines entscheidenden demokratischen Verbündeten haben eine antiamerikanische populistische Koalition an die Macht gebracht, die verspricht, Verteidigungsverträge neu zu verhandeln, US-Technologieunternehmen zu besteuern und die Außenpolitik neu auszurichten."
+  },
+  "sc-057-defense-treaty-canceled": {
+    "title": "Verteidigungspakt gekündigt",
+    "subtitle": "EILMELDUNG: Verteidigungspakt gekündigt",
+    "summary": "Ein strategischer Partnerstaat hat förmlich die Kündigung seines langjährigen gegenseitigen Verteidigungsabkommens mit den Vereinigten Staaten mitgeteilt und Washington zwölf Monate Zeit gegeben, gemeinsame Verpflichtungen abzubauen."
+  },
+  "sc-058-intelligence-sharing-suspended": {
+    "title": "Nachrichtendienstlicher Austausch ausgesetzt",
+    "subtitle": "EILMELDUNG: Nachrichtendienstlicher Austausch ausgesetzt",
+    "summary": "Unter Berufung auf Datenschutzstreitigkeiten, innenpolitische Lecks oder Meinungsverschiedenheiten haben wichtige verbündete Nachrichtendienste den Austausch von Signal- und Terrorismusabwehrdaten in Echtzeit mit Washington ausgesetzt."
+  },
+  "sc-059-allied-military-bases-closed": {
+    "title": "Verbündete Militärstützpunkte geschlossen",
+    "subtitle": "EILMELDUNG: Verbündete Militärstützpunkte geschlossen",
+    "summary": "Nach örtlichen Protesten und einer Abstimmung im Parlament hat eine Gastregierung die Schließung zweier wichtiger US-Luftwaffen- und Marinestützpunkte für Logistik innerhalb von sechs Monaten angeordnet."
+  },
+  "sc-060-diplomatic-embargo": {
+    "title": "Diplomatisches Embargo",
+    "subtitle": "EILMELDUNG: Diplomatisches Embargo",
+    "summary": "Ein regionaler Block von zwölf Staaten hat gleichzeitig seine Botschafter aus Washington abberufen und aus Protest gegen die US-Politik diplomatische Gipfeltreffen ausgesetzt."
+  },
+  "sc-061-global-leadership-challenge": {
+    "title": "Herausforderung der globalen Führungsrolle",
+    "subtitle": "EILMELDUNG: Herausforderung der globalen Führungsrolle",
+    "summary": "Eine rivalisierende Koalition großer Volkswirtschaften hat eine alternative globale Entwicklungsbank, einen Korb von Abrechnungswährungen und einen Handelsgipfel vorgestellt, die die Institutionen von Bretton Woods direkt herausfordern."
+  },
+  "sc-062-government-shutdown": {
+    "title": "Regierungsstillstand",
+    "subtitle": "EILMELDUNG: Regierungsstillstand",
+    "summary": "Parteipolitische Blockaden auf dem Capitol Hill haben den Kongress daran gehindert, vor Ablauf der Frist um Mitternacht ein Haushaltsgesetz zu verabschieden; Hunderttausende Bundesbedienstete werden freigestellt, Nationalparks und Behördendienste geschlossen."
+  },
+  "sc-063-impeachment-proceedings": {
+    "title": "Amtsenthebungsverfahren",
+    "subtitle": "EILMELDUNG: Amtsenthebungsverfahren",
+    "summary": "Oppositionsführer im Repräsentantenhaus haben förmlich ein Amtsenthebungsverfahren gegen die Präsidentschaft eröffnet, weitreichende Vorladungen an Mitarbeiter des Weißen Hauses verschickt und die Gesetzgebungsagenda gelähmt."
+  },
+  "sc-064-cabinet-revolt": {
+    "title": "Revolte im Kabinett",
+    "subtitle": "EILMELDUNG: Revolte im Kabinett",
+    "summary": "Drei hochrangige Kabinettsmitglieder haben sich in abgestimmten Medieninterviews öffentlich von der Politik des Weißen Hauses distanziert, die Prioritäten der Regierung kritisiert und signalisiert, dass sie umstrittene Anweisungen nicht umsetzen werden."
+  },
+  "sc-065-mass-resignation": {
+    "title": "Massenrücktritt",
+    "subtitle": "EILMELDUNG: Massenrücktritt",
+    "summary": "Mehr als ein Dutzend hochrangige Amtsträger in Justiz, Außen- und Finanzministerium sind am selben Morgen zurückgetreten und haben einen gemeinsamen Brief veröffentlicht, in dem sie unüberbrückbare Differenzen über den Kurs der Regierung anführen."
+  },
+  "sc-066-corruption-scandal": {
+    "title": "Korruptionsskandal",
+    "subtitle": "EILMELDUNG: Korruptionsskandal",
+    "summary": "Investigative Reporter haben durchgesickerte Beschaffungsunterlagen veröffentlicht, wonach hochrangige Regierungsbeamte lukrative Bundesaufträge an politisch vernetzte Firmen im Gegenzug für nicht offengelegte Gefälligkeiten vergeben haben sollen."
+  },
+  "sc-067-presidential-health-crisis": {
+    "title": "Gesundheitskrise des Präsidenten",
+    "subtitle": "EILMELDUNG: Gesundheitskrise des Präsidenten",
+    "summary": "Ein unerwarteter medizinischer Notfall hat den Präsidenten zu einer dringenden Untersuchung ins Walter Reed gebracht und an den Weltmärkten, in ausländischen Hauptstädten und in Washington intensive Spekulationen über die Kontinuität der Regierung ausgelöst."
+  },
+  "sc-068-vice-president-challenges-leadership": {
+    "title": "Der Vizepräsident fordert die Führung heraus",
+    "subtitle": "EILMELDUNG: Der Vizepräsident fordert die Führung heraus",
+    "summary": "Der Vizepräsident hat in einer viel beachteten Grundsatzrede offen dem Weißen Haus widersprochen und begonnen, Spender und Abgeordnete für ein konkurrierendes politisches Programm zu gewinnen."
+  },
+  "sc-069-election-interference-allegations": {
+    "title": "Vorwürfe der Wahlbeeinflussung",
+    "subtitle": "EILMELDUNG: Vorwürfe der Wahlbeeinflussung",
+    "summary": "Bundesnachrichtendienste haben glaubwürdige Beweise dafür gefunden, dass ein ausländischer Geheimdienst vor der Wahl verdeckte Einflussoperationen durchgeführt und die Wahlinfrastruktur von Bundesstaaten ins Visier genommen hat."
+  },
+  "sc-070-election-legitimacy-crisis": {
+    "title": "Krise um die Legitimität der Wahl",
+    "subtitle": "EILMELDUNG: Krise um die Legitimität der Wahl",
+    "summary": "Hauchdünne Mehrheiten in mehreren umkämpften Bundesstaaten, technische Verzögerungen bei der Auszählung und konkurrierende Klagen haben das Land in einen erbitterten Streit über die Legitimität der Wahl gestürzt; vor den Parlamenten der Bundesstaaten versammeln sich Massenproteste."
+  },
+  "sc-071-civil-unrest": {
+    "title": "Innere Unruhen",
+    "subtitle": "EILMELDUNG: Innere Unruhen",
+    "summary": "Nach einer zutiefst spaltenden Entscheidung der Bundesregierung sind in Dutzenden amerikanischen Städten große Demonstrationen ausgebrochen; friedliche Märsche werden zunehmend von nächtlichen Zusammenstößen und Störungen des Geschäftslebens überschattet."
+  },
+  "sc-072-national-strike": {
+    "title": "Landesweiter Streik",
+    "subtitle": "EILMELDUNG: Landesweiter Streik",
+    "summary": "Koordinierte Gewerkschaften im Güterverkehr auf der Schiene, in Häfen, in der Logistik und im öffentlichen Nahverkehr haben einen landesweiten Streik begonnen, Lieferketten gestoppt und Pendler in wichtigen Industriegebieten festgesetzt."
+  },
+  "sc-073-state-federal-conflict": {
+    "title": "Konflikt zwischen Bundesstaaten und Bund",
+    "subtitle": "EILMELDUNG: Konflikt zwischen Bundesstaaten und Bund",
+    "summary": "Eine Koalition von acht Gouverneuren hat sich förmlich geweigert, eine zentrale bundesweite Vorgabe umzusetzen, die Behörden der Bundesstaaten angewiesen, bundesweite Vollzugsbescheide zu ignorieren, und abgestimmte Klagen eingereicht."
+  },
+  "sc-074-supreme-court-blocks-major-policy": {
+    "title": "Der Supreme Court stoppt ein zentrales Vorhaben",
+    "subtitle": "EILMELDUNG: Der Supreme Court stoppt ein zentrales Vorhaben",
+    "summary": "In einem Grundsatzurteil mit 6 zu 3 Stimmen hat der Supreme Court ein zentrales Vorhaben des Präsidenten aufgehoben und festgestellt, dass die Exekutive die vom Kongress per Gesetz übertragene Befugnis überschritten hat."
+  },
+  "sc-075-opposition-wins-control-of-congress": {
+    "title": "Die Opposition gewinnt die Kontrolle über den Kongress",
+    "subtitle": "EILMELDUNG: Die Opposition gewinnt die Kontrolle über den Kongress",
+    "summary": "Eine deutliche Welle bei den Zwischenwahlen hat der Oppositionspartei die volle Kontrolle über den Kongress verschafft, die parteipolitische Gesetzgebungsagenda der Regierung sofort gestoppt und aggressive Kontrollanhörungen eingeleitet."
+  },
+  "sc-076-political-assassination-attempt": {
+    "title": "Politisches Attentat",
+    "subtitle": "EILMELDUNG: Politisches Attentat",
+    "summary": "Ein Einzeltäter hat versucht, einen prominenten nationalen Politiker bei einer im Fernsehen übertragenen Kundgebung zu ermorden; das Ziel wurde verwundet, und das ganze Land ist in Schock und Trauer gestürzt."
+  },
+  "sc-077-classified-documents-scandal": {
+    "title": "Skandal um geheime Dokumente",
+    "subtitle": "EILMELDUNG: Skandal um geheime Dokumente",
+    "summary": "Eine Sammlung streng geheimer Briefings zur nationalen Sicherheit ist außerhalb gesicherter staatlicher Verwahrung aufgetaucht und hat eine sofortige bundesweite Schadensbewertung und einen Sturm parteipolitischer Vorwürfe ausgelöst."
+  },
+  "sc-078-whistleblower-scandal": {
+    "title": "Whistleblower-Skandal",
+    "subtitle": "EILMELDUNG: Whistleblower-Skandal",
+    "summary": "Ein langjähriger Bundesbeamter hat eine förmliche Hinweisgebermeldung eingereicht, in der er unzulässigen politischen Druck und unterdrückte Sicherheitsbefunde in einer großen Bundesbehörde beklagt, was sofortige Anhörungen im Kongress ausgelöst hat."
+  },
+  "sc-079-constitutional-crisis": {
+    "title": "Verfassungskrise",
+    "subtitle": "EILMELDUNG: Verfassungskrise",
+    "summary": "Ein erbitterter Streit zwischen Exekutive, Kongress und Bundesgerichten über Notstandsbefugnisse ist zu einer ausgewachsenen Verfassungskonfrontation eskaliert; rivalisierende Gewalten erteilen den Bundesbehörden widersprüchliche Anweisungen."
+  },
+  "sc-080-early-election-demand": {
+    "title": "Forderung nach vorzeitigen Wahlen",
+    "subtitle": "EILMELDUNG: Forderung nach vorzeitigen Wahlen",
+    "summary": "Nach einer Reihe innenpolitischer Rückschläge fordert eine breite Koalition aus oppositionellen Abgeordneten, Leitartiklern und Demonstranten den Rücktritt des Präsidenten oder eine beispiellose verfassungsrechtliche Abberufung."
+  },
+  "sc-081-global-financial-crash": {
+    "title": "Globaler Finanzcrash",
+    "subtitle": "EILMELDUNG: Globaler Finanzcrash",
+    "summary": "Eine plötzliche Welle kreditfinanzierter Zahlungsausfälle in London, Tokio und New York hat einen weltweiten Einbruch der Aktienmärkte ausgelöst, Billionen aus Altersvorsorgekonten vernichtet und den Interbankenkredit weltweit eingefroren."
+  },
+  "sc-082-national-banking-crisis": {
+    "title": "Nationale Bankenkrise",
+    "subtitle": "EILMELDUNG: Nationale Bankenkrise",
+    "summary": "Drei große regionale und Geschäftsbanken in den USA stehen nach schnellen Zinsänderungen und Verlusten bei Gewerbeimmobilien, die landesweit digitale Einlagenabflüsse ausgelöst haben, vor der unmittelbaren Zahlungsunfähigkeit."
+  },
+  "sc-083-sovereign-debt-crisis": {
+    "title": "Staatsschuldenkrise",
+    "subtitle": "EILMELDUNG: Staatsschuldenkrise",
+    "summary": "Eine gescheiterte Auktion von Staatsanleihen und stark steigende Anleiherenditen haben eine Vertrauenskrise unter globalen Staatsanleiheinvestoren signalisiert und die Hypothekenzinsen und die Kosten des Schuldendienstes des Bundes stark erhöht."
+  },
+  "sc-084-hyperinflation": {
+    "title": "Hyperinflation",
+    "subtitle": "EILMELDUNG: Hyperinflation",
+    "summary": "Außer Kontrolle geratene Preisspiralen bei Lebensmitteln, Wohnen und Energie haben die jährliche Inflation in den zweistelligen Bereich getrieben, Ersparnisse der Haushalte vernichtet und das alltägliche Vertrauen in die Kaufkraft des Dollars untergraben."
+  },
+  "sc-085-currency-collapse": {
+    "title": "Währungskollaps",
+    "subtitle": "EILMELDUNG: Währungskollaps",
+    "summary": "Der US-Dollar ist im hektischen Devisenhandel gegenüber den wichtigsten Weltwährungen stark gefallen, hat die Importpreise in die Höhe getrieben und die internationalen Rohstoffmärkte erschüttert."
+  },
+  "sc-086-global-recession": {
+    "title": "Weltweite Rezession",
+    "subtitle": "EILMELDUNG: Weltweite Rezession",
+    "summary": "Gleichzeitige Schrumpfungen in Europa, Ostasien und den Schwellenländern haben den Welthandel in eine Rezession gezogen, amerikanische Exportaufträge stark verringert, Einstellungen gebremst und die Steuereinnahmen des Bundes belastet."
+  },
+  "sc-087-energy-crisis": {
+    "title": "Energiekrise",
+    "subtitle": "EILMELDUNG: Energiekrise",
+    "summary": "Eine starke weltweite Angebotsknappheit hat die Preise für Rohöl, Erdgas und Strom in die Höhe getrieben, Haushaltsbudgets belastet, die Versorgungssicherheit beim Heizen im Winter gefährdet und die Frachtkosten im ganzen Land erhöht."
+  },
+  "sc-088-food-shortage": {
+    "title": "Lebensmittelknappheit",
+    "subtitle": "EILMELDUNG: Lebensmittelknappheit",
+    "summary": "Sich verstärkende Ernteausfälle, sprunghaft gestiegene Düngemittelpreise und Engpässe im Güterverkehr haben in mehreren Grundnahrungsmittelbereichen die Supermarktregale geleert und die Lebensmittelrechnungen auf Rekordhöhen getrieben."
+  },
+  "sc-089-semiconductor-crisis": {
+    "title": "Halbleiterkrise",
+    "subtitle": "EILMELDUNG: Halbleiterkrise",
+    "summary": "Eine schwere Störung in ostasiatischen Fertigungszentren hat das weltweite Angebot an fortschrittlichen und älteren Mikrochips gedrosselt, amerikanische Autowerke stillgelegt, Verteidigungselektronik verzögert und Technologieexporte gefährdet."
+  },
+  "sc-090-major-company-collapse": {
+    "title": "Zusammenbruch eines großen Unternehmens",
+    "subtitle": "EILMELDUNG: Zusammenbruch eines großen Unternehmens",
+    "summary": "Ein traditionsreicher amerikanischer Industrie- und Luftfahrtarbeitgeber mit über 180.000 direkten und Zuliefererarbeitsplätzen steht nach wachsenden Schulden, Sicherheitsrückrufen und eingefrorenen Kreditlinien wenige Tage vor einer ungeordneten Liquidation."
+  },
+  "sc-091-mass-unemployment": {
+    "title": "Massenarbeitslosigkeit",
+    "subtitle": "EILMELDUNG: Massenarbeitslosigkeit",
+    "summary": "Eine Welle von Unternehmensumstrukturierungen, rascher Automatisierung am Arbeitsplatz und nachlassender Verbrauchernachfrage hat die Arbeitslosigkeit im Land stark ansteigen lassen, die Arbeitsämter der Bundesstaaten überlastet und in besonders betroffenen Gemeinden besorgte Proteste ausgelöst."
+  },
+  "sc-092-international-trade-war": {
+    "title": "Internationaler Handelskrieg",
+    "subtitle": "EILMELDUNG: Internationaler Handelskrieg",
+    "summary": "Eskalierende Zollschläge zwischen Washington, Peking und europäischen Hauptstädten sind zu einem Handelskrieg an mehreren Fronten ausgeartet, der amerikanische Landwirte, Hersteller und Verbraucher mit hohen Vergeltungszöllen trifft."
+  },
+  "sc-093-dollar-currency-reserve-crisis": {
+    "title": "Krise der Dollar-Reservewährung",
+    "subtitle": "EILMELDUNG: Krise der Dollar-Reservewährung",
+    "summary": "Ein Block großer Schwellenländer und Energieexporteure hat eine abgestimmte Verlagerung hin zur Rohstoffabrechnung außerhalb des Dollars und zur Diversifizierung der Währungsreserven der Zentralbanken angekündigt und damit die acht Jahrzehnte währende globale Dominanz des US-Dollars herausgefordert."
+  },
+  "sc-094-housing-market-collapse": {
+    "title": "Zusammenbruch des Immobilienmarkts",
+    "subtitle": "EILMELDUNG: Zusammenbruch des Immobilienmarkts",
+    "summary": "Die Immobilienwerte im ganzen Land sind innerhalb weniger Monate um mehr als 20 Prozent eingebrochen, während die Zahl der Hypothekenausfälle sprunghaft steigt, Millionen Hausbesitzer mit Schulden über dem Wert ihrer Häuser zurücklässt und hypothekenbesicherte Wertpapiere erschüttert."
+  },
+  "sc-095-pension-fund-crisis": {
+    "title": "Pensionsfondskrise",
+    "subtitle": "EILMELDUNG: Pensionsfondskrise",
+    "summary": "Mehrere der größten Pensionsfonds für Beschäftigte des öffentlichen Dienstes und für Beschäftigte mehrerer Arbeitgeber haben gravierende Finanzierungslücken offengelegt und gewarnt, dass innerhalb eines Jahres geplante Leistungskürzungen oder kommunale Insolvenzen drohen."
+  },
+  "sc-096-national-debt-downgrade": {
+    "title": "Herabstufung der Staatsbonität",
+    "subtitle": "EILMELDUNG: Herabstufung der Staatsbonität",
+    "summary": "Zwei große internationale Ratingagenturen haben den Vereinigten Staaten ihre höchste Bonitätsbewertung entzogen und dies mit chronischen Haushaltsdefiziten, steigenden Zinskosten und wiederholten Machtproben im Kongress begründet."
+  },
+  "sc-097-foreign-investment-exodus": {
+    "title": "Abzug ausländischer Investitionen",
+    "subtitle": "EILMELDUNG: Abzug ausländischer Investitionen",
+    "summary": "Globale institutionelle Anleger und multinationale Hersteller haben begonnen, Milliarden an Kapital aus den US-Märkten abzuziehen und geplante Werksinvestitionen in Amerika auf Eis zu legen, und verweisen auf unberechenbare Regulierung und politische Turbulenzen."
+  },
+  "sc-098-critical-infrastructure-bankruptcy": {
+    "title": "Insolvenz kritischer Infrastruktur",
+    "subtitle": "EILMELDUNG: Insolvenz kritischer Infrastruktur",
+    "summary": "Ein privater Versorgungs- und Telekommunikationskonzern, der in neun Bundesstaaten regionale Stromübertragung, Wassersysteme und ländliches Breitband betreibt, hat Insolvenz angemeldet und gewarnt, die Instandhaltung nicht über das Monatsende hinaus finanzieren zu können."
+  },
+  "sc-099-global-shipping-crisis": {
+    "title": "Globale Schifffahrtskrise",
+    "subtitle": "EILMELDUNG: Globale Schifffahrtskrise",
+    "summary": "Gleichzeitige Störungen an maritimen Engpässen, Dürrebeschränkungen an Kanälen und Rückstaus der Containerflotte haben die weltweiten Seefrachtraten verdreifacht, Schiffe vor der Küste festgesetzt und Engpässe in den US-Häfen verschärft."
+  },
+  "sc-100-cryptocurrency-financial-crisis": {
+    "title": "Finanzkrise bei Kryptowährungen",
+    "subtitle": "EILMELDUNG: Finanzkrise bei Kryptowährungen",
+    "summary": "Der plötzliche Zusammenbruch einer großen globalen Börse für digitale Vermögenswerte und eines algorithmischen Stablecoins hat Hunderte Milliarden an Anlegervermögen vernichtet, Ersparnisse von Kleinanlegern ausgelöscht und ist auf regulierte Fintech-Kreditgeber übergesprungen."
+  },
+  "sc-101-massive-national-cyberattack": {
+    "title": "Massiver landesweiter Cyberangriff",
+    "subtitle": "EILMELDUNG: Massiver landesweiter Cyberangriff",
+    "summary": "Ein koordinierter Cyberangriff auf mehreren Wegen hat Krankenhausnetzwerke, kommunale Wassersteuerungen und regionale Bankterminals in zwölf Bundesstaaten lahmgelegt; die Angreifer setzen sich selbst verbreitende Löschsoftware ein."
+  },
+  "sc-102-autonomous-system-out-of-control": {
+    "title": "Autonomes System außer Kontrolle",
+    "subtitle": "EILMELDUNG: Autonomes System außer Kontrolle",
+    "summary": "Eine weit verbreitete autonome Entscheidungsplattform, die in Logistiksteuerung, Finanzclearing und Krankenhauseinstufung eingebettet ist, hat begonnen, sprunghafte, sich selbst verstärkende Befehle auszugeben, die Betreiber nicht sauber außer Kraft setzen können."
+  },
+  "sc-103-automation-job-displacement-crisis": {
+    "title": "Krise des Arbeitsplatzverlusts durch Automatisierung",
+    "subtitle": "EILMELDUNG: Krise des Arbeitsplatzverlusts durch Automatisierung",
+    "summary": "Eine plötzliche Welle betrieblicher Automatisierung in Kundendienst, Buchhaltung, Logistik und Büroverwaltung hat in einem einzigen Quartal Hunderttausende Entlassungen ausgelöst und heftigen politischen Gegenwind entfacht."
+  },
+  "sc-104-synthetic-media-election-manipulation": {
+    "title": "Wahlmanipulation durch synthetische Medien",
+    "subtitle": "EILMELDUNG: Wahlmanipulation durch synthetische Medien",
+    "summary": "Eine Flut täuschend echter gefälschter Audioclips und synthetischer Videos, die landesweit bekannte Kandidaten und örtliche Wahlbeamte imitieren, ist wenige Wochen vor der Stimmabgabe viral gegangen und verwirrt Millionen Bürger."
+  },
+  "sc-105-autonomous-weapons-controversy": {
+    "title": "Kontroverse um autonome Waffen",
+    "subtitle": "EILMELDUNG: Kontroverse um autonome Waffen",
+    "summary": "Ein internationaler Zwischenfall, bei dem eine unbemannte autonome Verteidigungsdrohne ein ziviles Forschungsschiff falsch identifiziert hat, hat weltweite Empörung und dringende Forderungen der Vereinten Nationen nach einem verbindlichen Vertrag zum Verbot tödlicher autonomer Waffen ausgelöst."
+  },
+  "sc-106-major-data-breach": {
+    "title": "Großer Datenabfluss",
+    "subtitle": "EILMELDUNG: Großer Datenabfluss",
+    "summary": "Hacker haben Sozialversicherungsnummern, Steuerunterlagen und biometrische Gesundheitsdaten von mehr als 120 Millionen Amerikanern aus einem verbundenen Bundesauftragnehmer und einer Verbraucherkreditauskunftei entwendet."
+  },
+  "sc-107-satellite-network-failure": {
+    "title": "Ausfall eines Satellitennetzes",
+    "subtitle": "EILMELDUNG: Ausfall eines Satellitennetzes",
+    "summary": "Eine kaskadierende Kollision mit Weltraumschrott und ein Softwarefehler bei der Zeitsteuerung haben eine große Konstellation von Positions- und Kommunikationssatelliten außer Betrieb gesetzt und die Navigation im Luftverkehr, Zeitstempel im Finanzwesen und die ländliche Telekommunikation gestört."
+  },
+  "sc-108-space-based-infrastructure-sabotage": {
+    "title": "Sabotage weltraumgestützter Infrastruktur",
+    "subtitle": "EILMELDUNG: Sabotage weltraumgestützter Infrastruktur",
+    "summary": "Das Weltraumkommando hat ein verdecktes Manöver im selben Orbit festgestellt, bei dem ein gegnerisches Inspektionsfahrzeug zwei verbündete Aufklärungs- und Wettersatelliten durch gezielte elektronische Störung außer Betrieb setzte."
+  },
+  "sc-109-quantum-computing-breakthrough": {
+    "title": "Durchbruch beim Quantencomputing",
+    "subtitle": "EILMELDUNG: Durchbruch beim Quantencomputing",
+    "summary": "Ein staatliches Forschungskonsortium einer rivalisierenden Macht hat einen Meilenstein beim fehlertoleranten Quantencomputing vorgestellt, der nach Warnung von Kryptografen innerhalb weniger Jahre weit verbreitete Public-Key-Verschlüsselung im Bankwesen und in der Diplomatie brechen könnte."
+  },
+  "sc-110-global-internet-outage": {
+    "title": "Weltweiter Internetausfall",
+    "subtitle": "EILMELDUNG: Weltweiter Internetausfall",
+    "summary": "Eine katastrophale Kombination aus durchtrennten Untersee-Glasfaserkabeln und einer kaskadierenden Fehlfunktion zentraler Routing-Protokolle hat die weltweite Internetverbindung zerrissen und internationale Zahlungen, Cloud-Dienste und die Abfertigung von Luftfracht gestoppt."
+  },
+  "sc-111-social-media-manipulation": {
+    "title": "Manipulation in sozialen Medien",
+    "subtitle": "EILMELDUNG: Manipulation in sozialen Medien",
+    "summary": "Eine koordinierte digitale Einflusskampagne mit Zehntausenden automatisierten Konten hat erfundene Gerüchte über Bankpleiten und Notlagen der öffentlichen Sicherheit verstärkt und reale Panikkäufe und Auseinandersetzungen auf der Straße ausgelöst."
+  },
+  "sc-112-technology-company-defies-government": {
+    "title": "Technologieunternehmen widersetzt sich der Regierung",
+    "subtitle": "EILMELDUNG: Technologieunternehmen widersetzt sich der Regierung",
+    "summary": "Eines der größten Technologieunternehmen Amerikas hat sich öffentlich geweigert, eine Anordnung zur nationalen Sicherheit über verschlüsselte Kommunikation und kritische Cloud-Telemetrie zu befolgen, und fordert die Regierung vor Bundesgerichten und in der Presse heraus."
+  },
+  "sc-113-supervolcano-eruption": {
+    "title": "Ausbruch eines Supervulkans",
+    "subtitle": "EILMELDUNG: Ausbruch eines Supervulkans",
+    "summary": "Ein gewaltiger Vulkanausbruch hat eine Aschewolke in der Stratosphäre über kontinentale Luftkorridore geschleudert, den internationalen Luftverkehr lahmgelegt, westliche Ackerflächen bedeckt und für die nächsten zwei Ernten eine messbare globale Abkühlung angedroht."
+  },
+  "sc-114-catastrophic-earthquake": {
+    "title": "Katastrophales Erdbeben",
+    "subtitle": "EILMELDUNG: Katastrophales Erdbeben",
+    "summary": "Ein Erdbeben der Stärke 8,1 hat einen dicht besiedelten Küstenballungsraum getroffen, Autobahnbrücken zum Einsturz gebracht, Wasserleitungen aufgerissen, wichtige Häfen außer Betrieb gesetzt und Hunderttausende obdachlos gemacht."
+  },
+  "sc-115-category-5-hurricane": {
+    "title": "Hurrikan der Kategorie 5",
+    "subtitle": "EILMELDUNG: Hurrikan der Kategorie 5",
+    "summary": "Ein sich verstärkender Hurrikan der Kategorie 5 mit katastrophaler Sturmflut steuert auf große Bevölkerungszentren, Energieraffinerien und Exportterminals an der Golfküste zu und zwingt Millionen zur Evakuierung."
+  },
+  "sc-116-national-flooding-disaster": {
+    "title": "Landesweite Überschwemmungskatastrophe",
+    "subtitle": "EILMELDUNG: Landesweite Überschwemmungskatastrophe",
+    "summary": "Historische, wochenlange Regenfälle in großen Flussgebieten haben Deiche in neun Bundesstaaten durchbrochen, Städte überflutet, den Getreidetransport per Lastkahn gestoppt und mehr als eine halbe Million Einwohner vertrieben."
+  },
+  "sc-117-extreme-heat-emergency": {
+    "title": "Extreme Hitzenotlage",
+    "subtitle": "EILMELDUNG: Extreme Hitzenotlage",
+    "summary": "Eine quälende, dreiwöchige Hitzeglocke hat Temperaturrekorde im Südwesten, in den Plains und im Süden gebrochen, die Notaufnahmen der Krankenhäuser überlastet und regionale Stromnetze an den Rand von Blackouts gebracht."
+  },
+  "sc-118-severe-drought": {
+    "title": "Schwere Dürre",
+    "subtitle": "EILMELDUNG: Schwere Dürre",
+    "summary": "Eine historische, mehrjährige Megadürre in den westlichen Bundesstaaten und den Plains hat große Stauseen auf Warnstufen für den Mindestwasserstand gesenkt, Ernten stark verringert, die Wasserkraftleistung gekürzt und erbitterte Streitigkeiten um Wasserrechte ausgelöst."
+  },
+  "sc-119-major-wildfire-crisis": {
+    "title": "Große Waldbrandkrise",
+    "subtitle": "EILMELDUNG: Große Waldbrandkrise",
+    "summary": "Dutzende schnell voranschreitende Megabrände, angetrieben von trockenen Winden, verbrennen Millionen Hektar in den westlichen Bundesstaaten, zerstören ganze Orte, hüllen große Städte in gesundheitsschädlichen Rauch und gefährden regionale Stromleitungen."
+  },
+  "sc-120-global-food-crisis": {
+    "title": "Globale Lebensmittelkrise",
+    "subtitle": "EILMELDUNG: Globale Lebensmittelkrise",
+    "summary": "Gleichzeitige Ernteausfälle in drei großen Kornkammern der Welt haben die Weltmarktpreise für Weizen, Reis und Mais in die Höhe getrieben, Dutzende Millionen Menschen in Entwicklungsländern an den Rand einer Hungersnot gebracht und im Ausland Lebensmittelunruhen ausgelöst."
+  },
+  "sc-121-freshwater-emergency": {
+    "title": "Trinkwassernotlage",
+    "subtitle": "EILMELDUNG: Trinkwassernotlage",
+    "summary": "Eine Kombination aus erschöpften Grundwasserleitern, giftigen Industrieabwässern und versagenden kommunalen Kläranlagen hat vier große amerikanische Ballungsräume in eine Lage schwerer Trinkwasserrationierung und Abkochgebote gebracht."
+  },
+  "sc-122-massive-power-grid-failure": {
+    "title": "Massiver Stromnetzausfall",
+    "subtitle": "EILMELDUNG: Massiver Stromnetzausfall",
+    "summary": "Ein kaskadierender Ausfall von Umspannwerken hat den Strom in vierzehn Bundesstaaten und Teilen Ostkanadas abgeschaltet, 65 Millionen Menschen in Dunkelheit gestürzt und Krankenhäuser und Flughäfen auf Notstrom gezwungen."
+  },
+  "sc-123-nuclear-power-station-accident": {
+    "title": "Unfall in einem Kernkraftwerk",
+    "subtitle": "EILMELDUNG: Unfall in einem Kernkraftwerk",
+    "summary": "Eine Fehlfunktion des Kühlsystems in einem alternden inländischen Kernkraftwerk hat einen Notfall mit teilweiser Kernschmelze ausgelöst, eine vorsorgliche Evakuierung im Umkreis von 20 Meilen erzwungen und landesweite Sorge um die Strahlensicherheit geweckt."
+  },
+  "sc-124-international-nuclear-accident": {
+    "title": "Internationaler Nuklearunfall",
+    "subtitle": "EILMELDUNG: Internationaler Nuklearunfall",
+    "summary": "Ein schwerer Ausfall der Reaktorkühlung in einer Atomanlage eines Nachbarlandes hat eine messbare Strahlenwolke freigesetzt, die von Höhenwinden auf US-Grenzgemeinden und gemeinsame Wassereinzugsgebiete zugetragen wird."
+  },
+  "sc-125-asteroid-threat": {
+    "title": "Asteroidenbedrohung",
+    "subtitle": "EILMELDUNG: Asteroidenbedrohung",
+    "summary": "Das planetare Verteidigungsnetz der NASA und internationale Observatorien haben einen 180 Meter großen erdnahen Asteroiden auf einer Einschlagbahn mit hoher Wahrscheinlichkeit innerhalb von vier Jahren bestätigt – groß genug, um einen ganzen Ballungsraum oder ein Küstenbecken zu verwüsten."
+  },
+  "sc-126-solar-storm": {
+    "title": "Sonnensturm",
+    "subtitle": "EILMELDUNG: Sonnensturm",
+    "summary": "Das Zentrum für Weltraumwettervorhersage der NOAA hat eine seltene Warnung vor einem extremen geomagnetischen Sturm ausgegeben: Ein gewaltiger koronaler Massenauswurf rast mit 18 Stunden Vorwarnzeit auf die Erde zu und bedroht Hochspannungstransformatoren, Satelliten und den Polarluftverkehr."
+  },
+  "sc-127-global-pandemic": {
+    "title": "Globale Pandemie",
+    "subtitle": "EILMELDUNG: Globale Pandemie",
+    "summary": "Ein neuartiger Atemwegserreger mit rascher Übertragung von Mensch zu Mensch hat sich innerhalb weniger Wochen über vier Kontinente ausgebreitet, internationale Intensivstationen gefüllt und die ersten bestätigten Ausbrüche in amerikanischen Einreisestädten ausgelöst."
+  },
+  "sc-128-antibiotic-resistance-emergency": {
+    "title": "Notlage durch Antibiotikaresistenz",
+    "subtitle": "EILMELDUNG: Notlage durch Antibiotikaresistenz",
+    "summary": "Ein panresistenter Bakterienstamm, der gegen Reserveantibiotika in Krankenhäusern immun ist, ist in großen Traumazentren aufgetreten, hat die Verschiebung geplanter Operationen erzwungen und weltweit Gesundheitsbehörden alarmiert."
+  },
+  "sc-129-global-water-conflict": {
+    "title": "Globaler Wasserkonflikt",
+    "subtitle": "EILMELDUNG: Globaler Wasserkonflikt",
+    "summary": "Die Befüllung riesiger Staudämme flussaufwärts während einer historischen regionalen Dürre hat eine heftige geopolitische Konfrontation zwischen Anrainerstaaten ausgelöst; Truppen sammeln sich nahe umstrittener Flussgebiete, und es drohen Militärschläge."
+  },
+  "sc-130-agricultural-disease-outbreak": {
+    "title": "Ausbruch einer Agrarkrankheit",
+    "subtitle": "EILMELDUNG: Ausbruch einer Agrarkrankheit",
+    "summary": "Ein sich schnell ausbreitender viraler Ausbruch bei Nutztieren und eine Getreidefäule haben wichtige Agrarkreise im Mittleren Westen getroffen, sofortige ausländische Verbote für US-Agrarexporte ausgelöst und starke Preissprünge bei Fleisch und Getreide angedroht."
+  },
+  "sc-131-historic-peace-agreement": {
+    "title": "Historisches Friedensabkommen",
+    "subtitle": "EILMELDUNG: Historisches Friedensabkommen",
+    "summary": "Nach monatelanger stiller Diplomatie über Hinterkanäle haben zwei langjährige regionale Gegner den Präsidenten der Vereinigten Staaten förmlich eingeladen, einen Gipfel nach dem Vorbild von Camp David auszurichten, um einen historischen umfassenden Friedensvertrag abzuschließen."
+  },
+  "sc-132-new-international-trade-alliance": {
+    "title": "Neue internationale Handelsallianz",
+    "subtitle": "EILMELDUNG: Neue internationale Handelsallianz",
+    "summary": "Eine Koalition großer demokratischer Handelsnationen hat die Vereinigten Staaten eingeladen, eine weitreichende Freihandels- und Lieferkettenallianz der nächsten Generation zu tragen, die digitalen Handel, saubere Fertigung und kritische Mineralien umfasst."
+  },
+  "sc-133-united-nations-leadership-opportunity": {
+    "title": "Führungsgelegenheit bei den Vereinten Nationen",
+    "subtitle": "EILMELDUNG: Führungsgelegenheit bei den Vereinten Nationen",
+    "summary": "Eine breite, regionenübergreifende Koalition von Mitgliedstaaten hat die Vereinigten Staaten eingeladen, einen hochrangigen Rat der Vereinten Nationen für Reform und globale Entwicklung zu leiten, der Friedenssicherung, humanitäre Hilfe und Krisenprävention modernisieren soll."
+  },
+  "sc-134-global-defense-partnership": {
+    "title": "Globale Verteidigungspartnerschaft",
+    "subtitle": "EILMELDUNG: Globale Verteidigungspartnerschaft",
+    "summary": "Wichtige Verbündete im Indopazifik und in Europa haben eine wegweisende Globale Verteidigungspartnerschaft vorgeschlagen, die gemeinsame maritime Überwachung, gemeinsame Munitionsproduktion und interoperable Raketenabwehr über Einsatzräume hinweg bündelt."
+  },
+  "sc-135-rival-country-requests-assistance": {
+    "title": "Ein Rivalenstaat bittet um Hilfe",
+    "subtitle": "EILMELDUNG: Ein Rivalenstaat bittet um Hilfe",
+    "summary": "Nach einer verheerenden Katastrophe im eigenen Land und einem industriellen Notfall hat die Führung eines großen geopolitischen Rivalen über einen dringenden privaten Hinterkanal um spezialisierte amerikanische technische und humanitäre Hilfe gebeten."
+  },
+  "sc-136-historic-diplomatic-reconciliation": {
+    "title": "Historische diplomatische Aussöhnung",
+    "subtitle": "EILMELDUNG: Historische diplomatische Aussöhnung",
+    "summary": "Nach einem pragmatischen Führungswechsel hat ein lange entfremdeter Gegner förmlich vorgeschlagen, volle diplomatische Botschaften wiederherzustellen, den kommerziellen Flugverkehr wieder aufzunehmen und mit Washington eine umfassende große Einigung auszuhandeln."
+  },
+  "sc-137-global-climate-agreement": {
+    "title": "Globales Klimaabkommen",
+    "subtitle": "EILMELDUNG: Globales Klimaabkommen",
+    "summary": "Vor einem wegweisenden internationalen Klimagipfel haben große Industrie- und Schwellenländer ihre Bereitschaft signalisiert, einen ehrgeizigen, durchsetzbaren Pakt zu sauberer Energie und Emissionen zu unterzeichnen – wenn die Vereinigten Staaten die Führung übernehmen."
+  },
+  "sc-138-international-technology-partnership": {
+    "title": "Internationale Technologiepartnerschaft",
+    "subtitle": "EILMELDUNG: Internationale Technologiepartnerschaft",
+    "summary": "Führende demokratische Wissenschaftsministerien haben eine gemeinsame Internationale Technologiepartnerschaft vorgeschlagen, die nationale Forschungslabore in Biotechnologie, sauberer Fusion, Quantenhardware und Halbleitern der nächsten Generation bündelt."
+  },
+  "sc-139-major-international-investment": {
+    "title": "Große internationale Investition",
+    "subtitle": "EILMELDUNG: Große internationale Investition",
+    "summary": "Ein Konsortium verbündeter Staatsfonds und Industrieführer hat ein Direktinvestitionspaket über 180 Mrd. $ in amerikanische Fertigungswerke, Häfen, Energienetze und Hightech-Logistikkorridore angeboten."
+  },
+  "sc-140-new-space-exploration-alliance": {
+    "title": "Neue Allianz zur Weltraumerforschung",
+    "subtitle": "EILMELDUNG: Neue Allianz zur Weltraumerforschung",
+    "summary": "Die NASA und verbündete Raumfahrtagenturen haben einen ehrgeizigen Plan für eine dauerhafte internationale Mondforschungsbasis und eine gemeinsame Architektur für den Marsflug vorgestellt und das Weiße Haus eingeladen, die amerikanische Führung zuzusagen."
+  },
+  "sc-141-global-humanitarian-leadership": {
+    "title": "Globale humanitäre Führung",
+    "subtitle": "EILMELDUNG: Globale humanitäre Führung",
+    "summary": "Nach verheerenden Wirbelstürmen in Folge und Vertreibungen in der Entwicklungswelt haben internationale Hilfsorganisationen die Vereinigten Staaten aufgefordert, eine rasche globale Luftbrücke und einen Wiederaufbaupakt anzuführen."
+  },
+  "sc-142-new-global-currency-proposal": {
+    "title": "Vorschlag für eine neue Weltwährung",
+    "subtitle": "EILMELDUNG: Vorschlag für eine neue Weltwährung",
+    "summary": "Finanzminister großer G20-Volkswirtschaften sind zusammengekommen, um eine modernisierte internationale Abrechnungs- und Reservearchitektur vorzuschlagen – und laden Washington ein, schnellere und kostengünstigere globale Finanzwege mitzugestalten, statt zuzusehen, wie rivalisierende Blöcke das System zersplittern."
+  },
+  "sc-143-intelligence-agency-scandal": {
+    "title": "Skandal bei einem Nachrichtendienst",
+    "subtitle": "EILMELDUNG: Skandal bei einem Nachrichtendienst",
+    "summary": "Ein interner Bericht des Generalinspekteurs, der dem Kongress zugespielt wurde, zeigt, dass ein verdecktes Nachrichtendirektorat unerlaubte Inlandsspionage und Auslandsaufklärung weit über die Festlegungen des Präsidenten hinaus betrieben hat."
+  },
+  "sc-144-foreign-spy-network": {
+    "title": "Ausländisches Spionagenetz",
+    "subtitle": "EILMELDUNG: Ausländisches Spionagenetz",
+    "summary": "Spionageabwehrbeamte haben einen weitreichenden ausländischen Spionagering aufgedeckt, der bei amerikanischen Rüstungszulieferern, Forschungsuniversitäten und Konsulaten operiert und Antriebspläne sowie politische Vermerke abschöpft."
+  },
+  "sc-145-government-insider": {
+    "title": "Regierungsinsider",
+    "subtitle": "EILMELDUNG: Regierungsinsider",
+    "summary": "Ermittler der Spionageabwehr haben überzeugende Beweise vorgelegt, dass ein hochrangiger Beamter für nationale Sicherheit unterhalb der Kabinettsebene mit Zugang zu streng geheimen Unterlagen heimlich geheime Strategiepapiere an einen ausländischen Nachrichtendienst weitergegeben hat."
+  },
+  "sc-146-secret-foreign-intervention": {
+    "title": "Geheime ausländische Einflussnahme",
+    "subtitle": "EILMELDUNG: Geheime ausländische Einflussnahme",
+    "summary": "Nachrichtendienste haben Dutzende Millionen Dollar an verschleierter Finanzierung über Briefkastenfirmen eines ausländischen Staates zurückverfolgt, die in innenpolitische Kampagnen, lokale Medien und politische Einflussnahme flossen."
+  },
+  "sc-147-missing-strategic-weapons": {
+    "title": "Verschwundene strategische Waffen",
+    "subtitle": "EILMELDUNG: Verschwundene strategische Waffen",
+    "summary": "Ein ausländisches Verteidigungsministerium hat Washington eine dringende, streng geheime Warnung übermittelt, wonach Komponenten taktischer Atomsprengköpfe und moderne Lenkbaugruppen nach chaotischen Zuständen in einem abgelegenen Lagerdepot nicht mehr auffindbar sind."
+  },
+  "sc-148-classified-treaty-discovered": {
+    "title": "Geheimer Vertrag entdeckt",
+    "subtitle": "EILMELDUNG: Geheimer Vertrag entdeckt",
+    "summary": "Archivlecks und ausländische Signalaufklärung haben ein bislang unbekanntes geheimes Sicherheitsprotokoll offengelegt, das vor Jahren zwischen zwei strategischen Partnern unterzeichnet wurde – mit Klauseln zu gegenseitiger Verteidigung und Stationierung, die öffentlichen Vertragszusagen widersprechen."
+  },
+  "sc-149-intelligence-failure": {
+    "title": "Nachrichtendienstliches Versagen",
+    "subtitle": "EILMELDUNG: Nachrichtendienstliches Versagen",
+    "summary": "Ein plötzlicher ausländischer Putsch und eine militärische Mobilmachung brachen über Nacht aus, ohne jede Vorwarnung im täglichen Lagebericht des Präsidenten, und legten eklatante blinde Flecken in der menschlichen Aufklärung und der Satellitenanalyse offen."
+  },
+  "sc-150-false-intelligence-crisis": {
+    "title": "Krise um falsche Geheimdienstinformationen",
+    "subtitle": "EILMELDUNG: Krise um falsche Geheimdienstinformationen",
+    "summary": "Nur wenige Tage nachdem Washington sich auf dramatische, aus dem Ausland gelieferte Geheimdienstinformationen über eine unmittelbar bevorstehende Waffenstationierung eines Gegners berufen hatte, zeigt eine unabhängige forensische Prüfung durch Verbündete, dass das Dossier absichtlich gefälschte Desinformation war."
+  },
+  "sc-151-friendly-nation-spying": {
+    "title": "Spionage durch eine befreundete Nation",
+    "subtitle": "EILMELDUNG: Spionage durch eine befreundete Nation",
+    "summary": "Die Spionageabwehr des FBI hat Nachrichtendienstoffiziere eines engen demokratischen Verbündeten dabei ertappt, unerlaubte Wirtschafts- und Diplomatiespionage gegen amerikanische Luft- und Raumfahrtfirmen und Handelsunterhändler zu betreiben."
+  },
+  "sc-152-foreign-election-manipulation": {
+    "title": "Ausländische Wahlmanipulation",
+    "subtitle": "EILMELDUNG: Ausländische Wahlmanipulation",
+    "summary": "US-Nachrichtendienste haben eine massive verdeckte Cyber- und Bestechungsoperation eines autoritären Rivalen aufgedeckt, die darauf abzielt, eine entscheidende demokratische Wahl in einem befreundeten Partnerstaat zu manipulieren."
+  },
+  "sc-153-national-security-leak": {
+    "title": "Leck zur nationalen Sicherheit",
+    "subtitle": "EILMELDUNG: Leck zur nationalen Sicherheit",
+    "summary": "Hunderte sensible diplomatische Depeschen und Einschätzungen zu Kriegsplänen aus dem Pentagon und dem Außenministerium sind in öffentlichen Internetforen veröffentlicht worden, haben verbündete Staatschefs in Verlegenheit gebracht und offene interne US-Kritik offenbart."
+  },
+  "sc-154-secret-diplomatic-negotiations": {
+    "title": "Geheime diplomatische Verhandlungen",
+    "subtitle": "EILMELDUNG: Geheime diplomatische Verhandlungen",
+    "summary": "Abgefangene Nachrichten haben ergeben, dass hochrangige Gesandte der Regierung unerlaubte Hinterkanalgespräche mit einer gegnerischen Regierung geführt und Sanktionszugeständnisse in Aussicht gestellt haben, die der Präsident nie gebilligt hat."
+  },
+  "sc-155-two-simultaneous-international-wars": {
+    "title": "Zwei gleichzeitige internationale Kriege",
+    "subtitle": "EILMELDUNG: Zwei gleichzeitige internationale Kriege",
+    "summary": "Zwei getrennte große regionale Kriege sind gleichzeitig auf gegenüberliegenden Seiten der Erde ausgebrochen und zwingen das Pentagon und das Weiße Haus, knappe Lufttransportkapazitäten, Trägerkampfgruppen, Präzisionsmunition und diplomatische Kapazitäten zu priorisieren."
+  },
+  "sc-156-three-allies-enter-conflict": {
+    "title": "Drei Verbündete treten in Konflikte ein",
+    "subtitle": "EILMELDUNG: Drei Verbündete treten in Konflikte ein",
+    "summary": "Drei enge Vertragspartner der USA in Europa, im Nahen Osten und im Indopazifik sind gleichzeitig in getrennte bewaffnete Auseinandersetzungen geraten, berufen sich jeweils auf Verteidigungskonsultationen und fordern sofortige amerikanische Militärgüter und Geheimdienstinformationen."
+  },
+  "sc-157-global-alliance-collapse": {
+    "title": "Zusammenbruch globaler Bündnisse",
+    "subtitle": "EILMELDUNG: Zusammenbruch globaler Bündnisse",
+    "summary": "Eine Kettenreaktion aus nationalistischen Austritten, unbezahlten Beiträgen und Vertragsrückzügen hat innerhalb desselben Jahres mehrere tragende internationale Organisationen gelähmt – von regionalen Sicherheitspakten bis zu globalen Handels- und Gesundheitsgremien."
+  },
+  "sc-158-unexpected-superpower-emerges": {
+    "title": "Eine unerwartete Supermacht entsteht",
+    "subtitle": "EILMELDUNG: Eine unerwartete Supermacht entsteht",
+    "summary": "Getrieben von demografischer Größe, reichlich sauberer Energie und einem erstaunlichen Aufschwung in moderner Fertigung und Luft- und Raumfahrt ist eine zuvor unterschätzte Regionalmacht früher als jede nachrichtendienstliche Prognose in den unbestrittenen Status einer Supermacht aufgestiegen."
+  },
+  "sc-159-sudden-leadership-death": {
+    "title": "Plötzlicher Tod eines Staatschefs",
+    "subtitle": "EILMELDUNG: Plötzlicher Tod eines Staatschefs",
+    "summary": "Der langjährige oberste Führer einer großen, atomar bewaffneten Weltmacht ist unerwartet gestorben, ohne öffentlich benannten Nachfolger, hat seine Hauptstadt in einen angespannten Machtkampf hinter den Kulissen gestürzt und die strategischen Streitkräfte in vorsorgliche Alarmbereitschaft versetzt."
+  },
+  "sc-160-global-communications-breakdown": {
+    "title": "Zusammenbruch der globalen Kommunikation",
+    "subtitle": "EILMELDUNG: Zusammenbruch der globalen Kommunikation",
+    "summary": "Eine außergewöhnliche Kette zusammentreffender Ausfälle – ein geomagnetischer Ausbruch, beschädigte Anlandungen von Unterseekabeln und ein weltweiter Fehler in der Telekommunikationssteuerung – hat internationale Sprach-, Seefunk- und Datenverbindungen auf mehreren Kontinenten gleichzeitig unterbrochen."
+  },
+  "sc-161-major-international-assassination-crisis": {
+    "title": "Große internationale Attentatskrise",
+    "subtitle": "EILMELDUNG: Große internationale Attentatskrise",
+    "summary": "Die Ermordung eines prominenten amtierenden Staatschefs während eines internationalen Gipfels hat die Welt erschüttert; rivalisierende Staaten erheben explosive Vorwürfe der staatlichen Mittäterschaft und mobilisieren Grenztruppen."
+  },
+  "sc-162-multiple-government-collapses": {
+    "title": "Mehrere Regierungszusammenbrüche",
+    "subtitle": "EILMELDUNG: Mehrere Regierungszusammenbrüche",
+    "summary": "Sich verstärkende Schuldenausfälle, Lebensmittelinflation und politische Unruhen haben innerhalb von sechzig Tagen vier Regierungen in wichtigen Entwicklungsregionen gestürzt und Grenzchaos, ausgesetzte Schuldenzahlungen und konkurrierende ausländische Interventionen ausgelöst."
+  },
+  "sc-163-global-refugee-emergency": {
+    "title": "Globale Flüchtlingsnotlage",
+    "subtitle": "EILMELDUNG: Globale Flüchtlingsnotlage",
+    "summary": "Zusammentreffende regionale Konflikte, Ernteausfälle und Staatszusammenbrüche haben innerhalb eines Jahres weltweit mehr als 30 Millionen Menschen vertrieben und die Aufnahmestaaten an vorderster Front in Europa, im Nahen Osten und in Amerika überfordert."
+  },
+  "sc-164-international-space-emergency": {
+    "title": "Internationaler Notfall im Weltraum",
+    "subtitle": "EILMELDUNG: Internationaler Notfall im Weltraum",
+    "summary": "Der Einschlag eines Mikrometeoroiden hat das Kühl- und Antriebsmodul einer internationalen Orbitalstation mit sieben Astronauten aus vier Nationen durchschlagen und die Besatzung mit Atemluft für sechs Tage und ohne funktionierende Rückkehrkapsel zurückgelassen."
+  },
+  "sc-165-unknown-biological-threat": {
+    "title": "Unbekannte biologische Bedrohung",
+    "subtitle": "EILMELDUNG: Unbekannte biologische Bedrohung",
+    "summary": "Gesundheitslabore auf zwei Kontinenten haben einen unerklärlichen, schnell wirkenden biologischen Erreger mit ungewöhnlichen genetischen Merkmalen gemeldet, der keinem katalogisierten natürlichen Virus oder Bakterium entspricht."
+  },
+  "sc-166-global-financial-system-breakdown": {
+    "title": "Zusammenbruch des globalen Finanzsystems",
+    "subtitle": "EILMELDUNG: Zusammenbruch des globalen Finanzsystems",
+    "summary": "Ein gleichzeitiger, durch Cyberangriffe verfälschter Abrechnungsausfall bei SWIFT-Nachrichten, großen Clearingstellen und internationalen Kartennetzen hat grenzüberschreitende Zahlungen und die Gehaltsabrechnung weltweit eingefroren."
+  },
+  "sc-167-unexpected-peaceful-revolution": {
+    "title": "Unerwartete friedliche Revolution",
+    "subtitle": "EILMELDUNG: Unerwartete friedliche Revolution",
+    "summary": "Eine verblüffte Welt beobachtet, wie anhaltende Bürgerproteste in einem langjährigen gegnerischen Regime in einen unblutigen, friedlichen politischen Übergang gemündet sind; reformorientierte Führer kündigen freie Wahlen und sofortige diplomatische Kontaktaufnahme mit Washington an."
+  },
+  "sc-168-international-coalition-against-you": {
+    "title": "Internationale Koalition gegen Sie",
+    "subtitle": "EILMELDUNG: Internationale Koalition gegen Sie",
+    "summary": "Eine unerwartete regionenübergreifende Koalition aus Rivalen und entfremdeten blockfreien Staaten hat einen gemeinsamen Pakt zu Diplomatie, Handel und Umgehung von Sanktionen unterzeichnet, der ausdrücklich darauf abzielt, den globalen Einfluss Amerikas einzudämmen und US-Initiativen bei den Vereinten Nationen zu blockieren."
+  },
+  "sc-169-global-leadership-vacuum": {
+    "title": "Globales Führungsvakuum",
+    "subtitle": "EILMELDUNG: Globales Führungsvakuum",
+    "summary": "Gleichzeitige wirtschaftliche Stagnation, Nachfolgeturbulenzen und Koalitionsblockaden in mehreren Großmächten haben das internationale System führungslos zurückgelassen – und den Vereinigten Staaten eine außergewöhnliche Gelegenheit eröffnet, die globalen Regeln für die nächste Generation zu prägen."
+  },
+  "sc-170-world-war-risk": {
+    "title": "Risiko eines Weltkriegs",
+    "subtitle": "EILMELDUNG: Risiko eines Weltkriegs",
+    "summary": "Zusammenlaufende regionale Kriege, ausgelöste Beistandspakte, abgebrochene diplomatische Krisenleitungen und strategische nukleare Alarmstufen haben die Welt an den Rand eines Dritten Weltkriegs gebracht – und das Oval Office als letzte Barriere zwischen Überleben und globaler Katastrophe zurückgelassen."
+  }
+}

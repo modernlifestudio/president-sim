@@ -1,0 +1,495 @@
+{
+  "sc-045-nato-internal-military-dispute": {
+    "background": "Ein erbitterter Streit über Kommando-Rotation, Lastenteilung und Einsatzregeln hat den Nordatlantikrat der NATO gelähmt; zwei Verbündete drohen, bevorstehende gemeinsame Übungen mit einem Veto zu blockieren. Unterschiedliche Bedrohungswahrnehmungen zwischen östlichen und südlichen Mitgliedern eskalierten nach einer umstrittenen Überprüfung der Verteidigungsausgaben. Öffentliche Zerrüttung innerhalb der NATO lädt Gegner dazu ein, die Grenzen des Bündnisses auszutesten, und untergräbt die diplomatische Glaubwürdigkeit Amerikas. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Unterschiedliche Bedrohungswahrnehmungen zwischen östlichen und südlichen Mitgliedern eskalierten nach einer umstrittenen Überprüfung der Verteidigungsausgaben.",
+    "intelBriefing": "Hohe Botschafter verließen eine nicht öffentliche Ministertagung in Brüssel nach hitzigen Wortwechseln über Truppenzusagen.",
+    "intelUncertainty": "Depeschen des Außenministeriums sind sich uneinig, ob die Vetodrohung innenpolitisches Theater oder ein echter strategischer Bruch ist.",
+    "intelRecommendation": "Außen- und Verteidigungsministerium raten zu stiller präsidentieller Vermittlung, verbunden mit einem gesichtswahrenden Kompromiss bei der Lastenteilung.",
+    "options": [
+      {
+        "label": "Ein Notfalltreffen der Staats- und Regierungschefs einberufen, um eine schrittweise Vereinbarung über die Verteidigungsausgaben auszuhandeln",
+        "benefits": "Stellt die Einheit der NATO rasch wieder her und zeigt eine stetige amerikanische Führung im Bündnis.",
+        "risks": "Erfordert die Zustimmung zu langsameren Ausgabenzeitplänen, die Kritik von Falken im Kongress hervorrufen."
+      },
+      {
+        "label": "Die sofortige Einhaltung der Verteidigungsziele von 2,5 % verlangen oder die US-Stationierung nach Osten verlagern",
+        "benefits": "Bringt Beifall von Befürwortern der Lastenteilung im Inland und rüttelt säumige Hauptstädte auf.",
+        "risks": "Könnte den Groll im Bündnis vertiefen und einen offenen Bruch in Brüssel auslösen."
+      },
+      {
+        "label": "Eine gemeinsame US-europäische Koproduktion der Rüstungsindustrie anbieten, um den Kompromiss attraktiver zu machen",
+        "benefits": "Verbindet wirtschaftliches Eigeninteresse mit militärischer Einsatzbereitschaft auf beiden Kontinenten.",
+        "risks": "Stößt bei heimischen US-Rüstungskonzernen wegen der Weitergabe von Technologie auf Widerstand."
+      },
+      {
+        "label": "Den Generalsekretär der NATO die Blockade ohne Eingreifen des Weißen Hauses überwinden lassen",
+        "benefits": "Schont das politische Kapital des Präsidenten.",
+        "risks": "Verlängert die sichtbare Lähmung, während Gegner zusehen."
+      }
+    ]
+  },
+  "sc-046-nato-splits": {
+    "background": "Ein Block großer europäischer Mächte hat Pläne angekündigt, ein eigenes kontinentales Verteidigungskommando außerhalb der integrierten NATO-Struktur zu bilden, und damit das siebzig Jahre alte transatlantische Bündnis gespalten. Angesammeltes Misstrauen wegen Handelsstreitigkeiten, ungleicher Risikoteilung und widersprüchlicher Kriegsstrategien zerstörte den Konsens in Brüssel. Der Zusammenbruch einer geeinten westlichen Abschreckung würde die Weltpolitik über Nacht verändern und Moskau und Peking ermutigen. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Angesammeltes Misstrauen wegen Handelsstreitigkeiten, ungleicher Risikoteilung und widersprüchlicher Kriegsstrategien zerstörte den Konsens in Brüssel.",
+    "intelBriefing": "Zwischen Paris, Berlin und Madrid kursierende Vertragsentwürfe skizzieren unabhängige Kommandozentralen und Ausschlüsse bei der Beschaffung.",
+    "intelUncertainty": "Analysten glauben, dass London, Warschau und die nordischen Staaten weiterhin zögern, mit Washington zu brechen, wenn ihnen ein glaubwürdiges Angebot zur Erneuerung gemacht wird.",
+    "intelRecommendation": "Mitarbeiter des Nationalen Sicherheitsrats drängen auf einen historischen transatlantischen Gipfel, um eine moderne NATO-Charta neu auszuhandeln, statt mit Vergeltungsdrohungen im Handel zu antworten.",
+    "options": [
+      {
+        "label": "Einen historischen Gipfel zur Erneuerung der NATO einberufen und eine geteilte europäische Stellvertretung im Kommando anbieten",
+        "benefits": "Geht konstruktiv auf den europäischen Stolz ein und bietet die beste Chance, das Bündnis zusammenzuhalten.",
+        "risks": "Kritiker im Inland werfen dem Weißen Haus vor, die amerikanische militärische Führung zu verwässern."
+      },
+      {
+        "label": "Einen engen bilateralen Sicherheitskern mit dem Vereinigten Königreich, Polen, den nordischen Staaten und Kanada schmieden",
+        "benefits": "Bewahrt eine verlässliche Koalition williger Demokratien, selbst wenn Westeuropa sich entfernt.",
+        "risks": "Zementiert die Spaltung Europas in konkurrierende Sicherheitslager."
+      },
+      {
+        "label": "Davor warnen, dass der Ausschluss von US-Rüstungsfirmen Zölle und Truppenabzüge auslösen wird",
+        "benefits": "Vertritt amerikanische Wirtschaftsinteressen hart und mobilisiert nationalistische Wähler.",
+        "risks": "Beschleunigt wahrscheinlich den dauerhaften Zerfall der NATO."
+      },
+      {
+        "label": "Die europäische Verteidigungsautonomie gelassen hinnehmen und die US-Streitkräfte in Richtung Indopazifik ausrichten",
+        "benefits": "Senkt langfristig die amerikanischen Verteidigungskosten in Europa und setzt Mittel für Asien frei.",
+        "risks": "Schwächt die Abschreckung in Europa in einer gefährlichen geopolitischen Epoche."
+      }
+    ]
+  },
+  "sc-047-major-ally-abandons-you": {
+    "background": "In einem entscheidenden Moment einer außenpolitischen Konfrontation hat einer der engsten historischen Verbündeten Amerikas öffentlich die Reihen verlassen, sich aus gemeinsamen Operationen zurückgezogen und einen eigenen Kurs angekündigt. Innenpolitischer Druck in der verbündeten Hauptstadt und Frustration über einseitige Entscheidungen Washingtons erschöpften die bilaterale Geduld. Gegner feiern den Bruch als Beweis für den Niedergang des Westens, während andere Verbündete still ihre eigene Abhängigkeit von Washington überdenken. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Innenpolitischer Druck in der verbündeten Hauptstadt und Frustration über einseitige Entscheidungen Washingtons erschöpften die bilaterale Geduld.",
+    "intelBriefing": "Der verbündete Premierminister erklärte vor dem Parlament die sofortige Aussetzung gemeinsamer Marineeinsätze und der Abstimmung bei Zöllen.",
+    "intelUncertainty": "Berichte der Botschaft deuten darauf hin, dass pragmatische Kabinettsmitglieder in der verbündeten Hauptstadt nach einer Abkühlung der Gemüter weiterhin auf eine stille Versöhnung hoffen.",
+    "intelRecommendation": "Das Außenministerium rät, öffentliche Beleidigungen zu vermeiden und einen hochrangigen bilateralen Neuanfang einzuleiten, während die verbleibenden Partner beruhigt werden.",
+    "options": [
+      {
+        "label": "Auf öffentliche Vorwürfe verzichten und den Außenminister zu einer stillen Reparaturmission entsenden",
+        "benefits": "Verhindert dauerhaften Schaden und bewahrt nachrichtendienstliche und wirtschaftliche Verbindungen über Hinterkanäle.",
+        "risks": "Kommentatoren im Inland kritisieren die Regierung dafür, eine öffentliche Brüskierung gelassen hinzunehmen."
+      },
+      {
+        "label": "Gemeinsame Stationierungen und Rüstungsaufträge auf verlässlichere regionale Partner umverteilen",
+        "benefits": "Zeigt, dass ein Abwenden von Washington spürbare strategische Folgen hat.",
+        "risks": "Verhärtet die diplomatische Scheidung und löst handelspolitische Vergeltungsmaßnahmen aus."
+      },
+      {
+        "label": "Die verbleibenden Koalitionspartner sofort zusammenrufen, um ungebrochene breitere Einheit zu zeigen",
+        "benefits": "Begrenzt die Ansteckung, damit andere Verbündete nicht nachziehen.",
+        "risks": "Lässt die zerrüttete Beziehung zum abziehenden Verbündeten ungelöst."
+      },
+      {
+        "label": "Die Meinungsverschiedenheit als routinemäßige demokratische Debatte herunterspielen und sich auf innenpolitische Aufgaben konzentrieren",
+        "benefits": "Verhindert, dass die Geschichte wochenlang die US-Schlagzeilen beherrscht.",
+        "risks": "Signalisiert Gleichgültigkeit gegenüber der Erosion des Bündnisses."
+      }
+    ]
+  },
+  "sc-048-secret-alliance": {
+    "background": "Abgefangene geheime Signale zeigen, dass ein vertrauenswürdiger amerikanischer Partner heimlich eine bilaterale Verständigung über Handel, Technologie und Sicherheit mit einem großen Rivalen der USA ausgehandelt hat. Um sich gegen die wahrgenommene Unberechenbarkeit der USA abzusichern, suchte der Partner eine stille Versicherung bei Energie, Märkten und regionaler Sicherheit. Sensible amerikanische Verteidigungstechnologien, die mit diesem Partner geteilt wurden, könnten offengelegt werden, doch die Offenlegung der Abhörungen könnte eine wichtige nachrichtendienstliche Quelle verbrennen. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Um sich gegen die wahrgenommene Unberechenbarkeit der USA abzusichern, suchte der Partner eine stille Versicherung bei Energie, Märkten und regionaler Sicherheit.",
+    "intelBriefing": "Verschlüsselte diplomatische Depeschen zeigen Protokollentwürfe zu Telekommunikation mit doppeltem Verwendungszweck und zur Hafenlogistik.",
+    "intelUncertainty": "Die CIA warnt, dass einige Details von einer einzigen menschlichen Quelle stammen und übertrieben oder noch nicht unterzeichnet sein könnten.",
+    "intelRecommendation": "Nachrichtendienste und Außenministerium raten, die Führung des Partners zuerst vertraulich zur Rede zu stellen, bevor irgendeine öffentliche Anschuldigung erhoben wird.",
+    "options": [
+      {
+        "label": "Den verbündeten Staatschef vertraulich mit bereinigten Beweisen konfrontieren und ein besseres Angebot der USA unterbreiten",
+        "benefits": "Schützt nachrichtendienstliche Quellen und gibt dem Verbündeten zugleich einen Anreiz, das geheime Abkommen fallen zu lassen.",
+        "risks": "Erfordert kostspielige wirtschaftliche oder sicherheitspolitische Zugaben, um das Angebot des Rivalen zu überbieten."
+      },
+      {
+        "label": "Die Weitergabe sensibler US-Technologie und nachrichtendienstlicher Erkenntnisse still einschränken, bis die Einhaltung überprüft ist",
+        "benefits": "Schützt amerikanische Staatsgeheimnisse sofort, ohne einen öffentlichen Skandal auszulösen.",
+        "risks": "Schafft gegenseitiges Misstrauen, das den Partner noch näher an den Rivalen treiben kann."
+      },
+      {
+        "label": "Die Grundzüge an verbündete Parlamente durchsickern lassen, um im Inland Druck gegen den geheimen Pakt aufzubauen",
+        "benefits": "Könnte das Abkommen durch öffentliche Kontrolle im Partnerland zu Fall bringen.",
+        "risks": "Lässt sich die Spur bis nach Washington zurückverfolgen, entsteht ein massiver diplomatischer Bruch."
+      },
+      {
+        "label": "Die Gespräche verdeckt weiter beobachten, um vor einem Handeln mehr Erkenntnisse zu sammeln",
+        "benefits": "Bewahrt den nachrichtendienstlichen Einblick und vermeidet Handeln auf Grundlage unvollständiger Berichte.",
+        "risks": "Das geheime Abkommen könnte unterzeichnet und festgeschrieben sein, bevor Sie eingreifen."
+      }
+    ]
+  },
+  "sc-049-european-defense-independence": {
+    "background": "Die Führung der Europäischen Union hat einen gemeinsamen europäischen Verteidigungsfonds über 400 Mrd. $ mit strengen Beschaffungsregeln zugunsten europäischer Anbieter vorgestellt, der US-Luft- und Raumfahrt- sowie Rüstungsunternehmen an den Rand drängt. Der Wunsch nach strategischer Autonomie und Frustration über US-Exportkontrollen überzeugten Brüssel, eine unabhängige industrielle Basis für die Verteidigung aufzubauen. Amerikanischen Rüstungsherstellern drohen Exporteinbußen in Milliardenhöhe, doch ein stärkeres europäisches Militär könnte langfristig die Belastung durch US-Truppen verringern. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Der Wunsch nach strategischer Autonomie und Frustration über US-Exportkontrollen überzeugten Brüssel, eine unabhängige industrielle Basis für die Verteidigung aufzubauen.",
+    "intelBriefing": "Die EU-Richtlinie schreibt für gemeinsam finanzierte Artillerie-, Luftverteidigungs- und Satellitensysteme einen europäischen Anteil von 75 Prozent vor.",
+    "intelUncertainty": "Diplomatische Depeschen zeigen, dass nordische und osteuropäische EU-Mitglieder still auf Ausnahmen drängen, um bewährte US-Systeme weiter kaufen zu können.",
+    "intelRecommendation": "Handels- und Verteidigungsministerium raten, wechselseitige transatlantische Beschaffungsregeln auszuhandeln, statt einen Vergeltungsstreit um Zölle zu beginnen.",
+    "options": [
+      {
+        "label": "Einen wechselseitigen Beschaffungspakt zwischen den USA und der EU aushandeln, der stärkere europäische Streitkräfte begrüßt",
+        "benefits": "Bewahrt den amerikanischen Marktzugang und ermutigt Verbündete zugleich, mehr ihrer eigenen Verteidigung zu tragen.",
+        "risks": "Erfordert die Lockerung einiger heimischer „Buy American“-Regeln für die Verteidigung, was Gewerkschaften erzürnt."
+      },
+      {
+        "label": "Mit wechselseitigen Ausschlüssen europäischer Rüstungsfirmen bei Ausschreibungen des Pentagons drohen",
+        "benefits": "Verteidigt amerikanische Beschäftigte der Luft- und Raumfahrt lautstark und schafft Verhandlungsmacht vor den Gesprächen.",
+        "risks": "Löst einen transatlantischen Handelskrieg um Rüstungsgüter aus und schwächt die Interoperabilität der NATO."
+      },
+      {
+        "label": "Mit osteuropäischen Partnern und dem Vereinigten Königreich Ausnahmen für gemeinsame US-Systeme durchsetzen",
+        "benefits": "Schützt amerikanische Vorzeigeprogramme pragmatisch, ohne einen öffentlichkeitswirksamen Zusammenstoß mit Brüssel.",
+        "risks": "Paris und Berlin werfen Washington vor, die Europäische Union spalten zu wollen."
+      },
+      {
+        "label": "Die europäischen Verteidigungsausgaben öffentlich begrüßen und die US-Industrie auf die Nachfrage im Indopazifik ausrichten",
+        "benefits": "Vermeidet transatlantische Reibungen und steht im Einklang mit langfristiger Lastenteilung.",
+        "risks": "US-Rüstungskonzerne machen wegen verlorener europäischer Aufträge aggressiv Stimmung im Kongress."
+      }
+    ]
+  },
+  "sc-050-ally-signs-agreement-with-china": {
+    "background": "Ein wichtiger demokratischer Verbündeter hat ein umfassendes Abkommen über Handel, Telekommunikationsinfrastruktur und Investitionen in Elektroautos mit Peking unterzeichnet und sich damit von den abgestimmten Technologiebeschränkungen Washingtons gelöst. Schwaches Wachstum im Inland und Druck aus exportorientierten Branchen veranlassten die verbündete Regierung, dem Zugang zum chinesischen Markt Vorrang zu geben. Die geeinten westlichen Exportkontrollen für Spitzentechnologie bekommen Risse, und Falken im Kongress fordern sofortige Strafmaßnahmen. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Schwaches Wachstum im Inland und Druck aus exportorientierten Branchen veranlassten die verbündete Regierung, dem Zugang zum chinesischen Markt Vorrang zu geben.",
+    "intelBriefing": "Das Abkommen gewährt chinesischen Firmen Beteiligungen an der Hafenlogistik und an der Modernisierung der Telekommunikation der nächsten Generation.",
+    "intelUncertainty": "Analysten der Nachrichtendienste prüfen, ob die Telekommunikationsbestimmungen gemeinsam genutzte verbündete Kommunikationsnetze gefährden.",
+    "intelRecommendation": "Finanzministerium und Außenministerium empfehlen gezielte Sicherheitsvorkehrungen für sensible Daten statt pauschaler handelspolitischer Vergeltung.",
+    "options": [
+      {
+        "label": "Strenge Sicherheitsbarrieren für gemeinsam genutzte nachrichtendienstliche Erkenntnisse verlangen und den breiteren Handel unangetastet lassen",
+        "benefits": "Schützt zentrale US-Geheimnisse, ohne ein wertvolles, umfassenderes Bündnis zu sprengen.",
+        "risks": "Kritiker im Kongress sagen, Washington habe Verbündete nicht davon abgehalten, Geschäfte mit Peking abzuschließen."
+      },
+      {
+        "label": "Zollzuschläge auf umgeleitete Waren erheben und die Weitergabe von Verteidigungstechnologie überprüfen",
+        "benefits": "Sendet ein scharfes Abschreckungssignal an andere Verbündete, die ähnliche Abkommen erwägen.",
+        "risks": "Verschärft die wirtschaftlichen Reibungen mit einem demokratischen Partner und erhöht die Kosten für Verbraucher."
+      },
+      {
+        "label": "Mit einem ehrgeizigen, von den USA geführten Investitionspaket für saubere Technologien und Handel kontern",
+        "benefits": "Tritt mit besseren wirtschaftlichen Angeboten offensiv gegen Peking an.",
+        "risks": "Kostet Bundesmittel und stößt auf protektionistischen Widerstand auf dem Capitol Hill."
+      },
+      {
+        "label": "Diplomatisch Enttäuschung äußern und die Umsetzung still beobachten",
+        "benefits": "Vermeidet einen unnötigen öffentlichen Streit.",
+        "risks": "Ermutigt weitere Verbündete, sich in Richtung Peking abzusichern."
+      }
+    ]
+  },
+  "sc-051-ally-refuses-military-assistance": {
+    "background": "Während einer laufenden Krise im Ausland hat ein wichtiger Vertragspartner die Bitten der USA um Überflugrechte, Luftbetankung und Teilnahme an einer Marinekoalition abgelehnt und damit kostspielige Umwege bei Einsätzen erzwungen. Kriegsablehnende öffentliche Meinung und Koalitionspolitik im verbündeten Parlament blockierten die Zusammenarbeit mit der Operation Washingtons. Militärische Planer stehen vor langsameren Reaktionszeiten und höheren Kosten, während amerikanische Wähler fragen, warum US-Steuerzahler Verbündete finanzieren, die sich in Krisen heraushalten. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Kriegsablehnende öffentliche Meinung und Koalitionspolitik im verbündeten Parlament blockierten die Zusammenarbeit mit der Operation Washingtons.",
+    "intelBriefing": "Verbündete Verteidigungsbeamte teilten dem US-Europakommando förmlich mit, dass die Zustimmung des nationalen Parlaments nicht erteilt wird.",
+    "intelUncertainty": "Diplomatische Depeschen deuten darauf hin, dass der Verbündete bei taktvoller Ansprache weiterhin stille humanitäre und nachrichtendienstliche Unterstützung anbieten könnte.",
+    "intelRecommendation": "Das Verteidigungsministerium empfiehlt, die Logistik sofort über willige Partner umzuleiten und die diplomatische Kritik maßvoll zu halten.",
+    "options": [
+      {
+        "label": "Operationen über willige Verbündete umleiten und stille nachrichtendienstliche Unterstützung außerhalb von Kampfeinsätzen annehmen",
+        "benefits": "Hält die Mission in Gang und verhindert, dass aus einer taktischen Weigerung ein dauerhafter Bruch wird.",
+        "risks": "Erhöht die operative Reibung und frustriert Befehlshaber und Falken im Kongress."
+      },
+      {
+        "label": "Die Weigerung öffentlich kritisieren und eine Überprüfung der bilateralen Stationierungszusagen durch das Pentagon einleiten",
+        "benefits": "Findet Anklang bei Wählern im Inland, die über ungleiche Lastenteilung im Bündnis frustriert sind.",
+        "risks": "Schürt nationalistischen Widerstand im Ausland und beschädigt langfristiges Vertrauen."
+      },
+      {
+        "label": "Die weitreichende US-Lufttransportkapazität und die maritime Vorpositionierung ausbauen, um die Abhängigkeit von ausländischen Stützpunkten zu verringern",
+        "benefits": "Erhöht langfristig die strategische Unabhängigkeit Amerikas.",
+        "risks": "Ist mit einem hohen Preis im Verteidigungshaushalt verbunden."
+      },
+      {
+        "label": "Den Umfang der Operation an die verfügbare Unterstützung der Verbündeten anpassen",
+        "benefits": "Verhindert eine amerikanische Überdehnung und respektiert die Grenzen der Koalition.",
+        "risks": "Schwächt den Einfluss gegenüber Gegnern, die auf Anzeichen westlicher Ermüdung achten."
+      }
+    ]
+  },
+  "sc-052-ally-leaks-classified-information": {
+    "background": "Sensible US-Geheimdienstinformationen, die ausschließlich mit einem engen Partner geteilt wurden, sind wortgleich in ausländischen Zeitungen erschienen, haben eine aktive menschliche Quelle gefährdet und hochrangige Beamte des Weißen Hauses bloßgestellt. Fraktionskämpfe innerhalb der verbündeten Regierung veranlassten einen Minister, geheime Briefings durchsickern zu lassen, um innenpolitisch Punkte zu sammeln. Einsatzoffiziere der CIA bemühen sich fieberhaft, enttarnte Quellen in Sicherheit zu bringen, und die Behördenleiter fordern Konsequenzen. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Fraktionskämpfe innerhalb der verbündeten Regierung veranlassten einen Minister, geheime Briefings durchsickern zu lassen, um innenpolitisch Punkte zu sammeln.",
+    "intelBriefing": "Forensische Untersuchungen von Wasserzeichen bestätigen, dass das durchgesickerte Dokument unmittelbar aus dem Verteilungsexemplar des verbündeten Ministeriums stammt.",
+    "intelUncertainty": "Es bleibt unklar, ob der verbündete Premierminister das Leck autorisiert hat oder die Kontrolle über einen eigenmächtig handelnden Kabinettsbeamten verloren hat.",
+    "intelRecommendation": "Die Führung der Nachrichtendienste rät, die Weitergabe von Rohdaten aus Quellen vorübergehend herabzustufen und zugleich eine förmliche Untersuchung durch den Verbündeten zu verlangen.",
+    "options": [
+      {
+        "label": "Die Weitergabe von Rohdaten aus Quellen aussetzen, bis der Verbündete eine förmliche Sicherheitsprüfung abgeschlossen hat",
+        "benefits": "Schützt amerikanische Quellen sofort und schafft klare Verantwortlichkeit.",
+        "risks": "Verringert während der Aussetzung den gemeinsamen Einblick in die Terrorismusabwehr."
+      },
+      {
+        "label": "Diskret mit dem verbündeten Staatschef darauf hinwirken, den Informanten zu entlassen und die Handhabungsvorschriften zu verschärfen",
+        "benefits": "Bewahrt die lebenswichtige nachrichtendienstliche Zusammenarbeit und schließt die Sicherheitslücke still.",
+        "risks": "Bleibt der Informant ungestraft, leidet die Moral der US-Nachrichtendienste."
+      },
+      {
+        "label": "Die Regeln der USA für die Weitergabe an Verbündete mit strenger Abschottung gegenüber allen Partnern grundlegend überarbeiten",
+        "benefits": "Härtet amerikanische Geheimnisse weltweit gegen künftige Lecks.",
+        "risks": "Verlangsamt die operative Abstimmung in Echtzeit mit jedem Vertragspartner."
+      },
+      {
+        "label": "Private Entschuldigungen annehmen und die nachrichtendienstlichen Kanäle unverändert weiterlaufen lassen",
+        "benefits": "Vermeidet eine Unterbrechung der dringenden gemeinsamen Sicherheitsbeobachtung.",
+        "risks": "Lädt zu nachlässigen Sicherheitsgewohnheiten ein und erzürnt die Geheimdienstausschüsse des Kongresses."
+      }
+    ]
+  },
+  "sc-053-diplomatic-isolation": {
+    "background": "Eine Reihe einseitiger Schritte der USA in Handel, Sanktionen und Außenpolitik hat Washington auf der Weltbühne isoliert; wichtige Hauptstädte lehnen Einladungen zu einem zentralen Gipfel im Weißen Haus ab. Das wiederholte Übergehen von Verbündeten und internationalen Gremien zehrte das Wohlwollen auf, bis selbst traditionelle Partner beschlossen, Abstand zu halten. Ohne ausländische Unterstützung verlieren Sanktionen an Wirkung, Handelsabkommen geraten ins Stocken, und Gegner erhalten beispiellose diplomatische Spielräume. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Das wiederholte Übergehen von Verbündeten und internationalen Gremien zehrte das Wohlwollen auf, bis selbst traditionelle Partner beschlossen, Abstand zu halten.",
+    "intelBriefing": "Mehr als ein Dutzend verbündete Regierungschefs haben rangniedrige Stellvertreter geschickt, statt am geplanten Gipfel Washingtons teilzunehmen.",
+    "intelUncertainty": "Diplomaten des Außenministeriums glauben, dass eine echte Zuhörreise und gezielte politische Kompromisse rasch Brücken wiederaufbauen könnten.",
+    "intelRecommendation": "Das Außenministerium drängt auf eine große Rede des Präsidenten zum außenpolitischen Neuanfang, verbunden mit konkreten multilateralen Zugeständnissen.",
+    "options": [
+      {
+        "label": "Eine große diplomatische Rundreise zum Neuanfang starten und erneute Konsultation sowie einen Handelsdialog zusagen",
+        "benefits": "Beginnt, das internationale Ansehen wiederherzustellen, und bindet schwankende Verbündete erneut ein.",
+        "risks": "Hardliner im Inland kritisieren die Wende als Rückzug von einer Politik des Vorrangs für Amerika."
+      },
+      {
+        "label": "Auf wirkungsvolle bilaterale Abkommen mit pragmatischen Partnern außerhalb der traditionellen Blöcke umschwenken",
+        "benefits": "Durchbricht die Isolation kreativ, ohne zentrale politische Positionen aufzugeben.",
+        "risks": "Bietet eine dünnere kollektive Sicherheit als etablierte Bündnisse."
+      },
+      {
+        "label": "Auf Eigenständigkeit setzen und die wirtschaftliche Stärke im Inland über ausländische Zustimmung stellen",
+        "benefits": "Mobilisiert populistische Anhänger im Inland, die internationalen Institutionen misstrauen.",
+        "risks": "Vertieft die weltweite Isolation und schwächt den Einfluss der USA in künftigen Krisen."
+      },
+      {
+        "label": "Den Gipfel still verschieben und unauffällige Kontakte auf Botschafterebene pflegen",
+        "benefits": "Vermeidet einen peinlichen Fototermin mit leeren Stühlen.",
+        "risks": "Lässt die weltweite Wahrnehmung eines amerikanischen Niedergangs unbeantwortet."
+      }
+    ]
+  },
+  "sc-054-united-nations-condemnation": {
+    "background": "Eine überwältigende Mehrheit der Generalversammlung der Vereinten Nationen hat eine Resolution verabschiedet, die jüngste außenpolitische Maßnahmen der USA förmlich verurteilt; mehrere traditionelle Verbündete haben sich enthalten. Rivalisierende Mächte nutzten die weltweite Frustration über US-Zölle, Sanktionen oder Militäreinsätze, um eine breite diplomatische Rüge zu organisieren. Obwohl die Abstimmung nicht bindend ist, beherrscht sie die internationalen Schlagzeilen und schwächt die moralische Autorität Washingtons in multilateralen Verhandlungen. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Rivalisierende Mächte nutzten die weltweite Frustration über US-Zölle, Sanktionen oder Militäreinsätze, um eine breite diplomatische Rüge zu organisieren.",
+    "intelBriefing": "Über 120 Staaten stimmten dafür, während wichtige europäische Partner es ablehnten, die Position der USA im Plenum zu verteidigen.",
+    "intelUncertainty": "Depeschen der UN-Vertretung deuten darauf hin, dass viele Entwicklungsländer symbolisch abstimmten und weiterhin begierig auf wirtschaftliche Investitionen der USA sind.",
+    "intelRecommendation": "Das Außenministerium rät, mit ruhigem humanitärem und wirtschaftlichem Engagement zu antworten, statt mit Kürzungen der UN-Finanzierung zu drohen.",
+    "options": [
+      {
+        "label": "Die Generalversammlung direkt ansprechen und einen konstruktiven Vorschlag zur multilateralen Reform vorlegen",
+        "benefits": "Gewinnt die diplomatische Initiative zurück und versichert Verbündeten, dass Washington globale Regeln weiterhin schätzt.",
+        "risks": "Kritiker im Inland stellen infrage, dass präsidentielles Prestige bei den Vereinten Nationen eingesetzt wird."
+      },
+      {
+        "label": "Die Resolution entschieden zurückweisen und mit Kürzungen der freiwilligen Beiträge an die Vereinten Nationen drohen",
+        "benefits": "Kommt bei skeptischen Wählern im Inland gut an und signalisiert, dass Washington sich nicht belehren lässt.",
+        "risks": "Vertieft den diplomatischen Groll und überlässt China die Führung in UN-Organisationen."
+      },
+      {
+        "label": "Gezielte bilaterale Partnerschaften für Infrastruktur und Gesundheit mit unentschiedenen UN-Staaten auf den Weg bringen",
+        "benefits": "Gewinnt praktischen guten Willen in Afrika, Asien und Lateinamerika.",
+        "risks": "Kostet Entwicklungshilfegelder, die im Kongress auf Skepsis stoßen."
+      },
+      {
+        "label": "Eine kurze Gegendarstellung des Außenministeriums abgeben und ohne Eskalation des Streits zur Tagesordnung übergehen",
+        "benefits": "Verhindert, dass die Resolution im Nachrichtenzyklus bleibt.",
+        "risks": "Lässt die Enthaltungen der Verbündeten unbeantwortet."
+      }
+    ]
+  },
+  "sc-055-international-sanctions-against-you": {
+    "background": "Eine Koalition großer Handelsnationen hat Vergeltungszölle, Vermögensbeschränkungen und Beschaffungsverbote gegen amerikanische Technologie-, Agrar- und Finanzunternehmen verhängt. Zunehmende US-Handelsschranken und extraterritoriale Sanktionen veranlassten große Volkswirtschaften, ein seltenes gemeinsames Paket von Gegensanktionen abzustimmen. Amerikanische Exporteure erleben plötzliche Umsatzeinbrüche, die Wall Street stürzt ab, und Landwirte sowie Fabrikstädte spüren den Druck. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Zunehmende US-Handelsschranken und extraterritoriale Sanktionen veranlassten große Volkswirtschaften, ein seltenes gemeinsames Paket von Gegensanktionen abzustimmen.",
+    "intelBriefing": "Gemeinsame Zollmitteilungen haben gleichzeitig US-Flugzeuge, Halbleiter, Sojabohnen und Anbieter von Cloud-Diensten getroffen.",
+    "intelUncertainty": "Analysten des Finanzministeriums schätzen, dass die ausländische Koalition innere Risse aufweist, die gezielte Handelsgespräche der USA vertiefen könnten.",
+    "intelRecommendation": "Das Finanzministerium empfiehlt, mit europäischen und asiatischen Partnern beschleunigte bilaterale Auswege zu eröffnen und zugleich gefährdete US-Exporteure abzuschirmen.",
+    "options": [
+      {
+        "label": "Dringende Gespräche bei der WTO und auf bilateraler Ebene zur Deeskalation aufnehmen, um die Vergeltungsmaßnahmen rückgängig zu machen",
+        "benefits": "Beruhigt die Finanzmärkte rasch und stellt den Zugang für amerikanische Exporteure wieder her.",
+        "risks": "Erfordert die Rücknahme prägender Inlandszölle und ruft populistischen Widerstand hervor."
+      },
+      {
+        "label": "Mit umfassenden wechselseitigen Gegenmaßnahmen bei Finanzen und Marktzugang antworten",
+        "benefits": "Zeigt harte Entschlossenheit gegen ausländischen wirtschaftlichen Zwang.",
+        "risks": "Löst einen verheerenden weltweiten Handelskrieg aus und treibt die Inflation im Inland in die Höhe."
+      },
+      {
+        "label": "Ein Nothilfepaket für US-Exporteure verabschieden und die Beschaffung des Bundes umlenken",
+        "benefits": "Schützt Arbeitsplätze im Inland und Agrarstaaten und verschafft zugleich Verhandlungszeit.",
+        "risks": "Erhöht das Defizit um Dutzende Milliarden, ohne ausländische Märkte wieder zu öffnen."
+      },
+      {
+        "label": "Gemäßigte Mitglieder der Koalition mit maßgeschneiderten bilateralen Handelsausnahmen herauslösen",
+        "benefits": "Spaltet den gegnerischen Block pragmatisch, ohne öffentlich nachzugeben.",
+        "risks": "Erfordert monatelange behutsame Diplomatie, während Unternehmen Verluste hinnehmen."
+      }
+    ]
+  },
+  "sc-056-major-ally-elects-adversarial-government": {
+    "background": "Die Wähler eines entscheidenden demokratischen Verbündeten haben eine antiamerikanische populistische Koalition an die Macht gebracht, die verspricht, Verteidigungsverträge neu zu verhandeln, US-Technologieunternehmen zu besteuern und die Außenpolitik neu auszurichten. Inflation, Wählermüdigkeit gegenüber den etablierten Parteien und kultureller Groll befeuerten eine durchschlagende Wahlüberraschung. Stationierungsrechte, nachrichtendienstliche Zusammenarbeit und bilateraler Handel in Milliardenhöhe könnten zerfallen, wenn die frühen Beziehungen offen feindselig werden. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Inflation, Wählermüdigkeit gegenüber den etablierten Parteien und kultureller Groll befeuerten eine durchschlagende Wahlüberraschung.",
+    "intelBriefing": "Das Übergangsteam des künftigen Premierministers hat bereits Überprüfungen der Verteidigungsstationierung und Abgaben auf digitale Dienste angekündigt.",
+    "intelUncertainty": "Berichte der Botschaft vermerken, dass die neue Koalition auf gemäßigte Wirtschaftsminister angewiesen ist, die weiterhin stabilen Handel mit den USA wollen.",
+    "intelRecommendation": "Das Außenministerium empfiehlt einen pragmatischen Glückwunschanruf mit Schwerpunkt auf gemeinsamen wirtschaftlichen Interessen, während still Notfallpläne vorbereitet werden.",
+    "options": [
+      {
+        "label": "Dem neuen Staatschef pragmatisch gratulieren und einen frühen Dialog über Wirtschaft und Sicherheit vorschlagen",
+        "benefits": "Respektiert demokratische Ergebnisse, stärkt gemäßigte Stimmen im Kabinett und senkt die Reibung.",
+        "risks": "Kritiker werfen dem Weißen Haus vor, antiamerikanische Rhetorik zu legitimieren."
+      },
+      {
+        "label": "Klare rote Linien bei vertraglichen Verpflichtungen ziehen und vor diskriminierenden Technologieabgaben warnen",
+        "benefits": "Schützt die kommerziellen und strategischen Interessen der USA vom ersten Tag an.",
+        "risks": "Bietet dem neuen ausländischen Staatschef ein innenpolitisches Feindbild, um Nationalisten zu mobilisieren."
+      },
+      {
+        "label": "Direkte Beziehungen zu regionalen Gouverneuren, Wirtschaftsführern und benachbarten Verbündeten vertiefen",
+        "benefits": "Schirmt die wirtschaftliche und sicherheitspolitische Zusammenarbeit von Turbulenzen in der Zentralpolitik ab.",
+        "risks": "Könnte die künftige nationale Regierung verärgern, wenn es als Umgehung wahrgenommen wird."
+      },
+      {
+        "label": "Eine kühle, förmliche Haltung einnehmen und das neue Kabinett erst an seinen Taten messen",
+        "benefits": "Vermeidet eine Überreaktion auf Wahlkampfrhetorik, die sich im Amt abschwächen könnte.",
+        "risks": "Lässt die bilaterale Dynamik während eines prägenden Übergangs treiben."
+      }
+    ]
+  },
+  "sc-057-defense-treaty-canceled": {
+    "background": "Ein strategischer Partnerstaat hat förmlich die Kündigung seines langjährigen gegenseitigen Verteidigungsabkommens mit den Vereinigten Staaten mitgeteilt und Washington zwölf Monate Zeit gegeben, gemeinsame Verpflichtungen abzubauen. Verschiebungen im regionalen Machtgefüge und innenpolitischer Druck überzeugten den Partner, dass eine förmliche Bindung an Washington mehr Risiko als Nutzen barg. Amerika verliert die Geometrie der vorgelagerten Abschreckung, die Radarabdeckung und diplomatisches Prestige in einer ganzen Region. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Verschiebungen im regionalen Machtgefüge und innenpolitischer Druck überzeugten den Partner, dass eine förmliche Bindung an Washington mehr Risiko als Nutzen barg.",
+    "intelBriefing": "Förmliche diplomatische Noten wurden dem Außenministerium übergeben und leiten die Klausel zur Beendigung des Vertrags ein.",
+    "intelUncertainty": "Analysten glauben, dass die zwölfmonatige Kündigungsfrist noch genutzt werden könnte, um einen modernisierten Verteidigungspakt auf Regierungsebene auszuhandeln.",
+    "intelRecommendation": "Verteidigungs- und Außenministerium empfehlen eine zweigleisige Diplomatie: einen Ersatzrahmen aushandeln und zugleich alternative regionale Stationierungen vorbereiten.",
+    "options": [
+      {
+        "label": "Die Zwölfmonatsfrist nutzen, um einen modernisierten, für beide Seiten annehmbaren Sicherheitspakt auszuhandeln",
+        "benefits": "Bewahrt den strategischen Zugang und vermeidet eine abrupte regionale Abschreckungslücke.",
+        "risks": "Erfordert spürbare wirtschaftliche oder diplomatische Zugeständnisse der USA."
+      },
+      {
+        "label": "US-Streitkräfte, Mittel und Rüstungsexporte sofort auf benachbarte willige Verbündete verlagern",
+        "benefits": "Erhält die regionale Abschreckung rasch und zeigt, dass Washington flexible Optionen hat.",
+        "risks": "Schreibt den strategischen Verlust fest und löst teure Verlegungsrechnungen aus."
+      },
+      {
+        "label": "Ein großes bilaterales Paket für Handel und Technologieinvestitionen anbieten, um die Entscheidung rückgängig zu machen",
+        "benefits": "Geht unmittelbar auf die wirtschaftlichen Prioritäten des Partners ein.",
+        "risks": "Kritiker warnen davor, hohe finanzielle Aufschläge zu zahlen, um widerwillige Partner zu halten."
+      },
+      {
+        "label": "Die Kündigung gelassen hinnehmen und das US-Personal nach Hause holen, um die Auslandskosten zu senken",
+        "benefits": "Senkt die Verteidigungsausgaben im Ausland und spricht Wähler an, die Interventionen ablehnen.",
+        "risks": "Schwächt die vorgelagerte Aufklärung und Abschreckung in einem umkämpften Einsatzgebiet."
+      }
+    ]
+  },
+  "sc-058-intelligence-sharing-suspended": {
+    "background": "Unter Berufung auf Datenschutzstreitigkeiten, innenpolitische Lecks oder Meinungsverschiedenheiten haben wichtige verbündete Nachrichtendienste den Austausch von Signal- und Terrorismusabwehrdaten in Echtzeit mit Washington ausgesetzt. Schwindendes Vertrauen wegen Überwachungsregeln und des politischen Umgangs mit geheimen Unterrichtungen veranlasste ausländische Nachrichtendienstchefs, die Datenströme einzuschränken. Die Frühwarnung der USA vor Cyberangriffen, Terrorplänen und Truppenbewegungen von Gegnern ist spürbar beeinträchtigt, bis das Vertrauen wiederhergestellt ist. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Schwindendes Vertrauen wegen Überwachungsregeln und des politischen Umgangs mit geheimen Unterrichtungen veranlasste ausländische Nachrichtendienstchefs, die Datenströme einzuschränken.",
+    "intelBriefing": "Gemeinsame Stellen der Terrorismusabwehr melden einen sofortigen Rückgang der europäischen und verbündeten Bedrohungsdaten um 40 Prozent.",
+    "intelUncertainty": "Berufsmäßige Nachrichtendienstoffiziere im Ausland wollen die Aussetzung rasch aufheben, wenn sich die politischen Führungen auf aktualisierte Schutzvorkehrungen einigen.",
+    "intelRecommendation": "Der Direktor der nationalen Nachrichtendienste rät, verbindliche Handhabungsvorschriften zu erlassen und die Nachrichtendienstdirektoren zu ermächtigen, eine technische Wiederherstellung auszuhandeln.",
+    "options": [
+      {
+        "label": "Aktualisierte gemeinsame Schutzvorkehrungen für Datenschutz und Handhabung unterzeichnen, um den vollen Austausch rasch wiederherzustellen",
+        "benefits": "Stellt die lebenswichtige Sicht auf Bedrohungen wieder her und repariert das Vertrauen verbündeter Nachrichtendienste.",
+        "risks": "Erfordert die Zustimmung zu engeren Aufsichtsgrenzen, gegen die sich einige Sicherheitspolitiker im Inland wehren."
+      },
+      {
+        "label": "Die unabhängige Satelliten- und Fernmeldeaufklärung der USA ausbauen, um die Abhängigkeit von Partnern zu verringern",
+        "benefits": "Stärkt die eigenständigen amerikanischen nachrichtendienstlichen Fähigkeiten dauerhaft.",
+        "risks": "Ist teuer und kann verbündete Netzwerke menschlicher Quellen nicht rasch ersetzen."
+      },
+      {
+        "label": "Verbündete warnen, dass US-Bedrohungswarnungen an ihre Hauptstädte im Gegenzug eingeschränkt werden",
+        "benefits": "Erinnert Partner daran, dass der nachrichtendienstliche Austausch ihrer Sicherheit noch mehr nützt als unserer.",
+        "risks": "Birgt das Risiko eines gefährlichen gegenseitigen blinden Flecks während einer aktiven weltweiten Bedrohung."
+      },
+      {
+        "label": "Stille Notfallkanäle zwischen den Behörden aufrechterhalten, während sich die politischen Gemüter abkühlen",
+        "benefits": "Verhindert katastrophale blinde Flecken ohne öffentliche Konfrontation.",
+        "risks": "Lässt die förmliche nachrichtendienstliche Zusammenarbeit monatelang beeinträchtigt."
+      }
+    ]
+  },
+  "sc-059-allied-military-bases-closed": {
+    "background": "Nach örtlichen Protesten und einer Abstimmung im Parlament hat eine Gastregierung die Schließung zweier wichtiger US-Luftwaffen- und Marinestützpunkte für Logistik innerhalb von sechs Monaten angeordnet. Örtliche Reibungen über den Betrieb der Stützpunkte und nationalistische Politik verwandelten lange schwelende Beschwerden in eine verbindliche Räumungsanordnung. Rasche Machtprojektion, medizinische Evakuierung und regionale Korridore für die Luftbetankung sind schwer gestört. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Örtliche Reibungen über den Betrieb der Stützpunkte und nationalistische Politik verwandelten lange schwelende Beschwerden in eine verbindliche Räumungsanordnung.",
+    "intelBriefing": "Beamte des Gastlandes haben Baugenehmigungen für die Stützpunkte eingefroren und einen gemeinsamen Zeitplan für den Abzug angefordert.",
+    "intelUncertainty": "Verteidigungsattachés berichten, das Gastland könnte einen begrenzten rotierenden Zugang zulassen, wenn die dauerhafte Garnisonspräsenz verkleinert wird.",
+    "intelRecommendation": "Das Pentagon drängt darauf, einen rotierenden Zugang auszuhandeln und zugleich Abkommen über verteilte Stationierung mit nahegelegenen Partnern zu beschleunigen.",
+    "options": [
+      {
+        "label": "Einen Kompromiss über einen kleineren rotierenden Zugang mit verstärkten Investitionen in die örtliche Gemeinschaft aushandeln",
+        "benefits": "Bewahrt den lebenswichtigen Zugang zu Startbahnen und Häfen und entschärft zugleich die politischen Reibungen im Gastland.",
+        "risks": "Verringert dauerhafte vorgelagerte Vorräte und erfordert behutsame Verhandlungen."
+      },
+      {
+        "label": "Geschwader und Marinelogistik sofort auf alternative regionale Drehkreuze verlegen",
+        "benefits": "Schützt die operative Einsatzbereitschaft, ohne widerwillige Gastländer anzuflehen.",
+        "risks": "Verursacht hohe Verlegungskosten und verlängert die Versorgungswege."
+      },
+      {
+        "label": "In seegestützte Versorgung, mobile Logistikschiffe und weitreichende Tankflugzeuge investieren",
+        "benefits": "Verringert künftig weltweit die Anfälligkeit gegenüber der Politik von Gastländern.",
+        "risks": "Braucht Jahre und erhebliche Verteidigungsbewilligungen, bis die Fähigkeiten voll einsatzbereit sind."
+      },
+      {
+        "label": "Die Schließung hinnehmen und die Streitkräfte auf US-Stützpunkte zurückholen, um Betriebskosten zu sparen",
+        "benefits": "Senkt die Militärausgaben im Ausland und gefällt Wählern, die ausländischen Garnisonen skeptisch gegenüberstehen.",
+        "risks": "Verschlechtert die Reaktionsgeschwindigkeit in Krisen in einer wichtigen Region."
+      }
+    ]
+  },
+  "sc-060-diplomatic-embargo": {
+    "background": "Ein regionaler Block von zwölf Staaten hat gleichzeitig seine Botschafter aus Washington abberufen und aus Protest gegen die US-Politik diplomatische Gipfeltreffen ausgesetzt. Eine umstrittene außenpolitische Maßnahme oder Zollentscheidung der USA einte normalerweise zerstrittene regionale Hauptstädte zu einem abgestimmten diplomatischen Boykott. Konsulardienste für amerikanische Reisende, regionale Handelsabkommen und die Zusammenarbeit bei der Drogenbekämpfung sind abrupt eingefroren. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Eine umstrittene außenpolitische Maßnahme oder Zollentscheidung der USA einte normalerweise zerstrittene regionale Hauptstädte zu einem abgestimmten diplomatischen Boykott.",
+    "intelBriefing": "Zwölf Botschaften haben ihr Personal auf Notbesetzungen reduziert, während regionale Handelsminister bilaterale Verhandlungen aussetzen.",
+    "intelUncertainty": "Erkenntnisse des Außenministeriums vermerken, dass drei größere Mitglieder des Blocks bereits nach einem gesichtswahrenden Vorwand suchen, um normale Beziehungen wiederherzustellen.",
+    "intelRecommendation": "Das Außenministerium rät, pragmatische Führungen des Blocks still über neutrale Vermittler anzusprechen und die Konsulardienste offen zu halten.",
+    "options": [
+      {
+        "label": "Hohe Gesandte über neutrale Vermittler entsenden, um die zentralen regionalen Beschwerden anzugehen",
+        "benefits": "Durchbricht die diplomatische Blockade konstruktiv und schützt die wirtschaftlichen Beziehungen und Reiseverbindungen der USA.",
+        "risks": "Erfordert politische Anpassungen, die Kritiker im Inland als Schwäche darstellen könnten."
+      },
+      {
+        "label": "Die pragmatischsten Mitglieder des Blocks bilateral ansprechen, um das Embargo aufzubrechen",
+        "benefits": "Stellt wichtige Beziehungen wieder her, ohne den härtesten Forderungen des Blocks nachzugeben.",
+        "risks": "Braucht Zeit und lässt die Beziehungen zu den übrigen Hauptstädten kühl."
+      },
+      {
+        "label": "Mit Einschränkungen bei Diplomatenvisa und einer Überprüfung regionaler Handelspräferenzen antworten",
+        "benefits": "Zeigt harte Entschlossenheit gegen abgestimmten diplomatischen Druck.",
+        "risks": "Vertieft die Konfrontation und treibt regionale Hauptstädte in Richtung China und Russland."
+      },
+      {
+        "label": "Die US-Botschaften für Dienstleistungen an Bürger offen halten und abwarten, bis der Protest an Schwung verliert",
+        "benefits": "Vermeidet die Eskalation eines symbolischen diplomatischen Boykotts.",
+        "risks": "Überlässt die regionale Initiative monatelang anderen."
+      }
+    ]
+  },
+  "sc-061-global-leadership-challenge": {
+    "background": "Eine rivalisierende Koalition großer Volkswirtschaften hat eine alternative globale Entwicklungsbank, einen Korb von Abrechnungswährungen und einen Handelsgipfel vorgestellt, die die Institutionen von Bretton Woods direkt herausfordern. Frustration über die Vorherrschaft des Dollars, die Stimmgewichte im IWF und westliche Sanktionen beschleunigte die weltweite Nachfrage nach parallelen Institutionen. Der langfristige finanzielle Einfluss Amerikas, die Kreditkosten und die diplomatische Fähigkeit, Staaten zusammenzubringen, stehen vor einer Bewährungsprobe für eine ganze Generation. Leitende Berater für nationale Sicherheit, Wirtschaft und Gesetzgebung sind im Lagezentrum zusammengekommen, um Optionen vorzulegen, die das innenpolitische Überleben gegen die langfristige strategische Glaubwürdigkeit abwägen. Kein Kurs beseitigt jedes Risiko: Entschlossenes Handeln könnte kostspielige Vergeltung oder fiskalische Belastungen auslösen, während Zögern oder Nachgeben die Abschreckung schwächen, die Märkte verunsichern und später in Ihrer Amtszeit weitere Herausforderungen heraufbeschwören könnte.",
+    "whyDeveloped": "Frustration über die Vorherrschaft des Dollars, die Stimmgewichte im IWF und westliche Sanktionen beschleunigte die weltweite Nachfrage nach parallelen Institutionen.",
+    "intelBriefing": "Über vierzig Staaten entsandten Finanzminister zum Gründungsgipfel des Rivalen und sagten eine anfängliche Kapitalausstattung von 250 Mrd. $ zu.",
+    "intelUncertainty": "Das Finanzministerium schätzt, dass interne Rivalitäten unter den Gründern der Koalition begrenzen werden, wie schnell das alternative System wachsen kann.",
+    "intelRecommendation": "Finanzministerium und Außenministerium raten, die Führung von Weltbank und IWF zu modernisieren und zugleich eine wettbewerbsfähige Infrastrukturfinanzierung der USA und ihrer Verbündeten aufzulegen.",
+    "options": [
+      {
+        "label": "Eine historische Modernisierung von IWF und Weltbank mit größerem Mitspracherecht der Entwicklungsländer anführen",
+        "benefits": "Stellt die weltweite institutionelle Legitimität wieder her und untergräbt das zentrale Versprechen des rivalisierenden Blocks.",
+        "risks": "Erfordert die Ratifizierung durch den Kongress und verringert leicht den traditionellen westlichen Stimmanteil."
+      },
+      {
+        "label": "Eine mutige Initiative der G7 für Infrastruktur und digitale Finanzen mit privater und öffentlicher Beteiligung starten",
+        "benefits": "Tritt mit besserem Kapital, mehr Transparenz und besserer Technologie direkt in den Wettbewerb.",
+        "risks": "Erfordert öffentliche Garantien im Voraus und dauerhafte Abstimmung mit den Verbündeten."
+      },
+      {
+        "label": "Die Haushaltsdisziplin der USA und die Offenheit der Dollar-Finanzmärkte im Inland stärken",
+        "benefits": "Bekräftigt die grundlegenden wirtschaftlichen Gründe, aus denen globale Anleger dem US-Dollar vertrauen.",
+        "risks": "Liefert kurzfristig weniger spektakuläre diplomatische Schlagzeilen."
+      },
+      {
+        "label": "Handelspartner mit Zolldrohungen davor warnen, sich rivalisierenden Zahlungsnetzwerken anzuschließen",
+        "benefits": "Signalisiert eine entschlossene Verteidigung der zentralen Rolle des Dollars.",
+        "risks": "Könnte nach hinten losgehen, indem es die weltweite Absicherung gegen amerikanischen finanziellen Zwang beschleunigt."
+      }
+    ]
+  }
+}
