@@ -2,8 +2,8 @@
 # Manual builds only. Uploads to App Store Connect for internal TestFlight; never submits to App Review.
 # Signing follows Catholic Prayer Life: the Apple Distribution certificate G928MYN9NG comes from
 # Codemagic Code signing identities (hkc_dist_certificate); the App Store profile
-# "GHA President Sim AppStore GameCenter" is downloaded from App Store Connect by ci/codemagic_signing.py
-# using the "HKC ASC Key" integration.
+# "GHA President Sim AppStore GameCenter" is also available from Codemagic Code signing identities.
+# ci/codemagic_signing.py checks it, or downloads it from App Store Connect with "HKC ASC Key" if absent.
 workflows:
   ios-appstore:
     name: President Sim iOS 1.0.3 (14) - Internal TestFlight
@@ -16,8 +16,8 @@ workflows:
       node: 24
       cocoapods: default
       ios_signing:
-        certificates:
-          - hkc_dist_certificate
+        distribution_type: app_store
+        bundle_identifier: com.modernlifestudio.presidentsim
       vars:
         TEAM_ID: S9T6GF59C6
         BUNDLE_ID: com.modernlifestudio.presidentsim
