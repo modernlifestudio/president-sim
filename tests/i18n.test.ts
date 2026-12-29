@@ -1,4 +1,3 @@
-import { DYNASTY_EVENT_BY_ID } from '../src/content/dynastyEvents';
 import { describe, it, expect, beforeEach } from 'vitest';
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
@@ -534,7 +533,7 @@ describe('i18n: German scenario metadata, packs, categories and stage templates'
     expect(allEvents.length).toBeGreaterThan(0);
     // Every event now has German and Japanese text, so the English fallback check covers en; German and Japanese must differ.
     const translatedDe = new Set(eventOverlayIds('de'));
-    expect(allEvents.every((e) => translatedDe.has(e.id) || (e.id in DYNASTY_EVENT_BY_ID && localizeEvent(e, 'de').title !== e.title))).toBe(true);
+    expect(allEvents.every((e) => translatedDe.has(e.id))).toBe(true);
     const ev = allEvents[0];
     expect(ev).toBeDefined();
     const before = JSON.stringify(ev);
@@ -1350,14 +1349,12 @@ import deEventsEvents3f from '../src/i18n/locales/de/content/events/events3f.jso
 import deEventsEvents3g from '../src/i18n/locales/de/content/events/events3g.json';
 import deEventsEvents3h from '../src/i18n/locales/de/content/events/events3h.json';
 import deEventsEvents3i from '../src/i18n/locales/de/content/events/events3i.json';
+import deEventsLegacy from '../src/i18n/locales/de/content/events/legacy.json';
 
 type EventOverlayRec = { title?: string; body?: string; options?: { label?: string; explain?: string }[] };
 
 describe('i18n: German events, library, presidency/Build 10, crises2, chains2, crises3, chains3, events2a, events2c, events2b, events2d, events3a, events3b, events3c, events3d, events3e, events3f, events3g, events3h and events3i chunks', () => {
-  // Legacy events (1.2.0) are translated in src/i18n/dynasty; tests/dynastyI18n.test.ts covers them.
-  const allContent = loadContent();
-  const db = { ...allContent, list: allContent.list.filter((e) => !(e.id in DYNASTY_EVENT_BY_ID)) };
-  expect(allContent.list.length).toBe(db.list.length + Object.keys(DYNASTY_EVENT_BY_ID).length);
+  const db = loadContent();
   const libraryIds = (LIBRARY_EVENTS as unknown as [string][]).map((e) => e[0]);
   const pipeIds = (block: string) => block.split('\n').filter((l) => l.trim()).map((l) => l.split('|')[0]);
   const presidencyIds = pipeIds(PRESIDENCY_EVENTS);
@@ -1398,11 +1395,11 @@ describe('i18n: German events, library, presidency/Build 10, crises2, chains2, c
   const e3i = deEventsEvents3i as Record<string, EventOverlayRec>;
   const events3hIds = pipeIds(EV3H);
   const events3iIds = pipeIds(EV3I);
-  const chunks = { ...lib, ...p10, ...cr2, ...ch2, ...cr3, ...ch3, ...e2a, ...e2c, ...e2b, ...e2d, ...e3a, ...e3b, ...e3c, ...e3d, ...e3e, ...e3f, ...e3g, ...e3h, ...e3i };
-  const coveredIds = [...libraryIds, ...presidencyIds, ...events10Ids, ...crises2Ids, ...chains2Ids, ...crises3Ids, ...chains3Ids, ...events2aIds, ...events2cIds, ...events2bIds, ...events2dIds, ...events3aIds, ...events3bIds, ...events3cIds, ...events3dIds, ...events3eIds, ...events3fIds, ...events3gIds, ...events3hIds, ...events3iIds];
+  const chunks = { ...lib, ...p10, ...cr2, ...ch2, ...cr3, ...ch3, ...e2a, ...e2c, ...e2b, ...e2d, ...e3a, ...e3b, ...e3c, ...e3d, ...e3e, ...e3f, ...e3g, ...e3h, ...e3i, ...(deEventsLegacy as Record<string, EventOverlayRec>) };
+  const coveredIds = [...libraryIds, ...presidencyIds, ...events10Ids, ...crises2Ids, ...chains2Ids, ...crises3Ids, ...chains3Ids, ...events2aIds, ...events2cIds, ...events2bIds, ...events2dIds, ...events3aIds, ...events3bIds, ...events3cIds, ...events3dIds, ...events3eIds, ...events3fIds, ...events3gIds, ...events3hIds, ...events3iIds, ...Object.keys(deEventsLegacy)];
   const eventTokens = (s: string) => [...s.matchAll(/\{\{[^{}]*\}\}|\{[^{}]*\}/g)].map((m) => m[0]).sort().join('|');
 
-  it('chunk files hold exactly the 89 library, 25 presidency and Build 10, 66 crises2, 47 chains2, 69 crises3, 72 chains3, 66 events2a, 61 events2c, 108 events2b, 68 events2d, 113 events3a, 80 events3b, 66 events3c, 65 events3d, 70 events3e, 69 events3f, 70 events3g, 67 events3h and 114 events3i events (1,385 in total, 100%)', () => {
+  it('chunk files hold exactly the 89 library, 25 presidency and Build 10, 66 crises2, 47 chains2, 69 crises3, 72 chains3, 66 events2a, 61 events2c, 108 events2b, 68 events2d, 113 events3a, 80 events3b, 66 events3c, 65 events3d, 70 events3e, 69 events3f, 70 events3g, 67 events3h and 114 events3i events (1,395 in total, 100%)', () => {
     expect(libraryIds.length).toBe(89);
     expect(presidencyIds).toEqual(['pv-day-one', 'pv-100-days', 'pv-sotu']);
     expect(events10Ids.length).toBe(22);
@@ -1449,7 +1446,7 @@ describe('i18n: German events, library, presidency/Build 10, crises2, chains2, c
     expect(Object.keys(e3c).length).toBe(66);
     expect(Object.keys(e3d).length).toBe(65);
     expect(Object.keys(e3e).length).toBe(70);
-    const allChunkIds = [...Object.keys(lib), ...Object.keys(p10), ...Object.keys(cr2), ...Object.keys(ch2), ...Object.keys(cr3), ...Object.keys(ch3), ...Object.keys(e2a), ...Object.keys(e2c), ...Object.keys(e2b), ...Object.keys(e2d), ...Object.keys(e3a), ...Object.keys(e3b), ...Object.keys(e3c), ...Object.keys(e3d), ...Object.keys(e3e), ...Object.keys(e3f), ...Object.keys(e3g), ...Object.keys(e3h), ...Object.keys(e3i)];
+    const allChunkIds = [...Object.keys(lib), ...Object.keys(p10), ...Object.keys(cr2), ...Object.keys(ch2), ...Object.keys(cr3), ...Object.keys(ch3), ...Object.keys(e2a), ...Object.keys(e2c), ...Object.keys(e2b), ...Object.keys(e2d), ...Object.keys(e3a), ...Object.keys(e3b), ...Object.keys(e3c), ...Object.keys(e3d), ...Object.keys(e3e), ...Object.keys(e3f), ...Object.keys(e3g), ...Object.keys(e3h), ...Object.keys(e3i), ...Object.keys(deEventsLegacy)];
     expect(new Set(allChunkIds).size).toBe(allChunkIds.length);
     expect(new Set(coveredIds).size).toBe(coveredIds.length);
     expect(events3fIds.length).toBe(69);
@@ -1466,13 +1463,13 @@ describe('i18n: German events, library, presidency/Build 10, crises2, chains2, c
     expect(Object.keys(e3i)).toEqual(events3iIds);
     expect(Object.keys(e3h).length).toBe(67);
     expect(Object.keys(e3i).length).toBe(114);
-    expect(coveredIds.length).toBe(89 + 25 + 66 + 47 + 69 + 72 + 66 + 61 + 108 + 68 + 113 + 80 + 66 + 65 + 70 + 69 + 70 + 67 + 114);
-    expect(coveredIds.length).toBe(1385);
+    expect(coveredIds.length).toBe(89 + 25 + 66 + 47 + 69 + 72 + 66 + 61 + 108 + 68 + 113 + 80 + 66 + 65 + 70 + 69 + 70 + 67 + 114 + 10);
+    expect(coveredIds.length).toBe(1395);
     expect([...coveredIds].sort()).toEqual(db.list.map((e) => e.id).sort());
-    expect(db.list.length).toBe(1385);
+    expect(db.list.length).toBe(1395);
     expect(eventOverlayIds('de').sort()).toEqual([...coveredIds].sort());
     expect(eventOverlayIds('en')).toEqual([]);
-    expect(eventOverlayIds('ko').length).toBe(1385);
+    expect(eventOverlayIds('ko').length).toBe(1395);
   });
 
   it('every translated event resolves via localizeEvent with German title, body and option texts', () => {
@@ -1524,7 +1521,7 @@ describe('i18n: German events, library, presidency/Build 10, crises2, chains2, c
   });
 
   it('has zero prohibited or faith wording in the German events', () => {
-    const text = JSON.stringify([deEventsLibrary, deEventsPresidencyAnd10, deEventsCrises2, deEventsChains2, deEventsCrises3, deEventsChains3, deEventsEvents2a, deEventsEvents2c, deEventsEvents2b, deEventsEvents2d, deEventsEvents3a, deEventsEvents3b, deEventsEvents3c, deEventsEvents3d, deEventsEvents3e, deEventsEvents3f, deEventsEvents3g, deEventsEvents3h, deEventsEvents3i]);
+    const text = JSON.stringify([deEventsLibrary, deEventsPresidencyAnd10, deEventsCrises2, deEventsChains2, deEventsCrises3, deEventsChains3, deEventsEvents2a, deEventsEvents2c, deEventsEvents2b, deEventsEvents2d, deEventsEvents3a, deEventsEvents3b, deEventsEvents3c, deEventsEvents3d, deEventsEvents3e, deEventsEvents3f, deEventsEvents3g, deEventsEvents3h, deEventsEvents3i, deEventsLegacy]);
     expect(text).not.toMatch(AI_WORDS);
     expect(text).not.toMatch(/\bAI\b/);
     expect(text).not.toMatch(/künstliche/i);
@@ -1532,10 +1529,10 @@ describe('i18n: German events, library, presidency/Build 10, crises2, chains2, c
     expect(text).not.toMatch(/modern life/i);
   });
 
-  it('covers all 1,385 events with 100% German text and zero fallback to English', () => {
-    expect(db.list.length).toBe(1385);
-    expect(coveredIds.length).toBe(1385);
-    expect(eventOverlayIds('de').length).toBe(1385);
+  it('covers all 1,395 events with 100% German text and zero fallback to English', () => {
+    expect(db.list.length).toBe(1395);
+    expect(coveredIds.length).toBe(1395);
+    expect(eventOverlayIds('de').length).toBe(1395);
     const covered = new Set(coveredIds);
     const rest = db.list.filter((e) => !covered.has(e.id));
     expect(rest.map((e) => e.id)).toEqual([]);
@@ -1595,12 +1592,10 @@ import jaEventsEvents3f from '../src/i18n/locales/ja/content/events/events3f.jso
 import jaEventsEvents3g from '../src/i18n/locales/ja/content/events/events3g.json';
 import jaEventsEvents3h from '../src/i18n/locales/ja/content/events/events3h.json';
 import jaEventsEvents3i from '../src/i18n/locales/ja/content/events/events3i.json';
+import jaEventsLegacy from '../src/i18n/locales/ja/content/events/legacy.json';
 
 describe('i18n: Japanese events, library, presidency/Build 10, crises2, chains2, crises3, chains3, events2a, events2b, events2c, events2d, events3a, events3b, events3c, events3d, events3e, events3f, events3g, events3h and events3i chunks', () => {
-  // Legacy events (1.2.0) are translated in src/i18n/dynasty; tests/dynastyI18n.test.ts covers them.
-  const allContent = loadContent();
-  const db = { ...allContent, list: allContent.list.filter((e) => !(e.id in DYNASTY_EVENT_BY_ID)) };
-  expect(allContent.list.length).toBe(db.list.length + Object.keys(DYNASTY_EVENT_BY_ID).length);
+  const db = loadContent();
   const libraryIds = (LIBRARY_EVENTS as unknown as [string][]).map((e) => e[0]);
   const pipeIds = (block: string) => block.split('\n').filter((l) => l.trim()).map((l) => l.split('|')[0]);
   const presidencyIds = pipeIds(PRESIDENCY_EVENTS);
@@ -1627,12 +1622,12 @@ describe('i18n: Japanese events, library, presidency/Build 10, crises2, chains2,
   const e3i = jaEventsEvents3i as Record<string, EventOverlayRec>;
   const events3hIds = pipeIds(EV3H);
   const events3iIds = pipeIds(EV3I);
-  const chunks = { ...lib, ...p10, ...c2, ...k2, ...c3, ...k3, ...e2a, ...e2b, ...e2c, ...e2d, ...e3a, ...e3b, ...e3c, ...e3d, ...e3e, ...e3f, ...e3g, ...e3h, ...e3i };
-  const coveredIds = [...libraryIds, ...presidencyIds, ...events10Ids, ...crises2Ids, ...Object.keys(deEventsChains2), ...Object.keys(deEventsCrises3), ...Object.keys(deEventsChains3), ...Object.keys(deEventsEvents2a), ...Object.keys(deEventsEvents2b), ...Object.keys(deEventsEvents2c), ...Object.keys(deEventsEvents2d), ...Object.keys(deEventsEvents3a), ...Object.keys(deEventsEvents3b), ...Object.keys(deEventsEvents3c), ...Object.keys(deEventsEvents3d), ...Object.keys(deEventsEvents3e), ...Object.keys(deEventsEvents3f), ...Object.keys(deEventsEvents3g), ...Object.keys(deEventsEvents3h), ...Object.keys(deEventsEvents3i)];
+  const chunks = { ...lib, ...p10, ...c2, ...k2, ...c3, ...k3, ...e2a, ...e2b, ...e2c, ...e2d, ...e3a, ...e3b, ...e3c, ...e3d, ...e3e, ...e3f, ...e3g, ...e3h, ...e3i, ...(jaEventsLegacy as Record<string, EventOverlayRec>) };
+  const coveredIds = [...libraryIds, ...presidencyIds, ...events10Ids, ...crises2Ids, ...Object.keys(deEventsChains2), ...Object.keys(deEventsCrises3), ...Object.keys(deEventsChains3), ...Object.keys(deEventsEvents2a), ...Object.keys(deEventsEvents2b), ...Object.keys(deEventsEvents2c), ...Object.keys(deEventsEvents2d), ...Object.keys(deEventsEvents3a), ...Object.keys(deEventsEvents3b), ...Object.keys(deEventsEvents3c), ...Object.keys(deEventsEvents3d), ...Object.keys(deEventsEvents3e), ...Object.keys(deEventsEvents3f), ...Object.keys(deEventsEvents3g), ...Object.keys(deEventsEvents3h), ...Object.keys(deEventsEvents3i), ...Object.keys(deEventsLegacy)];
   const eventTokens = (s: string) => [...s.matchAll(/\{\{[^{}]*\}\}|\{[^{}]*\}/g)].map((m) => m[0]).sort().join('|');
   const hasJapanese = (s: string) => /[\u3040-\u30ff\u4e00-\u9fff]/.test(s);
 
-  it('chunk files hold exactly the 89 library, 25 presidency and Build 10, 66 crises2, 47 chains2, 69 crises3, 72 chains3, 66 events2a, 108 events2b, 61 events2c, 68 events2d, 113 events3a, 80 events3b, 66 events3c, 65 events3d, 70 events3e, 69 events3f, 70 events3g, 67 events3h and 114 events3i events, matching the German chunk ids (1,385 in total, 100%)', () => {
+  it('chunk files hold exactly the 89 library, 25 presidency and Build 10, 66 crises2, 47 chains2, 69 crises3, 72 chains3, 66 events2a, 108 events2b, 61 events2c, 68 events2d, 113 events3a, 80 events3b, 66 events3c, 65 events3d, 70 events3e, 69 events3f, 70 events3g, 67 events3h and 114 events3i events, matching the German chunk ids (1,395 in total, 100%)', () => {
     expect(libraryIds.length).toBe(89);
     expect(presidencyIds).toEqual(['pv-day-one', 'pv-100-days', 'pv-sotu']);
     expect(events10Ids.length).toBe(22);
@@ -1683,11 +1678,11 @@ describe('i18n: Japanese events, library, presidency/Build 10, crises2, chains2,
     expect(Object.keys(e3i)).toEqual(Object.keys(deEventsEvents3i));
     expect(Object.keys(e3i)).toEqual(events3iIds);
     expect(Object.keys(e3i).length).toBe(114);
-    expect(coveredIds.length).toBe(89 + 25 + 66 + 47 + 69 + 72 + 66 + 108 + 61 + 68 + 113 + 80 + 66 + 65 + 70 + 69 + 70 + 67 + 114);
-    expect(db.list.length).toBe(1385);
+    expect(coveredIds.length).toBe(89 + 25 + 66 + 47 + 69 + 72 + 66 + 108 + 61 + 68 + 113 + 80 + 66 + 65 + 70 + 69 + 70 + 67 + 114 + 10);
+    expect(db.list.length).toBe(1395);
     expect(eventOverlayIds('ja').sort()).toEqual([...coveredIds].sort());
-    expect(eventOverlayIds('ja').length).toBe(1385);
-    expect(eventOverlayIds('ko').length).toBe(1385);
+    expect(eventOverlayIds('ja').length).toBe(1395);
+    expect(eventOverlayIds('ko').length).toBe(1395);
     expect(eventOverlayIds('en')).toEqual([]);
   });
 
@@ -1741,7 +1736,7 @@ describe('i18n: Japanese events, library, presidency/Build 10, crises2, chains2,
   });
 
   it('has zero prohibited or faith wording in the Japanese events', () => {
-    const text = JSON.stringify([jaEventsLibrary, jaEventsPresidencyAnd10, jaEventsCrises2, jaEventsChains2, jaEventsCrises3, jaEventsChains3, jaEventsEvents2a, jaEventsEvents2b, jaEventsEvents2c, jaEventsEvents2d, jaEventsEvents3a, jaEventsEvents3b, jaEventsEvents3c, jaEventsEvents3d, jaEventsEvents3e, jaEventsEvents3f, jaEventsEvents3g, jaEventsEvents3h, jaEventsEvents3i]);
+    const text = JSON.stringify([jaEventsLibrary, jaEventsPresidencyAnd10, jaEventsCrises2, jaEventsChains2, jaEventsCrises3, jaEventsChains3, jaEventsEvents2a, jaEventsEvents2b, jaEventsEvents2c, jaEventsEvents2d, jaEventsEvents3a, jaEventsEvents3b, jaEventsEvents3c, jaEventsEvents3d, jaEventsEvents3e, jaEventsEvents3f, jaEventsEvents3g, jaEventsEvents3h, jaEventsEvents3i, jaEventsLegacy]);
     expect(text).not.toMatch(AI_WORDS);
     expect(text).not.toMatch(/\bAI\b/);
     expect(text).not.toMatch(/人工知能|チャットボット|artificial intelligence|chatbot/i);
@@ -1749,10 +1744,10 @@ describe('i18n: Japanese events, library, presidency/Build 10, crises2, chains2,
     expect(text).not.toMatch(/modern life/i);
   });
 
-  it('covers all 1,385 events with 100% Japanese text and zero fallback to English', () => {
-    expect(db.list.length).toBe(1385);
-    expect(coveredIds.length).toBe(1385);
-    expect(eventOverlayIds('ja').length).toBe(1385);
+  it('covers all 1,395 events with 100% Japanese text and zero fallback to English', () => {
+    expect(db.list.length).toBe(1395);
+    expect(coveredIds.length).toBe(1395);
+    expect(eventOverlayIds('ja').length).toBe(1395);
     const covered = new Set(coveredIds);
     const rest = db.list.filter((e) => !covered.has(e.id));
     expect(rest.map((e) => e.id)).toEqual([]);
@@ -1789,12 +1784,10 @@ import koEventsEvents3f from '../src/i18n/locales/ko/content/events/events3f.jso
 import koEventsEvents3g from '../src/i18n/locales/ko/content/events/events3g.json';
 import koEventsEvents3h from '../src/i18n/locales/ko/content/events/events3h.json';
 import koEventsEvents3i from '../src/i18n/locales/ko/content/events/events3i.json';
+import koEventsLegacy from '../src/i18n/locales/ko/content/events/legacy.json';
 
 describe('i18n: Korean events, library, presidency/Build 10, crises2, chains2, crises3, chains3, events2a, events2b, events2c, events2d, events3a, events3b, events3c, events3d, events3e, events3f, events3g, events3h and events3i chunks', () => {
-  // Legacy events (1.2.0) are translated in src/i18n/dynasty; tests/dynastyI18n.test.ts covers them.
-  const allContent = loadContent();
-  const db = { ...allContent, list: allContent.list.filter((e) => !(e.id in DYNASTY_EVENT_BY_ID)) };
-  expect(allContent.list.length).toBe(db.list.length + Object.keys(DYNASTY_EVENT_BY_ID).length);
+  const db = loadContent();
   const libraryIds = (LIBRARY_EVENTS as unknown as [string][]).map((e) => e[0]);
   const pipeIds = (block: string) => block.split('\n').filter((l) => l.trim()).map((l) => l.split('|')[0]);
   const presidencyIds = pipeIds(PRESIDENCY_EVENTS);
@@ -1818,7 +1811,7 @@ describe('i18n: Korean events, library, presidency/Build 10, crises2, chains2, c
   const e3g = koEventsEvents3g as Record<string, EventOverlayRec>;
   const e3h = koEventsEvents3h as Record<string, EventOverlayRec>;
   const e3i = koEventsEvents3i as Record<string, EventOverlayRec>;
-  const chunks = { ...lib, ...p10, ...cr2, ...ch2, ...cr3, ...ch3, ...e2a, ...e2b, ...e2c, ...e2d, ...e3a, ...e3b, ...e3c, ...e3d, ...e3e, ...e3f, ...e3g, ...e3h, ...e3i };
+  const chunks = { ...lib, ...p10, ...cr2, ...ch2, ...cr3, ...ch3, ...e2a, ...e2b, ...e2c, ...e2d, ...e3a, ...e3b, ...e3c, ...e3d, ...e3e, ...e3f, ...e3g, ...e3h, ...e3i, ...(koEventsLegacy as Record<string, EventOverlayRec>) };
   const crises2Ids = Object.keys(deEventsCrises2);
   const chains2Ids = Object.keys(deEventsChains2);
   const crises3Ids = Object.keys(deEventsCrises3);
@@ -1836,11 +1829,11 @@ describe('i18n: Korean events, library, presidency/Build 10, crises2, chains2, c
   const events3gIds = Object.keys(deEventsEvents3g);
   const events3hIds = Object.keys(deEventsEvents3h);
   const events3iIds = Object.keys(deEventsEvents3i);
-  const coveredIds = [...libraryIds, ...presidencyIds, ...events10Ids, ...crises2Ids, ...chains2Ids, ...crises3Ids, ...chains3Ids, ...events2aIds, ...events2bIds, ...events2cIds, ...events2dIds, ...events3aIds, ...events3bIds, ...events3cIds, ...events3dIds, ...events3eIds, ...events3fIds, ...events3gIds, ...events3hIds, ...events3iIds];
+  const coveredIds = [...libraryIds, ...presidencyIds, ...events10Ids, ...crises2Ids, ...chains2Ids, ...crises3Ids, ...chains3Ids, ...events2aIds, ...events2bIds, ...events2cIds, ...events2dIds, ...events3aIds, ...events3bIds, ...events3cIds, ...events3dIds, ...events3eIds, ...events3fIds, ...events3gIds, ...events3hIds, ...events3iIds, ...Object.keys(deEventsLegacy)];
   const eventTokens = (s: string) => [...s.matchAll(/\{\{[^{}]*\}\}|\{[^{}]*\}/g)].map((m) => m[0]).sort().join('|');
   const hasKorean = (s: string) => /[\uac00-\ud7af]/.test(s);
 
-  it('chunk files hold exactly the 89 library, 25 presidency and Build 10, 66 crises2, 47 chains2, 69 crises3, 72 chains3, 66 events2a, 108 events2b, 61 events2c, 68 events2d, 113 events3a, 80 events3b, 66 events3c, 65 events3d, 70 events3e, 69 events3f, 70 events3g, 67 events3h and 114 events3i events, matching the German chunk ids and order (1,385 in total, 100%)', () => {
+  it('chunk files hold exactly the 89 library, 25 presidency and Build 10, 66 crises2, 47 chains2, 69 crises3, 72 chains3, 66 events2a, 108 events2b, 61 events2c, 68 events2d, 113 events3a, 80 events3b, 66 events3c, 65 events3d, 70 events3e, 69 events3f, 70 events3g, 67 events3h and 114 events3i events, matching the German chunk ids and order (1,395 in total, 100%)', () => {
     expect(libraryIds.length).toBe(89);
     expect(presidencyIds).toEqual(['pv-day-one', 'pv-100-days', 'pv-sotu']);
     expect(events10Ids.length).toBe(22);
@@ -1921,11 +1914,11 @@ describe('i18n: Korean events, library, presidency/Build 10, crises2, chains2, c
     expect(Object.keys(e3i)).toEqual(Object.keys(jaEventsEvents3i));
     expect(Object.keys(e3i).length).toBe(114);
     expect(new Set(coveredIds).size).toBe(coveredIds.length);
-    expect(coveredIds.length).toBe(1385);
+    expect(coveredIds.length).toBe(1395);
     expect([...coveredIds].sort()).toEqual(db.list.map((e) => e.id).sort());
-    expect(db.list.length).toBe(1385);
+    expect(db.list.length).toBe(1395);
     expect(eventOverlayIds('ko').sort()).toEqual([...coveredIds].sort());
-    expect(eventOverlayIds('ko').length).toBe(1385);
+    expect(eventOverlayIds('ko').length).toBe(1395);
     expect(eventOverlayIds('en')).toEqual([]);
   });
 
@@ -1980,7 +1973,7 @@ describe('i18n: Korean events, library, presidency/Build 10, crises2, chains2, c
   });
 
   it('has zero prohibited or faith wording in the Korean events', () => {
-    const text = JSON.stringify([koEventsLibrary, koEventsPresidencyAnd10, koEventsCrises2, koEventsChains2, koEventsCrises3, koEventsChains3, koEventsEvents2a, koEventsEvents2b, koEventsEvents2c, koEventsEvents2d, koEventsEvents3a, koEventsEvents3b, koEventsEvents3c, koEventsEvents3d, koEventsEvents3e, koEventsEvents3f, koEventsEvents3g, koEventsEvents3h, koEventsEvents3i]);
+    const text = JSON.stringify([koEventsLibrary, koEventsPresidencyAnd10, koEventsCrises2, koEventsChains2, koEventsCrises3, koEventsChains3, koEventsEvents2a, koEventsEvents2b, koEventsEvents2c, koEventsEvents2d, koEventsEvents3a, koEventsEvents3b, koEventsEvents3c, koEventsEvents3d, koEventsEvents3e, koEventsEvents3f, koEventsEvents3g, koEventsEvents3h, koEventsEvents3i, koEventsLegacy]);
     expect(text).not.toMatch(AI_WORDS);
     expect(text).not.toMatch(/\bAI\b/);
     expect(text).not.toMatch(/인공지능|챗봇|チャットボット|artificial intelligence|chatbot/i);
@@ -1988,12 +1981,12 @@ describe('i18n: Korean events, library, presidency/Build 10, crises2, chains2, c
     expect(text).not.toMatch(/modern life/i);
   });
 
-  it('covers all 1,385 events with 100% Korean text and zero fallback to English, completing German, Japanese and Korean', () => {
-    expect(db.list.length).toBe(1385);
-    expect(coveredIds.length).toBe(1385);
-    expect(eventOverlayIds('ko').length).toBe(1385);
-    expect(eventOverlayIds('de').length).toBe(1385);
-    expect(eventOverlayIds('ja').length).toBe(1385);
+  it('covers all 1,395 events with 100% Korean text and zero fallback to English, completing German, Japanese and Korean', () => {
+    expect(db.list.length).toBe(1395);
+    expect(coveredIds.length).toBe(1395);
+    expect(eventOverlayIds('ko').length).toBe(1395);
+    expect(eventOverlayIds('de').length).toBe(1395);
+    expect(eventOverlayIds('ja').length).toBe(1395);
     const covered = new Set(coveredIds);
     const rest = db.list.filter((e) => !covered.has(e.id));
     expect(rest.map((e) => e.id)).toEqual([]);

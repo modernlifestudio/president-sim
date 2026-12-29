@@ -1,0 +1,182 @@
+{
+  "lg-debt-high": {
+    "title": "Die Schulden Ihres Vorgängers",
+    "body": "Investoren prüfen die Bundesschulden, die Präsident {PREV} hinterlassen hat. Der Kongress will wissen, wie Ihre Regierung sie abbauen wird.",
+    "options": [
+      {
+        "label": "Einen Haushaltskompromiss aushandeln",
+        "explain": "Senkt die Schuldenquote, kostet aber Parteieinigkeit."
+      },
+      {
+        "label": "In Wachstum investieren",
+        "explain": "Nehmen Sie weitere Kredite für Infrastruktur und Arbeitsplätze auf."
+      },
+      {
+        "label": "Ausgaben unverändert lassen",
+        "explain": "Investoren werden unruhig, das Vertrauen der Wirtschaft sinkt."
+      }
+    ]
+  },
+  "lg-debt-stable": {
+    "title": "Spielraum im geerbten Haushalt",
+    "body": "Laut Finanzministerium lassen Ihnen die Finanzen von Präsident {PREV} etwas Handlungsspielraum. Die Abgeordneten streiten über die beste Verwendung.",
+    "options": [
+      {
+        "label": "Weitere Schulden tilgen",
+        "explain": "Senkt die Schuldenquote und beruhigt Investoren."
+      },
+      {
+        "label": "Lokale Infrastruktur finanzieren",
+        "explain": "Nehmen Sie geringe Kredite auf, um Unterstützung im Land zu gewinnen."
+      },
+      {
+        "label": "Haushalt beibehalten",
+        "explain": "Sparen Sie Ihr politisches Kapital für später."
+      }
+    ]
+  },
+  "lg-allies-strong": {
+    "title": "Verbündete erneuern ihre Verpflichtungen",
+    "body": "Die Verbündeten, mit denen Präsident {PREV} zusammengearbeitet hat, wollen Sicherheits- und Handelsvereinbarungen mit Ihrer Regierung erneuern.",
+    "options": [
+      {
+        "label": "Alle Bündnisse erneuern",
+        "explain": "Stärkt die Beziehungen zu allen Verbündeten."
+      },
+      {
+        "label": "Verbündete stärker beteiligen",
+        "explain": "Entlastet den Haushalt, kühlt aber die Beziehungen zu Verbündeten ab."
+      },
+      {
+        "label": "Ohne Änderungen fortfahren",
+        "explain": "Die Bündnisse bleiben so, wie Ihr Vorgänger sie hinterlassen hat."
+      }
+    ]
+  },
+  "lg-allies-weak": {
+    "title": "Angespannte Bündnisse warten auf Sie",
+    "body": "Mehrere Verbündete verloren während der Präsidentschaft von {PREV} das Vertrauen. Die Außenminister bitten um ein baldiges Treffen.",
+    "options": [
+      {
+        "label": "Einen Versöhnungsgipfel ausrichten",
+        "explain": "Setzen Sie politisches Kapital ein, um die Beziehungen zu Verbündeten zu verbessern."
+      },
+      {
+        "label": "Begrenzte Handelszugeständnisse anbieten",
+        "explain": "Verbessert die Beziehungen zu Verbündeten bei moderaten Kosten."
+      },
+      {
+        "label": "Auf Innenpolitik konzentrieren",
+        "explain": "Gewinnen Sie etwas Unterstützung in der Bevölkerung, während sich Verbündete weiter entfernen."
+      }
+    ]
+  },
+  "lg-scandal": {
+    "title": "Anhörungen zur vorherigen Regierung",
+    "body": "Ermittler des Kongresses haben einen Skandal aus der Regierung von Präsident {PREV} wieder aufgegriffen. Ihre Reaktion wird das Vertrauen der Öffentlichkeit prägen.",
+    "options": [
+      {
+        "label": "Alle Unterlagen veröffentlichen",
+        "explain": "Klärt einen Großteil des geerbten Skandals auf, kostet aber vorübergehend politische Unterstützung."
+      },
+      {
+        "label": "Eine Ethikkommission einsetzen",
+        "explain": "Verringert den geerbten Skandal auf Kosten politischen Kapitals."
+      },
+      {
+        "label": "Keine Stellungnahme",
+        "explain": "Die Affäre wächst und das Vertrauen der Öffentlichkeit sinkt."
+      }
+    ]
+  },
+  "lg-scandal-later": {
+    "title": "Archivdokumente tauchen auf",
+    "body": "Reporter haben Dokumente aus der Regierung von Präsident {PREV} erhalten. Offene Fragen zu dieser Regierung sorgen erneut für Schlagzeilen.",
+    "options": [
+      {
+        "label": "Eine öffentliche Untersuchung einleiten",
+        "explain": "Klärt offene Fragen und stellt die Integrität wieder her."
+      },
+      {
+        "label": "Die Gerichte entscheiden lassen",
+        "explain": "Sie greifen nicht ein, aber die Kontroverse hält an."
+      },
+      {
+        "label": "Die Dokumente versiegeln",
+        "explain": "Schützt die Parteieinigkeit, birgt aber das Risiko eines größeren Skandals."
+      }
+    ]
+  },
+  "lg-vp": {
+    "title": "Die Getreuen des früheren Präsidenten",
+    "body": "Beamte, die unter Präsident {PREV} gedient haben, erwarten, dass Sie als ehemaliger Vizepräsident denselben Kurs fortsetzen.",
+    "options": [
+      {
+        "label": "Den bisherigen Kurs beibehalten",
+        "explain": "Stärkt die Parteieinigkeit und führt das bisherige Programm fort."
+      },
+      {
+        "label": "Einen neuen Kurs einschlagen",
+        "explain": "Prägt Ihr eigenes Profil, verunsichert aber einige Getreue."
+      },
+      {
+        "label": "Führung mit dem Kongress teilen",
+        "explain": "Verbessert die Beziehungen zu den Abgeordneten."
+      }
+    ]
+  },
+  "lg-heir": {
+    "title": "Die Partei nach dem Übergang einen",
+    "body": "Als von der Partei gewählter Erbe von Präsident {PREV} müssen Sie rivalisierende Flügel hinter Ihrer Präsidentschaft vereinen.",
+    "options": [
+      {
+        "label": "Rivalen einen Platz am Tisch geben",
+        "explain": "Erhöht die Parteieinigkeit, indem der Kongress mehr Einfluss erhält."
+      },
+      {
+        "label": "Mit einem Neuanfang werben",
+        "explain": "Lenkt die Aufmerksamkeit der Öffentlichkeit auf Ihre eigene Agenda."
+      },
+      {
+        "label": "Auf die Parteiführung stützen",
+        "explain": "Gewinnt politisches Kapital, enttäuscht aber Reformer."
+      }
+    ]
+  },
+  "lg-laws": {
+    "title": "Die Gesetze der vorherigen Regierung",
+    "body": "Abgeordnete überprüfen die Gesetze und Präsidialdekrete von Präsident {PREV}. Befürworter und Gegner erwarten eine Entscheidung.",
+    "options": [
+      {
+        "label": "Die geerbten Gesetze verteidigen",
+        "explain": "Schafft Stabilität und beruhigt Ihre Partei."
+      },
+      {
+        "label": "Änderungen aushandeln",
+        "explain": "Setzen Sie politisches Kapital ein, um die Beziehungen zum Kongress zu verbessern."
+      },
+      {
+        "label": "Die Überprüfung dem Kongress überlassen",
+        "explain": "Sparen Sie politisches Kapital, während der Kongress die Initiative übernimmt."
+      }
+    ]
+  },
+  "lg-clean": {
+    "title": "Eine vertrauenswürdige Regierung eröffnet ihre Bibliothek",
+    "body": "Die vorherige Regierung von Präsident {PREV} schied ohne Skandale aus dem Amt. Ihre Partei möchte auf diesem Vertrauen der Öffentlichkeit aufbauen.",
+    "options": [
+      {
+        "label": "Volle Transparenz versprechen",
+        "explain": "Erhöht die Integrität und verbessert die Beziehungen zur Presse."
+      },
+      {
+        "label": "Das Wohlwollen zum Spendensammeln nutzen",
+        "explain": "Sammelt Kampagnengelder von treuen Spendern."
+      },
+      {
+        "label": "Auf das Regieren konzentrieren",
+        "explain": "Gewinnt etwas politisches Kapital."
+      }
+    ]
+  }
+}

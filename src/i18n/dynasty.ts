@@ -13,18 +13,3 @@ export function dt(key: DynastyKey | (string & {}), params?: TParams, locale: Lo
   return interpolate(value, params);
 }
 export function dynastyDictionary(locale: Locale): Record<string, string> { return DICTS[locale]; }
-
-export function localizedDynastyEvent<T extends { id: string; title: string; body: string; options?: { label: string; explain: string }[] }>(ev: T, locale: Locale): T {
-  const d = DICTS[locale];
-  if (!d) return ev;
-  return {
-    ...ev,
-    title: d[ev.id + '.title'] || ev.title,
-    body: d[ev.id + '.body'] || ev.body,
-    options: ev.options?.map((o, i) => ({
-      ...o,
-      label: d[ev.id + '.' + i + '.label'] || o.label,
-      explain: d[ev.id + '.' + i + '.explain'] || o.explain,
-    })),
-  };
-}

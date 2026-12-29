@@ -1,4 +1,3 @@
-import { localizedDynastyEvent } from './dynasty';
 /**
  * Content overlay loader (hooks for Phase 3).
  *
@@ -103,6 +102,7 @@ import deEventsEvents3f from './locales/de/content/events/events3f.json';
 import deEventsEvents3g from './locales/de/content/events/events3g.json';
 import deEventsEvents3h from './locales/de/content/events/events3h.json';
 import deEventsEvents3i from './locales/de/content/events/events3i.json';
+import deEventsLegacy from './locales/de/content/events/legacy.json';
 import jaEventsLibrary from './locales/ja/content/events/library.json';
 import jaEventsPresidencyAnd10 from './locales/ja/content/events/presidency-and-10.json';
 import jaEventsCrises2 from './locales/ja/content/events/crises2.json';
@@ -122,6 +122,7 @@ import jaEventsEvents3f from './locales/ja/content/events/events3f.json';
 import jaEventsEvents3g from './locales/ja/content/events/events3g.json';
 import jaEventsEvents3h from './locales/ja/content/events/events3h.json';
 import jaEventsEvents3i from './locales/ja/content/events/events3i.json';
+import jaEventsLegacy from './locales/ja/content/events/legacy.json';
 import koEventsLibrary from './locales/ko/content/events/library.json';
 import koEventsPresidencyAnd10 from './locales/ko/content/events/presidency-and-10.json';
 import koEventsCrises2 from './locales/ko/content/events/crises2.json';
@@ -141,6 +142,7 @@ import koEventsEvents3f from './locales/ko/content/events/events3f.json';
 import koEventsEvents3g from './locales/ko/content/events/events3g.json';
 import koEventsEvents3h from './locales/ko/content/events/events3h.json';
 import koEventsEvents3i from './locales/ko/content/events/events3i.json';
+import koEventsLegacy from './locales/ko/content/events/legacy.json';
 
 export type ContentBucket = 'events' | 'scenarios' | 'bills' | 'orders' | 'achievements' | 'catalog';
 export type ContentOverlay = Record<string, unknown>;
@@ -162,9 +164,9 @@ function mergeEventChunks(...chunks: unknown[]): Record<string, EventOverlay> {
 }
 
 // Chunked event overlays merged over the base events.json of each locale. Missing ids fall back to English.
-OVERLAYS.de.events = mergeEventChunks(deEvents, deEventsLibrary, deEventsPresidencyAnd10, deEventsCrises2, deEventsChains2, deEventsCrises3, deEventsChains3, deEventsEvents2a, deEventsEvents2c, deEventsEvents2b, deEventsEvents2d, deEventsEvents3a, deEventsEvents3b, deEventsEvents3c, deEventsEvents3d, deEventsEvents3e, deEventsEvents3f, deEventsEvents3g, deEventsEvents3h, deEventsEvents3i);
-OVERLAYS.ja.events = mergeEventChunks(jaEvents, jaEventsLibrary, jaEventsPresidencyAnd10, jaEventsCrises2, jaEventsChains2, jaEventsCrises3, jaEventsChains3, jaEventsEvents2a, jaEventsEvents2b, jaEventsEvents2c, jaEventsEvents2d, jaEventsEvents3a, jaEventsEvents3b, jaEventsEvents3c, jaEventsEvents3d, jaEventsEvents3e, jaEventsEvents3f, jaEventsEvents3g, jaEventsEvents3h, jaEventsEvents3i);
-OVERLAYS.ko.events = mergeEventChunks(koEvents, koEventsLibrary, koEventsPresidencyAnd10, koEventsCrises2, koEventsChains2, koEventsCrises3, koEventsChains3, koEventsEvents2a, koEventsEvents2b, koEventsEvents2c, koEventsEvents2d, koEventsEvents3a, koEventsEvents3b, koEventsEvents3c, koEventsEvents3d, koEventsEvents3e, koEventsEvents3f, koEventsEvents3g, koEventsEvents3h, koEventsEvents3i);
+OVERLAYS.de.events = mergeEventChunks(deEvents, deEventsLibrary, deEventsPresidencyAnd10, deEventsCrises2, deEventsChains2, deEventsCrises3, deEventsChains3, deEventsEvents2a, deEventsEvents2c, deEventsEvents2b, deEventsEvents2d, deEventsEvents3a, deEventsEvents3b, deEventsEvents3c, deEventsEvents3d, deEventsEvents3e, deEventsEvents3f, deEventsEvents3g, deEventsEvents3h, deEventsEvents3i, deEventsLegacy);
+OVERLAYS.ja.events = mergeEventChunks(jaEvents, jaEventsLibrary, jaEventsPresidencyAnd10, jaEventsCrises2, jaEventsChains2, jaEventsCrises3, jaEventsChains3, jaEventsEvents2a, jaEventsEvents2b, jaEventsEvents2c, jaEventsEvents2d, jaEventsEvents3a, jaEventsEvents3b, jaEventsEvents3c, jaEventsEvents3d, jaEventsEvents3e, jaEventsEvents3f, jaEventsEvents3g, jaEventsEvents3h, jaEventsEvents3i, jaEventsLegacy);
+OVERLAYS.ko.events = mergeEventChunks(koEvents, koEventsLibrary, koEventsPresidencyAnd10, koEventsCrises2, koEventsChains2, koEventsCrises3, koEventsChains3, koEventsEvents2a, koEventsEvents2b, koEventsEvents2c, koEventsEvents2d, koEventsEvents3a, koEventsEvents3b, koEventsEvents3c, koEventsEvents3d, koEventsEvents3e, koEventsEvents3f, koEventsEvents3g, koEventsEvents3h, koEventsEvents3i, koEventsLegacy);
 
 /** Event ids that have a text overlay in the given locale (used by coverage tests). */
 export function eventOverlayIds(locale: Locale): string[] {
@@ -781,7 +783,6 @@ type EventLike = { id: string; title: string; body: string; options?: { label: s
 
 /** Localized copy of an inbox, crisis or decision event. */
 export function localizeEvent<T extends EventLike>(ev: T, locale: Locale = getLocale()): T {
-  if (ev.id.startsWith('lg-') && locale !== 'en') return localizedDynastyEvent(ev, locale);
   if (cacheLocale !== locale) { cache.clear(); cacheLocale = locale; }
   const key = 'event:' + ev.id;
   const hit = cache.get(key);
