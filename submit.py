@@ -315,7 +315,7 @@ def find_build(given):
 
 def build_problem(b):
     if not b:
-        return "no build 21 for iOS 1.6.0 was found"
+        return "no build 21 for iOS 1.7.0 was found"
     a = b["attributes"]
     if a.get("processingState") != "VALID":
         return f"build 21 is {a.get('processingState')}, not VALID"
@@ -380,7 +380,7 @@ def main():
     current = next((v for v in versions if v["attributes"]["versionString"] == VERSION), None)
     if not previous and not DRY_RUN:
         raise RuntimeError(f"Previous version {PREVIOUS} not found")
-    # For a dry run before 1.6.0 exists, show current metadata without treating it as 1.5.0.
+    # For a dry run before 1.6.0 exists, show current metadata without treating it as 1.6.0.
     source = current or previous or (versions[0] if versions else None)
     if not source:
         raise RuntimeError("No existing App Store version found")
