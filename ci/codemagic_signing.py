@@ -174,7 +174,7 @@ def configure():
     print(f"Profile {PROFILE_NAME} ({PROFILE_UUID}) installed from {source}")
     opts = plistlib.loads(Path("ci/ExportOptions.plist").read_bytes())
     assert opts["provisioningProfiles"] == {BUNDLE: PROFILE_NAME}, "ci/ExportOptions.plist profile mismatch"
-    opts["testFlightInternalTestingOnly"] = True
+    opts["testFlightInternalTestingOnly"] = False
     # ci/ExportOptions.plist uses method app-store-connect for xcodebuild (GitHub Actions).
     # xcode-project build-ipa rejects that value and reports the file as not a valid property list.
     # app-store is the value Codemagic's exporter accepts, and xcodebuild still treats it as App Store export.
