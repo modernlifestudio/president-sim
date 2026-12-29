@@ -424,7 +424,7 @@ def main():
             else:
                 attrs = {"referenceName": item["name"], "vendorIdentifier": item["id"], "points": item["points"],
                          "showBeforeEarned": True, "repeatable": False}
-            initial = "version1"
+            initial = "${version1}"
             resource = create(f"/v2/{kind}", kind, attrs, {
                 "gameCenterDetail": rel("gameCenterDetails", detail),
                 "versions": {"data": [{"type": t["versions"], "id": initial}]},
