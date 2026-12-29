@@ -233,3 +233,116 @@ describe('Challenge Pass gating', () => {
     expect(mergeEntitlements(ent, { fullUnlock: false }).challengePass).toBe(true);
   });
 });
+
+import { ALL_SCENARIOS } from '../src/engine/scenarios/library';
+import { loadContent } from '../src/content/loader';
+import { hashStr } from '../src/engine/rng';
+
+describe('Daily Crisis non-repeating cycles', () => {
+  const chains = () => loadContent().list.filter((e) => e.id.startsWith('cr-') && e.id.endsWith('-1') && e.offices.includes('president')).sort((a, b) => (a.id < b.id ? -1 : 1));
+  const scenarios = () => [...ALL_SCENARIOS].sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
+
+  it('shows every opening crisis and every aftermath chain once in each cycle', () => {
+    expect(scenarios()).toHaveLength(170);
+    expect(chains()).toHaveLength(31);
+    for (let cycle = 0; cycle < 3; cycle++) {
+      const picked = Array.from({ length: 170 }, (_, i) => D.dailyPick(D.addDays(D.DAILY_CYCLE_START, cycle * 170 + i)).scenarioId);
+      expect(new Set(picked)).toEqual(new Set(scenarios().map((s) => s.id)));
+      const aftermath = Array.from({ length: 31 }, (_, i) => D.dailyPick(D.addDays(D.DAILY_CYCLE_START, cycle * 31 + i)).chainRootId);
+      expect(new Set(aftermath)).toEqual(new Set(chains().map((e) => e.id)));
+    }
+    const first = Array.from({ length: 170 }, (_, i) => D.dailyPick(D.addDays(D.DAILY_CYCLE_START, i)).scenarioId);
+    const second = Array.from({ length: 170 }, (_, i) => D.dailyPick(D.addDays(D.DAILY_CYCLE_START, 170 + i)).scenarioId);
+    expect(second).not.toEqual(first);
+  });
+
+  it('avoids close repeats across the transition and cycle boundaries', () => {
+    const dates = Array.from({ length: 800 }, (_, i) => D.addDays(D.DAILY_CYCLE_START, i - 10));
+    const picks = dates.map((d) => D.dailyPick(d));
+    for (let i = 10; i < picks.length; i++) {
+      for (let gap = 1; gap <= 10; gap++) expect(picks[i].scenarioId).not.toBe(picks[i - gap].scenarioId);
+      for (let gap = 1; gap <= 5; gap++) expect(picks[i].chainRootId).not.toBe(picks[i - gap].chainRootId);
+    }
+  });
+
+  it('keeps the same selection when dates are requested in a different order', () => {
+    const dates = Array.from({ length: 400 }, (_, i) => D.addDays(D.DAILY_CYCLE_START, i));
+    const forward = dates.map((d) => D.dailyPick(d));
+    expect([...dates].reverse().map((d) => D.dailyPick(d)).reverse()).toEqual(forward);
+    const pick = D.dailyPick('2027-01-01');
+    expect(pick).toEqual(D.dailyPick(D.utcDateKey(new Date('2027-01-01T23:59:59Z'))));
+    expect(pick).toEqual(D.dailyPick(D.utcDateKey(new Date('2026-12-31T19:00:00-05:00'))));
+  });
+
+  it('preserves earlier dates and resolves saved runs from before the cycle', async () => {
+    const pool = scenarios(), roots = chains();
+    let state = D.emptyDailyState();
+    for (let i = 30; i >= 1; i--) {
+      const date = D.addDays(D.DAILY_CYCLE_START, -i);
+      expect(D.dailyPick(date)).toEqual({
+        date,
+        scenarioId: pool[hashStr('president-sim-daily-crisis:' + date) % pool.length].id,
+        chainRootId: roots[hashStr('president-sim-daily-aftermath:' + date) % roots.length].id,
+      });
+      if (i <= 7) state = play(state, date).state;
+    }
+    const store = memStore();
+    await D.saveDailyState(store, state);
+    const loaded = await D.loadDailyState(store);
+    expect(loaded).toEqual(state);
+    for (const [date, runs] of Object.entries(loaded.runs)) {
+      const run = runs.standard!;
+      const entries = D.dailyBreakdown(date, 'standard', run.choices);
+      expect(entries).toHaveLength(3);
+      expect(D.dailyScore(date, 'standard', run.choices)).toBe(run.score);
+      expect(D.dailyGrade(run.score)).toBe(run.grade);
+    }
+    expect(D.currentStreak(loaded, D.DAILY_CYCLE_START)).toBe(state.streak);
+  });
+
+  it('gives playable standard and Hard mode crises through every new cycle', () => {
+    for (let i = 0; i < 170; i++) {
+      const date = D.addDays(D.DAILY_CYCLE_START, i);
+      for (const mode of ['standard', 'hard'] as const) {
+        const choices = path(date, mode, i % 2 === 0);
+        expect(choices).toHaveLength(D.dailyDecisionCount(mode));
+        expect(D.dailyBreakdown(date, mode, choices)).toHaveLength(choices.length);
+      }
+    }
+  });
+});
+
+describe('Daily Crisis score breakdown', () => {
+  it('lists each decision and rates the chosen option against its alternatives', () => {
+    const date = '2026-12-29';
+    const choices = path(date);
+    const entries = D.dailyBreakdown(date, 'standard', choices);
+    expect(entries.map((e) => e.option.id)).toEqual(choices);
+    expect(entries.every((e) => e.rating === 'best' || e.rating === 'equal')).toBe(true);
+    const worst = D.dailyBreakdown(date, 'standard', path(date, 'standard', false));
+    expect(worst.every((e) => e.rating === 'worst' || e.rating === 'equal')).toBe(true);
+    expect(D.dailyScore(date, 'standard', choices)).toBe(100);
+    expect(D.dailyScore(date, 'standard', path(date, 'standard', false))).toBe(0);
+
+    const base = entries[0].step;
+    const opt = base.options[0];
+    const step = { ...base, options: [10, 7, 2, 0].map((quality, i) => ({ ...opt, id: String(i), quality })) };
+    expect([0, 1, 2, 3].map((i) => D.dailyChoiceRating(step, String(i)))).toEqual(['best', 'good', 'risky', 'worst']);
+    expect(D.dailyChoiceRating(step, 'missing')).toBeNull();
+    expect(D.dailyChoiceRating({ ...base, options: [opt, { ...opt, id: 'tie' }] }, 'tie')).toBe('equal');
+    expect(D.dailyBreakdown(date, 'standard', ['missing'])).toEqual([]);
+  });
+
+  it('assigns letter grades at the displayed boundaries', () => {
+    expect([100, 90, 89, 75, 74, 60, 59, 40, 39, 0].map(D.dailyGrade)).toEqual(['A', 'A', 'B', 'B', 'C', 'C', 'D', 'D', 'F', 'F']);
+  });
+
+  it('has the effects used to describe Hard mode crisis outcomes', () => {
+    const date = '2026-12-29';
+    const choices = path(date, 'hard');
+    const step = D.dailyStep(date, 'hard', choices.slice(0, 2))!;
+    expect(step.source).toBe('crisis');
+    expect(D.dailyCrisisEffects(step, choices[2]).length).toBeGreaterThan(0);
+    expect(D.dailyCrisisEffects(step, 'missing')).toEqual([]);
+  });
+});

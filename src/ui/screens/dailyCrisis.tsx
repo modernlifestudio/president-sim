@@ -3,7 +3,7 @@ import { View, ScrollView, Pressable, Text } from 'react-native';
 import * as E from '../../engine';
 import { K, T, Caps, Card, Btn, Chip, Row, Section } from '../kit';
 import { Icon } from '../Icon';
-import { t, INTL_TAG, getLocale, type UiKey } from '../../i18n';
+import { t, hasKey, INTL_TAG, getLocale, type UiKey } from '../../i18n';
 import { localizeScenario, localizeEvent } from '../../i18n/content';
 import { useLocale } from '../../i18n/react';
 
@@ -27,6 +27,18 @@ export interface DailyCrisisScreenProps {
   onDisableReminder: () => void;
   onLeaderboards: () => void;
   onClose: () => void;
+}
+
+const GRADES: { grade: E.DailyGrade; range: string; key: UiKey }[] = [
+  { grade: 'A', range: '90–100', key: 'daily.grade_A' },
+  { grade: 'B', range: '75–89', key: 'daily.grade_B' },
+  { grade: 'C', range: '60–74', key: 'daily.grade_C' },
+  { grade: 'D', range: '40–59', key: 'daily.grade_D' },
+  { grade: 'F', range: '0–39', key: 'daily.grade_F' },
+];
+/** Adds a short explanation to the shared score without adding a spoiler. */
+function withScoreScale(text: string): string {
+  return text + (getLocale() === 'ja' ? '' : ' ') + t('daily.share_scale');
 }
 
 const titleKey = (id: string) => ('daily.title_' + id) as UiKey;
@@ -60,7 +72,7 @@ export function DailyCrisisScreen(p: DailyCrisisScreenProps) {
   const [date, setDate] = useState<string | null>(p.startDate ?? null);
   const [mode, setMode] = useState<Mode>(p.startMode ?? 'standard');
   const [choices, setChoices] = useState<string[]>([]);
-  const [reaction, setReaction] = useState<string | null>(null);
+  const [showingOutcome, setShowingOutcome] = useState(false);
   const [finished, setFinished] = useState<{ score: number; outcome: E.StreakOutcome | null } | null>(null);
   const [showPass, setShowPass] = useState(false);
   const [scrollRequest, setScrollRequest] = useState(0);
@@ -68,7 +80,7 @@ export function DailyCrisisScreen(p: DailyCrisisScreenProps) {
   const hubScroll = useRef<ScrollView>(null);
   const actionLock = useRef(false);
   const locale = useLocale();
-  useEffect(() => { actionLock.current = false; }, [date, mode, choices, finished]);
+  useEffect(() => { actionLock.current = false; }, [date, mode, choices, finished, showingOutcome]);
   useEffect(() => {
     if (!scrollRequest) return;
     const timer = setTimeout(() => hubScroll.current?.scrollToEnd({ animated: true }), 100);
@@ -85,17 +97,17 @@ export function DailyCrisisScreen(p: DailyCrisisScreenProps) {
       setDate(null); setFinished(null); showOffer(); return;
     }
     actionLock.current = false;
-    setDate(d); setMode(m); setChoices([]); setReaction(null); setFinished(null);
+    setDate(d); setMode(m); setChoices([]); setShowingOutcome(false); setFinished(null);
   };
   const handleReminder = async (hour: number) => {
     const r = await p.onEnableReminder(hour);
     setReminderNote(r === 'scheduled' ? '' : r === 'denied' ? t('daily.reminder_denied') : t('daily.reminder_unavailable'));
     return r;
   };
-  const backToHub = () => { setDate(null); setChoices([]); setReaction(null); setFinished(null); };
+  const backToHub = () => { setDate(null); setChoices([]); setShowingOutcome(false); setFinished(null); };
 
   const choose = (id: string) => {
-    if (!date || !step || actionLock.current) return;
+    if (!date || !step || showingOutcome || actionLock.current) return;
     const today = E.utcDateKey();
     // A run already started before midnight UTC may finish, but is then saved as a past crisis.
     const finishingPreviousDay = date === E.addDays(today, -1) && (mode !== 'hard' || E.canPlayHardMode(p.hasPass));
@@ -107,7 +119,7 @@ export function DailyCrisisScreen(p: DailyCrisisScreenProps) {
     actionLock.current = true;
     const next = [...choices, id];
     setChoices(next);
-    setReaction(opt?.reaction || null);
+    setShowingOutcome(true);
     if (next.length >= E.dailyDecisionCount(mode)) {
       const score = E.dailyScore(date, mode, next);
       const outcome = E.recordDailyRun(p.state, date, mode, next, today);
@@ -119,7 +131,7 @@ export function DailyCrisisScreen(p: DailyCrisisScreenProps) {
 
   const header = (title: string, onBack: () => void) => (
     <View style={{ flexDirection: 'row', alignItems: 'center', paddingHorizontal: 16, paddingTop: 8 }}>
-      <Pressable accessibilityRole="button" testID="daily-back" onPress={onBack} style={{ flexDirection: 'row', alignItems: 'center', minHeight: 44 }}>
+      <Pressable accessibilityRole="button" testID="daily-back" onPress={onBack} style={{ flexDirection: 'row', alignItems: 'center', minHeight: 44, minWidth: 44 }}>
         <Icon name="back" size={18} color={K.gold} /><Text maxFontSizeMultiplier={1.35} style={{ color: K.gold, fontSize: 15, marginLeft: 4 }}>{t('app.back')}</Text>
       </Pressable>
       <View style={{ flex: 1 }} />
@@ -127,12 +139,60 @@ export function DailyCrisisScreen(p: DailyCrisisScreenProps) {
     </View>
   );
 
+  // ---------------- outcome of the previous choice
+  if (date && showingOutcome && choices.length > 0) {
+    const previousChoices = choices.slice(0, -1);
+    const previous = E.dailyStep(date, mode, previousChoices);
+    const localized = previous ? E.localizeDailyStep(previous, date, mode, previousChoices, (d) => localizeScenario(d), (e) => localizeEvent(e)) : null;
+    const chosen = localized?.options.find((o) => o.id === choices[choices.length - 1]);
+    const effects = previous && chosen ? E.dailyCrisisEffects(previous, chosen.id).filter((e) => Number(e.v) !== 0) : [];
+    return (
+      <ScrollView key={'outcome-' + date + mode + choices.length} contentContainerStyle={{ paddingBottom: 40 }}>
+        {header(t('daily.title'), backToHub)}
+        <View style={{ paddingHorizontal: 16 }}>
+          {localized ? <T s={13} c={K.sub} mt={6}>{t('daily.decision_of', { p1: localized.index + 1, p2: localized.total })}{mode === 'hard' ? ' · ' + t('daily.hard') : ''}</T> : null}
+          <Card bar={K.ink}>
+            <View testID="daily-outcome">
+              <Caps c={K.ink}>{t('daily.what_happened')}</Caps>
+              {localized ? <T s={20} serif b mt={6}>{localized.headline}</T> : null}
+              {chosen ? <T s={13} c={K.sub} mt={6}>{t('daily.your_choice', { p1: chosen.label })}</T> : null}
+              {chosen?.reaction ? <T s={16} mt={12}>{chosen.reaction}</T> : effects.length > 0 ? (
+                <View style={{ marginTop: 12 }}>
+                  <T s={15}>{t('daily.impact')}</T>
+                  {effects.map((e, i) => {
+                    const key = 'daily.impact_' + (e.s ?? (e.rel ? 'relations' : e.faction ? 'faction' : e.tension ? 'tension' : ''));
+                    const label = hasKey(key) ? t(key) : (e.s ?? '');
+                    const value = Number(e.v);
+                    return (
+                      <View key={i} style={{ flexDirection: 'row', alignItems: 'center', marginTop: 8 }}>
+                        <T s={15} flex>{label}</T>
+                        <T s={15} b>{(value > 0 ? '+' : '−') + Math.abs(value).toLocaleString(INTL_TAG[getLocale()])}</T>
+                      </View>
+                    );
+                  })}
+                </View>
+              ) : <T s={16} mt={12}>{t('daily.action_taken')}</T>}
+              <View style={{ marginTop: 8 }}>
+                <Btn kind="ink" testID="daily-continue" label={t('app.continue')} onPress={() => {
+                  if (actionLock.current) return;
+                  actionLock.current = true;
+                  setShowingOutcome(false);
+                }} />
+              </View>
+            </View>
+          </Card>
+        </View>
+      </ScrollView>
+    );
+  }
+
   // ---------------- result card
   if (date && finished) {
     const streak = E.currentStreak(p.state, p.today);
     const grade = E.dailyGrade(finished.score);
-    const shareText = t('daily.share_text', { p1: fmtDate(date), p2: finished.score, p3: streak }) + (mode === 'hard' ? ' ' + t('daily.share_hard') : '');
+    const shareText = withScoreScale(t('daily.share_text', { p1: fmtDate(date), p2: finished.score, p3: streak })) + (mode === 'hard' ? ' ' + t('daily.share_hard') : '');
     const askReminder = !p.state.reminderAsked && p.state.played > 0;
+    const entries = E.dailyBreakdown(date, mode, choices);
     return (
       <ScrollView key="result" contentContainerStyle={{ paddingBottom: 40 }}>
         {header(t('daily.title'), backToHub)}
@@ -145,7 +205,36 @@ export function DailyCrisisScreen(p: DailyCrisisScreenProps) {
               <View style={{ flex: 1 }} />
               <T s={28} serif b>{grade}</T>
             </View>
-            <T s={14} mt={6}>{t('daily.streak_value', { p1: streak })}</T>
+            <T s={14} mt={6}>{t('daily.score_explanation')}</T>
+            {entries.length > 0 ? (
+              <View testID="daily-breakdown" style={{ marginTop: 14 }}>
+                <Caps>{t('daily.your_decisions')}</Caps>
+                {entries.map((entry, i) => {
+                  const localized = E.localizeDailyStep(entry.step, date, mode, choices.slice(0, i), (d) => localizeScenario(d), (e) => localizeEvent(e));
+                  const chosen = localized.options.find((o) => o.id === entry.option.id) ?? entry.option;
+                  const color = entry.rating === 'best' || entry.rating === 'good' ? K.green : entry.rating === 'risky' ? K.amber : entry.rating === 'worst' ? K.red : K.sub;
+                  return (
+                    <View key={i} testID={'daily-breakdown-' + i} style={{ paddingVertical: 10, borderBottomWidth: 1, borderColor: K.border }}>
+                      <T s={14} b>{(i + 1) + '. ' + localized.headline}</T>
+                      <T s={13} c={K.sub} mt={2}>{chosen.label}</T>
+                      <T s={13} b c={color} mt={3}>{t(('daily.rating_' + entry.rating) as UiKey)}</T>
+                    </View>
+                  );
+                })}
+              </View>
+            ) : null}
+            <View testID="daily-grades" style={{ marginTop: 12 }}>
+              <Caps>{t('daily.grades')}</Caps>
+              <View style={{ flexDirection: 'row', flexWrap: 'wrap', marginTop: 4, columnGap: 12, rowGap: 2 }}>
+                {GRADES.map((g) => (
+                  <T key={g.grade} s={12} b={g.grade === grade} c={g.grade === grade ? K.text : K.sub}>
+                    {g.grade + ' ' + g.range + ' (' + t(g.key) + ')'}
+                  </T>
+                ))}
+              </View>
+            </View>
+            <View style={{ height: 1, backgroundColor: K.border, marginTop: 12 }} />
+            <T s={14} mt={10}>{t('daily.streak_value', { p1: streak })}</T>
             {finished.outcome?.freezeUsed ? <T s={13} c={K.sub} mt={4}>{t('daily.freeze_saved')}</T> : null}
             {date !== p.today ? <T s={13} c={K.sub} mt={4}>{t('daily.archive_no_streak')}</T> : null}
             <Btn kind="ink" testID="daily-share" label={t('daily.share')} onPress={() => p.onShare(shareText)} />
@@ -167,14 +256,21 @@ export function DailyCrisisScreen(p: DailyCrisisScreenProps) {
         {header(t('daily.title'), backToHub)}
         <View style={{ paddingHorizontal: 16 }}>
           <T s={13} c={K.sub} mt={6}>{t('daily.decision_of', { p1: shown.index + 1, p2: shown.total })}{mode === 'hard' ? ' · ' + t('daily.hard') : ''}</T>
-          {reaction && shown.index > 0 ? <T s={13} c={K.sub} mt={6}>{reaction}</T> : null}
           <Card>
             <T s={20} serif b>{shown.headline}</T>
             <T s={15} mt={6}>{shown.situation}</T>
-            {shown.briefing && !hideHints ? <T s={13} c={K.sub} mt={8}>{shown.briefing}</T> : null}
+            {shown.briefing && !hideHints ? (
+              <View style={{ marginTop: 12, paddingTop: 10, borderTopWidth: 1, borderColor: K.border }}>
+                <Caps>{t('daily.briefing')}</Caps>
+                <T s={13} c={K.sub} mt={3}>{shown.briefing}</T>
+              </View>
+            ) : null}
           </Card>
+          <View testID="daily-question">
+            <T s={17} serif b mt={18}>{t('daily.what_do_you_do')}</T>
+          </View>
           {shown.options.map((o) => (
-            <Pressable key={o.id} accessibilityRole="button" testID={'daily-option-' + o.id} onPress={() => choose(o.id)} style={{ backgroundColor: K.card, borderWidth: 1, borderColor: K.border, borderRadius: 8, padding: 12, marginTop: 8, minHeight: 44 }}>
+            <Pressable key={o.id} accessibilityRole="button" testID={'daily-option-' + o.id} onPress={() => choose(o.id)} style={{ backgroundColor: K.card, borderWidth: 1, borderColor: K.border, borderRadius: 8, padding: 12, marginTop: 8, minHeight: 44, justifyContent: 'center' }}>
               <T s={16} b>{o.label}</T>
               {!hideHints && o.hint ? <T s={13} c={K.sub} mt={2}>{o.hint}</T> : null}
             </Pressable>
@@ -202,7 +298,7 @@ export function DailyCrisisScreen(p: DailyCrisisScreenProps) {
           </View>
           <T s={24} serif b mt={4}>{t('daily.title')}</T>
           <T s={14} c={K.sub} mt={4}>{t('daily.same_for_all')}</T>
-          {doneToday && todayBest !== null ? <><T s={16} b mt={8}>{t('daily.goal_done', { p1: todayBest })}</T><Btn small kind="ghost" testID="daily-share-today" label={t('daily.share')} onPress={() => p.onShare(t('daily.share_text', { p1: fmtDate(p.today), p2: todayBest, p3: streak }) + (p.state.runs[p.today]?.standard?.score === todayBest ? '' : ' ' + t('daily.share_hard')))} /></> : null}
+          {doneToday && todayBest !== null ? <><T s={16} b mt={8}>{t('daily.goal_done', { p1: todayBest })}</T><Btn small kind="ghost" testID="daily-share-today" label={t('daily.share')} onPress={() => p.onShare(withScoreScale(t('daily.share_text', { p1: fmtDate(p.today), p2: todayBest, p3: streak })) + (p.state.runs[p.today]?.standard?.score === todayBest ? '' : ' ' + t('daily.share_hard')))} /></> : null}
           <Btn testID="daily-play" label={doneToday ? t('daily.play_again') : t('daily.play')} onPress={() => start(p.today, 'standard')} />
           <Btn kind="ghost" testID="daily-hard" label={p.hasPass ? t('daily.hard') : t('daily.hard_locked')} onPress={() => { if (!E.canPlayHardMode(p.hasPass)) { showOffer(); return; } start(p.today, 'hard'); }} />
           {p.hasPass ? <T s={12} c={K.sub} mt={4}>{t('daily.no_hints')}</T> : null}
@@ -251,11 +347,20 @@ export function DailyCrisisScreen(p: DailyCrisisScreenProps) {
 const HOURS = [7, 8, 12, 18, 19, 21];
 function HourPicker({ hour, set }: { hour: number; set: (h: number) => void }) {
   return (
-    <View style={{ flexDirection: 'row', flexWrap: 'wrap', marginTop: 8 }}>
-      {HOURS.map((h) => (
-        <Pressable key={h} accessibilityRole="button" accessibilityState={{ selected: h === hour }} onPress={() => set(h)} style={{ paddingVertical: 8, paddingHorizontal: 12, borderRadius: 16, borderWidth: 1, borderColor: h === hour ? K.gold : K.border, marginRight: 6, marginBottom: 6, minHeight: 36 }}>
-          <T s={14} c={h === hour ? K.gold : K.text}>{hourLabel(h)}</T>
-        </Pressable>
+    <View style={{ flexDirection: 'row', flexWrap: 'wrap', marginTop: 10, gap: 8 }}>
+      {[0, 3].map((offset) => (
+        <View key={offset} style={{ flexDirection: 'row', width: '100%', gap: 8 }}>
+          {HOURS.slice(offset, offset + 3).map((h) => {
+            const selected = h === hour;
+            return (
+              <Pressable key={h} testID={'daily-reminder-hour-' + h} accessibilityRole="button" accessibilityLabel={hourLabel(h)} accessibilityState={{ selected }} onPress={() => set(h)}
+                style={{ flex: 1, minWidth: 44, minHeight: 44, paddingVertical: 8, paddingHorizontal: 4, borderRadius: 16, borderWidth: 1, borderColor: selected ? K.ink : K.border, backgroundColor: selected ? K.ink : K.card, flexDirection: 'row', alignItems: 'center', justifyContent: 'center' }}>
+                {selected ? <Text maxFontSizeMultiplier={1.35} style={{ color: K.onInk, fontSize: 14, fontWeight: '700', marginRight: 4 }}>{'✓'}</Text> : null}
+                <T s={14} b={selected} c={selected ? K.onInk : K.text}>{hourLabel(h)}</T>
+              </Pressable>
+            );
+          })}
+        </View>
       ))}
     </View>
   );

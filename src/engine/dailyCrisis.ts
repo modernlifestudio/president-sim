@@ -12,7 +12,7 @@
  * Streaks use UTC days. Kind miss rule: one missed day per ISO week is frozen automatically.
  */
 import type { StorageAdapter } from './save';
-import { hashStr } from './rng';
+import { hashStr, makeRng, next as nextRandom } from './rng';
 import { ALL_SCENARIOS } from './scenarios/library';
 import type { ScenarioDef, ScenarioOption, ScenarioEffect } from './scenarios/types';
 import { loadContent } from '../content/loader';
@@ -38,7 +38,8 @@ export function isoWeekKey(key: string): string {
 
 // ------------------------------------------------------------------ daily selection
 
-const scenarioPool = (): ScenarioDef[] => [...ALL_SCENARIOS].sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
+let scenarioPoolCache: ScenarioDef[] | null = null;
+const scenarioPool = (): ScenarioDef[] => scenarioPoolCache ?? (scenarioPoolCache = [...ALL_SCENARIOS].sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0)));
 let chainRootsCache: GameEvent[] | null = null;
 function chainRoots(): GameEvent[] {
   if (chainRootsCache) return chainRootsCache;
@@ -48,13 +49,68 @@ function chainRoots(): GameEvent[] {
 }
 
 export interface DailyPick { date: string; scenarioId: string; chainRootId: string }
-/** The crisis for a UTC date. Depends only on the date, so every player gets the same one. */
-export function dailyPick(date: string): DailyPick {
+/** Dates before this UTC day keep the original selection, so previously played crises and archive replays stay the same. */
+export const DAILY_CYCLE_START = '2026-12-30';
+
+function legacyPick(date: string): DailyPick {
   const pool = scenarioPool();
   const roots = chainRoots();
   const scenario = pool[hashStr('president-sim-daily-crisis:' + date) % pool.length];
   const root = roots[hashStr('president-sim-daily-aftermath:' + date) % roots.length];
   return { date, scenarioId: scenario.id, chainRootId: root.id };
+}
+
+type CycleKind = 'crisis' | 'aftermath';
+const cycleCache = new Map<CycleKind, string[][]>();
+
+/**
+ * Builds shuffled cycles. Items from the end of one cycle cannot open the next cycle,
+ * preventing a near-immediate repeat across the boundary.
+ */
+function cycleOrder<T extends { id: string }>(kind: CycleKind, pool: readonly T[], cycle: number): string[] {
+  let cache = cycleCache.get(kind);
+  if (!cache) { cache = []; cycleCache.set(kind, cache); }
+  const separation = Math.max(0, Math.min(kind === 'crisis' ? 10 : 5, Math.floor((pool.length - 1) / 3)));
+  for (let current = cache.length; current <= cycle; current++) {
+    const order = pool.map((x) => x.id);
+    const rng = makeRng(hashStr('president-sim-daily-' + kind + '-cycle-v2:' + current));
+    for (let i = order.length - 1; i > 0; i--) {
+      const j = Math.floor(nextRandom(rng) * (i + 1));
+      [order[i], order[j]] = [order[j], order[i]];
+    }
+    if (separation > 0) {
+      const previous = current === 0
+        ? Array.from({ length: separation }, (_, i) => {
+            const old = legacyPick(addDays(DAILY_CYCLE_START, -1 - i));
+            return kind === 'crisis' ? old.scenarioId : old.chainRootId;
+          })
+        : cache[current - 1].slice(-separation);
+      const recent = new Set(previous);
+      for (let i = 0; i < separation; i++) {
+        if (!recent.has(order[i])) continue;
+        const j = order.findIndex((id, index) => index >= separation && !recent.has(id));
+        if (j >= 0) [order[i], order[j]] = [order[j], order[i]];
+      }
+    }
+    cache.push(order);
+  }
+  return cache[cycle];
+}
+
+function pickInCycle<T extends { id: string }>(kind: CycleKind, pool: readonly T[], date: string): string {
+  const elapsed = daysBetween(DAILY_CYCLE_START, date);
+  const cycle = Math.floor(elapsed / pool.length);
+  return cycleOrder(kind, pool, cycle)[elapsed % pool.length];
+}
+
+/** The crisis for a UTC date. Depends only on the date, so every player gets the same one. */
+export function dailyPick(date: string): DailyPick {
+  if (date < DAILY_CYCLE_START) return legacyPick(date);
+  return {
+    date,
+    scenarioId: pickInCycle('crisis', scenarioPool(), date),
+    chainRootId: pickInCycle('aftermath', chainRoots(), date),
+  };
 }
 
 // ------------------------------------------------------------------ steps and options
@@ -195,6 +251,38 @@ export function dailyScore(date: string, mode: DailyMode, choices: readonly stri
   if (max <= min) return 100;
   return Math.max(0, Math.min(100, Math.round(((raw - min) / (max - min)) * 100)));
 }
+export type DailyChoiceRating = 'best' | 'good' | 'risky' | 'worst' | 'equal';
+/** Rates one choice against the other options available at the same decision. */
+export function dailyChoiceRating(step: DailyStep, optionId: string): DailyChoiceRating | null {
+  const option = step.options.find((o) => o.id === optionId);
+  if (!option) return null;
+  const qualities = step.options.map((o) => o.quality);
+  const min = Math.min(...qualities), max = Math.max(...qualities);
+  if (max === min) return 'equal';
+  if (option.quality === max) return 'best';
+  if (option.quality === min) return 'worst';
+  return (option.quality - min) / (max - min) >= 0.5 ? 'good' : 'risky';
+}
+
+export interface DailyBreakdownEntry { step: DailyStep; option: DailyOption; rating: DailyChoiceRating }
+export function dailyBreakdown(date: string, mode: DailyMode, choices: readonly string[]): DailyBreakdownEntry[] {
+  const entries: DailyBreakdownEntry[] = [];
+  for (let i = 0; i < choices.length; i++) {
+    const step = dailyStep(date, mode, choices.slice(0, i));
+    const option = step?.options.find((o) => o.id === choices[i]);
+    if (!step || !option) break;
+    entries.push({ step, option, rating: dailyChoiceRating(step, option.id)! });
+  }
+  return entries;
+}
+
+/** Effects of a national crisis choice, whose content has no written public reaction. */
+export function dailyCrisisEffects(step: DailyStep, optionId: string): Effect[] {
+  if (step.source !== 'crisis') return [];
+  const index = step.options.findIndex((o) => o.id === optionId);
+  return index < 0 ? [] : loadContent().events[step.sourceId]?.options[index]?.effects ?? [];
+}
+
 export type DailyGrade = 'A' | 'B' | 'C' | 'D' | 'F';
 export function dailyGrade(score: number): DailyGrade { return score >= 90 ? 'A' : score >= 75 ? 'B' : score >= 60 ? 'C' : score >= 40 ? 'D' : 'F'; }
 

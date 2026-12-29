@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Submit President Sim 1.7.0 (21) to App Review with automatic release.
+"""Submit President Sim 1.7.0 (22) to App Review with automatic release.
 
 Usage:
   PYTHONPATH=/workspace python3 submit.py --dry-run
-  PYTHONPATH=/workspace python3 submit.py --execute [21 | ASC_BUILD_ID]
+  PYTHONPATH=/workspace python3 submit.py --execute [22 | ASC_BUILD_ID]
 
 Without --execute this is a read-only dry run. Refuses until 1.6.0 is READY_FOR_SALE.
 Ignores the open custom-product-page-only review submission 2121976c (never modifies it).
@@ -24,7 +24,7 @@ BASE = Path("/workspace/ps-1.7.0")
 APP = "6846552727"
 BUNDLE = "com.modernlifestudio.presidentsim"
 VERSION = "1.7.0"
-BUILD = "21"
+BUILD = "22"
 PREVIOUS = "1.6.0"
 PROTECTED_SUBMISSIONS = {
     "6853726885",  # App Store in-app event owned by IOS Optimisation
@@ -301,30 +301,30 @@ def find_build(given):
         "&filter[preReleaseVersion.platform]=IOS&limit=20"
     )
     if len(builds) > 1:
-        raise RuntimeError("Multiple builds matched 1.7.0 (21)")
+        raise RuntimeError("Multiple builds matched 1.7.0 (22)")
     build = builds[0] if builds else None
     if build:
         pre = get(f"/builds/{build['id']}/preReleaseVersion")["data"]["attributes"]
         if pre.get("version") != VERSION or pre.get("platform") != "IOS" or build["attributes"].get("version") != BUILD:
-            raise RuntimeError("Build does not match iOS 1.7.0 (21)")
+            raise RuntimeError("Build does not match iOS 1.7.0 (22)")
         if given not in (BUILD, build["id"]):
-            raise RuntimeError("The given build is not 1.7.0 (21)")
+            raise RuntimeError("The given build is not 1.7.0 (22)")
     elif given != BUILD:
-        raise RuntimeError("The given build was not found; only 1.7.0 (21) can be submitted")
+        raise RuntimeError("The given build was not found; only 1.7.0 (22) can be submitted")
     return build
 
 def build_problem(b):
     if not b:
-        return "no build 21 for iOS 1.7.0 was found"
+        return "no build 22 for iOS 1.7.0 was found"
     a = b["attributes"]
     if a.get("processingState") != "VALID":
-        return f"build 21 is {a.get('processingState')}, not VALID"
+        return f"build 22 is {a.get('processingState')}, not VALID"
     if a.get("expired"):
-        return "build 21 has expired"
+        return "build 22 has expired"
     if a.get("buildAudienceType") not in (None, "APP_STORE_ELIGIBLE"):
-        return "build 21 is not eligible for the App Store"
+        return "build 22 is not eligible for the App Store"
     if a.get("usesNonExemptEncryption") is True:
-        return "build 21 unexpectedly uses non-exempt encryption"
+        return "build 22 unexpectedly uses non-exempt encryption"
     return None
 
 def select_info(infos, editable_only=False):
@@ -339,7 +339,7 @@ def select_info(infos, editable_only=False):
 def main():
     global DRY_RUN
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter, allow_abbrev=False)
-    parser.add_argument("build", nargs="?", default=BUILD, help="Build number 21 or its App Store Connect build ID")
+    parser.add_argument("build", nargs="?", default=BUILD, help="Build number 22 or its App Store Connect build ID")
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--dry-run", action="store_true", help="Read and validate only; make no changes (default)")
     mode.add_argument("--execute", action="store_true", help="Submit to App Review with automatic release")
