@@ -1,6 +1,7 @@
 import type { GameState, PartyId } from './types';
 import { STATES, SPLIT_DISTRICTS, EV_TO_WIN, TOTAL_EV } from './data/states';
 import { type Rng, gauss, clamp } from './rng';
+import { voterElectionEffect } from './voters';
 /** Player's lean in a state (positive = good for player). */
 export function playerLean(party: PartyId, stateLean: number, ideologyAvg: number): number {
   if (party === 'D') return stateLean; if (party === 'R') return -stateLean;
@@ -27,6 +28,7 @@ export function nationalEnvironment(g: GameState): number {
   const diff = g.settings.difficulty; m += diff === 'accessible' ? 0.8 : diff === 'hardcore' ? -0.6 : 0;
   const b4 = (g as GameState & { b4?: { campaign?: { momentum: number; registration: number; endorsements: number }; transition?: { chosen?: { edge: number } | null } | null } }).b4;
   if (b4?.campaign && g.office === 'president') m += Math.min(GROUNDWORK_CAP, Math.min(1.5, b4.campaign.momentum * 0.25) + b4.campaign.registration * 0.15 + b4.campaign.endorsements * 0.15) + (b4.transition?.chosen?.edge ?? 0) - incumbentHeadwind(g).total;
+  m += voterElectionEffect(g);
   return clamp(m, -25, 25);
 }
 export function statePoll(g: GameState, code: string, lean: number): number { return playerLean(g.settings.party, lean, avgIdeology(g)) + nationalEnvironment(g) + (g.states[code]?.campaign ?? 0) + (g.settings.stateBonus?.[code] ?? 0); }

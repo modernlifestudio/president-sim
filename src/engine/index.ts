@@ -24,3 +24,5 @@ export * from './scenarios/engine';
 export * from './scenarios/library';
 export * from './dailyCrisis';
 export * from './dynasty';
+export * from './voters';
+export * from './endings';

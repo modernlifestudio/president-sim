@@ -1,3 +1,4 @@
+import { migrateEndings, recordTermEnding } from './endings';
 import type { GameState, ForeignActor, PartyId } from './types';
 import type { B4State } from './build4';
 import type { B3State } from './build3';
@@ -244,6 +245,18 @@ function finishLegacyTerm(g: GameState, ending: LegacyEnding): LegacyTerm | null
   };
   c.recorded = true;
   d.terms.push(term);
+  if (!g.endings) {
+    // Existing terms from an older save are collected before this new one.
+    d.terms.pop();
+    const wasOver = g.gameOver;
+    g.gameOver = false;
+    c.recorded = false;
+    migrateEndings(g);
+    c.recorded = true;
+    g.gameOver = wasOver;
+    d.terms.push(term);
+  }
+  recordTermEnding(g, term);
   return term;
 }
 

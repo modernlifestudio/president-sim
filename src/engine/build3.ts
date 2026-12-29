@@ -1,3 +1,4 @@
+import { categoryIssue, reactToBudget, reactToMeasure } from './voters';
 import { recordLegacyDecision } from './dynasty';
 import type { GameState, Effect, Bill, Legislator, StatKey, ForeignActor } from './types';
 import { applyEffects, log, hardness } from './core';
@@ -272,11 +273,12 @@ export function submitBudget(g: GameState): { ok: boolean; text: string; preview
   return { ok: false, text: (h.passed ? 'The Senate' : 'The House') + ' rejected your budget (approval −1, unity −1). Win over a bloc or negotiate, then try again next month for ' + resubmitCost(g) + ' capital.', preview: pv };
 }
 function enactBudget(g: GameState, L: FiscalLevers, pv: BudgetPreview) {
+  const budgetBeforeVoters = { ...g.budget };
   const s = b3(g); const f = s.fiscal; const prev = f.levers; f.levers = { ...L }; f.draft = null; f.status = 'approved'; f.approvedFy = g.year + 1; f.crUntilTurn = -1; f.crCount = 0; f.attempts = 0; f.fatigue = 0; f.failedVotes = 0; f.mods = { opposition: 0, swing: 0, party: 0, publicPressure: 0, vetoThreat: 0 }; f.neg = {}; f.negUses = {}; g.capital = clamp(g.capital + 2, 0, 40); b4(g).wins.push({ label: 'Budget passed', turn: g.turn });
   Object.assign(g.budget, leversToBudgetPatch(g, L)); const extra = (L.cyberIntel - BASE_LEVERS.cyberIntel) + (L.energyGreen - BASE_LEVERS.energyGreen); g.budget.other += extra - f.extraOther; f.extraOther = extra;
   g.budgetPassedYear = g.year; g.approval = clamp(g.approval + clamp(pv.deltas.approval, -4, 4) * 0.5, 5, 95); noteDriver(g, 'approval', 'Budget enacted', pv.deltas.approval * 0.5);
   if (f.shutdownActive) endShutdown(g, 'Budget deal'); if (L.cyberIntel !== prev.cyberIntel) noteDriver(g, 'cyber', 'Cyber & Intel budget', (L.cyberIntel - prev.cyberIntel) / 20);
-  log(g, 'FY' + (g.year + 1) + ' budget signed into law.'); recordPeak(g, 'budget_passed');
+  reactToBudget(g, budgetBeforeVoters); log(g, 'FY' + (g.year + 1) + ' budget signed into law.'); recordPeak(g, 'budget_passed');
 }
 export type NegotiationId = 'bipartisan_compromise' | 'committee_concessions' | 'whip_caucus' | 'target_swing_senators' | 'executive_compromise' | 'bully_pulpit' | 'threaten_veto' | 'continuing_resolution';
 export const NEGOTIATIONS: Record<NegotiationId, { label: string; capital: number; text: string; tradeoff: string }> = {
@@ -636,9 +638,9 @@ export function signOrder(g: GameState, id: string): { ok: boolean; text: string
   g.capital -= ins.capitalCost; g.executiveOrders.push({ id, title: ins.title, position: ins.position, turn: g.turn, active: true }); g.stats.eos++; fx(g, ins.effects, ins.title); s.orders.signedTurns.push(g.turn); if (s.orders.signedTurns.length > 30) s.orders.signedTurns.shift();
   if (ins.fatigueExtra > 0) { s.orders.fatigue++; g.congressRel = clamp(g.congressRel - ins.fatigueExtra * 2, -50, 50); g.approval = clamp(g.approval - ins.fatigueExtra * 0.5, 5, 95); noteDriver(g, 'approval', 'Executive overreach', -ins.fatigueExtra * 0.5); }
   if (next(g.rng) < ins.liveJudicialRisk / 100) g.cases.push({ id: 'case-' + id + '-' + g.turn, subject: ins.title, position: ins.position, strength: clamp(ins.strength - ins.fatigueExtra * 0.08, 0.05, 1), filedTurn: g.turn, resolveTurn: g.turn + 3 + Math.floor(next(g.rng) * 4), kind: 'eo', refId: id });
-  log(g, 'Executive order signed: ' + ins.title); recordLegacyDecision(g, { kind: 'order', title: ins.title, choice: '', weight: 4 }); return { ok: true, text: 'Signed: ' + ins.title };
+  reactToMeasure(g, ins.title, categoryIssue(ins.category), ins.position, 0.6, 'order'); log(g, 'Executive order signed: ' + ins.title); recordLegacyDecision(g, { kind: 'order', title: ins.title, choice: '', weight: 4 }); return { ok: true, text: 'Signed: ' + ins.title };
 }
-export function revokeOrder(g: GameState, id: string) { const eo = g.executiveOrders.find((e) => e.id === id && e.active); if (!eo) return false; eo.active = false; log(g, 'Revoked executive order: ' + eo.title); return true; }
+export function revokeOrder(g: GameState, id: string) { const eo = g.executiveOrders.find((e) => e.id === id && e.active); if (!eo) return false; eo.active = false; reactToMeasure(g, 'Revoked: ' + eo.title, categoryIssue(ORDER_BY_ID[id]?.category ?? 'society'), eo.position, -0.3, 'order'); log(g, 'Revoked executive order: ' + eo.title); return true; }
 
 /* ================================ Approval & political operations ================================ */
 export type GroupId = 'swingStates' | 'base' | 'independents' | 'business' | 'youth' | 'seniors';

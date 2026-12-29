@@ -58,4 +58,21 @@ export function evaluateAchievements(g: GameState): Achievement[] {
 const KEY = 'potus-achievements';
 /** Lifetime achievements persist across campaigns. */
 export async function loadLifetime(a: StorageAdapter): Promise<Record<string, number>> { try { const s = await a.getItem(KEY); return s ? JSON.parse(s) : {}; } catch { return {}; } }
-export async function recordLifetime(a: StorageAdapter, ids: string[]): Promise<Record<string, number>> { const cur = await loadLifetime(a); let changed = false; for (const id of ids) if (!cur[id]) { cur[id] = Date.now(); changed = true; } if (changed) await a.setItem(KEY, JSON.stringify(cur)); return cur; }
+let lifetimeChain: Promise<unknown> = Promise.resolve();
+export function updateLifetime(a: StorageAdapter, incoming: Record<string, number>): Promise<Record<string, number>> {
+  const task = lifetimeChain.catch(() => undefined).then(async () => {
+    const cur = await loadLifetime(a); let changed = false;
+    for (const [id, at] of Object.entries(incoming)) {
+      if (!cur[id]) { cur[id] = at; changed = true; }
+      else if (at && at < cur[id]) { cur[id] = at; changed = true; }
+    }
+    if (changed) await a.setItem(KEY, JSON.stringify(cur));
+    return cur;
+  });
+  lifetimeChain = task;
+  return task;
+}
+export async function recordLifetime(a: StorageAdapter, ids: string[]): Promise<Record<string, number>> {
+  const now = Date.now();
+  return updateLifetime(a, Object.fromEntries(ids.map((id) => [id, now])));
+}

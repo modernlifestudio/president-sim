@@ -1,3 +1,4 @@
+import { updateLifetime } from './achievements';
 import type { StorageAdapter, SlotMeta } from './save';
 import { SLOTS } from './save';
 /** Cloud key-value store (iCloud NSUbiquitousKeyValueStore on iOS). Only user-generated saves, achievements and unlock state are synced. */
@@ -23,7 +24,7 @@ export async function syncAll(local: StorageAdapter, cloud: CloudKV, now = Date.
   try {
     if (!(await cloud.isAvailable())) return { ...rep, status: 'unavailable' };
     // achievements and entitlements first (tiny)
-    const ach = mergeAchievements(parse<Record<string, number>>(await local.getItem('potus-achievements')) ?? {}, parse<Record<string, number>>(await cloud.getItem('potus-achievements')) ?? {});
+    const ach = await updateLifetime(local, parse<Record<string, number>>(await cloud.getItem('potus-achievements')) ?? {});
     const achS = JSON.stringify(ach); await local.setItem('potus-achievements', achS); await cloud.setItem('potus-achievements', achS); rep.bytes += byteLen(achS);
     const ent = mergeEntitlements(parse(await local.getItem('potus-entitlements')), parse(await cloud.getItem('potus-entitlements')));
     const entS = JSON.stringify(ent); await local.setItem('potus-entitlements', entS); await cloud.setItem('potus-entitlements', entS); rep.bytes += byteLen(entS);
