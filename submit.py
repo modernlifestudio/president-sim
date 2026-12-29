@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Submit President Sim 1.6.0 (20) to App Review with automatic release.
+"""Submit President Sim 1.7.0 (21) to App Review with automatic release.
 
 Usage:
   PYTHONPATH=/workspace python3 submit.py --dry-run
-  PYTHONPATH=/workspace python3 submit.py --execute [20 | ASC_BUILD_ID]
+  PYTHONPATH=/workspace python3 submit.py --execute [21 | ASC_BUILD_ID]
 
-Without --execute this is a read-only dry run. Refuses until 1.5.0 is READY_FOR_SALE.
+Without --execute this is a read-only dry run. Refuses until 1.6.0 is READY_FOR_SALE.
+Ignores the open custom-product-page-only review submission 2121976c (never modifies it).
 Does not build, upload, modify territories or cancel any review submission.
 """
 import argparse
@@ -19,12 +20,12 @@ sys.path.insert(0, "/workspace")
 import asc
 import requests
 
-BASE = Path("/workspace/president-sim-1.6.0")
+BASE = Path("/workspace/ps-1.7.0")
 APP = "6846552727"
 BUNDLE = "com.modernlifestudio.presidentsim"
-VERSION = "1.6.0"
-BUILD = "20"
-PREVIOUS = "1.5.0"
+VERSION = "1.7.0"
+BUILD = "21"
+PREVIOUS = "1.6.0"
 PROTECTED_SUBMISSIONS = {
     "6853726885",  # App Store in-app event owned by IOS Optimisation
     "2121976c-cef6-4125-ac8b-cabf125e3d64",  # President Sim, 25 Dec 2026
@@ -36,7 +37,7 @@ API = "https://api.appstoreconnect.apple.com"
 IOSOPT_LOCALES = {"en-AU", "en-CA", "de-DE", "ja", "ko"}
 WRITABLE_LOCALES = ("en-US", "en-GB")
 URL_ATTRS = ("supportUrl", "marketingUrl", "privacyPolicyUrl", "privacyChoicesUrl", "privacyPolicyText")
-WHATS_NEW = "Hand routine inbox decisions to your chief of staff. Choose which kinds of items your staff handle, set how they decide, and read a daily summary. Major crises still come to you. Included with the Full Game Unlock."
+WHATS_NEW = "Build your own national address. Choose the occasion, the tone, up to two policy priorities and the lines for each section, then see how the speech lands with voters, Congress and your approval rating. Share your result card. Included with the Full Game Unlock."
 ACHIEVEMENTS = [
     "presidentsim_ending_campaign_win",
     "presidentsim_ending_coalition",
@@ -272,6 +273,24 @@ def game_center_plan(existing=()):
                 blockers.append(f"Game Center {vendor} is {state} and is not part of this review submission")
     return plan, blockers
 
+CPP_ONLY_SUBMISSION = "2121976c-cef6-4125-ac8b-cabf125e3d64"
+
+
+def is_cpp_only_submission(sid):
+    """True only for the known 25 Dec submission when every item is a custom product page version."""
+    if sid != CPP_ONLY_SUBMISSION:
+        return False
+    items = listing(f"/reviewSubmissions/{sid}/items?include=appCustomProductPageVersion&limit=200")
+    if not items:
+        return False
+    for item in items:
+        kinds = [k for k, v in (item.get("relationships") or {}).items()
+                 if k != "reviewSubmission" and isinstance((v or {}).get("data"), dict) and v["data"].get("id")]
+        if kinds != ["appCustomProductPageVersion"]:
+            return False
+    return True
+
+
 def review_plan(existing=()):
     return game_center_plan(existing)
 
@@ -282,30 +301,30 @@ def find_build(given):
         "&filter[preReleaseVersion.platform]=IOS&limit=20"
     )
     if len(builds) > 1:
-        raise RuntimeError("Multiple builds matched 1.6.0 (20)")
+        raise RuntimeError("Multiple builds matched 1.7.0 (21)")
     build = builds[0] if builds else None
     if build:
         pre = get(f"/builds/{build['id']}/preReleaseVersion")["data"]["attributes"]
         if pre.get("version") != VERSION or pre.get("platform") != "IOS" or build["attributes"].get("version") != BUILD:
-            raise RuntimeError("Build does not match iOS 1.6.0 (20)")
+            raise RuntimeError("Build does not match iOS 1.7.0 (21)")
         if given not in (BUILD, build["id"]):
-            raise RuntimeError("The given build is not 1.6.0 (20)")
+            raise RuntimeError("The given build is not 1.7.0 (21)")
     elif given != BUILD:
-        raise RuntimeError("The given build was not found; only 1.6.0 (20) can be submitted")
+        raise RuntimeError("The given build was not found; only 1.7.0 (21) can be submitted")
     return build
 
 def build_problem(b):
     if not b:
-        return "no build 20 for iOS 1.6.0 was found"
+        return "no build 21 for iOS 1.6.0 was found"
     a = b["attributes"]
     if a.get("processingState") != "VALID":
-        return f"build 20 is {a.get('processingState')}, not VALID"
+        return f"build 21 is {a.get('processingState')}, not VALID"
     if a.get("expired"):
-        return "build 20 has expired"
+        return "build 21 has expired"
     if a.get("buildAudienceType") not in (None, "APP_STORE_ELIGIBLE"):
-        return "build 20 is not eligible for the App Store"
+        return "build 21 is not eligible for the App Store"
     if a.get("usesNonExemptEncryption") is True:
-        return "build 20 unexpectedly uses non-exempt encryption"
+        return "build 21 unexpectedly uses non-exempt encryption"
     return None
 
 def select_info(infos, editable_only=False):
@@ -320,12 +339,12 @@ def select_info(infos, editable_only=False):
 def main():
     global DRY_RUN
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter, allow_abbrev=False)
-    parser.add_argument("build", nargs="?", default=BUILD, help="Build number 20 or its App Store Connect build ID")
+    parser.add_argument("build", nargs="?", default=BUILD, help="Build number 21 or its App Store Connect build ID")
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--dry-run", action="store_true", help="Read and validate only; make no changes (default)")
     mode.add_argument("--execute", action="store_true", help="Submit to App Review with automatic release")
     parser.add_argument("--wait-for-previous", type=int, default=0, metavar="SECONDS",
-                        help="With --execute, wait up to this long for 1.5.0 to become live")
+                        help="With --execute, wait up to this long for 1.6.0 to become live")
     parser.add_argument("--wait", type=int, default=0, metavar="SECONDS", help="Wait for Apple to finish processing the build")
     args = parser.parse_args()
     DRY_RUN = not args.execute
@@ -361,7 +380,7 @@ def main():
     current = next((v for v in versions if v["attributes"]["versionString"] == VERSION), None)
     if not previous and not DRY_RUN:
         raise RuntimeError(f"Previous version {PREVIOUS} not found")
-    # For a dry run before 1.5.0 exists, show current metadata without treating it as 1.5.0.
+    # For a dry run before 1.6.0 exists, show current metadata without treating it as 1.5.0.
     source = current or previous or (versions[0] if versions else None)
     if not source:
         raise RuntimeError("No existing App Store version found")
@@ -394,6 +413,8 @@ def main():
             ours = s["id"] == own and s["id"] not in PROTECTED_SUBMISSIONS and st == "READY_FOR_REVIEW"
             if ours:
                 existing = submission_items(s["id"])
+            elif is_cpp_only_submission(s["id"]):
+                print(f"Ignoring custom-product-page-only review submission {s['id']} ({st}); it is left alone.")
             else:
                 blockers.append(f"another review submission is open: {s['id']} ({st})")
 
@@ -510,7 +531,7 @@ def main():
     for s in latest_submissions:
         st = s["attributes"].get("state")
         ours = s["id"] == own and s["id"] not in PROTECTED_SUBMISSIONS and st == "READY_FOR_REVIEW"
-        if st not in ("COMPLETE", "COMPLETING") and not ours:
+        if st not in ("COMPLETE", "COMPLETING") and not ours and not is_cpp_only_submission(s["id"]):
             raise RuntimeError(f"Refusing to submit: another review submission is open: {s['id']} ({st})")
 
     sid = None

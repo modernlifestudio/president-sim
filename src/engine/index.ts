@@ -27,3 +27,4 @@ export * from './dynasty';
 export * from './voters';
 export * from './endings';
 export * from './delegation';
+export * from './nationalAddress';

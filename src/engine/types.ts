@@ -45,6 +45,7 @@ export interface Objective { id: string; horizon: 'short' | 'medium' | 'long'; t
 export interface GameSettings { scenario: ScenarioId; mode: GameMode; difficulty: Difficulty; seed: number; splitMeNe: boolean; homeState: string; playerName: string; party: PartyId; customParty?: Party; fullGameUnlocked: boolean; profile?: import('./presidency').PresidentProfile; stateBonus?: Record<string, number> }
 export interface GameState {
   delegation?: import('./delegation').DelegationState;
+  nationalAddress?: import('./nationalAddress').NationalAddressState;
   voters?: import('./voters').VoterState;
   endings?: import('./endings').EndingsState;
   dynasty?: import('./dynasty').DynastyState;

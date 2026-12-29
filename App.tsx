@@ -31,6 +31,8 @@ import { EndingsScreen, useEndingsCollection } from './src/ui/screens/endings';
 import { vt } from './src/i18n/voters';
 import { DelegationScreen } from './src/ui/screens/delegation';
 import { dtg } from './src/i18n/delegation';
+import { NationalAddressScreen } from './src/ui/screens/nationalAddress';
+import { nt as nat } from './src/i18n/nationalAddress';
 import { syncEndingAchievements } from './src/ui/gameCenter';
 import { ENDINGS as ENDING_DEFS } from './src/engine/endings';
 import { parseDebateLink } from './src/engine/debateNight';
@@ -121,7 +123,7 @@ export default function App() {
   const [guide, setGuide] = useState<OB.GuideState>(OB.defaultGuide()); const guideRef = useRef<OB.GuideState>(OB.defaultGuide()); const [guideReady, setGuideReady] = useState(false); const guideStartedSent = useRef(false);
   const [dailyOpen, setDailyOpen] = useState(false);
   const [legacyOpen, setLegacyOpen] = useState(false);
-  const [mandateOpen, setMandateOpen] = useState<null | 'voters' | 'endings' | 'delegation'>(null);
+  const [mandateOpen, setMandateOpen] = useState<null | 'voters' | 'endings' | 'delegation' | 'address'>(null);
   const mandateOpenRef = useRef(false); mandateOpenRef.current = mandateOpen !== null;
   const [multiplayer, setMultiplayer] = useState<{ mode: MultiplayerMode; incoming?: string; key: number } | null>(null);
   const multiplayerRef = useRef(false); multiplayerRef.current = multiplayer !== null;
@@ -538,9 +540,9 @@ export default function App() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [g, endingSignature]);
 
-  const openMandate = (which: 'voters' | 'endings' | 'delegation') => {
+  const openMandate = (which: 'voters' | 'endings' | 'delegation' | 'address') => {
     if (which !== 'endings' && !gRef.current) return;
-    if (which === 'delegation' && gRef.current) E.applyEntitlements(gRef.current, ent);
+    if ((which === 'delegation' || which === 'address') && gRef.current) E.applyEntitlements(gRef.current, ent);
     mandateOpenRef.current = true;
     setMandateOpen(which);
     setGameCenterAccessPoint(false);
@@ -554,7 +556,12 @@ export default function App() {
 
   if (mandateOpen) {
     return (<SafeAreaView style={{ flex: 1, backgroundColor: K.bg }}><View testID="app-column" style={{ flex: 1, width: '100%', maxWidth: COLUMN_MAX, alignSelf: 'center' }}><StatusBar style={K.mode === 'oval' ? 'light' : 'dark'} />
-      {mandateOpen === 'delegation' && g ? <DelegationScreen g={g} unlocked={!!ent.fullUnlock}
+      {mandateOpen === 'address' && g ? <NationalAddressScreen g={g} unlocked={!!ent.fullUnlock}
+        onChanged={() => { flushAchievements(); void E.saveSlot(asyncStorageAdapter, 'autosave', g); bump(); }}
+        onClose={closeMandate}
+        onShare={() => trackGrowth('share_tap', { placement: 'national_address' })}
+        onUnlock={() => { closeMandate(); openPaywall(true, nat('Included in the Full Game Unlock. Build and deliver your own national addresses.')); }} />
+      : mandateOpen === 'delegation' && g ? <DelegationScreen g={g} unlocked={!!ent.fullUnlock}
         onChanged={() => { flushAchievements(); void E.saveSlot(asyncStorageAdapter, 'autosave', g); bump(); }}
         onClose={closeMandate}
         onUnlock={() => { closeMandate(); openPaywall(true, dtg('Included in the Full Game Unlock. Choose which routine items your chief of staff handles automatically.')); }} />
@@ -769,6 +776,7 @@ export default function App() {
           ? dtg('Staff handled {{n}} routine items on the latest day', { n: g.delegation.days[0].decisions.length })
           : dtg('Staff delegation and daily summaries')}
         onPress={() => openMandate('delegation')} />
+      {g.office === 'president' ? <Btn small kind="quiet" testID="open-address" label={nat('National address')} onPress={() => openMandate('address')} /> : null}
       <Caps mt={2}>{t('app.in_tray_awaiting_you', { p1: g.inbox.length })}</Caps>
       <Pills opts={['All', 'Urgent', 'Memos'] as const} v={filter} set={setFilter} label={(v) => (v === 'All' ? t('government.all') : v === 'Urgent' ? t('app.urgent') : t('app.memos')) + ' ' + (v === 'All' ? g.inbox.length : v === 'Urgent' ? g.inbox.filter((p) => urgent(p.eventId)).length : g.inbox.filter((p) => !urgent(p.eventId)).length)} />
       {risks.map((r, i) => <View key={i} style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: r.level === 'danger' ? K.dangerBg : K.warnBg, borderRadius: 12, padding: 10, marginTop: 10 }}><Icon name="alert" size={16} color={r.level === 'danger' ? K.red : K.gold} /><Text maxFontSizeMultiplier={1.35} style={{ color: r.level === 'danger' ? K.red : K.gold, fontWeight: '700', fontSize: 13, marginLeft: 8, flex: 1 }}>{r.text}</Text></View>)}
