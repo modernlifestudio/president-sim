@@ -63,7 +63,7 @@ export function mockAdapter(opts: { available?: boolean; outcome?: 'purchased' |
 /* ---------- Build 3: paid Scenario Packs (separate non-consumables on top of the Full Game) ---------- */
 import { SCENARIO_PRODUCTS, SCENARIO_BUNDLE_PRODUCT, type ScenarioPackId } from './build3';
 export const ALL_PACKS: ScenarioPackId[] = ['greenland', 'debt_crisis', 'pacific_flashpoint'];
-export const ALL_PRODUCT_IDS = [FULL_UNLOCK_PRODUCT_ID, ELECTION_NIGHT_PRODUCT_ID, CHALLENGE_PASS_PRODUCT_ID, ...ALL_PACKS.map((p) => SCENARIO_PRODUCTS[p]), SCENARIO_BUNDLE_PRODUCT];
+export const ALL_PRODUCT_IDS = [FULL_UNLOCK_PRODUCT_ID, CHALLENGE_PASS_PRODUCT_ID, ...ALL_PACKS.map((p) => SCENARIO_PRODUCTS[p]), SCENARIO_BUNDLE_PRODUCT, ELECTION_NIGHT_PRODUCT_ID];
 export function packsFromProducts(ids: string[]): ScenarioPackId[] { if (ids.includes(SCENARIO_BUNDLE_PRODUCT)) return [...ALL_PACKS]; return ALL_PACKS.filter((p) => ids.includes(SCENARIO_PRODUCTS[p])); }
 /** preview: dev/TestFlight-only unlock so all three packs can be tested before Sandbox purchase. Must be false in App Store builds. */
 export function isPackUnlocked(e: Entitlements, id: ScenarioPackId, opts: { preview?: boolean } = {}) { return opts.preview === true || (e.scenarioPacks ?? []).includes(id); }

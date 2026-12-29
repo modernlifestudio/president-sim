@@ -218,3 +218,15 @@ export async function syncDailyCrisisGameCenter(s: DailyCrisisState, todayScore:
     if (s.bestStreak > 0) n.submitScore(STREAK_LEADERBOARD_ID, Math.round(s.bestStreak)).catch(() => undefined);
   } catch { /* never interrupt play */ }
 }
+
+export async function submitHeadToHeadScore(score: number, interactive = false): Promise<boolean> {
+  const n = getNative();
+  if (!n) return false;
+  try {
+    if (!n.isAuthenticated()) {
+      if (!interactive || !(await authenticateGameCenter())) return false;
+    }
+    return await n.submitScore(H2H_LEADERBOARD_ID, Math.max(0, Math.min(1000, Math.round(score))));
+  } catch { return false; }
+}
+import { H2H_LEADERBOARD_ID } from '../engine/headToHead';

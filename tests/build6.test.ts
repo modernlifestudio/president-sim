@@ -73,7 +73,7 @@ describe('Build 6: reminders', () => {
 
 describe('Build 6: IAP readiness', () => {
   it('all six product IDs are exact', () => {
-    expect(E.ALL_PRODUCT_IDS).toEqual(['com.modernlifestudio.presidentsim.fullunlock', 'com.modernlifestudio.presidentsim.challengepass', 'com.modernlifestudio.presidentsim.scenario.greenland', 'com.modernlifestudio.presidentsim.scenario.debtcrisis', 'com.modernlifestudio.presidentsim.scenario.pacificflashpoint', 'com.modernlifestudio.presidentsim.scenarios.bundle']);
+    expect(E.ALL_PRODUCT_IDS).toEqual(['com.modernlifestudio.presidentsim.fullunlock', 'com.modernlifestudio.presidentsim.challengepass', 'com.modernlifestudio.presidentsim.scenario.greenland', 'com.modernlifestudio.presidentsim.scenario.debtcrisis', 'com.modernlifestudio.presidentsim.scenario.pacificflashpoint', 'com.modernlifestudio.presidentsim.scenarios.bundle', 'com.modernlifestudio.presidentsim.electionnight']);
   });
   it('live StoreKit prices win; clean single-currency fallbacks fill gaps; the bundle costs less than three packs', () => {
     const live = { 'com.modernlifestudio.presidentsim.scenario.greenland': '£0.99' };
@@ -98,7 +98,7 @@ describe('Build 6: IAP readiness', () => {
     expect(app).toMatch(/Privacy Policy/); expect(app).toMatch(/Terms of Use/); expect(app).toMatch(/paywall-restore/); expect(meta).toMatch(/BEST VALUE/); expect(meta).toMatch(/Restore Purchases/);
     expect(app).toMatch(/E\.scenarioPreviewFrom\(process\.env\.EXPO_PUBLIC_SCENARIO_PREVIEW\)/);
   });
-  it('build number is at least 6 and version is 1.2.0', () => { const a = JSON.parse(fs.readFileSync('app.json', 'utf8')).expo; expect(a.version).toBe('1.2.0'); expect(Number(a.ios.buildNumber)).toBeGreaterThanOrEqual(6); });
+  it('build number is at least 6 and version is 1.3.0', () => { const a = JSON.parse(fs.readFileSync('app.json', 'utf8')).expo; expect(a.version).toBe('1.3.0'); expect(Number(a.ios.buildNumber)).toBeGreaterThanOrEqual(6); });
 });
 
 describe('Build 6: zero overflow in visual QA', () => {
