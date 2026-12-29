@@ -1,10 +1,11 @@
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { View, ScrollView, Pressable, Text } from 'react-native';
 import * as E from '../../engine';
 import { K, T, Caps, Card, Btn, Chip, Row, Section } from '../kit';
 import { Icon } from '../Icon';
 import { t, INTL_TAG, getLocale, type UiKey } from '../../i18n';
 import { localizeScenario, localizeEvent } from '../../i18n/content';
+import { useLocale } from '../../i18n/react';
 
 type DState = E.DailyCrisisState;
 type Mode = E.DailyMode;
@@ -22,6 +23,7 @@ export interface DailyCrisisScreenProps {
   onBuyPass: () => void;
   onRestore: () => void;
   onEnableReminder: (hour: number) => Promise<'scheduled' | 'denied' | 'unavailable'>;
+  onDismissReminder: () => void;
   onDisableReminder: () => void;
   onLeaderboards: () => void;
   onClose: () => void;
@@ -61,22 +63,54 @@ export function DailyCrisisScreen(p: DailyCrisisScreenProps) {
   const [reaction, setReaction] = useState<string | null>(null);
   const [finished, setFinished] = useState<{ score: number; outcome: E.StreakOutcome | null } | null>(null);
   const [showPass, setShowPass] = useState(false);
+  const [scrollRequest, setScrollRequest] = useState(0);
+  const [reminderNote, setReminderNote] = useState('');
+  const hubScroll = useRef<ScrollView>(null);
+  const actionLock = useRef(false);
+  const locale = useLocale();
+  useEffect(() => { actionLock.current = false; }, [date, mode, choices, finished]);
+  useEffect(() => {
+    if (!scrollRequest) return;
+    const timer = setTimeout(() => hubScroll.current?.scrollToEnd({ animated: true }), 100);
+    return () => clearTimeout(timer);
+  }, [scrollRequest]);
 
   const step = useMemo(() => (date && !finished ? E.dailyStep(date, mode, choices) : null), [date, mode, choices, finished]);
-  const shown = useMemo(() => (step && date ? E.localizeDailyStep(step, date, mode, choices, (d) => localizeScenario(d), (e) => localizeEvent(e)) : null), [step, date, mode, choices]);
+  const shown = useMemo(() => (step && date ? E.localizeDailyStep(step, date, mode, choices, (d) => localizeScenario(d), (e) => localizeEvent(e)) : null), [step, date, mode, choices, locale]);
 
-  const start = (d: string, m: Mode) => { setDate(d); setMode(m); setChoices([]); setReaction(null); setFinished(null); };
+  const showOffer = () => { setShowPass(true); setScrollRequest((n) => n + 1); };
+  const start = (d: string, m: Mode) => {
+    const today = E.utcDateKey();
+    if (!E.canPlayDaily(d, today, p.hasPass) || (m === 'hard' && !E.canPlayHardMode(p.hasPass))) {
+      setDate(null); setFinished(null); showOffer(); return;
+    }
+    actionLock.current = false;
+    setDate(d); setMode(m); setChoices([]); setReaction(null); setFinished(null);
+  };
+  const handleReminder = async (hour: number) => {
+    const r = await p.onEnableReminder(hour);
+    setReminderNote(r === 'scheduled' ? '' : r === 'denied' ? t('daily.reminder_denied') : t('daily.reminder_unavailable'));
+    return r;
+  };
   const backToHub = () => { setDate(null); setChoices([]); setReaction(null); setFinished(null); };
 
   const choose = (id: string) => {
-    if (!date || !step) return;
+    if (!date || !step || actionLock.current) return;
+    const today = E.utcDateKey();
+    // A run already started before midnight UTC may finish, but is then saved as a past crisis.
+    const finishingPreviousDay = date === E.addDays(today, -1) && (mode !== 'hard' || E.canPlayHardMode(p.hasPass));
+    if (!finishingPreviousDay && (!E.canPlayDaily(date, today, p.hasPass) || (mode === 'hard' && !E.canPlayHardMode(p.hasPass)))) {
+      backToHub(); showOffer(); return;
+    }
     const opt = step.options.find((o) => o.id === id);
+    if (!opt) return;
+    actionLock.current = true;
     const next = [...choices, id];
     setChoices(next);
     setReaction(opt?.reaction || null);
     if (next.length >= E.dailyDecisionCount(mode)) {
       const score = E.dailyScore(date, mode, next);
-      const outcome = E.recordDailyRun(p.state, date, mode, next, p.today);
+      const outcome = E.recordDailyRun(p.state, date, mode, next, today);
       p.onChange(outcome.state);
       p.onCompleted(outcome, date, mode, score);
       setFinished({ score, outcome });
@@ -100,7 +134,7 @@ export function DailyCrisisScreen(p: DailyCrisisScreenProps) {
     const shareText = t('daily.share_text', { p1: fmtDate(date), p2: finished.score, p3: streak }) + (mode === 'hard' ? ' ' + t('daily.share_hard') : '');
     const askReminder = !p.state.reminderAsked && p.state.played > 0;
     return (
-      <ScrollView contentContainerStyle={{ paddingBottom: 40 }}>
+      <ScrollView key="result" contentContainerStyle={{ paddingBottom: 40 }}>
         {header(t('daily.title'), backToHub)}
         <View style={{ paddingHorizontal: 16 }}>
           <Card tint={K.gold}>
@@ -116,7 +150,8 @@ export function DailyCrisisScreen(p: DailyCrisisScreenProps) {
             {date !== p.today ? <T s={13} c={K.sub} mt={4}>{t('daily.archive_no_streak')}</T> : null}
             <Btn kind="ink" testID="daily-share" label={t('daily.share')} onPress={() => p.onShare(shareText)} />
           </Card>
-          {askReminder ? <ReminderCard state={p.state} onChange={p.onChange} onEnable={p.onEnableReminder} /> : null}
+          {askReminder ? <ReminderCard state={p.state} onDismiss={p.onDismissReminder} onEnable={handleReminder} /> : null}
+          {reminderNote ? <T s={13} c={K.sub} mt={8}>{reminderNote}</T> : null}
           {mode === 'standard' && p.hasPass && !p.state.runs[date]?.hard ? <Btn kind="ghost" label={t('daily.try_hard')} onPress={() => start(date, 'hard')} /> : null}
           <Btn kind="quiet" label={t('daily.back_to_daily')} onPress={backToHub} />
         </View>
@@ -128,7 +163,7 @@ export function DailyCrisisScreen(p: DailyCrisisScreenProps) {
   if (date && shown) {
     const hideHints = mode === 'hard';
     return (
-      <ScrollView contentContainerStyle={{ paddingBottom: 40 }}>
+      <ScrollView key={date + mode + choices.length} contentContainerStyle={{ paddingBottom: 40 }}>
         {header(t('daily.title'), backToHub)}
         <View style={{ paddingHorizontal: 16 }}>
           <T s={13} c={K.sub} mt={6}>{t('daily.decision_of', { p1: shown.index + 1, p2: shown.total })}{mode === 'hard' ? ' · ' + t('daily.hard') : ''}</T>
@@ -156,7 +191,7 @@ export function DailyCrisisScreen(p: DailyCrisisScreenProps) {
   const doneToday = E.completedToday(p.state, p.today);
   const todayBest = E.bestScoreFor(p.state, p.today);
   return (
-    <ScrollView contentContainerStyle={{ paddingBottom: 40 }}>
+    <ScrollView key="hub" ref={hubScroll} contentContainerStyle={{ paddingBottom: 40 }}>
       {header(t('daily.title'), p.onClose)}
       <View style={{ paddingHorizontal: 16 }}>
         <Card bar={K.gold}>
@@ -167,9 +202,9 @@ export function DailyCrisisScreen(p: DailyCrisisScreenProps) {
           </View>
           <T s={24} serif b mt={4}>{t('daily.title')}</T>
           <T s={14} c={K.sub} mt={4}>{t('daily.same_for_all')}</T>
-          {doneToday && todayBest !== null ? <T s={16} b mt={8}>{t('daily.goal_done', { p1: todayBest })}</T> : null}
+          {doneToday && todayBest !== null ? <><T s={16} b mt={8}>{t('daily.goal_done', { p1: todayBest })}</T><Btn small kind="ghost" testID="daily-share-today" label={t('daily.share')} onPress={() => p.onShare(t('daily.share_text', { p1: fmtDate(p.today), p2: todayBest, p3: streak }) + (p.state.runs[p.today]?.standard?.score === todayBest ? '' : ' ' + t('daily.share_hard')))} /></> : null}
           <Btn testID="daily-play" label={doneToday ? t('daily.play_again') : t('daily.play')} onPress={() => start(p.today, 'standard')} />
-          <Btn kind="ghost" testID="daily-hard" label={p.hasPass ? t('daily.hard') : t('daily.hard_locked')} onPress={() => { if (!E.canPlayHardMode(p.hasPass)) { setShowPass(true); return; } start(p.today, 'hard'); }} />
+          <Btn kind="ghost" testID="daily-hard" label={p.hasPass ? t('daily.hard') : t('daily.hard_locked')} onPress={() => { if (!E.canPlayHardMode(p.hasPass)) { showOffer(); return; } start(p.today, 'hard'); }} />
           {p.hasPass ? <T s={12} c={K.sub} mt={4}>{t('daily.no_hints')}</T> : null}
         </Card>
 
@@ -189,14 +224,15 @@ export function DailyCrisisScreen(p: DailyCrisisScreenProps) {
           const best = E.bestScoreFor(p.state, d);
           const allowed = E.canPlayDaily(d, p.today, p.hasPass);
           return (
-            <Pressable key={d} accessibilityRole="button" testID={'daily-archive-' + d} onPress={() => { if (!allowed) { setShowPass(true); return; } start(d, 'standard'); }} style={{ flexDirection: 'row', alignItems: 'center', minHeight: 44, paddingVertical: 8, borderBottomWidth: 1, borderColor: K.border }}>
+            <Pressable key={d} accessibilityRole="button" testID={'daily-archive-' + d} onPress={() => { if (!allowed) { showOffer(); return; } start(d, 'standard'); }} style={{ flexDirection: 'row', alignItems: 'center', minHeight: 44, paddingVertical: 8, borderBottomWidth: 1, borderColor: K.border }}>
               <T s={15} flex>{fmtDate(d)}</T>
               <T s={14} c={K.sub}>{!allowed ? t('daily.locked') : best !== null ? t('daily.score_value', { p1: best }) : t('daily.archive_play')}</T>
             </Pressable>
           );
         })}
 
-        {p.state.reminderAsked ? <ReminderSettings state={p.state} onChange={p.onChange} onEnable={p.onEnableReminder} onDisable={p.onDisableReminder} /> : null}
+        {!p.state.reminderAsked && p.state.played > 0 ? <ReminderCard state={p.state} onDismiss={p.onDismissReminder} onEnable={handleReminder} /> : null}
+        {p.state.reminderAsked ? <ReminderSettings state={p.state} note={reminderNote} onEnable={handleReminder} onDisable={() => { setReminderNote(''); p.onDisableReminder(); }} /> : null}
 
         {!p.hasPass || showPass ? (
           <Card bar={K.brass}>
@@ -225,34 +261,33 @@ function HourPicker({ hour, set }: { hour: number; set: (h: number) => void }) {
   );
 }
 
-function ReminderCard(p: { state: DState; onChange: (s: DState) => void; onEnable: (h: number) => Promise<'scheduled' | 'denied' | 'unavailable'> }) {
+function ReminderCard(p: { state: DState; onDismiss: () => void; onEnable: (h: number) => Promise<'scheduled' | 'denied' | 'unavailable'> }) {
   const [hour, setHour] = useState(p.state.reminderHour);
-  const [note, setNote] = useState('');
+  const busy = useRef(false);
   return (
     <Card bar={K.gold}>
       <Caps c={K.gold}>{t('daily.reminder_title')}</Caps>
       <T s={15} mt={6}>{t('daily.reminder_body')}</T>
       <HourPicker hour={hour} set={setHour} />
-      {note ? <T s={13} c={K.sub} mt={4}>{note}</T> : null}
       <Btn small testID="daily-reminder-on" label={t('daily.reminder_on')} onPress={async () => {
-        const r = await p.onEnable(hour);
-        if (r === 'scheduled') p.onChange({ ...p.state, reminderAsked: true, reminderEnabled: true, reminderHour: hour });
-        else setNote(r === 'denied' ? t('daily.reminder_denied') : t('daily.reminder_unavailable'));
-        if (r !== 'scheduled') p.onChange({ ...p.state, reminderAsked: true, reminderHour: hour });
+        if (busy.current) return;
+        busy.current = true;
+        try { await p.onEnable(hour); } finally { busy.current = false; }
       }} />
-      <Btn small kind="quiet" label={t('daily.reminder_off')} onPress={() => p.onChange({ ...p.state, reminderAsked: true })} />
+      <Btn small kind="quiet" label={t('daily.reminder_off')} onPress={() => { if (!busy.current) p.onDismiss(); }} />
     </Card>
   );
 }
 
-function ReminderSettings(p: { state: DState; onChange: (s: DState) => void; onEnable: (h: number) => Promise<'scheduled' | 'denied' | 'unavailable'>; onDisable: () => void }) {
+function ReminderSettings(p: { state: DState; note: string; onEnable: (h: number) => Promise<'scheduled' | 'denied' | 'unavailable'>; onDisable: () => void }) {
   const [hour, setHour] = useState(p.state.reminderHour);
   return (
     <Card>
       <Caps>{t('daily.reminder_title')}</Caps>
       <HourPicker hour={hour} set={setHour} />
-      {p.state.reminderEnabled ? <Btn small kind="ghost" label={t('daily.reminder_update')} onPress={async () => { const r = await p.onEnable(hour); if (r === 'scheduled') p.onChange({ ...p.state, reminderEnabled: true, reminderHour: hour }); }} /> : <Btn small kind="ghost" label={t('daily.reminder_on')} onPress={async () => { const r = await p.onEnable(hour); if (r === 'scheduled') p.onChange({ ...p.state, reminderEnabled: true, reminderHour: hour }); }} />}
-      {p.state.reminderEnabled ? <Btn small kind="quiet" label={t('daily.reminder_turn_off')} onPress={() => { p.onDisable(); p.onChange({ ...p.state, reminderEnabled: false }); }} /> : null}
+      {p.note ? <T s={13} c={K.sub} mt={4}>{p.note}</T> : null}
+      <Btn small kind="ghost" label={p.state.reminderEnabled ? t('daily.reminder_update') : t('daily.reminder_on')} onPress={() => { void p.onEnable(hour); }} />
+      {p.state.reminderEnabled ? <Btn small kind="quiet" label={t('daily.reminder_turn_off')} onPress={p.onDisable} /> : null}
     </Card>
   );
 }

@@ -179,13 +179,14 @@ export { DAILY_LEADERBOARD_ID, STREAK_LEADERBOARD_ID };
  * today's best daily score and the all-time best streak. Silent when Game Center is unavailable or signed out;
  * tries the deferred sign-in at most once per app run, like the existing achievement flow.
  */
-export async function syncDailyCrisisGameCenter(s: DailyCrisisState, todayScore: number | null): Promise<void> {
+export async function syncDailyCrisisGameCenter(s: DailyCrisisState, todayScore: number | null, allowAuthentication = true): Promise<void> {
   const n = getNative();
   if (!n) return;
   try {
     const progress = dailyAchievementProgress(s).filter((x) => x.percent > 0);
     if (!progress.length) return;
     if (!n.isAuthenticated()) {
+      if (!allowAuthentication) return;
       const ok = await authenticateGameCenterForAchievement();
       if (!ok) return;
     }

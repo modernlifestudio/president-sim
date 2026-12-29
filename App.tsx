@@ -20,6 +20,9 @@ import { TransitionSheet } from './src/ui/screens/election';
 import { ActiveScenariosDesk, ScenarioOverlay, ScenarioReportOverlay, WorldIntelPanel } from './src/ui/screens/scenarios';
 import { authenticateGameCenterForAchievement, isGameCenterSignedIn, openGameCenterDashboard, setGameCenterAccessPoint, syncGameCenter } from './src/ui/gameCenter';
 import * as OB from './src/ui/onboarding';
+import { DailyCrisisScreen, DailyGoalCard } from './src/ui/screens/dailyCrisis';
+import { enableDailyCrisisReminder, disableDailyCrisisReminder, rescheduleDailyCrisisReminder } from './src/ui/native';
+import { syncDailyCrisisGameCenter } from './src/ui/gameCenter';
 import { EmailUpdatesCard, EmailUpdatesSettings, emailUpdates, useEmailUpdates } from './src/ui/EmailUpdates';
 import { shouldOfferEmail } from './src/ui/emailUpdates';
 import { ApprovalPanel, OpsSheet, MetricSheet, ScenarioStore, ScenarioBanner, ScenarioSheet, SettingsPanel, LegalSheet, UpgradePrompt, ScenarioPeek, ReminderOffer } from './src/ui/screens/meta';
@@ -102,6 +105,7 @@ export default function App() {
   const [growth, setGrowth] = useState<GR.GrowthState | null>(null); const growthRef = useRef<GR.GrowthState | null>(null);
   const [growthReady, setGrowthReady] = useState(false); const [slotsReady, setSlotsReady] = useState(false); const [offerOpen, setOfferOpen] = useState(false); const [notifDenied, setNotifDenied] = useState(false);
   const [guide, setGuide] = useState<OB.GuideState>(OB.defaultGuide()); const guideRef = useRef<OB.GuideState>(OB.defaultGuide()); const [guideReady, setGuideReady] = useState(false); const guideStartedSent = useRef(false);
+  const [dailyOpen, setDailyOpen] = useState(false);
   const [customizeOpen, setCustomizeOpen] = useState(false); const [moreScenariosOpen, setMoreScenariosOpen] = useState(false);
   const updateGuide = (fn: (x: OB.GuideState) => OB.GuideState) => { const n = fn(guideRef.current); if (n === guideRef.current) return; guideRef.current = n; setGuide(n); OB.saveGuide(asyncStorageAdapter, n); };
   const pendingLink = useRef<string | null>(null); const linkArrived = useRef(false); const offerCounted = useRef(false);
@@ -172,7 +176,7 @@ export default function App() {
     const cur = growthRef.current; const s = gRef.current;
     const purchasingNow = overlayRef.current?.kind === 'paywall' || !!peekRef.current;
     const onboarding = !s;
-    const offerDue = !!cur && GR.shouldOfferNotifications(cur, { now: Date.now(), onboarding, busy: !!overlayRef.current || !!sheetRef.current || !!banner, purchasing: purchasingNow, onDesk: tabRef.current === 'desk' });
+    const offerDue = !!cur && GR.shouldOfferNotifications(cur, { now: Date.now(), onboarding, busy: dailyOpenRef.current || !!overlayRef.current || !!sheetRef.current || !!banner, purchasing: purchasingNow, onDesk: tabRef.current === 'desk' });
     return { cur, s, purchasingNow, onboarding, offerDue };
   };
   const overlayRef = useRef(overlay); overlayRef.current = overlay;
@@ -217,7 +221,7 @@ export default function App() {
     const loc = setTimeout(() => {
       const { cur, s, purchasingNow, onboarding, offerDue } = growthCtx();
       if (!cur || !s || offerOpen) return;
-      if (!GR.canRequestReview(cur, { now: Date.now(), onboarding, purchasing: purchasingNow || !!upgrade, busy: !!overlayRef.current || !!sheetRef.current || !!upgrade, crisis: GR.reviewCrisisBlock(s), notificationOfferDue: offerDue })) return;
+      if (!GR.canRequestReview(cur, { now: Date.now(), onboarding, purchasing: purchasingNow || !!upgrade, busy: dailyOpenRef.current || !!overlayRef.current || !!sheetRef.current || !!upgrade, crisis: GR.reviewCrisisBlock(s), notificationOfferDue: offerDue })) return;
       updateGrowth((x) => GR.recordReviewRequest(x, Date.now()));
       setTimeout(() => { requestReview().catch(() => undefined); }, 600);
     }, 1800);
@@ -229,7 +233,7 @@ export default function App() {
     const r = GR.parseDeepLink(url);
     updateGrowth((x) => GR.track(x, 'deep_link_open', Date.now(), { route: GR.routeName(r) }));
     if (r.route === 'home') return;
-    const closeAll = () => { setOverlay(null); setSheet(null); setPeek(null); setUpgrade(null); setMorePage(null); };
+    const closeAll = () => { dailyOpenRef.current = false; setDailyOpen(false); setOverlay(null); setSheet(null); setPeek(null); setUpgrade(null); setMorePage(null); };
     if (r.route === 'setup') { closeAll(); if (!gRef.current) { trackGrowth('setup_started'); setScreen('setup'); } else { setTab('desk'); } return; }
     let s = gRef.current;
     if (!s) {
@@ -327,8 +331,152 @@ export default function App() {
     <Links open={openLink} /></View>);
   const modals = <>{upgrade && !ent.fullUnlock ? <UpgradePrompt milestone={upgrade} g={g} price={fullPrice} onUnlock={() => { session.current.paywall = true; doBuy(); }} onSeeAll={() => openPaywall()} onDismiss={() => setUpgrade(null)} /> : null}
     {peek ? <ScenarioPeek id={peek} prices={prices} ownedAll={E.ALL_PACKS.every((x) => (ent.scenarioPacks ?? []).includes(x))} buy={doBuyPack} restore={doRestore} onClose={() => setPeek(null)} links={<Links open={openLink} />} /> : null}</>;
-  useEffect(() => { if (!g || overlay || sheet || upgrade || peek || ent.fullUnlock) return; const loc = setTimeout(() => { if (!session.current.loaded) return; const today = E.dayKey(new Date()); const m = E.nextUpgradePrompt(gRef.current, promptRef.current, { fullUnlock: ent.fullUnlock, sessionShown: session.current.shown, paywallSeenThisSession: session.current.paywall, today }); if (m) { session.current.shown = true; setPS(E.markPromptShown(promptRef.current, m, today)); setUpgrade(m); } }, 900); return () => clearTimeout(loc); // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [g, g?.turn, g?.stats?.lawsPassed, g?.budgetPassedYear, overlay, sheet, upgrade, peek, ent.fullUnlock]);
+  useEffect(() => { if (!g || dailyOpen || overlay || sheet || upgrade || peek || ent.fullUnlock) return; const loc = setTimeout(() => { if (!session.current.loaded) return; const today = E.dayKey(new Date()); const m = E.nextUpgradePrompt(gRef.current, promptRef.current, { fullUnlock: ent.fullUnlock, sessionShown: session.current.shown, paywallSeenThisSession: session.current.paywall, today }); if (m) { session.current.shown = true; setPS(E.markPromptShown(promptRef.current, m, today)); setUpgrade(m); } }, 900); return () => clearTimeout(loc); // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [g, g?.turn, g?.stats?.lawsPassed, g?.budgetPassedYear, overlay, sheet, upgrade, peek, ent.fullUnlock, dailyOpen]);
+
+  // ---------- 1.1.0 Daily Crisis ----------
+  const [daily, setDaily] = useState<E.DailyCrisisState | null>(null);
+  const dailyRef = useRef<E.DailyCrisisState | null>(null);
+  const dailyOpenRef = useRef(false);
+  const [dailyToday, setDailyToday] = useState(() => E.utcDateKey());
+  const dailySaves = useRef<Promise<void>>(Promise.resolve());
+  const dailyPurchaseBusy = useRef(false);
+  const dailyGameCenterPending = useRef(false);
+  const dailyAuthBusy = useRef(false);
+  const dailyLocale = useLocale();
+  const changeDaily = (next: E.DailyCrisisState) => {
+    dailyRef.current = next; setDaily(next);
+    dailySaves.current = dailySaves.current.then(() => E.saveDailyState(asyncStorageAdapter, next)).catch(() => undefined);
+  };
+  const patchDaily = (patch: Partial<E.DailyCrisisState>) => {
+    if (dailyRef.current) changeDaily({ ...dailyRef.current, ...patch });
+  };
+  const reportDaily = async (allowSignIn = false) => {
+    try {
+      if (!dailyRef.current?.played) return;
+      if (!isGameCenterSignedIn() && allowSignIn && Platform.OS === 'ios' && !dailyAuthBusy.current) {
+        dailyAuthBusy.current = true;
+        try {
+          const tried = (await asyncStorageAdapter.getItem(OB.GAME_CENTER_TRIED_KEY).catch(() => null)) === '1';
+          if (OB.shouldAuthenticateGameCenter('achievement', tried)) {
+            await asyncStorageAdapter.setItem(OB.GAME_CENTER_TRIED_KEY, '1').catch(() => undefined);
+            await authenticateGameCenterForAchievement();
+          }
+        } finally { dailyAuthBusy.current = false; }
+      }
+      if (isGameCenterSignedIn() && dailyRef.current) {
+        const latest = dailyRef.current;
+        await syncDailyCrisisGameCenter(latest, E.bestScoreFor(latest, E.utcDateKey()), false);
+      }
+    } catch { /* Game Center never interrupts play. */ }
+  };
+  useEffect(() => {
+    let active = true;
+    void E.loadDailyState(asyncStorageAdapter).then((s) => {
+      if (!active) return;
+      dailyRef.current = s; setDaily(s);
+      void reportDaily(false);
+    });
+    const refresh = () => setDailyToday(E.utcDateKey());
+    const timer = setInterval(refresh, 30000);
+    const sub = AppState.addEventListener('change', (st) => {
+      if (st === 'active') { refresh(); void reportDaily(false); }
+    });
+    return () => { active = false; clearInterval(timer); sub.remove(); };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+  const dailyLoaded = daily !== null;
+  useEffect(() => {
+    const s = dailyRef.current;
+    if (!dailyLoaded || !s?.reminderEnabled) return;
+    void rescheduleDailyCrisisReminder(s.reminderHour, t('daily.notification_title'), t('daily.notification_body'));
+  }, [dailyLoaded, dailyLocale]);
+  const openDaily = () => {
+    if (!dailyRef.current) return;
+    setDailyToday(E.utcDateKey());
+    dailyOpenRef.current = true; setDailyOpen(true); setGameCenterAccessPoint(false);
+    if (!prices[E.CHALLENGE_PASS_PRODUCT_ID]) void store.prices?.([E.CHALLENGE_PASS_PRODUCT_ID]).then((p) => setPrices((old) => ({ ...old, ...p }))).catch(() => undefined);
+  };
+  const closeDaily = () => {
+    dailyOpenRef.current = false; setDailyOpen(false);
+    setGameCenterAccessPoint(screen === 'title' && !overlay && !sheet);
+    const pending = dailyGameCenterPending.current;
+    dailyGameCenterPending.current = false;
+    void reportDaily(pending);
+  };
+  const dailyPass = E.hasChallengePass(ent);
+  const dailyCard = daily ? <DailyGoalCard state={daily} today={dailyToday} hasPass={dailyPass} onOpen={openDaily} /> : null;
+  const doBuyChallengePass = async () => {
+    if (dailyPurchaseBusy.current) return;
+    dailyPurchaseBusy.current = true;
+    try {
+      const r = await E.buyChallengePass(store, asyncStorageAdapter);
+      setEnt(r.ent);
+      if (r.result === 'purchased') { trackGrowth('purchase', { product: 'challenge_pass' }); FX.success(); void syncNow(false); }
+      toast(r.result === 'purchased' ? t('daily.purchased') : r.result === 'unavailable' ? t('app.the_app_store_is_not_available') : r.result === 'cancelled' ? t('app.purchase_canceled') : t('app.purchase_could_not_be_completed'));
+    } catch { toast(t('app.purchase_could_not_be_completed')); }
+    finally { dailyPurchaseBusy.current = false; }
+  };
+  const doRestoreDaily = async () => {
+    if (dailyPurchaseBusy.current) return;
+    dailyPurchaseBusy.current = true;
+    try { await doRestore(); }
+    finally { dailyPurchaseBusy.current = false; }
+  };
+  const shareDaily = async (text: string) => {
+    trackGrowth('share_tap', { placement: 'daily_crisis' });
+    try { await Share.share({ title: t('daily.title'), message: text.includes(APP_STORE_LINK) ? text : text + '\n' + APP_STORE_LINK }); }
+    catch { toast(t('app.sharing_is_not_available_here')); }
+  };
+  const completeDaily = (outcome: E.StreakOutcome) => {
+    setDailyToday(E.utcDateKey());
+    FX.success();
+    if (outcome.state.played === 1 && !outcome.state.reminderAsked) updateGrowth((x) => GR.recordNotificationOffer(x, Date.now()));
+    if (isGameCenterSignedIn()) void reportDaily(false);
+    else if (!outcome.state.reminderAsked && outcome.state.played === 1) dailyGameCenterPending.current = true;
+    else void reportDaily(true);
+  };
+  const enableDailyCrisis = async (hour: number) => {
+    const s = dailyRef.current;
+    if (!s || s.played === 0) return 'unavailable' as const;
+    const before = await notificationPermission();
+    const r = await enableDailyCrisisReminder(hour, t('daily.notification_title'), t('daily.notification_body'));
+    const current = dailyRef.current ?? s;
+    if (r === 'scheduled') patchDaily({ reminderAsked: true, reminderEnabled: true, reminderHour: hour });
+    else patchDaily({ reminderAsked: true, reminderEnabled: r === 'denied' ? false : current.reminderEnabled });
+    if (r === 'scheduled' || r === 'denied') {
+      if (before === 'undetermined') updateGrowth((x) => GR.recordNotificationPermission(x, r === 'scheduled', Date.now(), 'card'));
+      else updateGrowth((x) => GR.setPermission(x, r === 'scheduled' ? 'granted' : 'denied'));
+    }
+    return r;
+  };
+  const dismissDailyReminder = () => {
+    patchDaily({ reminderAsked: true });
+    updateGrowth((x) => GR.declineNotificationOffer(x, Date.now()));
+  };
+
+  // ---------- Daily Crisis screen (available from the title screen and the desk) ----------
+  if (dailyOpen && daily) {
+    return (<SafeAreaView style={{ flex: 1, backgroundColor: K.bg }}><View testID="app-column" style={{ flex: 1, width: '100%', maxWidth: COLUMN_MAX, alignSelf: 'center' }}><StatusBar style={K.mode === 'oval' ? 'light' : 'dark'} />
+      <DailyCrisisScreen
+        state={daily}
+        today={dailyToday}
+        hasPass={dailyPass}
+        passPrice={localizedPackPrice(prices, E.CHALLENGE_PASS_PRODUCT_ID, E.FALLBACK_PRICES, E.priceFor, storefront)}
+        onChange={changeDaily}
+        onCompleted={completeDaily}
+        onShare={shareDaily}
+        onBuyPass={() => { void doBuyChallengePass(); }}
+        onRestore={() => { void doRestoreDaily(); }}
+        onEnableReminder={enableDailyCrisis}
+        onDismissReminder={dismissDailyReminder}
+        onDisableReminder={() => { disableDailyCrisisReminder(); patchDaily({ reminderEnabled: false }); }}
+        onLeaderboards={() => { void (async () => { const ok = await openGameCenterDashboard('leaderboards'); if (!ok) toast(t('daily.game_center_unavailable')); else { dailyGameCenterPending.current = false; await reportDaily(false); } })().catch(() => toast(t('daily.game_center_unavailable'))); }}
+        onClose={closeDaily}
+      />
+      {msg ? <Toast m={msg} /> : null}
+    </View></SafeAreaView>);
+  }
 
   // ---------- Title ----------
   if (!g && screen === 'title') { const auto = slots.find((m) => m?.slot === 'autosave'); return (<SafeAreaView style={{ flex: 1, backgroundColor: K.bg }}><View testID="app-column" style={{ flex: 1, width: '100%', maxWidth: COLUMN_MAX, alignSelf: 'center' }}><StatusBar style={K.mode === 'oval' ? 'light' : 'dark'} />
@@ -342,6 +490,7 @@ export default function App() {
         <T s={14} c={K.sub} center mt={8}>{t('onboarding.free_years_line')}</T>
         {auto ? <Btn kind="ghost" label={t('app.continue_2', { p1: auto.label, p2: auto.year })} onPress={async () => { const s = await E.loadSlot(asyncStorageAdapter, 'autosave'); if (s) { setG(s); setTab('desk'); } else toast(t('app.that_save_could_not_be_loaded')); }} /> : null}
         {slots.filter((m) => m && m.slot !== 'autosave').map((m) => m ? <Btn key={m.slot} kind="ghost" small label={t('app.load', { p1: m.slot.replace('slot', 'slot '), p2: m.label, p3: m.year })} onPress={async () => { const s = await E.loadSlot(asyncStorageAdapter, m.slot); if (s) { setG(s); setTab('desk'); } }} /> : null)}
+        {dailyCard}
         <Btn kind="quiet" label={moreWays ? t('app.hide_other_ways_to_play') : t('app.more_ways_to_play')} onPress={() => setMoreWays(!moreWays)} />
         {moreWays ? <Card bar={K.brass}><View style={{ flexDirection: 'row', alignItems: 'center' }}><T b flex>{t('app.career_climb')}</T><Chip tone={ent.fullUnlock ? 'green' : 'brass'} label={ent.fullUnlock ? t('app.unlocked') : formatHeadingLabel(E.CAREER_BADGE)} /></View><T s={13} c={K.sub} mt={4}>{t('app.start_as_an_ordinary_citizen_and')}</T><Btn kind="ghost" small testID="career-climb" label={ent.fullUnlock ? t('app.start_the_career_climb') : t('app.unlock_the_career_climb')} onPress={() => { if (E.isCareerLocked(ent)) { openPaywall(true, t('app.the_career_climb_is_part_of')); return; } updateGrowth((x) => GR.markOnboardingComplete(x, Date.now())); setG(E.newGame({ scenario: 'citizen', mode: 'career', difficulty: 'standard', party, playerName: profile.firstName + ' ' + profile.lastName, seed: Math.floor(Math.random() * 1e9), fullGameUnlocked: ent.fullUnlock })); setTab('desk'); }} /><Btn kind="ghost" small label={t('app.import_a_save_file')} onPress={importSave} />{!ent.fullUnlock ? <Btn kind="quiet" small testID="title-unlock" label={t('app.unlock_full_game')} onPress={() => openPaywall()} /> : null}</Card> : null}
         <Btn kind="quiet" label={t('app.restore_purchases')} onPress={doRestore} />
@@ -403,10 +552,11 @@ export default function App() {
     <View style={{ flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center' }}><Chip label={formatHeadingLabel(localizedEventSource(ev.source))} tone="grey" />{ev.category === 'crisis' ? <Chip label={t('app.crisis')} tone="red" /> : urgent(id) ? <Chip label={t('app.decision_needed')} tone="gold" /> : <Chip label={t('app.memo')} tone="grey" />}</View>
     <T s={17} b mt={8}>{P(ev.title)}</T><T s={13} c={K.sub} mt={3} lines={2}>{s.name + ' \u00b7 ' + s.role + ' \u2014 ' + P(ev.body)}</T></View></Pressable>); };
 
-  const deskView = () => { if (g.gameOver) { const rc = E.reportCard(g); return (<><Card tint={K.gold}><Caps c={K.gold}>{t('app.presidential_legacy')}</Caps><View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 8 }}><Text maxFontSizeMultiplier={1.35} style={{ color: K.gold, fontSize: 64, fontFamily: SERIF, fontWeight: '700' }}>{rc.grade}</Text><View style={{ marginLeft: 16, flex: 1 }}><T s={20} serif b>{rc.archetype}</T><T s={14} c={K.sub} mt={4}>{t('app.history_remembers_president_as', { p1: pr.lastName, p2: rc.nickname })}</T></View></View><T s={14} c={K.sub} mt={8}>{t('app.legacy_achievements', { p1: rc.legacy, p2: rc.achievements })}</T>{rc.highlights.map((x, i) => <T key={i} s={14} mt={4}>{'\u2022 ' + x}</T>)}<T s={14} c={K.red} mt={8}>{g.endReason}</T></Card><Btn label={t('app.start_a_new_presidency')} onPress={() => { setG(null); setScreen('setup'); }} /><Btn kind="ghost" label={t('app.main_menu')} onPress={() => { setG(null); setScreen('title'); }} /></>); }
+  const deskView = () => { if (g.gameOver) { const rc = E.reportCard(g); return (<><Card tint={K.gold}><Caps c={K.gold}>{t('app.presidential_legacy')}</Caps><View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 8 }}><Text maxFontSizeMultiplier={1.35} style={{ color: K.gold, fontSize: 64, fontFamily: SERIF, fontWeight: '700' }}>{rc.grade}</Text><View style={{ marginLeft: 16, flex: 1 }}><T s={20} serif b>{rc.archetype}</T><T s={14} c={K.sub} mt={4}>{t('app.history_remembers_president_as', { p1: pr.lastName, p2: rc.nickname })}</T></View></View><T s={14} c={K.sub} mt={8}>{t('app.legacy_achievements', { p1: rc.legacy, p2: rc.achievements })}</T>{rc.highlights.map((x, i) => <T key={i} s={14} mt={4}>{'\u2022 ' + x}</T>)}<T s={14} c={K.red} mt={8}>{g.endReason}</T></Card><Btn label={t('app.start_a_new_presidency')} onPress={() => { setG(null); setScreen('setup'); }} /><Btn kind="ghost" label={t('app.main_menu')} onPress={() => { setG(null); setScreen('title'); }} />{dailyCard}</>); }
     const cd = E.countdowns(g).slice(0, 3); const risks = E.riskWarnings(g).slice(0, 2);
     return (<>
       {guideCard}
+      {dailyCard}
       <Caps mt={2}>{t('app.in_tray_awaiting_you', { p1: g.inbox.length })}</Caps>
       <Pills opts={['All', 'Urgent', 'Memos'] as const} v={filter} set={setFilter} label={(v) => (v === 'All' ? t('government.all') : v === 'Urgent' ? t('app.urgent') : t('app.memos')) + ' ' + (v === 'All' ? g.inbox.length : v === 'Urgent' ? g.inbox.filter((p) => urgent(p.eventId)).length : g.inbox.filter((p) => !urgent(p.eventId)).length)} />
       {risks.map((r, i) => <View key={i} style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: r.level === 'danger' ? K.dangerBg : K.warnBg, borderRadius: 12, padding: 10, marginTop: 10 }}><Icon name="alert" size={16} color={r.level === 'danger' ? K.red : K.gold} /><Text maxFontSizeMultiplier={1.35} style={{ color: r.level === 'danger' ? K.red : K.gold, fontWeight: '700', fontSize: 13, marginLeft: 8, flex: 1 }}>{r.text}</Text></View>)}
