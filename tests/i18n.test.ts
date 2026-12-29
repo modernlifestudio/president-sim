@@ -9,7 +9,7 @@ import de from '../src/i18n/locales/de/ui.json';
 import ja from '../src/i18n/locales/ja/ui.json';
 import ko from '../src/i18n/locales/ko/ui.json';
 
-const UI_FILES = ['App.tsx', 'src/ui/kit.tsx', 'src/ui/growth.ts', 'src/ui/Polish.tsx', 'src/ui/screens/election.tsx', 'src/ui/screens/government.tsx', 'src/ui/screens/meta.tsx', 'src/ui/screens/scenarios.tsx', 'src/ui/EmailUpdates.tsx'];
+const UI_FILES = ['App.tsx', 'src/ui/kit.tsx', 'src/ui/growth.ts', 'src/ui/Polish.tsx', 'src/ui/screens/election.tsx', 'src/ui/screens/government.tsx', 'src/ui/screens/meta.tsx', 'src/ui/screens/scenarios.tsx', 'src/ui/EmailUpdates.tsx', 'src/ui/screens/dailyCrisis.tsx'];
 const dicts: Record<Locale, Record<string, string>> = { en: en as Record<string, string>, de: de as Record<string, string>, ja: ja as Record<string, string>, ko: ko as Record<string, string> };
 const placeholders = (s: string) => new Set([...s.matchAll(/\{\{\s*([A-Za-z0-9_]+)\s*\}\}/g)].map((m) => m[1]));
 
@@ -71,7 +71,7 @@ describe('i18n: locale dictionaries', () => {
 describe('i18n: Phase 3 UI translation coverage', () => {
   const translated: Locale[] = ['de', 'ja', 'ko'];
   const tokens = (s: string) => [...s.matchAll(/\{\{\s*([A-Za-z0-9_]+)\s*\}\}/g)].map((m) => m[0]).sort();
-  it('the English source has 791 keys', () => { expect(Object.keys(dicts.en).length).toBe(791); });
+  it('the English source has 847 keys', () => { expect(Object.keys(dicts.en).length).toBe(847); });
   it.each(translated)('%s/ui.json contains every English key, non-empty, and no extra keys', (loc) => {
     const d = dicts[loc];
     const missing = Object.keys(dicts.en).filter((k) => !(k in d));
