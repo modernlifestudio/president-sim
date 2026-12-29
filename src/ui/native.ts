@@ -27,3 +27,9 @@ export async function openInAppBrowser(url: string): Promise<boolean> {
     return true;
   } catch { return false; }
 }
+
+/** 1.1.0 Daily Crisis reminder: a separate local notification (identifier daily-crisis) so it never replaces the daily briefing reminder. */
+export async function enableDailyCrisisReminder(hour: number, title: string, body: string): Promise<'scheduled' | 'denied' | 'unavailable'> { const m = mod(); if (!m?.scheduleDailyCrisis) return 'unavailable'; try { const perm = await notificationPermission(); if (perm === 'denied') return 'denied'; if (perm !== 'granted') { const ok = await m.requestNotificationPermission(); if (!ok) return 'denied'; } await m.scheduleDailyCrisis(hour, 0, title, body); return 'scheduled'; } catch { return 'unavailable'; } }
+/** Reschedules only if permission is already granted. Never shows the iOS dialog. */
+export async function rescheduleDailyCrisisReminder(hour: number, title: string, body: string): Promise<boolean> { const m = mod(); if (!m?.scheduleDailyCrisis) return false; try { if ((await notificationPermission()) !== 'granted') return false; return await m.scheduleDailyCrisis(hour, 0, title, body); } catch { return false; } }
+export function disableDailyCrisisReminder() { const m = mod(); try { m?.cancelDailyCrisis?.(); } catch { /* ignore */ } }

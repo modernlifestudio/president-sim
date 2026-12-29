@@ -22,3 +22,4 @@ export * from './scenarios/types';
 export * from './scenarios/registry';
 export * from './scenarios/engine';
 export * from './scenarios/library';
+export * from './dailyCrisis';

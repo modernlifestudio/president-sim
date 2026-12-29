@@ -84,6 +84,27 @@ public class BriefNativeModule: Module {
       return true
     }
 
+    AsyncFunction("scheduleDailyCrisis") { (hour: Int, minute: Int, title: String, body: String) -> Bool in
+      let center = UNUserNotificationCenter.current()
+      center.removePendingNotificationRequests(withIdentifiers: ["daily-crisis"])
+      let content = UNMutableNotificationContent()
+      content.title = title
+      content.body = body
+      content.sound = UNNotificationSound.default
+      var parts = DateComponents()
+      parts.hour = hour
+      parts.minute = minute
+      let trigger = UNCalendarNotificationTrigger(dateMatching: parts, repeats: true)
+      let request = UNNotificationRequest(identifier: "daily-crisis", content: content, trigger: trigger)
+      center.add(request, withCompletionHandler: nil)
+      return true
+    }
+
+    Function("cancelDailyCrisis") { () -> Bool in
+      UNUserNotificationCenter.current().removePendingNotificationRequests(withIdentifiers: ["daily-crisis"])
+      return true
+    }
+
     Function("cancelReminders") { () -> Bool in
       UNUserNotificationCenter.current().removePendingNotificationRequests(withIdentifiers: ["daily-briefing"])
       return true
