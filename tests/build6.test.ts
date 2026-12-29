@@ -72,8 +72,8 @@ describe('Build 6: reminders', () => {
 });
 
 describe('Build 6: IAP readiness', () => {
-  it('all five product IDs are exact', () => {
-    expect(E.ALL_PRODUCT_IDS).toEqual(['com.modernlifestudio.presidentsim.fullunlock', 'com.modernlifestudio.presidentsim.scenario.greenland', 'com.modernlifestudio.presidentsim.scenario.debtcrisis', 'com.modernlifestudio.presidentsim.scenario.pacificflashpoint', 'com.modernlifestudio.presidentsim.scenarios.bundle']);
+  it('all six product IDs are exact', () => {
+    expect(E.ALL_PRODUCT_IDS).toEqual(['com.modernlifestudio.presidentsim.fullunlock', 'com.modernlifestudio.presidentsim.challengepass', 'com.modernlifestudio.presidentsim.scenario.greenland', 'com.modernlifestudio.presidentsim.scenario.debtcrisis', 'com.modernlifestudio.presidentsim.scenario.pacificflashpoint', 'com.modernlifestudio.presidentsim.scenarios.bundle']);
   });
   it('live StoreKit prices win; clean single-currency fallbacks fill gaps; the bundle costs less than three packs', () => {
     const live = { 'com.modernlifestudio.presidentsim.scenario.greenland': '£0.99' };
