@@ -10,7 +10,7 @@ import type { GameState, Difficulty, PartyId } from './src/engine';
 import { loadContent } from './src/content/loader';
 import { asyncStorageAdapter } from './src/ui/storage';
 import { ElectoralMap, type MapColorMode } from './src/ui/ElectoralMap';
-import { getPurchaseAdapter } from './src/ui/purchases';
+import { getPurchaseAdapter, loadStorefront } from './src/ui/purchases';
 import * as FX from './src/ui/feedback';
 import { Icon, type IconName } from './src/ui/Icon';
 import { getCloud } from './src/ui/cloud';
@@ -143,10 +143,19 @@ export default function App() {
     setGrowthReady(true);
   })(); }, []);
   useEffect(() => { OB.loadGuide(asyncStorageAdapter).then((x) => { guideRef.current = x; setGuide(x); }).catch(() => undefined).then(() => setGuideReady(true)); }, []);
-  const store = useMemo(() => getPurchaseAdapter(), []); const cloud = useMemo(() => getCloud(), []);
+  const store = useMemo(() => getPurchaseAdapter(), []);
+  const [storefront, setStorefront] = useState<string | null>(null);
+  useEffect(() => {
+    let active = true;
+    const refresh = () => { void loadStorefront().then((code) => { if (active) setStorefront(code); }).catch(() => { if (active) setStorefront(null); }); };
+    refresh();
+    const sub = AppState.addEventListener('change', (st) => { if (st === 'active') refresh(); });
+    return () => { active = false; sub.remove(); };
+  }, []); const cloud = useMemo(() => getCloud(), []);
   useEffect(() => { E.loadPromptState(asyncStorageAdapter).then((s) => { session.current.loaded = true; promptRef.current = s; setPromptState(s); });
     E.loadSettings(asyncStorageAdapter).then(setSettings); void loadLocalePreference(asyncStorageAdapter); store.prices?.(E.ALL_PRODUCT_IDS).then(setPrices).catch(() => {}); if (isGameCenterSignedIn()) setGameCenterAccessPoint(true); }, [store]);
   useEffect(() => { setGameCenterAccessPoint(screen === 'title' && !overlay && !sheet); }, [screen, overlay, sheet]);
+  const fullPrice = E.displayPrice(price || prices[E.FULL_UNLOCK_PRODUCT_ID], E.FULL_UNLOCK_PRODUCT_ID, storefront);
   const settingsRef = useRef(settings); settingsRef.current = settings;
   const scrollRef = useRef<ScrollView>(null); const gRef = useRef<GameState | null>(null); gRef.current = g;
   const toast = (m: string) => { setMsg(m); setTimeout(() => setMsg(''), 3000); };
@@ -309,14 +318,14 @@ export default function App() {
     <Card bar={K.brass}><Caps c={K.brass}>{t('app.headline_feature', { p1: E.CAREER_BADGE })}</Caps><T s={18} serif b mt={2}>{t('app.the_career_climb')}</T><T s={13} c={K.sub} mt={4}>{t('app.citizen_congress_senate_or_governor_the')}</T></Card>
     <T s={15} c={K.sub} center mt={6}>{pwReason ?? (g && E.freeLimitReached(g) ? t('app.your_first_two_years_are_done') : t('app.your_first_two_years_in_office'))}</T>
     <Card>{E.UNLOCK_VALUE.map((v) => <View key={v} style={{ flexDirection: 'row', alignItems: 'flex-start', marginVertical: 5 }}><View style={{ marginTop: 2 }}><Icon name="check" size={16} color={K.gold} /></View><Text maxFontSizeMultiplier={1.35} style={{ color: K.text, fontSize: 15, marginLeft: 10, flex: 1, lineHeight: 21 }}>{v}</Text></View>)}</Card>
-    <Btn testID="buy" label={ent.fullUnlock ? t('app.unlocked_thank_you') : ((price) ? t('app.unlock_full_game_2', { p1: price }) : t('app.unlock_full_game'))} disabled={ent.fullUnlock} onPress={doBuy} />
+    <Btn testID="buy" label={ent.fullUnlock ? t('app.unlocked_thank_you') : ((fullPrice) ? t('app.unlock_full_game_2', { p1: fullPrice }) : t('app.unlock_full_game'))} disabled={ent.fullUnlock} onPress={doBuy} />
     <Btn kind="ghost" testID="paywall-restore" label={t('app.restore_purchases')} onPress={doRestore} /><Btn kind="quiet" testID="paywall-dismiss" label={t('app.not_now')} onPress={() => setOverlay(null)} />
-    <T s={12} c={K.faint} center mt={10}>{((price) ? t('app.one_time_purchase_of_non_consumable', { p1: price }) : t('app.one_time_purchase_the_app_store'))}</T>
+    <T s={12} c={K.faint} center mt={10}>{((fullPrice) ? t('app.one_time_purchase_of_non_consumable', { p1: fullPrice }) : t('app.one_time_purchase_the_app_store'))}</T>
     <Card bar={K.ink}><Caps>{t('app.optional_add_on_missions')}</Caps><T s={13} c={K.sub} mt={4}>{t('app.three_scenario_packs_with_their_own')}</T>
       {E.ALL_PACKS.map((id) => { const sp = localizeScenarioPack(id, E.SCENARIO_PACKS[id]); const has = E.isPackUnlocked(ent, id, { preview: SCENARIO_PREVIEW }); return <Pressable key={id} testID={'paywall-pack-' + id} accessibilityRole="button" onPress={() => { if (!has) setPeek(id); }} style={{ flexDirection: 'row', alignItems: 'center', paddingVertical: 10, borderBottomWidth: 1, borderColor: K.border, minHeight: 48 }}><View style={{ flex: 1, marginRight: 8 }}><T s={15} b>{sp.title}</T><T s={12} c={K.sub}>{sp.subtitle}</T></View><Chip tone={has ? 'green' : 'ink'} label={has ? t('app.owned') : localizedPackPrice(prices, sp.productId, E.FALLBACK_PRICES, E.priceFor)} /></Pressable>; })}
       {!E.ALL_PACKS.every((x) => (ent.scenarioPacks ?? []).includes(x)) ? <Pressable testID="paywall-bundle" accessibilityRole="button" onPress={() => doBuyPack('bundle')} style={{ flexDirection: 'row', alignItems: 'center', marginTop: 10, borderWidth: 2, borderColor: K.gold, borderRadius: 12, padding: 12 }}><View style={{ flex: 1, marginRight: 8 }}><View style={{ flexDirection: 'row' }}><Chip tone="gold" label={t('app.best_value')} /></View><T s={15} b mt={2}>{t('app.all_three_scenarios')}</T></View><T s={16} b c={K.gold}>{localizedPackPrice(prices, E.SCENARIO_BUNDLE_PRODUCT, E.FALLBACK_PRICES, E.priceFor)}</T></Pressable> : null}</Card>
     <Links open={openLink} /></View>);
-  const modals = <>{upgrade && !ent.fullUnlock ? <UpgradePrompt milestone={upgrade} g={g} price={price} onUnlock={() => { session.current.paywall = true; doBuy(); }} onSeeAll={() => openPaywall()} onDismiss={() => setUpgrade(null)} /> : null}
+  const modals = <>{upgrade && !ent.fullUnlock ? <UpgradePrompt milestone={upgrade} g={g} price={fullPrice} onUnlock={() => { session.current.paywall = true; doBuy(); }} onSeeAll={() => openPaywall()} onDismiss={() => setUpgrade(null)} /> : null}
     {peek ? <ScenarioPeek id={peek} prices={prices} ownedAll={E.ALL_PACKS.every((x) => (ent.scenarioPacks ?? []).includes(x))} buy={doBuyPack} restore={doRestore} onClose={() => setPeek(null)} links={<Links open={openLink} />} /> : null}</>;
   useEffect(() => { if (!g || overlay || sheet || upgrade || peek || ent.fullUnlock) return; const loc = setTimeout(() => { if (!session.current.loaded) return; const today = E.dayKey(new Date()); const m = E.nextUpgradePrompt(gRef.current, promptRef.current, { fullUnlock: ent.fullUnlock, sessionShown: session.current.shown, paywallSeenThisSession: session.current.paywall, today }); if (m) { session.current.shown = true; setPS(E.markPromptShown(promptRef.current, m, today)); setUpgrade(m); } }, 900); return () => clearTimeout(loc); // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [g, g?.turn, g?.stats?.lawsPassed, g?.budgetPassedYear, overlay, sheet, upgrade, peek, ent.fullUnlock]);

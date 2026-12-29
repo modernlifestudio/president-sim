@@ -1,3 +1,4 @@
+import { readStorefrontSafely } from '../engine/conversion';
 import { NativeModules, Platform } from 'react-native';
 import { type PurchaseAdapter, unavailableAdapter } from '../engine/entitlements';
 import { storeKitAdapter, type IapModule } from './nativeBridges';
@@ -15,3 +16,12 @@ function storeKit(): IapModule | null {
   } catch { return null; }
 }
 export function getPurchaseAdapter(): PurchaseAdapter { const rn = storeKit(); return rn ? storeKitAdapter(rn) : unavailableAdapter; }
+
+export async function loadStorefront(): Promise<string | null> {
+  return readStorefrontSafely(async () => {
+    if (Platform.OS !== 'ios') return null;
+    const rn = storeKit() as (IapModule & { getStorefront?: () => Promise<string> }) | null;
+    if (!rn?.getStorefront) return null;
+    return await rn.getStorefront();
+  });
+}

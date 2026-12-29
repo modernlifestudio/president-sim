@@ -1,6 +1,7 @@
 /** Locale-aware formatting helpers. The game is set in the United States, so money stays in US dollars,
  *  but separators, percent spacing and large-number scales follow the active locale. */
 import { getLocale, INTL_TAG, t, type Locale } from './index';
+import { fallbackPrice, getFallbackStorefront } from '../engine/conversion';
 
 const tag = (l?: Locale) => INTL_TAG[l ?? getLocale()];
 
@@ -47,11 +48,12 @@ export function formatMoneyBn(bn: number, locale: Locale = getLocale()): string 
   return sign + body + unit.suffix;
 }
 
-/** Store price label: the App Store localised price when StoreKit returned one, otherwise a locale-formatted USD fallback. */
+/** Store price label: the App Store localised price when StoreKit returned one, otherwise the storefront fallback. */
 export function storePriceLabel(storePrice: string | null | undefined, fallbackUsd: number | null, locale?: Locale): string | null {
   if (typeof storePrice === 'string' && storePrice.trim()) return storePrice;
   if (fallbackUsd === null) return null;
-  return formatCurrency(fallbackUsd, 'USD', undefined, locale);
+  const gb = getFallbackStorefront() === 'GBR';
+  return (gb ? '£' : '$') + fallbackUsd.toFixed(2);
 }
 
 /** Plural-aware helper: picks key_one / key_other for the active locale. */
@@ -60,14 +62,14 @@ export function plural(key: Parameters<typeof t>[0], count: number, params?: Rec
 }
 
 /**
- * Pack price label for the UI. Uses the App Store localised price when StoreKit returned one; otherwise formats the
- * USD fallback amount with the active locale's conventions instead of the hard-coded "$0.99" string.
+ * Pack price label for the UI. Uses the App Store localised price when StoreKit returned one; otherwise uses
+ * the fallback for the App Store storefront: pounds for GBR, US dollars everywhere else.
  */
-export function localizedPackPrice(prices: Record<string, string | null | undefined>, productId: string, fallbackPrices: Record<string, string>, priceFor: (p: Record<string, string | null | undefined>, id: string) => string): string {
+export function localizedPackPrice(prices: Record<string, string | null | undefined>, productId: string, fallbackPrices: Record<string, string>, priceFor: (p: Record<string, string | null | undefined>, id: string) => string, storefront: string | null = getFallbackStorefront()): string {
   const live = prices[productId];
   if (typeof live === 'string' && live.trim()) return live;
   const fb = fallbackPrices[productId];
-  const m = fb ? /^\$(\d+(?:\.\d+)?)$/.exec(fb.trim()) : null;
-  if (m) return formatCurrency(Number(m[1]), 'USD');
-  return priceFor(prices, productId);
+  const m = fb ? /^[$£](\d+(?:\.\d+)?)$/.exec(fb.trim()) : null;
+  if (m) return ((storefront ?? '').trim().toUpperCase() === 'GBR' ? '£' : '$') + Number(m[1]).toFixed(2);
+  return fallbackPrice(productId, storefront) || priceFor(prices, productId);
 }

@@ -70,4 +70,32 @@ export function scenarioPreviewFrom(v: string | undefined | null): boolean { ret
 /** Fallback prices (USD) for the add-on packs, shown only when the App Store has not returned localized prices (web previews).
  *  The Full Game never shows a guessed price: without StoreKit it says the App Store shows the price before you confirm. */
 export const FALLBACK_PRICES: Record<string, string> = { 'com.modernlifestudio.presidentsim.scenario.greenland': '$0.99', 'com.modernlifestudio.presidentsim.scenario.debtcrisis': '$0.99', 'com.modernlifestudio.presidentsim.scenario.pacificflashpoint': '$0.99', 'com.modernlifestudio.presidentsim.scenarios.bundle': '$1.99' };
-export function priceFor(prices: Record<string, string | null | undefined>, productId: string): string { const p = prices[productId]; return typeof p === 'string' && p.trim() ? p : FALLBACK_PRICES[productId] ?? ''; }
+/** Current App Store storefront (ISO 3166-1 alpha-3). Independent of the app's display language. */
+let currentStorefront: string | null = null;
+export function setFallbackStorefront(countryCode: string | null | undefined): void {
+  currentStorefront = typeof countryCode === 'string' && countryCode.trim() ? countryCode.trim().toUpperCase() : null;
+}
+export function getFallbackStorefront(): string | null { return currentStorefront; }
+
+export function readStorefrontSafely(read: () => Promise<string | null | undefined>): Promise<string | null> {
+  return Promise.resolve().then(read).then((code) => {
+    setFallbackStorefront(code);
+    return currentStorefront;
+  }).catch(() => {
+    setFallbackStorefront(null);
+    return null;
+  });
+}
+
+/** Fallback only: GBR uses pounds; every other or unknown storefront uses US dollars. */
+export function fallbackPrice(productId: string, storefront: string | null | undefined = currentStorefront): string {
+  const usd = productId === 'com.modernlifestudio.presidentsim.fullunlock' ? '$1.99' : FALLBACK_PRICES[productId];
+  if (!usd) return '';
+  return (storefront ?? '').trim().toUpperCase() === 'GBR' ? '£' + usd.slice(1) : usd;
+}
+
+export function displayPrice(live: string | null | undefined, productId: string, storefront: string | null | undefined = currentStorefront): string {
+  return typeof live === 'string' && live.trim() ? live : fallbackPrice(productId, storefront);
+}
+
+export function priceFor(prices: Record<string, string | null | undefined>, productId: string): string { return displayPrice(prices[productId], productId); }
