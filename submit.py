@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Submit President Sim 1.5.0 (19) to App Review with automatic release.
+"""Submit President Sim 1.6.0 (20) to App Review with automatic release.
 
 Usage:
   PYTHONPATH=/workspace python3 submit.py --dry-run
-  PYTHONPATH=/workspace python3 submit.py --submit [19 | ASC_BUILD_ID]
+  PYTHONPATH=/workspace python3 submit.py --execute [20 | ASC_BUILD_ID]
 
-Without --submit this is a read-only dry run. Refuses until 1.4.0 is READY_FOR_SALE.
+Without --execute this is a read-only dry run. Refuses until 1.5.0 is READY_FOR_SALE.
 Does not build, upload, modify territories or cancel any review submission.
 """
 import argparse
@@ -19,12 +19,12 @@ sys.path.insert(0, "/workspace")
 import asc
 import requests
 
-BASE = Path("/workspace/president-sim-1.5.0")
+BASE = Path("/workspace/president-sim-1.6.0")
 APP = "6846552727"
 BUNDLE = "com.modernlifestudio.presidentsim"
-VERSION = "1.5.0"
-BUILD = "19"
-PREVIOUS = "1.4.0"
+VERSION = "1.6.0"
+BUILD = "20"
+PREVIOUS = "1.5.0"
 PROTECTED_SUBMISSIONS = {
     "6853726885",  # App Store in-app event owned by IOS Optimisation
     "2121976c-cef6-4125-ac8b-cabf125e3d64",  # President Sim, 25 Dec 2026
@@ -36,7 +36,7 @@ API = "https://api.appstoreconnect.apple.com"
 IOSOPT_LOCALES = {"en-AU", "en-CA", "de-DE", "ja", "ko"}
 WRITABLE_LOCALES = ("en-US", "en-GB")
 URL_ATTRS = ("supportUrl", "marketingUrl", "privacyPolicyUrl", "privacyChoicesUrl", "privacyPolicyText")
-WHATS_NEW = "Win over six voter groups with new policy programs that each come with benefits and trade-offs. Collect every ending you reach in the new Endings Gallery and earn Game Center achievements."
+WHATS_NEW = "Hand routine inbox decisions to your chief of staff. Choose which kinds of items your staff handle, set how they decide, and read a daily summary. Major crises still come to you. Included with the Full Game Unlock."
 ACHIEVEMENTS = [
     "presidentsim_ending_campaign_win",
     "presidentsim_ending_coalition",
@@ -282,30 +282,30 @@ def find_build(given):
         "&filter[preReleaseVersion.platform]=IOS&limit=20"
     )
     if len(builds) > 1:
-        raise RuntimeError("Multiple builds matched 1.5.0 (19)")
+        raise RuntimeError("Multiple builds matched 1.6.0 (20)")
     build = builds[0] if builds else None
     if build:
         pre = get(f"/builds/{build['id']}/preReleaseVersion")["data"]["attributes"]
         if pre.get("version") != VERSION or pre.get("platform") != "IOS" or build["attributes"].get("version") != BUILD:
-            raise RuntimeError("Build does not match iOS 1.5.0 (19)")
+            raise RuntimeError("Build does not match iOS 1.6.0 (20)")
         if given not in (BUILD, build["id"]):
-            raise RuntimeError("The given build is not 1.5.0 (19)")
+            raise RuntimeError("The given build is not 1.6.0 (20)")
     elif given != BUILD:
-        raise RuntimeError("The given build was not found; only 1.5.0 (19) can be submitted")
+        raise RuntimeError("The given build was not found; only 1.6.0 (20) can be submitted")
     return build
 
 def build_problem(b):
     if not b:
-        return "no build 19 for iOS 1.5.0 was found"
+        return "no build 20 for iOS 1.6.0 was found"
     a = b["attributes"]
     if a.get("processingState") != "VALID":
-        return f"build 19 is {a.get('processingState')}, not VALID"
+        return f"build 20 is {a.get('processingState')}, not VALID"
     if a.get("expired"):
-        return "build 19 has expired"
+        return "build 20 has expired"
     if a.get("buildAudienceType") not in (None, "APP_STORE_ELIGIBLE"):
-        return "build 19 is not eligible for the App Store"
+        return "build 20 is not eligible for the App Store"
     if a.get("usesNonExemptEncryption") is True:
-        return "build 19 unexpectedly uses non-exempt encryption"
+        return "build 20 unexpectedly uses non-exempt encryption"
     return None
 
 def select_info(infos, editable_only=False):
@@ -319,16 +319,16 @@ def select_info(infos, editable_only=False):
 
 def main():
     global DRY_RUN
-    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("build", nargs="?", default=BUILD, help="Build number 19 or its App Store Connect build ID")
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter, allow_abbrev=False)
+    parser.add_argument("build", nargs="?", default=BUILD, help="Build number 20 or its App Store Connect build ID")
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--dry-run", action="store_true", help="Read and validate only; make no changes (default)")
-    mode.add_argument("--submit", action="store_true", help="Submit to App Review with automatic release")
+    mode.add_argument("--execute", action="store_true", help="Submit to App Review with automatic release")
     parser.add_argument("--wait-for-previous", type=int, default=0, metavar="SECONDS",
-                        help="With --submit, wait up to this long for 1.4.0 to become live")
+                        help="With --execute, wait up to this long for 1.5.0 to become live")
     parser.add_argument("--wait", type=int, default=0, metavar="SECONDS", help="Wait for Apple to finish processing the build")
     args = parser.parse_args()
-    DRY_RUN = not args.submit
+    DRY_RUN = not args.execute
 
     app = get(f"/apps/{APP}")["data"]
     if app["attributes"]["bundleId"] != BUNDLE:
@@ -361,7 +361,7 @@ def main():
     current = next((v for v in versions if v["attributes"]["versionString"] == VERSION), None)
     if not previous and not DRY_RUN:
         raise RuntimeError(f"Previous version {PREVIOUS} not found")
-    # For a dry run before 1.4.0 exists, show current metadata without treating it as 1.4.0.
+    # For a dry run before 1.5.0 exists, show current metadata without treating it as 1.5.0.
     source = current or previous or (versions[0] if versions else None)
     if not source:
         raise RuntimeError("No existing App Store version found")
