@@ -29,6 +29,8 @@ import { DebateNightBanner, DebateNightScreen } from './src/ui/screens/debateNig
 import { VotersScreen } from './src/ui/screens/voters';
 import { EndingsScreen, useEndingsCollection } from './src/ui/screens/endings';
 import { vt } from './src/i18n/voters';
+import { DelegationScreen } from './src/ui/screens/delegation';
+import { dtg } from './src/i18n/delegation';
 import { syncEndingAchievements } from './src/ui/gameCenter';
 import { ENDINGS as ENDING_DEFS } from './src/engine/endings';
 import { parseDebateLink } from './src/engine/debateNight';
@@ -119,7 +121,7 @@ export default function App() {
   const [guide, setGuide] = useState<OB.GuideState>(OB.defaultGuide()); const guideRef = useRef<OB.GuideState>(OB.defaultGuide()); const [guideReady, setGuideReady] = useState(false); const guideStartedSent = useRef(false);
   const [dailyOpen, setDailyOpen] = useState(false);
   const [legacyOpen, setLegacyOpen] = useState(false);
-  const [mandateOpen, setMandateOpen] = useState<null | 'voters' | 'endings'>(null);
+  const [mandateOpen, setMandateOpen] = useState<null | 'voters' | 'endings' | 'delegation'>(null);
   const mandateOpenRef = useRef(false); mandateOpenRef.current = mandateOpen !== null;
   const [multiplayer, setMultiplayer] = useState<{ mode: MultiplayerMode; incoming?: string; key: number } | null>(null);
   const multiplayerRef = useRef(false); multiplayerRef.current = multiplayer !== null;
@@ -536,8 +538,9 @@ export default function App() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [g, endingSignature]);
 
-  const openMandate = (which: 'voters' | 'endings') => {
-    if (which === 'voters' && !gRef.current) return;
+  const openMandate = (which: 'voters' | 'endings' | 'delegation') => {
+    if (which !== 'endings' && !gRef.current) return;
+    if (which === 'delegation' && gRef.current) E.applyEntitlements(gRef.current, ent);
     mandateOpenRef.current = true;
     setMandateOpen(which);
     setGameCenterAccessPoint(false);
@@ -551,7 +554,11 @@ export default function App() {
 
   if (mandateOpen) {
     return (<SafeAreaView style={{ flex: 1, backgroundColor: K.bg }}><View testID="app-column" style={{ flex: 1, width: '100%', maxWidth: COLUMN_MAX, alignSelf: 'center' }}><StatusBar style={K.mode === 'oval' ? 'light' : 'dark'} />
-      {mandateOpen === 'voters' && g ? <VotersScreen g={g}
+      {mandateOpen === 'delegation' && g ? <DelegationScreen g={g} unlocked={!!ent.fullUnlock}
+        onChanged={() => { flushAchievements(); void E.saveSlot(asyncStorageAdapter, 'autosave', g); bump(); }}
+        onClose={closeMandate}
+        onUnlock={() => { closeMandate(); openPaywall(true, dtg('Included in the Full Game Unlock. Choose which routine items your chief of staff handles automatically.')); }} />
+      : mandateOpen === 'voters' && g ? <VotersScreen g={g}
         onChanged={() => { void E.saveSlot(asyncStorageAdapter, 'autosave', g); bump(); }}
         onClose={closeMandate} />
         : <EndingsScreen g={g} onClose={closeMandate}
@@ -751,12 +758,17 @@ export default function App() {
     <View style={{ flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center' }}><Chip label={formatHeadingLabel(localizedEventSource(ev.source))} tone="grey" />{ev.category === 'crisis' ? <Chip label={t('app.crisis')} tone="red" /> : urgent(id) ? <Chip label={t('app.decision_needed')} tone="gold" /> : <Chip label={t('app.memo')} tone="grey" />}</View>
     <T s={17} b mt={8}>{P(ev.title)}</T><T s={13} c={K.sub} mt={3} lines={2}>{s.name + ' \u00b7 ' + s.role + ' \u2014 ' + P(ev.body)}</T></View></Pressable>); };
 
-  const deskView = () => { if (g.gameOver) { const rc = E.reportCard(g); return (<>{legacyCard}<Card tint={K.gold}><Caps c={K.gold}>{t('app.presidential_legacy')}</Caps><View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 8 }}><Text maxFontSizeMultiplier={1.35} style={{ color: K.gold, fontSize: 64, fontFamily: SERIF, fontWeight: '700' }}>{rc.grade}</Text><View style={{ marginLeft: 16, flex: 1 }}><T s={20} serif b>{rc.archetype}</T><T s={14} c={K.sub} mt={4}>{t('app.history_remembers_president_as', { p1: pr.lastName, p2: rc.nickname })}</T></View></View><T s={14} c={K.sub} mt={8}>{t('app.legacy_achievements', { p1: rc.legacy, p2: rc.achievements })}</T>{rc.highlights.map((x, i) => <T key={i} s={14} mt={4}>{'\u2022 ' + x}</T>)}<T s={14} c={K.red} mt={8}>{g.endReason === 'Your political dynasty completed four linked terms' ? dt('termsLimitDone') : g.endReason === 'Retired to the Presidential Library' ? dt('retired') : g.endReason}</T></Card><Btn testID="end-endings" kind="ink" label={g.endings?.reached.length ? vt('Ending: {{title}}', { title: vt(ENDING_DEFS.find((e) => e.id === g.endings!.reached[g.endings!.reached.length - 1].id)!.title) }) : vt('Endings Gallery')} onPress={() => openMandate('endings')} /><Btn label={t('app.start_a_new_presidency')} onPress={() => { setG(null); setScreen('setup'); }} /><Btn kind="ghost" label={t('app.main_menu')} onPress={() => { setG(null); setScreen('title'); }} />{limitedEventBanner}{dailyCard}{multiplayerCard}</>); }
+  const deskView = () => { if (g.gameOver) { const rc = E.reportCard(g); return (<>{legacyCard}<Card tint={K.gold}><Caps c={K.gold}>{t('app.presidential_legacy')}</Caps><View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 8 }}><Text maxFontSizeMultiplier={1.35} style={{ color: K.gold, fontSize: 64, fontFamily: SERIF, fontWeight: '700' }}>{rc.grade}</Text><View style={{ marginLeft: 16, flex: 1 }}><T s={20} serif b>{rc.archetype}</T><T s={14} c={K.sub} mt={4}>{t('app.history_remembers_president_as', { p1: pr.lastName, p2: rc.nickname })}</T></View></View><T s={14} c={K.sub} mt={8}>{t('app.legacy_achievements', { p1: rc.legacy, p2: rc.achievements })}</T>{rc.highlights.map((x, i) => <T key={i} s={14} mt={4}>{'\u2022 ' + x}</T>)}<T s={14} c={K.red} mt={8}>{g.endReason === 'Your political dynasty completed four linked terms' ? dt('termsLimitDone') : g.endReason === 'Retired to the Presidential Library' ? dt('retired') : g.endReason}</T></Card>{g.delegation?.days.length ? <Btn kind="quiet" testID="end-delegation" label={dtg('Staff delegation and daily summaries')} onPress={() => openMandate('delegation')} /> : null}<Btn testID="end-endings" kind="ink" label={g.endings?.reached.length ? vt('Ending: {{title}}', { title: vt(ENDING_DEFS.find((e) => e.id === g.endings!.reached[g.endings!.reached.length - 1].id)!.title) }) : vt('Endings Gallery')} onPress={() => openMandate('endings')} /><Btn label={t('app.start_a_new_presidency')} onPress={() => { setG(null); setScreen('setup'); }} /><Btn kind="ghost" label={t('app.main_menu')} onPress={() => { setG(null); setScreen('title'); }} />{limitedEventBanner}{dailyCard}{multiplayerCard}</>); }
     const cd = E.countdowns(g).slice(0, 3); const risks = E.riskWarnings(g).slice(0, 2);
     return (<>
       {legacyCard}
       {guideCard}
       {limitedEventBanner}{dailyCard}{multiplayerCard}
+      <Btn small kind="quiet" testID="open-delegation"
+        label={g.delegation?.days.length
+          ? dtg('Staff handled {{n}} routine items on the latest day', { n: g.delegation.days[0].decisions.length })
+          : dtg('Staff delegation and daily summaries')}
+        onPress={() => openMandate('delegation')} />
       <Caps mt={2}>{t('app.in_tray_awaiting_you', { p1: g.inbox.length })}</Caps>
       <Pills opts={['All', 'Urgent', 'Memos'] as const} v={filter} set={setFilter} label={(v) => (v === 'All' ? t('government.all') : v === 'Urgent' ? t('app.urgent') : t('app.memos')) + ' ' + (v === 'All' ? g.inbox.length : v === 'Urgent' ? g.inbox.filter((p) => urgent(p.eventId)).length : g.inbox.filter((p) => !urgent(p.eventId)).length)} />
       {risks.map((r, i) => <View key={i} style={{ flexDirection: 'row', alignItems: 'center', backgroundColor: r.level === 'danger' ? K.dangerBg : K.warnBg, borderRadius: 12, padding: 10, marginTop: 10 }}><Icon name="alert" size={16} color={r.level === 'danger' ? K.red : K.gold} /><Text maxFontSizeMultiplier={1.35} style={{ color: r.level === 'danger' ? K.red : K.gold, fontWeight: '700', fontSize: 13, marginLeft: 8, flex: 1 }}>{r.text}</Text></View>)}
