@@ -1,3 +1,4 @@
+import { DYNASTY_EVENT_BY_ID } from '../src/content/dynastyEvents';
 import { describe, it, expect, beforeEach } from 'vitest';
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
@@ -533,7 +534,7 @@ describe('i18n: German scenario metadata, packs, categories and stage templates'
     expect(allEvents.length).toBeGreaterThan(0);
     // Every event now has German and Japanese text, so the English fallback check covers en; German and Japanese must differ.
     const translatedDe = new Set(eventOverlayIds('de'));
-    expect(allEvents.every((e) => translatedDe.has(e.id))).toBe(true);
+    expect(allEvents.every((e) => translatedDe.has(e.id) || (e.id in DYNASTY_EVENT_BY_ID && localizeEvent(e, 'de').title !== e.title))).toBe(true);
     const ev = allEvents[0];
     expect(ev).toBeDefined();
     const before = JSON.stringify(ev);
@@ -1353,7 +1354,10 @@ import deEventsEvents3i from '../src/i18n/locales/de/content/events/events3i.jso
 type EventOverlayRec = { title?: string; body?: string; options?: { label?: string; explain?: string }[] };
 
 describe('i18n: German events, library, presidency/Build 10, crises2, chains2, crises3, chains3, events2a, events2c, events2b, events2d, events3a, events3b, events3c, events3d, events3e, events3f, events3g, events3h and events3i chunks', () => {
-  const db = loadContent();
+  // Legacy events (1.2.0) are translated in src/i18n/dynasty; tests/dynastyI18n.test.ts covers them.
+  const allContent = loadContent();
+  const db = { ...allContent, list: allContent.list.filter((e) => !(e.id in DYNASTY_EVENT_BY_ID)) };
+  expect(allContent.list.length).toBe(db.list.length + Object.keys(DYNASTY_EVENT_BY_ID).length);
   const libraryIds = (LIBRARY_EVENTS as unknown as [string][]).map((e) => e[0]);
   const pipeIds = (block: string) => block.split('\n').filter((l) => l.trim()).map((l) => l.split('|')[0]);
   const presidencyIds = pipeIds(PRESIDENCY_EVENTS);
@@ -1593,7 +1597,10 @@ import jaEventsEvents3h from '../src/i18n/locales/ja/content/events/events3h.jso
 import jaEventsEvents3i from '../src/i18n/locales/ja/content/events/events3i.json';
 
 describe('i18n: Japanese events, library, presidency/Build 10, crises2, chains2, crises3, chains3, events2a, events2b, events2c, events2d, events3a, events3b, events3c, events3d, events3e, events3f, events3g, events3h and events3i chunks', () => {
-  const db = loadContent();
+  // Legacy events (1.2.0) are translated in src/i18n/dynasty; tests/dynastyI18n.test.ts covers them.
+  const allContent = loadContent();
+  const db = { ...allContent, list: allContent.list.filter((e) => !(e.id in DYNASTY_EVENT_BY_ID)) };
+  expect(allContent.list.length).toBe(db.list.length + Object.keys(DYNASTY_EVENT_BY_ID).length);
   const libraryIds = (LIBRARY_EVENTS as unknown as [string][]).map((e) => e[0]);
   const pipeIds = (block: string) => block.split('\n').filter((l) => l.trim()).map((l) => l.split('|')[0]);
   const presidencyIds = pipeIds(PRESIDENCY_EVENTS);
@@ -1784,7 +1791,10 @@ import koEventsEvents3h from '../src/i18n/locales/ko/content/events/events3h.jso
 import koEventsEvents3i from '../src/i18n/locales/ko/content/events/events3i.json';
 
 describe('i18n: Korean events, library, presidency/Build 10, crises2, chains2, crises3, chains3, events2a, events2b, events2c, events2d, events3a, events3b, events3c, events3d, events3e, events3f, events3g, events3h and events3i chunks', () => {
-  const db = loadContent();
+  // Legacy events (1.2.0) are translated in src/i18n/dynasty; tests/dynastyI18n.test.ts covers them.
+  const allContent = loadContent();
+  const db = { ...allContent, list: allContent.list.filter((e) => !(e.id in DYNASTY_EVENT_BY_ID)) };
+  expect(allContent.list.length).toBe(db.list.length + Object.keys(DYNASTY_EVENT_BY_ID).length);
   const libraryIds = (LIBRARY_EVENTS as unknown as [string][]).map((e) => e[0]);
   const pipeIds = (block: string) => block.split('\n').filter((l) => l.trim()).map((l) => l.split('|')[0]);
   const presidencyIds = pipeIds(PRESIDENCY_EVENTS);
