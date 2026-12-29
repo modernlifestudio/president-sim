@@ -51,6 +51,8 @@ workflows:
           python3 ci/codemagic_signing.py configure
           ruby ci/set_release_signing.rb
       - name: Build signed IPA
+        # Uses ~/export_options.plist written by ci/codemagic_signing.py.
+        # That file sets method to app-store, because xcode-project rejects app-store-connect.
         script: |
           #!/bin/bash
           set -euo pipefail
