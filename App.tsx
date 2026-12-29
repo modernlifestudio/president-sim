@@ -347,6 +347,7 @@ export default function App() {
     try { await asyncStorageAdapter.setItem(OB.GAME_CENTER_TRIED_KEY, '1'); } catch { /* ignore */ }
     const ok = await authenticateGameCenterForAchievement();
     const cur = gRef.current; if (ok && cur) { syncGameCenter(cur).catch(() => undefined); }
+    if (ok) await E.updateEndingsCollection(asyncStorageAdapter).then((c) => syncEndingAchievements(c, false)).catch(() => undefined);
   })().catch(() => undefined); };
   const flushAchievements = () => { const s = gRef.current; if (!s?.newAchievements?.length) return; const ids = s.newAchievements.splice(0); lazyGameCenterAfterAchievement(); const titles = ids.map((id) => (() => { const a = E.ACHIEVEMENTS.find((a) => a.id === id); return a ? localizedAchievement(a).title : undefined; })()).filter(Boolean); setBanner(t('app.achievement_unlocked', { p1: titles.join(', ') })); FX.success(); setTimeout(() => setBanner(''), 2500); E.recordLifetime(asyncStorageAdapter, ids); };
   const doBuy = async () => { const r = await E.buyFullGame(store, asyncStorageAdapter); if (r.result === 'purchased') trackGrowth('purchase', { product: 'full_unlock' }); setEnt(r.ent); if (gRef.current) E.applyEntitlements(gRef.current, r.ent); toast(r.result === 'purchased' ? t('app.full_game_unlocked_thank_you') : r.result === 'unavailable' ? t('app.the_app_store_is_not_available_2') : r.result === 'cancelled' ? t('app.purchase_canceled') : t('app.purchase_could_not_be_completed')); if (r.ent.fullUnlock) { setOverlay(null); setUpgrade(null); syncNow(false); } };
