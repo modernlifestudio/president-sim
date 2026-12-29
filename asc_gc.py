@@ -322,7 +322,7 @@ def upload(existing, image, filename, t, lid, label):
             raise RuntimeError(f"{label}: existing upload cannot be resumed; leaving it unchanged")
     else:
         asset = create(endpoint, kind, {"fileName": filename + ".png", "fileSize": len(image["data"])},
-                       {"localization": rel(t["locs"], lid)})
+                       {"inAppPurchaseV2" if kind == "inAppPurchaseAppStoreReviewScreenshots" else "localization": rel(t["locs"], lid)})
     for op in (asset.get("attributes") or {}).get("uploadOperations") or []:
         headers = {x["name"]: x["value"] for x in op.get("requestHeaders") or []}
         chunk = image["data"][op["offset"]:op["offset"] + op["length"]]
