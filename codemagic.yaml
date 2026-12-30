@@ -6,6 +6,8 @@
 # The free in-app sticker extension uses "GHA President Sim In-App Stickers AppStore",
 # which is downloaded automatically from App Store Connect if it is not already installed.
 # ci/codemagic_signing.py checks it, or downloads it from App Store Connect with "HKC ASC Key" if absent.
+# The Election Night Live Activity extension uses "GHA President Sim Live Activity AppStore",
+# installed the same way by ci/codemagic_signing.py.
 workflows:
   ios-appstore:
     name: President Sim iOS 1.7.1 (23) - Internal TestFlight
@@ -50,6 +52,13 @@ workflows:
           test -f ios/PresidentSimStickers/Info.plist
           test -f ios/PresidentSimStickers/Stickers.xcstickers/Contents.json
           grep -q 'com.apple.product-type.app-extension.messages-sticker-pack' ios/PresidentSim.xcodeproj/project.pbxproj
+          test -f ios/PresidentSimLiveActivity/Info.plist
+          test -f ios/PresidentSimLiveActivity/ElectionNightLiveActivity.swift
+          test -f ios/PresidentSimLiveActivity/ElectionNightAttributes.swift
+          test -f ios/PresidentSimLiveActivity/PresidentSimLiveActivityBundle.swift
+          grep -q 'PresidentSimLiveActivity' ios/PresidentSim.xcodeproj/project.pbxproj
+          grep -q 'com.modernlifestudio.presidentsim.LiveActivity' ios/PresidentSim.xcodeproj/project.pbxproj
+          test "$(/usr/libexec/PlistBuddy -c 'Print :NSSupportsLiveActivities' ios/PresidentSim/Info.plist)" = "true"
           echo "build $(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' ios/PresidentSim/Info.plist) ($(/usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' ios/PresidentSim/Info.plist))"
       - name: Install pods
         script: |

@@ -44,6 +44,9 @@ URL_SCHEME = "com.modernlifestudio.presidentsim"
 STICKER_BUNDLE = BUNDLE + ".Stickers"
 STICKER_PROFILE_NAME = "GHA President Sim In-App Stickers AppStore"
 STICKER_PROFILE_UUID = "13babb3c-69c6-4aad-ab2f-4414ae6e9069"
+LIVE_ACTIVITY_BUNDLE = BUNDLE + ".LiveActivity"
+LIVE_ACTIVITY_PROFILE_NAME = "GHA President Sim Live Activity AppStore"
+LIVE_ACTIVITY_PROFILE_UUID = "54f6efb3-e1bd-4b7d-9c39-073689181044"
 # -------------------------
 
 PROFILE_DIRS = [
@@ -61,6 +64,9 @@ def decode(data):
 
 
 def signing_settings(stickers):
+    """stickers may be False (app), True (sticker pack) or "live" (Live Activity extension)."""
+    if stickers == "live":
+        return LIVE_ACTIVITY_BUNDLE, LIVE_ACTIVITY_PROFILE_NAME, LIVE_ACTIVITY_PROFILE_UUID, []
     if stickers:
         return STICKER_BUNDLE, STICKER_PROFILE_NAME, STICKER_PROFILE_UUID, []
     return BUNDLE, PROFILE_NAME, PROFILE_UUID, REQUIRED_ENTITLEMENTS
@@ -194,8 +200,18 @@ def configure():
         d.mkdir(parents=True, exist_ok=True)
         (d / (STICKER_PROFILE_UUID + ".mobileprovision")).write_bytes(sticker_data)
     print(f"Profile {STICKER_PROFILE_NAME} ({STICKER_PROFILE_UUID}) installed from {sticker_source}")
+    live_data = installed_profile(stickers="live")
+    live_source = "Codemagic code signing identities"
+    if live_data is None:
+        live_data = download_profile(stickers="live")
+        live_source = "App Store Connect API"
+    check_profile(live_data, stickers="live")
+    for d in PROFILE_DIRS:
+        d.mkdir(parents=True, exist_ok=True)
+        (d / (LIVE_ACTIVITY_PROFILE_UUID + ".mobileprovision")).write_bytes(live_data)
+    print(f"Profile {LIVE_ACTIVITY_PROFILE_NAME} ({LIVE_ACTIVITY_PROFILE_UUID}) installed from {live_source}")
     opts = plistlib.loads(Path("ci/ExportOptions.plist").read_bytes())
-    assert opts["provisioningProfiles"] == {BUNDLE: PROFILE_NAME, STICKER_BUNDLE: STICKER_PROFILE_NAME}, "ci/ExportOptions.plist profile mismatch"
+    assert opts["provisioningProfiles"] == {BUNDLE: PROFILE_NAME, STICKER_BUNDLE: STICKER_PROFILE_NAME, LIVE_ACTIVITY_BUNDLE: LIVE_ACTIVITY_PROFILE_NAME}, "ci/ExportOptions.plist profile mismatch"
     opts["testFlightInternalTestingOnly"] = False
     # ci/ExportOptions.plist uses method app-store-connect for xcodebuild (GitHub Actions).
     # xcode-project build-ipa rejects that value and reports the file as not a valid property list.
@@ -255,6 +271,26 @@ def verify(check):
         subprocess.run(["codesign", "-d", "--extract-certificates=" + str(prefix), str(sticker)], check=True, capture_output=True)
         assert hashlib.sha256(Path(str(prefix) + "0").read_bytes()).hexdigest() == CERT_SHA256, "sticker extension signed with an unexpected certificate"
     print(f"Verified {STICKER_BUNDLE} {VERSION} ({BUILD}), signed with G928MYN9NG, profile {STICKER_PROFILE_NAME}")
+
+    live = app / "PlugIns/PresidentSimLiveActivity.appex"
+    assert live.is_dir(), "Live Activity extension missing from IPA"
+    li = plistlib.loads((live / "Info.plist").read_bytes())
+    assert li.get("CFBundleIdentifier") == LIVE_ACTIVITY_BUNDLE, "wrong Live Activity bundle identifier"
+    assert li.get("CFBundleShortVersionString") == VERSION, "wrong Live Activity version"
+    assert str(li.get("CFBundleVersion")) == BUILD, "wrong Live Activity build number"
+    assert li.get("NSExtension", {}).get("NSExtensionPointIdentifier") == "com.apple.widgetkit-extension", "Live Activity extension point missing"
+    assert li.get("NSSupportsLiveActivities") is True, "Live Activity extension does not support Live Activities"
+    assert info.get("NSSupportsLiveActivities") is True, "App Info.plist does not enable Live Activities"
+    check_profile((live / "embedded.mobileprovision").read_bytes(), stickers="live")
+    le = plistlib.loads(subprocess.run(["codesign", "-d", "--entitlements", "-", "--xml", str(live)], capture_output=True, check=True).stdout)
+    assert le.get("application-identifier") == f"{TEAM}.{LIVE_ACTIVITY_BUNDLE}", "wrong Live Activity application-identifier"
+    assert le.get("com.apple.developer.team-identifier") == TEAM, "wrong Live Activity team identifier"
+    assert le.get("get-task-allow", False) is False, "debuggable Live Activity extension"
+    with tempfile.TemporaryDirectory() as tmp:
+        prefix = Path(tmp) / "cert"
+        subprocess.run(["codesign", "-d", "--extract-certificates=" + str(prefix), str(live)], check=True, capture_output=True)
+        assert hashlib.sha256(Path(str(prefix) + "0").read_bytes()).hexdigest() == CERT_SHA256, "Live Activity extension signed with an unexpected certificate"
+    print(f"Verified {LIVE_ACTIVITY_BUNDLE} {VERSION} ({BUILD}), signed with G928MYN9NG, profile {LIVE_ACTIVITY_PROFILE_NAME}")
 
     schemes = [s for u in info.get("CFBundleURLTypes", []) for s in u.get("CFBundleURLSchemes", [])]
     assert URL_SCHEME in schemes, f"URL scheme {URL_SCHEME} missing"

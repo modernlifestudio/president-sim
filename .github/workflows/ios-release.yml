@@ -43,6 +43,9 @@ jobs:
           npx expo prebuild --platform ios --clean --no-install
           ls ios
           test -f ios/PresidentSimStickers/Info.plist
+          test -f ios/PresidentSimLiveActivity/Info.plist
+          test -f ios/PresidentSimLiveActivity/ElectionNightLiveActivity.swift
+          grep -q 'com.modernlifestudio.presidentsim.LiveActivity' ios/PresidentSim.xcodeproj/project.pbxproj
           echo "build $(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' ios/PresidentSim/Info.plist) ($(/usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' ios/PresidentSim/Info.plist)) encryption=$(/usr/libexec/PlistBuddy -c 'Print :ITSAppUsesNonExemptEncryption' ios/PresidentSim/Info.plist)"
 
       - name: Install pods
@@ -102,6 +105,32 @@ jobs:
           print('Installed ' + name)
           PY
 
+      # Same approach for the Election Night Live Activity extension profile.
+      - name: Install Live Activity App Store profile
+        env:
+          ASC_KEY_P8_B64: ${{ secrets.ASC_KEY_P8_B64 }}
+          APP_STORE_CONNECT_KEY_IDENTIFIER: ${{ secrets.ASC_KEY_ID }}
+          APP_STORE_CONNECT_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          export APP_STORE_CONNECT_PRIVATE_KEY="$(echo "$ASC_KEY_P8_B64" | base64 --decode)"
+          export PYTHONDONTWRITEBYTECODE=1
+          python3 - <<'PY'
+          import sys
+          sys.path.insert(0, 'ci')
+          import codemagic_signing as s
+          from pathlib import Path
+          data = s.download_profile(stickers='live')
+          s.check_profile(data, stickers='live')
+          uuid = s.LIVE_ACTIVITY_PROFILE_UUID
+          name = s.LIVE_ACTIVITY_PROFILE_NAME
+          for d in [Path.home() / 'Library/MobileDevice/Provisioning Profiles', Path.home() / 'Library/Developer/Xcode/UserData/Provisioning Profiles']:
+              d.mkdir(parents=True, exist_ok=True)
+              (d / (uuid + '.mobileprovision')).write_bytes(data)
+          print('Installed ' + name)
+          PY
+
       - name: Manual App Store signing for Release
         run: ruby ci/set_release_signing.rb
 
@@ -128,6 +157,7 @@ jobs:
           echo "version $(plutil -extract CFBundleShortVersionString raw "$APP/Info.plist") ($(plutil -extract CFBundleVersion raw "$APP/Info.plist")) encryption=$(plutil -extract ITSAppUsesNonExemptEncryption raw "$APP/Info.plist")"
           test -f "$APP/main.jsbundle" && echo "JS bundle present"
           test -d "$APP/PlugIns/PresidentSimStickers.appex" && echo "stickers present"
+          test -d "$APP/PlugIns/PresidentSimLiveActivity.appex" && echo "live activity present"
 
       - name: Upload to App Store Connect
         env:

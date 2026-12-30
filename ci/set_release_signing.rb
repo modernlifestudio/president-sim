@@ -5,6 +5,7 @@ proj = Xcodeproj::Project.open(File.join(__dir__, '..', 'ios', 'PresidentSim.xco
 profiles = {
   'PresidentSim' => 'GHA President Sim AppStore GameCenter',
   'PresidentSimStickers' => 'GHA President Sim In-App Stickers AppStore',
+  'PresidentSimLiveActivity' => 'GHA President Sim Live Activity AppStore',
 }
 profiles.each do |name, profile|
   t = proj.targets.find { |x| x.name == name } or abort("target #{name} missing")

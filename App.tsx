@@ -34,6 +34,8 @@ import { dtg } from './src/i18n/delegation';
 import { NationalAddressScreen } from './src/ui/screens/nationalAddress';
 import { PressConferenceScreen } from './src/ui/screens/pressConference';
 import { pt as press } from './src/i18n/pressConference';
+import { electionLiveState } from './src/engine/electionLiveActivity';
+import * as LiveActivity from './src/ui/electionLiveActivity';
 import { nt as nat } from './src/i18n/nationalAddress';
 import { syncEndingAchievements } from './src/ui/gameCenter';
 import { ENDINGS as ENDING_DEFS } from './src/engine/endings';
@@ -893,6 +895,17 @@ function BriefingView({ g, onDone }: { g: GameState; onDone: () => void }) {
 function ElectionNightView({ n, name, party, width, onDone, onShare }: { n: E.ElectionNight; name: string; party: string; width: number; onDone: () => void; onShare?: () => void }) {
   const total = n.kind === 'president' ? n.order.length : 20; const [k, setK] = useState(0); const done = k >= total;
   useEffect(() => { if (done) return; const loc = setTimeout(() => setK((x) => x + 1), n.kind === 'president' ? 260 : 120); return () => clearTimeout(loc); }, [k, done, n.kind]);
+  // Election Night Live Activity: mirror the on-screen count on the Lock Screen and Dynamic Island.
+  const liveStarted = useRef(false); const liveDone = useRef(false); liveDone.current = done;
+  useEffect(() => {
+    const state = electionLiveState(n, k, name);
+    if (!liveStarted.current) { liveStarted.current = true; void LiveActivity.startElectionLiveActivity(n.kind, state); }
+    else void LiveActivity.updateElectionLiveActivity(n.kind, state);
+  }, [k, n, name]);
+  useEffect(() => () => {
+    // Leaving after the result keeps it on the Lock Screen for a while; leaving early removes it.
+    void LiveActivity.endElectionLiveActivity(n.kind, liveDone.current ? electionLiveState(n, Number.MAX_SAFE_INTEGER, name) : null, liveDone.current);
+  }, [n, name]);
   if (n.kind === 'midterm') { const f = Math.min(1, k / total); const hs = Math.round(n.houseBefore + (n.houseAfter - n.houseBefore) * f); const ss = Math.round(n.senateBefore + (n.senateAfter - n.senateBefore) * f); const dh = n.houseAfter - n.houseBefore; const ds = n.senateAfter - n.senateBefore;
     return (<View style={{ padding: 16 }}><Caps c={K.gold}>{t('app.election_night_midterms', { p1: n.year })}</Caps><T s={30} serif b mt={4}>{t('app.the_verdict_on_president', { p1: name })}</T>
       <Card><View style={{ flexDirection: 'row', justifyContent: 'space-between' }}><T b>{t('app.house')}</T><T s={22} b c={hs >= 218 ? K.green : K.red}>{String(hs)}</T></View><Bar v={hs} max={435} color={PARTY_COLOR[party]} mark={218} /><View style={{ flexDirection: 'row', justifyContent: 'space-between', marginTop: 16 }}><T b>{t('app.senate')}</T><T s={22} b c={ss >= 50 ? K.green : K.red}>{String(ss)}</T></View><Bar v={ss} max={100} color={PARTY_COLOR[party]} mark={51} /></Card>

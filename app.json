@@ -87,7 +87,8 @@
     ],
     "plugins": [
       "./plugins/withFmtConsteval",
-      "./plugins/withStickerPack"
+      "./plugins/withStickerPack",
+      "./plugins/withLiveActivity"
     ],
     "icon": "./assets/icon.png",
     "splash": {

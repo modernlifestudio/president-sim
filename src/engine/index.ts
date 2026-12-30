@@ -29,3 +29,4 @@ export * from './endings';
 export * from './delegation';
 export * from './nationalAddress';
 export * from './pressConference';
+export * from './electionLiveActivity';

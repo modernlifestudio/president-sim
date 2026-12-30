@@ -18,6 +18,8 @@
 		<string>GHA President Sim AppStore GameCenter</string>
 		<key>com.modernlifestudio.presidentsim.Stickers</key>
 		<string>GHA President Sim In-App Stickers AppStore</string>
+		<key>com.modernlifestudio.presidentsim.LiveActivity</key>
+		<string>GHA President Sim Live Activity AppStore</string>
 	</dict>
 	<key>uploadSymbols</key>
 	<true/>
