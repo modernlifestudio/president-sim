@@ -4,15 +4,19 @@
 Same approach as Catholic Prayer Life ci/codemagic_signing.py:
 - the Apple Distribution certificate G928MYN9NG is installed by Codemagic from
   Code signing identities (reference hkc_dist_certificate);
-- the App Store provisioning profile is checked (team, bundle, App Store type,
-  expiry, certificate) and installed into both provisioning profile folders;
+- each App Store provisioning profile (main app, stickers extension, Live
+  Activity extension) is checked (team, bundle, App Store type, expiry,
+  certificate, required entitlements) and installed into both provisioning
+  profile folders;
+- profiles installed by Codemagic Code signing identities are used first,
+  falling back to downloading missing active profiles from App Store Connect
+  with the "HKC ASC Key" integration (read-only GET /v1/profiles), and finally
+  the read-only app-store-connect fetch-signing-files CLI fallback;
 - after the build the IPA is checked: signature, bundle, version, build number,
   distribution signing, certificate G928MYN9NG and required entitlements.
 
-Unlike Prayer Life, the profile is downloaded from App Store Connect with the
-API key that the "HKC ASC Key" integration injects (APP_STORE_CONNECT_*), so no
-profile has to be uploaded to Codemagic. Only read-only API calls are made;
-nothing is created or changed in the Apple developer account.
+Only read-only API calls are made; nothing is created or changed in the Apple
+developer account.
 """
 import base64
 import datetime
@@ -20,6 +24,8 @@ import hashlib
 import json
 import os
 import plistlib
+import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -39,7 +45,7 @@ VERSION = "1.7.1"
 BUILD = "23"
 PROFILE_NAME = "GHA President Sim AppStore GameCenter"
 PROFILE_UUID = "85433254-79dc-4ff0-8e4e-d3afc2fa91ce"
-REQUIRED_ENTITLEMENTS = ["com.apple.developer.game-center","com.apple.developer.ubiquity-kvstore-identifier"]
+REQUIRED_ENTITLEMENTS = ["com.apple.developer.game-center", "com.apple.developer.ubiquity-kvstore-identifier"]
 URL_SCHEME = "com.modernlifestudio.presidentsim"
 STICKER_BUNDLE = BUNDLE + ".Stickers"
 STICKER_PROFILE_NAME = "GHA President Sim In-App Stickers AppStore"
@@ -94,34 +100,143 @@ def b64url(b):
     return base64.urlsafe_b64encode(b).rstrip(b"=").decode()
 
 
+def _resolve_key_ref(key):
+    """Resolve Codemagic/CLI-style references: @file:/path, @env:NAME, or a path to a .p8 file."""
+    k = key.strip()
+    for _ in range(3):
+        if k.startswith("@file:"):
+            k = Path(os.path.expanduser(k[6:].strip())).read_text().strip()
+        elif k.startswith("@env:"):
+            k = os.environ.get(k[5:].strip(), "").strip()
+        elif k and len(k) < 256 and "-----BEGIN " not in k and "\n" not in k:
+            p = Path(os.path.expanduser(k))
+            try:
+                is_file = p.is_file()
+            except OSError:
+                is_file = False
+            if is_file:
+                k = p.read_text().strip()
+            else:
+                break
+        else:
+            break
+    return k
+
+
+def normalize_private_key(raw):
+    """Return clean UTF-8 PEM bytes from raw PEM, literal \\n, single-line PEM,
+    base64-wrapped PEM, or header-less base64 DER."""
+    key = raw.strip()
+    if len(key) >= 2 and key[0] == key[-1] and key[0] in ("'", '"'):
+        key = key[1:-1].strip()
+    key = key.replace("\\r\\n", "\\n").replace("\\r", "\\n")
+    key = key.replace("\r\n", "\n").replace("\r", "\n")
+    if "\\n" in key:
+        key = key.replace("\\n", "\n")
+
+    if "-----BEGIN " not in key:
+        compact = re.sub(r"\s+", "", key)
+        if not compact:
+            raise SystemExit("APP_STORE_CONNECT_PRIVATE_KEY is empty")
+        try:
+            decoded = base64.b64decode(compact, validate=True)
+        except Exception as exc:
+            raise SystemExit(
+                f"APP_STORE_CONNECT_PRIVATE_KEY is neither PEM nor valid base64 ({type(exc).__name__})"
+            )
+        if b"-----BEGIN " in decoded:
+            key = decoded.decode("utf-8", errors="strict").replace("\r\n", "\n").replace("\r", "\n")
+        elif decoded.startswith(b"\x30"):
+            b64 = base64.b64encode(decoded).decode("ascii")
+            lines = [b64[i:i + 64] for i in range(0, len(b64), 64)]
+            return (
+                "-----BEGIN PRIVATE KEY-----\n"
+                + "\n".join(lines)
+                + "\n-----END PRIVATE KEY-----\n"
+            ).encode("ascii")
+        else:
+            raise SystemExit(
+                "APP_STORE_CONNECT_PRIVATE_KEY decoded from base64 is not a valid PEM or DER private key"
+            )
+
+    m = re.search(r"-----BEGIN ([A-Z0-9 ]+)-----(.*?)-----END \1-----", key, re.S)
+    if not m:
+        raise SystemExit("APP_STORE_CONNECT_PRIVATE_KEY has malformed PEM headers")
+    label = m.group(1).strip()
+    body = re.sub(r"\s+", "", m.group(2))
+    try:
+        der = base64.b64decode(body, validate=True)
+    except Exception as exc:
+        raise SystemExit(
+            f"APP_STORE_CONNECT_PRIVATE_KEY PEM body is not valid base64 ({type(exc).__name__})"
+        )
+    b64 = base64.b64encode(der).decode("ascii")
+    lines = [b64[i:i + 64] for i in range(0, len(b64), 64)]
+    return (
+        f"-----BEGIN {label}-----\n"
+        + "\n".join(lines)
+        + f"\n-----END {label}-----\n"
+    ).encode("ascii")
+
+
+def _der_to_raw_es256(der):
+    if len(der) < 8 or der[0] != 0x30:
+        raise SystemExit("Unexpected ECDSA signature format from openssl")
+    i = 2 if der[1] < 0x80 else 2 + (der[1] & 0x7F)
+    if der[i] != 0x02:
+        raise SystemExit("Unexpected ECDSA R integer marker from openssl")
+    lr = der[i + 1]
+    r = der[i + 2:i + 2 + lr]
+    j = i + 2 + lr
+    if der[j] != 0x02:
+        raise SystemExit("Unexpected ECDSA S integer marker from openssl")
+    ls = der[j + 1]
+    s = der[j + 2:j + 2 + ls]
+    return r.lstrip(b"\x00").rjust(32, b"\x00") + s.lstrip(b"\x00").rjust(32, b"\x00")
+
+
+def _sign_es256(pem_bytes, signing_input, force_openssl=False):
+    if not force_openssl:
+        try:
+            from cryptography.hazmat.primitives import hashes, serialization
+            from cryptography.hazmat.primitives.asymmetric import ec
+            from cryptography.hazmat.primitives.asymmetric.utils import decode_dss_signature
+
+            priv = serialization.load_pem_private_key(pem_bytes, password=None)
+            der = priv.sign(signing_input, ec.ECDSA(hashes.SHA256()))
+            r, s = decode_dss_signature(der)
+            return r.to_bytes(32, "big") + s.to_bytes(32, "big")
+        except ImportError:
+            pass
+
+    with tempfile.NamedTemporaryFile("wb", suffix=".p8") as kf:
+        kf.write(pem_bytes)
+        kf.flush()
+        proc = subprocess.run(
+            ["openssl", "dgst", "-sha256", "-sign", kf.name],
+            input=signing_input,
+            capture_output=True,
+        )
+    if proc.returncode != 0:
+        err = proc.stderr.decode("utf-8", errors="replace").strip()
+        if err:
+            print(f"openssl stderr:\n{err}", file=sys.stderr)
+        raise SystemExit(f"openssl ES256 signing failed with exit code {proc.returncode}")
+    return _der_to_raw_es256(proc.stdout)
+
+
 def asc_token():
-    key = os.environ.get("APP_STORE_CONNECT_PRIVATE_KEY", "")
-    kid = os.environ.get("APP_STORE_CONNECT_KEY_IDENTIFIER", "")
-    iss = os.environ.get("APP_STORE_CONNECT_ISSUER_ID", "")
+    key = _resolve_key_ref(os.environ.get("APP_STORE_CONNECT_PRIVATE_KEY", ""))
+    kid = os.environ.get("APP_STORE_CONNECT_KEY_IDENTIFIER", "").strip()
+    iss = os.environ.get("APP_STORE_CONNECT_ISSUER_ID", "").strip()
     if not (key and kid and iss):
         raise SystemExit("App Store Connect API credentials missing: the workflow needs integrations.app_store_connect")
-    if "\\n" in key and "\n" not in key:
-        key = key.replace("\\n", "\n")
+    pem_bytes = normalize_private_key(key)
     now = int(time.time())
     head = b64url(json.dumps({"alg": "ES256", "kid": kid, "typ": "JWT"}).encode())
     body = b64url(json.dumps({"iss": iss, "iat": now, "exp": now + 600, "aud": "appstoreconnect-v1"}).encode())
     signing_input = f"{head}.{body}".encode()
-    with tempfile.NamedTemporaryFile("w", suffix=".p8") as kf:
-        kf.write(key.strip() + "\n")
-        kf.flush()
-        der = subprocess.run(["openssl", "dgst", "-sha256", "-sign", kf.name], input=signing_input,
-                             capture_output=True, check=True).stdout
-    # DER ECDSA signature -> raw R||S (64 bytes) for JWS ES256.
-    assert der[0] == 0x30
-    i = 2 if der[1] < 0x80 else 3
-    assert der[i] == 0x02
-    lr = der[i + 1]
-    r = der[i + 2:i + 2 + lr]
-    j = i + 2 + lr
-    assert der[j] == 0x02
-    ls = der[j + 1]
-    s = der[j + 2:j + 2 + ls]
-    raw = r.lstrip(b"\x00").rjust(32, b"\x00") + s.lstrip(b"\x00").rjust(32, b"\x00")
+    raw = _sign_es256(pem_bytes, signing_input)
     return f"{head}.{body}.{b64url(raw)}"
 
 
@@ -132,9 +247,10 @@ def asc_get(path, token):
         return json.loads(resp.read())
 
 
-def download_profile(stickers=False):
+def download_profile(stickers=False, token=None):
     _, name, uuid, _ = signing_settings(stickers)
-    token = asc_token()
+    if token is None:
+        token = asc_token()
     q = urllib.parse.urlencode({"filter[name]": name, "limit": "50"})
     data = asc_get("/v1/profiles?" + q, token).get("data", [])
     matches = [p for p in data if p["attributes"].get("uuid", "").lower() == uuid]
@@ -170,8 +286,9 @@ def check_certificate_installed():
         der = base64.b64decode(block.split("-----BEGIN CERTIFICATE-----")[1].replace("\n", "").strip())
         if hashlib.sha256(der).hexdigest() == CERT_SHA256:
             found = True
-    ids = subprocess.run(["security", "find-identity", "-v", "-p", "codesigning"], capture_output=True, text=True).stdout
-    names = [line.split('"')[1] for line in ids.splitlines() if '"' in line]
+    identities = subprocess.run(["security", "find-identity", "-v", "-p", "codesigning"],
+                                capture_output=True, text=True).stdout
+    names = [line.split('"')[1] for line in identities.splitlines() if '"' in line]
     print("Code signing identities in keychain:", ", ".join(names) or "none")
     if not found:
         raise SystemExit("Distribution certificate G928MYN9NG is not installed; check the ios_signing certificate reference hkc_dist_certificate")
@@ -180,36 +297,61 @@ def check_certificate_installed():
 
 def configure():
     check_certificate_installed()
-    data = installed_profile()
-    source = "Codemagic code signing identities"
-    if data is None:
-        data = download_profile()
-        source = "App Store Connect API"
-    check_profile(data)
-    for d in PROFILE_DIRS:
-        d.mkdir(parents=True, exist_ok=True)
-        (d / (PROFILE_UUID + ".mobileprovision")).write_bytes(data)
-    print(f"Profile {PROFILE_NAME} ({PROFILE_UUID}) installed from {source}")
-    sticker_data = installed_profile(stickers=True)
-    sticker_source = "Codemagic code signing identities"
-    if sticker_data is None:
-        sticker_data = download_profile(stickers=True)
-        sticker_source = "App Store Connect API"
-    check_profile(sticker_data, stickers=True)
-    for d in PROFILE_DIRS:
-        d.mkdir(parents=True, exist_ok=True)
-        (d / (STICKER_PROFILE_UUID + ".mobileprovision")).write_bytes(sticker_data)
-    print(f"Profile {STICKER_PROFILE_NAME} ({STICKER_PROFILE_UUID}) installed from {sticker_source}")
-    live_data = installed_profile(stickers="live")
-    live_source = "Codemagic code signing identities"
-    if live_data is None:
-        live_data = download_profile(stickers="live")
-        live_source = "App Store Connect API"
-    check_profile(live_data, stickers="live")
-    for d in PROFILE_DIRS:
-        d.mkdir(parents=True, exist_ok=True)
-        (d / (LIVE_ACTIVITY_PROFILE_UUID + ".mobileprovision")).write_bytes(live_data)
-    print(f"Profile {LIVE_ACTIVITY_PROFILE_NAME} ({LIVE_ACTIVITY_PROFILE_UUID}) installed from {live_source}")
+    targets = [False, True, "live"]
+    resolved = {}
+    for t in targets:
+        data = installed_profile(stickers=t)
+        if data is not None:
+            check_profile(data, stickers=t)
+            resolved[t] = (data, "Codemagic code signing identities")
+
+    missing = [t for t in targets if t not in resolved]
+    if missing:
+        token = None
+        try:
+            token = asc_token()
+        except SystemExit as exc:
+            print(f"Note: direct App Store Connect API unavailable ({exc}); trying app-store-connect CLI fallback")
+
+        if token is not None:
+            for t in list(missing):
+                data = download_profile(stickers=t, token=token)
+                check_profile(data, stickers=t)
+                resolved[t] = (data, "App Store Connect API")
+            missing = [t for t in targets if t not in resolved]
+
+        if missing and shutil.which("app-store-connect"):
+            for t in list(missing):
+                bundle, _, _, _ = signing_settings(t)
+                proc = subprocess.run(
+                    ["app-store-connect", "fetch-signing-files", bundle, "--type", "IOS_APP_STORE"],
+                    capture_output=True,
+                    text=True,
+                )
+                if proc.returncode != 0:
+                    print(f"Note: app-store-connect fetch-signing-files {bundle} exited {proc.returncode}: {(proc.stderr or '').strip()}")
+            for t in list(missing):
+                data = installed_profile(stickers=t)
+                if data is not None:
+                    check_profile(data, stickers=t)
+                    resolved[t] = (data, "app-store-connect CLI")
+            missing = [t for t in targets if t not in resolved]
+
+    if missing:
+        desc = [f"{signing_settings(t)[1]} ({signing_settings(t)[2]})" for t in missing]
+        raise SystemExit(
+            "Missing provisioning profiles: " + ", ".join(desc)
+            + ". Ensure the HKC ASC Key integration is attached or upload these profiles to Codemagic Code signing identities."
+        )
+
+    for t in targets:
+        _, name, uuid, _ = signing_settings(t)
+        data, source = resolved[t]
+        for d in PROFILE_DIRS:
+            d.mkdir(parents=True, exist_ok=True)
+            (d / (uuid + ".mobileprovision")).write_bytes(data)
+        print(f"Profile {name} ({uuid}) installed from {source}")
+
     opts = plistlib.loads(Path("ci/ExportOptions.plist").read_bytes())
     assert opts["provisioningProfiles"] == {BUNDLE: PROFILE_NAME, STICKER_BUNDLE: STICKER_PROFILE_NAME, LIVE_ACTIVITY_BUNDLE: LIVE_ACTIVITY_PROFILE_NAME}, "ci/ExportOptions.plist profile mismatch"
     opts["testFlightInternalTestingOnly"] = False

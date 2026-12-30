@@ -16,13 +16,18 @@ public class ElectionLiveActivityModule: Module {
       return false
     }
 
-    AsyncFunction("start") { (state: [String: Any]) -> Bool in
+    AsyncFunction("start") { (state: [String: Any]) async -> Bool in
       guard #available(iOS 16.1, *), ActivityAuthorizationInfo().areActivitiesEnabled else { return false }
       let content = ElectionLiveActivityModule.contentState(state)
       let attributes = ElectionNightAttributes(kind: (state["kind"] as? String) ?? "president")
       // Only one election night at a time.
       for activity in Activity<ElectionNightAttributes>.activities {
-        await activity.end(dismissalPolicy: .immediate)
+        if #available(iOS 16.2, *) {
+          let empty: ActivityContent<ElectionNightAttributes.ContentState>? = nil
+          await activity.end(empty, dismissalPolicy: .immediate)
+        } else {
+          await activity.end(dismissalPolicy: .immediate)
+        }
       }
       do {
         if #available(iOS 16.2, *) {
@@ -36,7 +41,7 @@ public class ElectionLiveActivityModule: Module {
       }
     }
 
-    AsyncFunction("update") { (state: [String: Any]) -> Bool in
+    AsyncFunction("update") { (state: [String: Any]) async -> Bool in
       guard #available(iOS 16.1, *) else { return false }
       let content = ElectionLiveActivityModule.contentState(state)
       let activities = Activity<ElectionNightAttributes>.activities
@@ -52,7 +57,7 @@ public class ElectionLiveActivityModule: Module {
     }
 
     /// Ends the activity. When keepResult is true the final result stays on the Lock Screen for a while.
-    AsyncFunction("end") { (state: [String: Any]?, keepResult: Bool) -> Bool in
+    AsyncFunction("end") { (state: [String: Any]?, keepResult: Bool) async -> Bool in
       guard #available(iOS 16.1, *) else { return false }
       let finalState = state.map { ElectionLiveActivityModule.contentState($0) }
       for activity in Activity<ElectionNightAttributes>.activities {

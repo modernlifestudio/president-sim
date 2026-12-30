@@ -9,7 +9,7 @@ Pod::Spec.new do |s|
   s.platforms      = { :ios => '15.1' }
   s.source         = { :git => '' }
   s.static_framework = true
-  s.frameworks     = 'ActivityKit'
+  s.weak_frameworks = 'ActivityKit'
   s.dependency 'ExpoModulesCore'
   s.source_files   = '**/*.{h,m,swift}'
   s.pod_target_xcconfig = { 'DEFINES_MODULE' => 'YES', 'SWIFT_COMPILATION_MODE' => 'wholemodule' }
