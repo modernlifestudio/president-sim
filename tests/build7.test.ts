@@ -16,8 +16,8 @@ describe('Build 7: submission readiness', () => {
 });
 describe('Build 8: President Sim privacy policy', () => {
   it('every in-app privacy link points to the President Sim policy, and terms are unchanged', () => {
-    expect(E.SUPPORT.privacyUrl).toBe('https://modernlife.studio/president-sim-privacy-policy/');
-    expect(fs.readFileSync('App.tsx', 'utf8')).toContain("const PRIVACY_URL = 'https://modernlife.studio/president-sim-privacy-policy/'");
+    expect(E.SUPPORT.privacyUrl).toBe('https://presidentsim.com/privacy/');
+    expect(fs.readFileSync('App.tsx', 'utf8')).toContain("const PRIVACY_URL = 'https://presidentsim.com/privacy/'");
     expect(E.SUPPORT.termsUrl).toBe('https://modernlife.studio/terms/');
     for (const f of ['App.tsx', 'src/engine/settings.ts', 'appstore/metadata.json']) expect(fs.readFileSync(f, 'utf8').includes("'https://modernlife.studio/privacy-policy/'") || fs.readFileSync(f, 'utf8').includes('"https://modernlife.studio/privacy-policy/"')).toBe(false);
   });

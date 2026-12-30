@@ -1,18 +1,18 @@
 import { afterEach, describe, it, expect, vi } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { DAY_MS, ANALYTICS_EVENTS, parseGrowth, startSession, track, type GrowthState } from '../src/ui/growth';
-import { createEmailUpdates, defaultEmailState, EMAIL_UPDATES_KEY, shouldOfferEmail, subscribeFallbackUrl, type EmailState } from '../src/ui/emailUpdates';
+import { createEmailUpdates, defaultEmailState, EMAIL_UPDATES_KEY, shouldOfferEmail, type EmailState } from '../src/ui/emailUpdates';
 import * as E from '../src/engine';
 import { fallbackPrice, displayPrice, readStorefrontSafely, setFallbackStorefront } from '../src/engine/conversion';
 import { localizedPackPrice } from '../src/i18n/format';
 
 const NOW = Date.UTC(2026, 11, 29);
 function growth(sessions: number): GrowthState { return { ...startSession(null, NOW, { existingUser: false }), sessions }; }
-function harness(open = true) {
+function harness(status = 200) {
   const m = new Map<string, string>();
   const store = { getItem: async (k: string) => m.get(k) ?? null, setItem: async (k: string, v: string) => { m.set(k, v); } };
-  const openBrowser = vi.fn(async (_url: string) => open);
-  return { m, store, openBrowser, email: createEmailUpdates({ store, openBrowser }) };
+  const fetchFn = vi.fn(async () => ({ status, text: async () => JSON.stringify(status === 200 ? { ok: true, status: 'pending' } : { ok: false }) }));
+  return { m, store, fetchFn, email: createEmailUpdates({ store, fetchFn }) };
 }
 afterEach(() => { setFallbackStorefront(null); vi.unstubAllGlobals(); });
 
@@ -29,7 +29,7 @@ describe('Email updates eligibility', () => {
     const h = harness();
     await h.email.load();
     await h.email.dismiss(NOW);
-    const reloaded = await createEmailUpdates({ store: h.store, openBrowser: h.openBrowser }).load();
+    const reloaded = await createEmailUpdates({ store: h.store, fetchFn: h.fetchFn }).load();
     expect(reloaded?.snoozeUntil).toBe(NOW + 30 * DAY_MS);
     expect(shouldOfferEmail(growth(3), reloaded, NOW)).toBe(false);
     expect(shouldOfferEmail(growth(5), reloaded, NOW + 30 * DAY_MS - 1)).toBe(false);
@@ -38,39 +38,27 @@ describe('Email updates eligibility', () => {
 
   it('never offers again after the player subscribes', async () => {
     const h = harness();
-    expect(await h.email.subscribe('player@example.com')).toBe('browser');
-    expect(h.email.get()?.subscribed).toBe(false);
-    expect(await h.email.confirmFallback()).toBe(true);
+    expect(await h.email.subscribe('player@example.com')).toBe('pending');
     const saved = h.m.get(EMAIL_UPDATES_KEY) ?? '';
     expect(saved).not.toContain('player@example.com');
-    const reloaded = await createEmailUpdates({ store: h.store, openBrowser: h.openBrowser }).load() as EmailState;
+    const reloaded = await createEmailUpdates({ store: h.store, fetchFn: h.fetchFn }).load() as EmailState;
     expect(reloaded.subscribed).toBe(true);
     expect(shouldOfferEmail(growth(3), reloaded, NOW)).toBe(false);
     expect(shouldOfferEmail(growth(99), reloaded, NOW + 3650 * DAY_MS)).toBe(false);
     await h.email.dismiss(NOW);
     expect(h.email.get()?.subscribed).toBe(true);
     expect(await h.email.subscribe('player@example.com')).toBe('already_subscribed');
+    expect(h.fetchFn).toHaveBeenCalledTimes(1);
   });
 
-  it('opens the President Sim Substack page directly with an encoded email', async () => {
-    const fetchSpy = vi.fn();
-    vi.stubGlobal('fetch', fetchSpy);
-    const h = harness();
-    const address = 'player+news@example.com';
-    expect(await h.email.subscribe('  ' + address + '  ')).toBe('browser');
-    expect(h.openBrowser).toHaveBeenCalledTimes(1);
-    expect(h.openBrowser).toHaveBeenCalledWith('https://presidentsimgame.substack.com/subscribe?email=player%2Bnews%40example.com');
-    expect(subscribeFallbackUrl(address)).toBe('https://presidentsimgame.substack.com/subscribe?email=' + encodeURIComponent(address));
-    expect(fetchSpy).not.toHaveBeenCalled();
-  });
-
-  it('does not subscribe when the address is invalid or the browser fails', async () => {
-    const h = harness(false);
+  it('does not subscribe when the address is invalid or the server fails', async () => {
+    const h = harness(500);
     expect(await h.email.subscribe('not-an-email')).toBe('invalid');
-    expect(h.openBrowser).not.toHaveBeenCalled();
-    expect(await h.email.subscribe('player@example.com')).toBe('error');
-    expect(await h.email.confirmFallback()).toBe(false);
+    expect(h.fetchFn).not.toHaveBeenCalled();
+    expect(await h.email.subscribe('player@example.com')).toBe('queued');
     expect(h.email.get()?.subscribed).toBe(false);
+    await h.email.cancelQueued();
+    expect(h.email.signupState()?.queue).toBeUndefined();
   });
 
   it('keeps email analytics events when saved growth data is reloaded', () => {

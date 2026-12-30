@@ -1,5 +1,6 @@
-/** Optional President Sim email updates. Only subscription and dismissal flags are stored on this device. */
-import { PRESIDENT_SIM_SUBSCRIBE_BASE_URL } from './emailConfig';
+/** Optional President Sim email updates. The email address is stored on this device only while waiting for one retry. */
+import { PRESIDENT_SIM_SUBSCRIBE_URL, PRESIDENT_SIM_EMAIL_LIST, PRESIDENT_SIM_EMAIL_SOURCE } from './emailConfig';
+import { createSignupClient, type FetchLike, type SignupOutcome } from './emailSignup';
 import { DAY_MS, type GrowthState, type KeyValueStore } from './growth';
 
 export const EMAIL_UPDATES_KEY = 'potus-email-updates-v1';
@@ -28,24 +29,20 @@ export function isValidEmail(input: string): boolean {
   return /^[A-Za-z]{2,63}$/.test(labels[labels.length - 1]);
 }
 
-function baseUrl(): string {
-  let base: string = PRESIDENT_SIM_SUBSCRIBE_BASE_URL;
-  while (base.endsWith('/')) base = base.slice(0, -1);
-  return base;
-}
-export function subscribeFallbackUrl(email: string): string { return baseUrl() + '/subscribe?email=' + encodeURIComponent(email.trim()); }
-
 export function shouldOfferEmail(g: GrowthState | null, e: EmailState | null, now: number): boolean {
   if (!g || !e || e.subscribed) return false;
   if (g.sessions < EMAIL_MIN_SESSION) return false;
   return now >= e.snoozeUntil;
 }
 
+export const EMAIL_SIGNUP_KEY = 'potus-email-signup-v2';
+
 export interface EmailDeps {
   store: KeyValueStore;
-  openBrowser: (url: string) => Promise<boolean>;
+  fetchFn?: FetchLike;
+  timeoutMs?: number;
 }
-export type SubscribeResult = 'invalid' | 'already_subscribed' | 'browser' | 'error' | 'busy';
+export type SubscribeResult = SignupOutcome['kind'];
 
 export function createEmailUpdates(deps: EmailDeps) {
   let state: EmailState | null = null;
@@ -54,6 +51,12 @@ export function createEmailUpdates(deps: EmailDeps) {
   let writes: Promise<void> = Promise.resolve();
   const listeners = new Set<() => void>();
   const emit = () => { for (const l of listeners) l(); };
+  const client = createSignupClient({
+    store: deps.store, key: EMAIL_SIGNUP_KEY, endpoint: PRESIDENT_SIM_SUBSCRIBE_URL,
+    list: PRESIDENT_SIM_EMAIL_LIST, source: PRESIDENT_SIM_EMAIL_SOURCE, isValid: isValidEmail,
+    fetchFn: deps.fetchFn, timeoutMs: deps.timeoutMs,
+  });
+  client.listen(emit);
 
   const persist = (next: EmailState): Promise<boolean> => {
     state = next;
@@ -77,7 +80,7 @@ export function createEmailUpdates(deps: EmailDeps) {
               next = {
                 subscribed: p.subscribed === true,
                 snoozeUntil: typeof p.snoozeUntil === 'number' && Number.isFinite(p.snoozeUntil) ? p.snoozeUntil : 0,
-                fallbackPending: p.fallbackPending === true,
+                fallbackPending: false,
               };
             } catch { /* Treat unreadable data as a fresh preference. */ }
           }
@@ -100,8 +103,18 @@ export function createEmailUpdates(deps: EmailDeps) {
     await persist({ ...cur, snoozeUntil: now + EMAIL_SNOOZE_MS });
   };
 
-  /** Opens the subscription page only after the player taps Subscribe. The player confirms completion. */
-  const subscribe = async (input: string): Promise<SubscribeResult> => {
+  let completedInSession = false;
+  const apply = async (r: SignupOutcome | null): Promise<void> => {
+    if (r && (r.kind === 'pending' || r.kind === 'already_subscribed')) {
+      const latest = state ?? await load() ?? defaultEmailState();
+      if (!latest.subscribed) completedInSession = true;
+      if (!latest.subscribed) await persist({ ...latest, subscribed: true, snoozeUntil: 0, fallbackPending: false });
+    }
+  };
+
+  let retryAfterSeconds: number | null = null;
+  /** Sends the player's address only after they tap Subscribe. */
+  const subscribe = async (input: string, firstName?: string): Promise<SubscribeResult> => {
     if (busy) return 'busy';
     busy = true;
     try {
@@ -109,30 +122,39 @@ export function createEmailUpdates(deps: EmailDeps) {
       if (cur?.subscribed) return 'already_subscribed';
       const email = input.trim();
       if (!isValidEmail(email)) return 'invalid';
-      let opened = false;
-      try { opened = await deps.openBrowser(subscribeFallbackUrl(email)); } catch { opened = false; }
-      if (opened) {
-        const latest = (state as EmailState | null) ?? defaultEmailState();
-        await persist({ ...latest, fallbackPending: true });
-        return 'browser';
-      }
-      return 'error';
+      const r = await client.submit(email, firstName);
+      retryAfterSeconds = r.kind === 'rate_limited' ? r.retryAfterSeconds : null;
+      await apply(r);
+      return r.kind;
     } finally {
       busy = false;
     }
   };
 
-  const confirmFallback = async (): Promise<boolean> => {
-    const cur = state ?? await load();
-    if (cur?.fallbackPending && !cur.subscribed) {
-      await persist({ subscribed: true, snoozeUntil: 0, fallbackPending: false });
-      return true;
+  let launchRetry: Promise<void> | null = null;
+  const retryOnLaunch = (): Promise<void> => {
+    if (!launchRetry) {
+      launchRetry = (async () => {
+        busy = true;
+        try {
+          const cur = state ?? await load();
+          await client.load();
+          if (cur?.subscribed) { await client.cancel(); return; }
+          await apply(await client.retryOnLaunch());
+        } catch { /* Email updates must never prevent the app from starting. */ }
+        finally { busy = false; emit(); }
+      })();
     }
-    return false;
+    return launchRetry;
   };
 
   return {
-    load, dismiss, subscribe, confirmFallback,
+    load, dismiss, subscribe, retryOnLaunch,
+    cancelQueued: client.cancel,
+    showCompletion: () => completedInSession,
+    closeCompletion: async () => { completedInSession = false; emit(); },
+    signupState: client.get,
+    retryAfterSeconds: () => retryAfterSeconds,
     get: () => state,
     isBusy: () => busy,
     listen: (l: () => void) => { listeners.add(l); return () => { listeners.delete(l); }; },

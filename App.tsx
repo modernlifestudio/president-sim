@@ -51,7 +51,7 @@ import { localizedLegacyShareCard, localizedReminderText } from './src/i18n/surf
 import { useLocale } from './src/i18n/react';
 import { localizedAchievement, localizedEventSource, localizeEvent, localizeScenarioPack, localizedEventTitleByEnglish, localizedEventChoiceByEnglish, localizedScenarioHeadlineText } from './src/i18n/content';
 
-const PRIVACY_URL = 'https://modernlife.studio/president-sim-privacy-policy/'; const TERMS_URL = 'https://modernlife.studio/terms/'; const EULA_URL = 'https://www.apple.com/legal/internet-services/itunes/dev/stdeula/';
+const PRIVACY_URL = 'https://presidentsim.com/privacy/'; const TERMS_URL = 'https://modernlife.studio/terms/'; const EULA_URL = 'https://www.apple.com/legal/internet-services/itunes/dev/stdeula/';
 const disclaimer = () => t('app.a_work_of_fiction_all_characters');
 const ACCENTS: Record<E.SealAccent, string> = { navy: '#1E3A6E', crimson: '#8E1F2F', gold: '#8A6A1F', emerald: '#1F6B4A' };
 const PARTY_COLOR: Record<string, string> = { D: '#3D7BE0', R: '#E0483D', I: '#9B7BE8', T: '#9B7BE8', C: '#9B7BE8' };
@@ -322,6 +322,7 @@ export default function App() {
   }, [guideShown]);
 
   const emailState = useEmailUpdates();
+  useEffect(() => { void emailUpdates.retryOnLaunch(); }, []);
   const emailShownSession = useRef(0);
   const [emailNow, setEmailNow] = useState(() => Date.now());
   useEffect(() => {
@@ -333,13 +334,14 @@ export default function App() {
     return () => { clearTimeout(timer); sub.remove(); };
   }, [emailState]);
   const emailCardVisible = growthReady && !!g && tab === 'desk' && !overlay && !sheet && !upgrade && !peek && !offerOpen && !guideShown
-    && shouldOfferEmail(growth, emailState, Math.max(emailNow, Date.now()));
+    && (shouldOfferEmail(growth, emailState, Math.max(emailNow, Date.now())) || emailUpdates.showCompletion());
   useEffect(() => {
     if (!emailCardVisible || !growth || emailShownSession.current === growth.sessions) return;
     emailShownSession.current = growth.sessions;
     trackGrowth('email_signup_shown', { placement: 'card' });
   }, [emailCardVisible, growth?.sessions]);
   const dismissEmailCard = () => {
+    if (emailUpdates.showCompletion()) { void emailUpdates.closeCompletion(); return; }
     trackGrowth('email_signup_dismissed', { placement: 'card' });
     void emailUpdates.dismiss();
   };

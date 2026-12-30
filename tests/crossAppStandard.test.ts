@@ -258,7 +258,11 @@ describe('On-device analytics', () => {
     const pkg = JSON.parse(readFileSync('package.json', 'utf8'));
     const deps = Object.keys({ ...pkg.dependencies, ...pkg.devDependencies }).join(' ');
     expect(deps).not.toMatch(/analytics|segment|amplitude|mixpanel|firebase|sentry|posthog/i);
-    for (const f of sourceFiles) expect(readFileSync(f, 'utf8'), f).not.toMatch(/fetch\(|XMLHttpRequest/);
+    // The only direct request allowed is the player's optional email sign-up to President Sim's own website.
+    for (const f of sourceFiles) {
+      if (f === join('src', 'ui', 'emailSignup.ts')) continue;
+      expect(readFileSync(f, 'utf8'), f).not.toMatch(/fetch\(|XMLHttpRequest/);
+    }
   });
   it('survives a save and reload, and ignores corrupt data', () => {
     const g = GR.track(fresh(2), 'share_tap', T0);
@@ -272,7 +276,6 @@ describe('Standalone isolation', () => {
   const PROMO = [/catholic/i, /prayer life/i, /pontifex/i, /spread the gospel/i, /spreadthegospel/i, /housekeeping/i, /modern ?life studio/i];
   /** Existing legal text and links the plan says to leave working. */
   const LEGAL_ALLOW = [
-    /^https:\/\/modernlife\.studio\/president-sim-privacy-policy\/$/,
     /^https:\/\/modernlife\.studio\/terms\/$/,
     /^hello@modernlife\.studio$/,
     /^President Sim is made by Modern Life Studio\./,
