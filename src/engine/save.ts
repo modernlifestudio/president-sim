@@ -2,6 +2,7 @@ import type { GameState } from './types';
 import { migrateVoters } from './voters';
 import { migrateDelegation } from './delegation';
 import { migrateNationalAddress } from './nationalAddress';
+import { migratePressConference } from './pressConference';
 import { ALL_ENDINGS_ACHIEVEMENT, ENDINGS, endingsFromGame, mergeEndings, migrateEndings, parseEndingsCollection, type EndingsCollection } from './endings';
 import { loadLifetime, recordLifetime } from './achievements';
 import { SAVE_VERSION } from './core';
@@ -14,7 +15,7 @@ export function deserialize(json: string): GameState {
   const o = JSON.parse(json); if (o?.format !== 'potus-sim-save') throw new Error('Not a save file'); if (typeof o.body !== 'string' || checksum(o.body) !== o.checksum) throw new Error('Save file is corrupted');
   if (o.version > SAVE_VERSION) throw new Error('Save is from a newer version'); const g = JSON.parse(o.body) as GameState;
   if (!g.settings || !Array.isArray(g.legislators) || typeof g.turn !== 'number') throw new Error('Save file is incomplete');
-  migrateVoters(g); migrateEndings(g); migrateDelegation(g); migrateNationalAddress(g); return g;
+  migrateVoters(g); migrateEndings(g); migrateDelegation(g); migrateNationalAddress(g); migratePressConference(g); return g;
 }
 export async function saveSlot(a: StorageAdapter, slot: string, g: GameState) {
   // The collection is independent of individual games. A collection write failure must not prevent saving the game.

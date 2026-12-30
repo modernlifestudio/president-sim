@@ -5,9 +5,11 @@ import { loadContent } from '../content/loader';
 import { getLocale } from './index';
 import { localizedBillTitle, localizedOrderTitle, localizeEvent } from './content';
 import { vt } from './voters';
+import { pt } from './pressConference';
 
 /** Display a stored voter reaction in the current language without changing the save. */
 export function voterHistoryTitle(g: GameState, h: VoterChange): string {
+  if (h.kind === 'outreach' && h.title === 'Press conference') return pt('Press conference');
   const direct = vt(h.title);
   if (direct !== h.title) return direct;
   const locale = getLocale();

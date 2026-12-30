@@ -46,6 +46,7 @@ export interface GameSettings { scenario: ScenarioId; mode: GameMode; difficulty
 export interface GameState {
   delegation?: import('./delegation').DelegationState;
   nationalAddress?: import('./nationalAddress').NationalAddressState;
+  pressConference?: import('./pressConference').PressConferenceState;
   voters?: import('./voters').VoterState;
   endings?: import('./endings').EndingsState;
   dynasty?: import('./dynasty').DynastyState;
