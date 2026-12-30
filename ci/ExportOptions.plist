@@ -16,6 +16,8 @@
 	<dict>
 		<key>com.modernlifestudio.presidentsim</key>
 		<string>GHA President Sim AppStore GameCenter</string>
+		<key>com.modernlifestudio.presidentsim.Stickers</key>
+		<string>GHA President Sim In-App Stickers AppStore</string>
 	</dict>
 	<key>uploadSymbols</key>
 	<true/>

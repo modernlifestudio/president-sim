@@ -98,7 +98,7 @@ describe('Build 6: IAP readiness', () => {
     expect(app).toMatch(/Privacy Policy/); expect(app).toMatch(/Terms of Use/); expect(app).toMatch(/paywall-restore/); expect(meta).toMatch(/BEST VALUE/); expect(meta).toMatch(/Restore Purchases/);
     expect(app).toMatch(/E\.scenarioPreviewFrom\(process\.env\.EXPO_PUBLIC_SCENARIO_PREVIEW\)/);
   });
-  it('build number is at least 6 and version is 1.7.0', () => { const a = JSON.parse(fs.readFileSync('app.json', 'utf8')).expo; expect(a.version).toBe('1.7.0'); expect(Number(a.ios.buildNumber)).toBeGreaterThanOrEqual(6); });
+  it('build number is at least 6 and version is 1.7.1', () => { const a = JSON.parse(fs.readFileSync('app.json', 'utf8')).expo; expect(a.version).toBe('1.7.1'); expect(Number(a.ios.buildNumber)).toBeGreaterThanOrEqual(6); });
 });
 
 describe('Build 6: zero overflow in visual QA', () => {

@@ -35,12 +35,15 @@ CERT_SHA256 = "6c2926bdf7d1597f3fa93a0dc9d0805b46596c491bceab11511be3596bb11659"
 # ---- per-app settings ----
 APP_NAME = "President Sim"
 BUNDLE = "com.modernlifestudio.presidentsim"
-VERSION = "1.7.0"
-BUILD = "22"
+VERSION = "1.7.1"
+BUILD = "23"
 PROFILE_NAME = "GHA President Sim AppStore GameCenter"
 PROFILE_UUID = "85433254-79dc-4ff0-8e4e-d3afc2fa91ce"
 REQUIRED_ENTITLEMENTS = ["com.apple.developer.game-center","com.apple.developer.ubiquity-kvstore-identifier"]
 URL_SCHEME = "com.modernlifestudio.presidentsim"
+STICKER_BUNDLE = BUNDLE + ".Stickers"
+STICKER_PROFILE_NAME = "GHA President Sim In-App Stickers AppStore"
+STICKER_PROFILE_UUID = "13babb3c-69c6-4aad-ab2f-4414ae6e9069"
 # -------------------------
 
 PROFILE_DIRS = [
@@ -57,19 +60,26 @@ def decode(data):
     return plistlib.loads(data[start:end + 8])
 
 
-def check_profile(data):
+def signing_settings(stickers):
+    if stickers:
+        return STICKER_BUNDLE, STICKER_PROFILE_NAME, STICKER_PROFILE_UUID, []
+    return BUNDLE, PROFILE_NAME, PROFILE_UUID, REQUIRED_ENTITLEMENTS
+
+
+def check_profile(data, stickers=False):
+    bundle, name, uuid, required = signing_settings(stickers)
     p = decode(data)
-    assert p.get("UUID", "").lower() == PROFILE_UUID, "unexpected profile UUID"
-    assert p["Name"] == PROFILE_NAME, "unexpected profile name"
+    assert p.get("UUID", "").lower() == uuid, "unexpected profile UUID"
+    assert p["Name"] == name, "unexpected profile name"
     assert p["TeamIdentifier"] == [TEAM], "unexpected team"
     e = p["Entitlements"]
-    assert e["application-identifier"] == f"{TEAM}.{BUNDLE}", "unexpected bundle"
+    assert e["application-identifier"] == f"{TEAM}.{bundle}", "unexpected bundle"
     assert not e.get("get-task-allow", False), "not a distribution profile"
     assert "ProvisionedDevices" not in p and not p.get("ProvisionsAllDevices", False), "not an App Store profile"
     assert p["ExpirationDate"] > datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None), "profile expired"
     certs = [hashlib.sha256(c).hexdigest() for c in p.get("DeveloperCertificates", [])]
     assert CERT_SHA256 in certs, "profile does not include certificate G928MYN9NG"
-    for key in REQUIRED_ENTITLEMENTS:
+    for key in required:
         assert key in e, f"profile lacks entitlement {key}"
     return p
 
@@ -116,26 +126,28 @@ def asc_get(path, token):
         return json.loads(resp.read())
 
 
-def download_profile():
+def download_profile(stickers=False):
+    _, name, uuid, _ = signing_settings(stickers)
     token = asc_token()
-    q = urllib.parse.urlencode({"filter[name]": PROFILE_NAME, "limit": "50"})
+    q = urllib.parse.urlencode({"filter[name]": name, "limit": "50"})
     data = asc_get("/v1/profiles?" + q, token).get("data", [])
-    matches = [p for p in data if p["attributes"].get("uuid", "").lower() == PROFILE_UUID]
+    matches = [p for p in data if p["attributes"].get("uuid", "").lower() == uuid]
     if len(matches) != 1:
-        raise SystemExit(f"Expected profile {PROFILE_NAME} ({PROFILE_UUID}) not found in App Store Connect")
+        raise SystemExit(f"Expected profile {name} ({uuid}) not found in App Store Connect")
     a = matches[0]["attributes"]
     if a.get("profileState") != "ACTIVE":
-        raise SystemExit(f"Profile {PROFILE_NAME} is {a.get('profileState')}")
+        raise SystemExit(f"Profile {name} is {a.get('profileState')}")
     return base64.b64decode(a["profileContent"])
 
 
-def installed_profile():
+def installed_profile(stickers=False):
     """Return the expected profile if Codemagic already installed it, else None."""
+    _, _, uuid, _ = signing_settings(stickers)
     cands = [f for d in PROFILE_DIRS if d.is_dir() for f in d.glob("*.mobileprovision")]
     cands += [Path(v) for k, v in os.environ.items() if k.startswith("CM_PROVISIONING_PROFILE") and v and Path(v).is_file()]
     for f in cands:
         try:
-            if decode(f.read_bytes()).get("UUID", "").lower() == PROFILE_UUID:
+            if decode(f.read_bytes()).get("UUID", "").lower() == uuid:
                 return f.read_bytes()
         except Exception:
             continue
@@ -172,8 +184,18 @@ def configure():
         d.mkdir(parents=True, exist_ok=True)
         (d / (PROFILE_UUID + ".mobileprovision")).write_bytes(data)
     print(f"Profile {PROFILE_NAME} ({PROFILE_UUID}) installed from {source}")
+    sticker_data = installed_profile(stickers=True)
+    sticker_source = "Codemagic code signing identities"
+    if sticker_data is None:
+        sticker_data = download_profile(stickers=True)
+        sticker_source = "App Store Connect API"
+    check_profile(sticker_data, stickers=True)
+    for d in PROFILE_DIRS:
+        d.mkdir(parents=True, exist_ok=True)
+        (d / (STICKER_PROFILE_UUID + ".mobileprovision")).write_bytes(sticker_data)
+    print(f"Profile {STICKER_PROFILE_NAME} ({STICKER_PROFILE_UUID}) installed from {sticker_source}")
     opts = plistlib.loads(Path("ci/ExportOptions.plist").read_bytes())
-    assert opts["provisioningProfiles"] == {BUNDLE: PROFILE_NAME}, "ci/ExportOptions.plist profile mismatch"
+    assert opts["provisioningProfiles"] == {BUNDLE: PROFILE_NAME, STICKER_BUNDLE: STICKER_PROFILE_NAME}, "ci/ExportOptions.plist profile mismatch"
     opts["testFlightInternalTestingOnly"] = False
     # ci/ExportOptions.plist uses method app-store-connect for xcodebuild (GitHub Actions).
     # xcode-project build-ipa rejects that value and reports the file as not a valid property list.
@@ -214,6 +236,25 @@ def verify(check):
         subprocess.run(["codesign", "-d", "--extract-certificates=" + str(prefix), str(app)], check=True, capture_output=True)
         leaf = Path(str(prefix) + "0").read_bytes()
         assert hashlib.sha256(leaf).hexdigest() == CERT_SHA256, "signed with an unexpected certificate"
+
+    sticker = app / "PlugIns/PresidentSimStickers.appex"
+    assert sticker.is_dir(), "Sticker pack extension missing from IPA"
+    si = plistlib.loads((sticker / "Info.plist").read_bytes())
+    assert si.get("CFBundleIdentifier") == STICKER_BUNDLE, "wrong sticker bundle identifier"
+    assert si.get("CFBundleShortVersionString") == VERSION, "wrong sticker version"
+    assert str(si.get("CFBundleVersion")) == BUILD, "wrong sticker build number"
+    assert si.get("CFBundleDisplayName") == "President Sim Stickers", "wrong sticker display name"
+    assert si.get("NSExtension", {}).get("NSExtensionPointIdentifier") == "com.apple.message-payload-provider", "Sticker extension point missing"
+    check_profile((sticker / "embedded.mobileprovision").read_bytes(), stickers=True)
+    se = plistlib.loads(subprocess.run(["codesign", "-d", "--entitlements", "-", "--xml", str(sticker)], capture_output=True, check=True).stdout)
+    assert se.get("application-identifier") == f"{TEAM}.{STICKER_BUNDLE}", "wrong sticker application-identifier"
+    assert se.get("com.apple.developer.team-identifier") == TEAM, "wrong sticker team identifier"
+    assert se.get("get-task-allow", False) is False, "debuggable sticker extension"
+    with tempfile.TemporaryDirectory() as tmp:
+        prefix = Path(tmp) / "cert"
+        subprocess.run(["codesign", "-d", "--extract-certificates=" + str(prefix), str(sticker)], check=True, capture_output=True)
+        assert hashlib.sha256(Path(str(prefix) + "0").read_bytes()).hexdigest() == CERT_SHA256, "sticker extension signed with an unexpected certificate"
+    print(f"Verified {STICKER_BUNDLE} {VERSION} ({BUILD}), signed with G928MYN9NG, profile {STICKER_PROFILE_NAME}")
 
     schemes = [s for u in info.get("CFBundleURLTypes", []) for s in u.get("CFBundleURLSchemes", [])]
     assert URL_SCHEME in schemes, f"URL scheme {URL_SCHEME} missing"

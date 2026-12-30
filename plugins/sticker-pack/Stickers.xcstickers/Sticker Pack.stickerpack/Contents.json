@@ -1,0 +1,101 @@
+{
+  "info": {
+    "author": "xcode",
+    "version": 1
+  },
+  "properties": {
+    "grid-size": "regular"
+  },
+  "stickers": [
+    {
+      "filename": "01-ballot-box.sticker"
+    },
+    {
+      "filename": "02-i-voted.sticker"
+    },
+    {
+      "filename": "03-podium.sticker"
+    },
+    {
+      "filename": "04-breaking-news.sticker"
+    },
+    {
+      "filename": "05-debate.sticker"
+    },
+    {
+      "filename": "06-veto.sticker"
+    },
+    {
+      "filename": "07-eagle.sticker"
+    },
+    {
+      "filename": "08-capitol.sticker"
+    },
+    {
+      "filename": "09-flag.sticker"
+    },
+    {
+      "filename": "10-270-to-win.sticker"
+    },
+    {
+      "filename": "11-donkey-and-elephant.sticker"
+    },
+    {
+      "filename": "12-microphone.sticker"
+    },
+    {
+      "filename": "13-vote-your-voice.sticker"
+    },
+    {
+      "filename": "14-landslide.sticker"
+    },
+    {
+      "filename": "15-gavel.sticker"
+    },
+    {
+      "filename": "16-white-house.sticker"
+    },
+    {
+      "filename": "17-voting-booth.sticker"
+    },
+    {
+      "filename": "18-recount.sticker"
+    },
+    {
+      "filename": "19-across-the-aisle.sticker"
+    },
+    {
+      "filename": "20-election-night-headline.sticker"
+    },
+    {
+      "filename": "21-top-hat.sticker"
+    },
+    {
+      "filename": "22-filibuster.sticker"
+    },
+    {
+      "filename": "23-winner.sticker"
+    },
+    {
+      "filename": "24-executive-order.sticker"
+    },
+    {
+      "filename": "25-town-hall.sticker"
+    },
+    {
+      "filename": "26-liberty-bell.sticker"
+    },
+    {
+      "filename": "27-campaign-trail.sticker"
+    },
+    {
+      "filename": "28-too-close-to-call.sticker"
+    },
+    {
+      "filename": "29-game-on.sticker"
+    },
+    {
+      "filename": "30-your-vote-counts.sticker"
+    }
+  ]
+}

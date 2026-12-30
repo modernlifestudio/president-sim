@@ -3,13 +3,13 @@
     "name": "President Sim",
     "slug": "potus-political-simulator",
     "owner": "modern-life-studio",
-    "version": "1.7.0",
+    "version": "1.7.1",
     "orientation": "default",
     "userInterfaceStyle": "automatic",
     "ios": {
       "bundleIdentifier": "com.modernlifestudio.presidentsim",
       "supportsTablet": true,
-      "buildNumber": "22",
+      "buildNumber": "23",
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false,
         "UISupportedInterfaceOrientations": [
@@ -86,7 +86,8 @@
       "web"
     ],
     "plugins": [
-      "./plugins/withFmtConsteval"
+      "./plugins/withFmtConsteval",
+      "./plugins/withStickerPack"
     ],
     "icon": "./assets/icon.png",
     "splash": {
